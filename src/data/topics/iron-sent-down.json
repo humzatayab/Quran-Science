@@ -70,6 +70,143 @@
     "ur": "اگرچہ عربی میں 'انزلنا' کا استعمال نعمت پیدا کرنے کے مجازی معنی میں بھی آتا ہے (جیسے چوپایوں کے لیے)، لیکن فلکیاتی علوم کے مطابق لوہے پر اس کا لفظی اور مادی اطلاق بھی سو فیصد سچ ثابت ہوتا ہے کیونکہ زمین خود کبھی لوہا پیدا نہیں کر سکتی تھی۔"
   },
   "interpretationStrength": "indicative",
-  "tags": ["physics", "astronomy", "iron", "supernova", "nucleosynthesis", "materials-science"],
-  "relatedTopicIds": ["big-bang-smoke-separation", "mountains-as-stabilizers"]
+  "tags": [
+    "physics",
+    "astronomy",
+    "iron",
+    "supernova",
+    "nucleosynthesis",
+    "materials-science"
+  ],
+  "relatedTopicIds": [
+    "big-bang-smoke-separation",
+    "mountains-as-stabilizers"
+  ],
+  "scienceStatus": "established",
+  "learningPathIds": [
+    "earth-oceans",
+    "nature-creation"
+  ],
+  "tafsirSnippets": [
+    {
+      "surah": 57,
+      "ayah": 25,
+      "scholar": "Ibn Kathir",
+      "sourceTitle": "Tafsir al-Qur'an al-Azim",
+      "text": {
+        "en": "On 'wa-anzalna al-hadida fihi ba'sun shadid': 'He sent down iron as a source of tremendous strength and defensive power, as well as manifold benefits for human civilization and manufacture.'",
+        "ur": "ابن کثیر فرماتے ہیں: اللہ نے لوہے کو نازل کیا جس میں زبردست جنگی و صنعتی طاقت ہے اور انسانوں کی روزمرہ زندگی کے بے شمار فوائد پوشیدہ ہیں۔"
+      }
+    }
+  ],
+  "objections": [
+    {
+      "question": {
+        "en": "Does 'anzalna' (We sent down) in Quran 57:25 mean literal descent from space, or divine creation?",
+        "ur": "کیا سورۃ الحدید میں 'انزلنا' (ہم نے اتارا) سے مراد خلائی نزول ہے یا عام پیدائش و تخلیق؟"
+      },
+      "response": {
+        "en": "Linguistically, 'anzala' can denote divine provision (as in 'sending down cattle'). However, modern astrophysics reveals that iron atoms cannot be forged in our Sun or solar system; they require nuclear fusion in the cores of massive stars exceeding 8 solar masses, culminating in core-collapse supernovae that blasted iron into interstellar space, which later condensed into the Earth. The physical phrasing 'sent down' is astrophysically literal.",
+        "ur": "عربی میں انزال تخلیق و عطا کے لیے بھی آتا ہے۔ تاہم جدید فلکی طبیعیات کے مطابق لوہا ہمارے نظامِ شمسی میں نہیں بن سکتا بلکہ یہ سپر نووا ستاروں کے دھماکوں سے بن کر خلا سے زمین پر اترا، لہٰذا لفظ 'اتارا' سائنسی حقیقت پر بھی پورا اترتا ہے۔"
+      },
+      "sources": [
+        {
+          "title": "NASA Goddard Space Flight Center - Supernovae & Element Formation",
+          "url": "https://imagine.gsfc.nasa.gov/educators/lessons/xray_spectra/background-elements.html"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "irn-q1",
+      "question": {
+        "en": "Why cannot the atomic element Iron (Fe, atomic number 26) be forged within our Sun?",
+        "ur": "ہمارا سورج لوہے (Iron-56) کا عنصر کیوں پیدا نہیں کر سکتا؟"
+      },
+      "options": [
+        {
+          "en": "The Sun's core temperature is insufficient for silicon-burning fusion to iron",
+          "ur": "سورج کا درجہ حرارت اتنا زیادہ نہیں کہ سلیکون کو لوہے میں تبدیل کر سکے"
+        },
+        {
+          "en": "The Sun is made purely of cold ice",
+          "ur": "سورج صرف برف سے بنا ہے"
+        },
+        {
+          "en": "Iron requires oxygen combustion",
+          "ur": "لوہے کے لیے آکسیجن چاہیے"
+        },
+        {
+          "en": "Iron only forms in black holes",
+          "ur": "لوہا صرف بلیک ہولز میں بنتا ہے"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Iron-56 synthesis requires temperatures over 3 billion Kelvin in massive stars (8+ solar masses), ending in supernovae explosions.",
+        "ur": "لوہا بننے کے لیے تین ارب ڈگری درجہ حرارت درکار ہوتا ہے جو صرف بڑے سپر نووا ستاروں میں ہی ممکن ہے۔"
+      }
+    },
+    {
+      "id": "irn-q2",
+      "question": {
+        "en": "What cosmic cataclysm disperses heavy iron atoms throughout the interstellar galaxy?",
+        "ur": "کون سا فلکیاتی دھماکہ کائنات میں لوہے کے ایٹموں کو دور دور تک بکھیرتا ہے؟"
+      },
+      "options": [
+        {
+          "en": "Core-collapse Supernova explosions",
+          "ur": "سپر نووا (Supernova) کے خوفناک دھماکے"
+        },
+        {
+          "en": "Lunar eclipses",
+          "ur": "چاند گرہن"
+        },
+        {
+          "en": "Solar wind flares",
+          "ur": "شمسی شعلے"
+        },
+        {
+          "en": "Comet impacts",
+          "ur": "دومکیتوں کا گرنا"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "When a massive star exhausts its fuel, it collapses and explodes as a supernova, scattering forged iron across space.",
+        "ur": "جب عظیم ستارے کا ایندھن ختم ہوتا ہے تو وہ سپر نووا دھماکے سے پھٹ کر لوہا خلا میں بکھیر دیتا ہے۔"
+      }
+    },
+    {
+      "id": "irn-q3",
+      "question": {
+        "en": "What two unique properties of iron are highlighted in Surah 57:25?",
+        "ur": "سورۃ الحدید (57:25) میں لوہے کی کون سی دو اہم خصوصیات بیان کی گئی ہیں؟"
+      },
+      "options": [
+        {
+          "en": "Great strength/power (ba'sun shadid) and benefits for mankind (manafi'u lin-nas)",
+          "ur": "سخت جنگی و مادی طاقت (بأس شدید) اور لوگوں کے لیے فائدے (منافع)"
+        },
+        {
+          "en": "Light weight and softness",
+          "ur": "ہلکا پن اور نرمی"
+        },
+        {
+          "en": "Sweet taste and transparent color",
+          "ur": "میٹھا ذائقہ اور شفافیت"
+        },
+        {
+          "en": "Combustibility in water",
+          "ur": "پانی میں جلنے کی صلاحیت"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The verse notes 'mighty power' (structural and military strength) and 'benefits for people' (industrial technology, tools, hemoglobin).",
+        "ur": "آیت میں شدید طاقت اور انسانوں کے لیے لاتعداد منافع (صنعت، ٹیکنالوجی اور انسانی خون میں ہیموگلوبن) کا ذکر ہے۔"
+      }
+    }
+  ]
 }

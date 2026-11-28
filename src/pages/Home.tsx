@@ -14,13 +14,15 @@ import {
   HeartPulse,
   Waves,
 } from 'lucide-react';
-import { getAllTopics, getCategories } from '../lib/dataLoader';
+import { getAllTopics, getCategories, getLearningPaths } from '../lib/dataLoader';
 import { TopicCard } from '../components/TopicCard';
+import { Map, Orbit, Dna, TreePine } from 'lucide-react';
 
 export const Home: React.FC = () => {
   const navigate = useNavigate();
   const allTopics = getAllTopics();
   const categories = getCategories();
+  const learningPaths = getLearningPaths();
 
   // Pick an explicit topic for Topic of the Day (e.g. expanding-universe or embryo-development-stages)
   const topicOfTheDay = allTopics.find((t) => t.slug === 'expanding-universe') || allTopics[0];
@@ -205,6 +207,74 @@ export const Home: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
           {featuredTopics.map((topic) => (
             <TopicCard key={topic.id} topic={topic} />
+          ))}
+        </div>
+      </section>
+
+      {/* Curated Learning Paths Showcase */}
+      <section className="space-y-4 pt-2">
+        <div className="flex items-center justify-between">
+          <div>
+            <div className="flex items-center gap-1.5 text-brand-green dark:text-emerald-400 font-bold text-xs uppercase tracking-wider mb-1">
+              <Map className="w-3.5 h-3.5" />
+              <span>Step-by-Step Tracks</span>
+            </div>
+            <h2 className="text-lg sm:text-xl font-bold text-text-light dark:text-text-dark">
+              Curated Learning Paths
+            </h2>
+            <p className="text-xs text-text-mutedLight dark:text-text-mutedDark">
+              Sequential research tracks structured around core themes of creation and existence
+            </p>
+          </div>
+
+          <Link
+            to="/paths"
+            className="text-xs font-semibold text-brand-green dark:text-emerald-400 hover:underline flex items-center gap-1"
+          >
+            <span>Explore All Paths</span>
+            <ArrowRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          {learningPaths.map((lp) => (
+            <Link
+              key={lp.id}
+              to={`/paths/${lp.id}`}
+              className="p-4 sm:p-5 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark hover:border-brand-green/40 dark:hover:border-emerald-500/40 shadow-sm hover:shadow transition-all group flex flex-col justify-between"
+            >
+              <div className="space-y-2.5">
+                <div className="w-10 h-10 rounded-xl bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 flex items-center justify-center group-hover:scale-105 transition-transform">
+                  {lp.id === 'cosmos' ? (
+                    <Orbit className="w-5 h-5" />
+                  ) : lp.id === 'human-body' ? (
+                    <Dna className="w-5 h-5" />
+                  ) : lp.id === 'earth-oceans' ? (
+                    <Globe2 className="w-5 h-5" />
+                  ) : (
+                    <TreePine className="w-5 h-5" />
+                  )}
+                </div>
+
+                <div>
+                  <h3 className="text-sm font-bold text-text-light dark:text-text-dark group-hover:text-brand-green transition-colors">
+                    {lp.title.en}
+                  </h3>
+                  <p className="font-urdu text-xs text-brand-green dark:text-emerald-400 font-medium leading-[2.2] pt-0.5" dir="rtl">
+                    {lp.title.ur}
+                  </p>
+                </div>
+
+                <p className="text-[11px] text-text-mutedLight dark:text-text-mutedDark line-clamp-2 leading-relaxed">
+                  {lp.description.en}
+                </p>
+              </div>
+
+              <div className="pt-3 border-t border-border-light dark:border-border-dark mt-3 flex items-center justify-between text-[11px] font-semibold text-brand-gold">
+                <span>{lp.topicIds.length} Sequential Topics</span>
+                <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+              </div>
+            </Link>
           ))}
         </div>
       </section>

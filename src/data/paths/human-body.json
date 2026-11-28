@@ -1,0 +1,18 @@
+{
+  "id": "human-body",
+  "slug": "human-body",
+  "title": {
+    "en": "Human Body & Biology",
+    "ur": "انسانی جسم اور حیاتیات",
+    "ar": "جسم الإنسان وعلم الأحياء"
+  },
+  "description": {
+    "en": "Follow the chronological stages of prenatal embryological development and biochemical healing agents in biological systems.",
+    "ur": "رحمِ مادر میں جنین کے حیاتیاتی مراحل اور قدرتی بائیو کیمیکل شفابخش خصوصیات کا مطالعہ کریں۔"
+  },
+  "icon": "Heart",
+  "topicIds": [
+    "embryo-development-stages",
+    "honey-bee-and-healing"
+  ]
+}

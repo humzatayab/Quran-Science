@@ -1,12 +1,20 @@
 import React from 'react';
-import { Type, Eye, RotateCcw, Palette, Smartphone } from 'lucide-react';
+import { Type, Eye, RotateCcw, Palette, Smartphone, Award } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { useSettings } from '../hooks/useSettings';
+import { usePathProgress } from '../hooks/usePathProgress';
+import { useQuizScores } from '../hooks/useQuizScores';
+import { getAllTopics } from '../lib/dataLoader';
 import { ThemeToggle } from '../components/ThemeToggle';
 import { LanguageSelector } from '../components/LanguageSelector';
 import { FontSizeControl } from '../components/FontSizeControl';
 import { InstallPrompt } from '../components/InstallPrompt';
 
 export const Settings: React.FC = () => {
+  const allTopics = getAllTopics();
+  const { completedTopics } = usePathProgress();
+  const { totalQuizzesTaken, averagePercentage } = useQuizScores();
+
   const {
     arabicFontSize,
     translationFontSize,
@@ -234,6 +242,55 @@ export const Settings: React.FC = () => {
           <span>Offline App &amp; Device Installation</span>
         </h2>
         <InstallPrompt />
+      </section>
+
+      {/* My Learning Progress & Offline Stats */}
+      <section className="p-6 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark space-y-4">
+        <div className="flex items-center justify-between">
+          <h2 className="text-sm font-bold text-text-light dark:text-text-dark uppercase tracking-wider flex items-center gap-2">
+            <Award className="w-4 h-4 text-brand-gold" />
+            <span>My Learning Progress</span>
+          </h2>
+
+          <Link
+            to="/paths"
+            className="text-xs font-semibold text-brand-green dark:text-emerald-400 hover:underline flex items-center gap-1"
+          >
+            <span>Learning Paths</span>
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div className="p-4 rounded-xl bg-surfaceElevated-light dark:bg-surfaceElevated-dark border border-border-light dark:border-border-dark space-y-1">
+            <span className="text-xs text-text-mutedLight dark:text-text-mutedDark">Topics Studied</span>
+            <div className="text-2xl font-mono font-extrabold text-brand-green dark:text-emerald-400">
+              {completedTopics.length} / {allTopics.length}
+            </div>
+            <p className="text-[11px] text-text-mutedLight dark:text-text-mutedDark">
+              {Math.round((completedTopics.length / Math.max(allTopics.length, 1)) * 100)}% of catalog
+            </p>
+          </div>
+
+          <div className="p-4 rounded-xl bg-surfaceElevated-light dark:bg-surfaceElevated-dark border border-border-light dark:border-border-dark space-y-1">
+            <span className="text-xs text-text-mutedLight dark:text-text-mutedDark">Quizzes Taken</span>
+            <div className="text-2xl font-mono font-extrabold text-brand-gold">
+              {totalQuizzesTaken}
+            </div>
+            <p className="text-[11px] text-text-mutedLight dark:text-text-mutedDark">
+              Stored 100% offline
+            </p>
+          </div>
+
+          <div className="p-4 rounded-xl bg-surfaceElevated-light dark:bg-surfaceElevated-dark border border-border-light dark:border-border-dark space-y-1">
+            <span className="text-xs text-text-mutedLight dark:text-text-mutedDark">Average Quiz Score</span>
+            <div className="text-2xl font-mono font-extrabold text-text-light dark:text-text-dark">
+              {averagePercentage}%
+            </div>
+            <p className="text-[11px] text-text-mutedLight dark:text-text-mutedDark">
+              Across all topics
+            </p>
+          </div>
+        </div>
       </section>
 
       {/* Live Preview Box */}

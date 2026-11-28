@@ -78,6 +78,144 @@
     "ur": "ساتویں صدی کے جزیرہ نما عرب میں عام خیال یہ تھا کہ مکھیوں کا سردار 'بادشاہ' (نر) ہوتا ہے، لیکن قرآن نے کارکن مکھیوں کے لیے مؤنث کے صیغے استعمال کر کے حیاتیاتی سچائی کی بے مثال عکاسی کی۔"
   },
   "interpretationStrength": "explicit",
-  "tags": ["biology", "zoology", "honeybee", "medicine", "honey", "entomology", "antibacterial"],
-  "relatedTopicIds": ["embryo-development-stages", "water-cycle"]
+  "tags": [
+    "biology",
+    "zoology",
+    "honeybee",
+    "medicine",
+    "honey",
+    "entomology",
+    "antibacterial"
+  ],
+  "relatedTopicIds": [
+    "embryo-development-stages",
+    "water-cycle"
+  ],
+  "scienceStatus": "established",
+  "learningPathIds": [
+    "human-body",
+    "nature-creation"
+  ],
+  "tafsirSnippets": [
+    {
+      "surah": 16,
+      "ayah": 68,
+      "scholar": "Ibn Kathir",
+      "sourceTitle": "Tafsir al-Qur'an al-Azim",
+      "text": {
+        "en": "On 'awha rabbuka ila al-nahl': 'He inspired and guided the honeybee with instinctive wisdom to construct hex-angled dwellings and produce honey possessing curative properties.'",
+        "ur": "ابن کثیر فرماتے ہیں: اللہ نے شہد کی مکھی کو الہام و رہنمائی عطا فرمائی کہ وہ مسدس گھر بنائے اور ایسا شہد پیدا کرے جس میں انسانوں کے لیے شفا ہو۔"
+      }
+    }
+  ],
+  "objections": [
+    {
+      "question": {
+        "en": "Why does the Quran use female grammatical verbs ('ittakhidhi', 'kuli', 'usluki') for the worker bee?",
+        "ur": "قرآن میں شہد جمع کرنے والی کارکن مکھی کے لیے مؤنث صیغے (اتَّخِذِي، كُلِي، فَاسْلُكِي) کیوں استعمال ہوئے؟"
+      },
+      "response": {
+        "en": "In ancient times, it was universally assumed that foraging bees were led by a male 'King Bee' (as described by Aristotle and Shakespeare). Modern biology confirmed only in the late 19th century that all worker bees performing foraging, honeycomb construction, and honey synthesis are strictly biological females. The Quran's precise feminine grammar accurately reflects this entomological fact.",
+        "ur": "قدیم فلاسفہ اور ارسطو کے نزدیک مکھیاں نر ہوتی تھیں اور ان کا بادشاہ ہوتا تھا۔ انیسویں صدی میں جدید بائیولوجی نے تصدیق کی کہ چھتہ بنانے، رس چوسنے اور شہد تیار کرنے والی تمام کارکن مکھیاں مادہ (Female) ہوتی ہیں۔ قرآن کی مؤنث نحوی ترکیب اس حقیقت کی تصدیق کرتی ہے۔"
+      },
+      "sources": [
+        {
+          "title": "Winston, M.L. 'The Biology of the Honey Bee', Harvard University Press",
+          "url": "https://www.hup.harvard.edu/catalog.php?isbn=9780674074095"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bee-q1",
+      "question": {
+        "en": "What gender are all foraging and honey-producing worker honeybees according to biology?",
+        "ur": "حیاتیات کے مطابق رس چوسنے اور شہد بنانے والی تمام کارکن مکھیاں کس جنس سے تعلق رکھتی ہیں؟"
+      },
+      "options": [
+        {
+          "en": "Exclusively biological females",
+          "ur": "مکمل طور پر مادہ (Females)"
+        },
+        {
+          "en": "Exclusively male drones",
+          "ur": "صرف نر مکھیاں"
+        },
+        {
+          "en": "A 50-50 mix of male and female",
+          "ur": "آدھے نر اور آدھی مادہ"
+        },
+        {
+          "en": "Genderless organisms",
+          "ur": "بے جنس جاندار"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Worker bees are all non-reproductive females, matching the feminine grammatical imperative verbs used in Quran 16:68-69.",
+        "ur": "تمام کارکن مکھیاں مادہ ہوتی ہیں، جس کی وجہ سے قرآن میں ان کے لیے مؤنث کے صیغے استعمال ہوئے ہیں۔"
+      }
+    },
+    {
+      "id": "bee-q2",
+      "question": {
+        "en": "What biochemical mechanism gives medical-grade honey its potent antibacterial properties?",
+        "ur": "شہد میں جراثیم کش (اینٹی بیکٹیریل) شفا بخش خصوصیات کس کیمیائی عمل سے پیدا ہوتی ہیں؟"
+      },
+      "options": [
+        {
+          "en": "High osmolarity, enzymatic hydrogen peroxide generation, and methylglyoxal",
+          "ur": "ہائی اوسمولیرٹی، ہائیڈروجن پر آکسائیڈ اور اینزائمز"
+        },
+        {
+          "en": "Synthetic antibiotics added by bees",
+          "ur": "مصنوعی ادویات"
+        },
+        {
+          "en": "Extremely high water content",
+          "ur": "پانی کی بہت زیادہ مقدار"
+        },
+        {
+          "en": "Radioactive minerals",
+          "ur": "تابکار مادے"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Honey's low water content draws moisture from bacteria while the glucose oxidase enzyme generates antibacterial hydrogen peroxide.",
+        "ur": "شہد میں پانی کی کمی اور گلوکوز آکسیڈیز اینزائم جراثیم کو خشک اور ہلاک کر کے شفا بخشتے ہیں۔"
+      }
+    },
+    {
+      "id": "bee-q3",
+      "question": {
+        "en": "What Nobel Prize-winning communication dance do honeybees use to navigate to nectar sources?",
+        "ur": "شہد کی مکھیاں پھولوں کی سمت بتانے کے لیے کون سا مشہور معلوماتی رقص کرتی ہیں جس پر نوبل انعام ملا؟"
+      },
+      "options": [
+        {
+          "en": "The Waggle Dance (discovered by Karl von Frisch)",
+          "ur": "ویگل ڈانس (Waggle Dance - کارل وان فرش کی دریافت)"
+        },
+        {
+          "en": "The Spiral Glide",
+          "ur": "گھومتی اڑان"
+        },
+        {
+          "en": "The Ultrasonic Stride",
+          "ur": "الٹراسونک آوازیں"
+        },
+        {
+          "en": "The Lunar Leap",
+          "ur": "قمری جست"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Karl von Frisch decoded the waggle dance, showing how bees communicate distance and solar angle to guide nestmates along 'subula rabbiki dhululan' (the smoothed pathways of your Lord).",
+        "ur": "کارل وان فرش نے ثابت کیا کہ مکھیاں زاویہ اور فاصلہ سمجھانے کے لیے ایک منظم ڈانس کرتی ہیں، جس پر انہیں نوبل انعام ملا۔"
+      }
+    }
+  ]
 }

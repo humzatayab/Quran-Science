@@ -18,7 +18,7 @@ interface SettingsState extends AppSettings {
 const DEFAULT_SETTINGS: AppSettings = {
   theme: 'light',
   language: 'en',
-  arabicFontSize: 28,
+  arabicFontSize: 30, // Optimized default size for crystal-clear tashkeel identification
   translationFontSize: 16,
   urduFont: 'clean', // Ultra-minimal, crisp & effortlessly readable modern Urdu by default
   arabicFont: 'uthmanic', // Official Quran.com King Fahd Complex Uthmanic Hafs by default
@@ -27,13 +27,27 @@ const DEFAULT_SETTINGS: AppSettings = {
   showEnglish: true,
 };
 
-const STORAGE_KEY = 'quran_science_settings_v1';
+const STORAGE_KEY = 'aafaq_settings_v2';
+const LEGACY_STORAGE_KEY = 'quran_science_settings_v1';
 
 const getInitialSettings = (): AppSettings => {
   try {
     const saved = localStorage.getItem(STORAGE_KEY);
     if (saved) {
       return { ...DEFAULT_SETTINGS, ...JSON.parse(saved) };
+    }
+    // Check legacy storage for backward compatibility, ensuring arabicFont is upgraded to uthmanic
+    const legacySaved = localStorage.getItem(LEGACY_STORAGE_KEY);
+    if (legacySaved) {
+      const parsed = JSON.parse(legacySaved);
+      const migrated: AppSettings = {
+        ...DEFAULT_SETTINGS,
+        ...parsed,
+        arabicFont: 'uthmanic', // Upgrade to Quran.com Uthmanic Hafs
+        arabicFontSize: Math.max(parsed.arabicFontSize || 30, 28),
+      };
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(migrated));
+      return migrated;
     }
   } catch (e) {
     console.warn('Failed to load settings from localStorage', e);

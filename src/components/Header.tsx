@@ -10,11 +10,14 @@ import {
   X,
   Sparkles,
   HelpCircle,
+  Map,
+  Instagram,
 } from 'lucide-react';
 import { ThemeToggle } from './ThemeToggle';
 import { LanguageSelector } from './LanguageSelector';
 import { OfflineBadge } from './OfflineBadge';
 import { useSettings } from '../hooks/useSettings';
+import { APP_CONFIG } from '../config';
 
 export const Header: React.FC = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -24,6 +27,7 @@ export const Header: React.FC = () => {
   const navLinks = [
     { to: '/', label: 'Home', labelUr: 'صفحۂ اول', labelAr: 'الرئيسية', icon: <Sparkles className="w-4 h-4" /> },
     { to: '/topics', label: 'Topics', labelUr: 'موضوعات', labelAr: 'المواضيع', icon: <Compass className="w-4 h-4" /> },
+    { to: '/paths', label: 'Paths', labelUr: 'سفرِ علم', labelAr: 'المسارات', icon: <Map className="w-4 h-4" /> },
     { to: '/quran', label: 'Quran', labelUr: 'قرآن کریم', labelAr: 'القرآن الكريم', icon: <BookOpen className="w-4 h-4" /> },
     { to: '/bookmarks', label: 'Bookmarks', labelUr: 'محفوظات', labelAr: 'الإشارات المرجعية', icon: <Bookmark className="w-4 h-4" /> },
     { to: '/methodology', label: 'Methodology', labelUr: 'طریقۂ کار', labelAr: 'المنهجية', icon: <HelpCircle className="w-4 h-4" /> },
@@ -42,38 +46,40 @@ export const Header: React.FC = () => {
 
   return (
     <header className="sticky top-0 z-40 w-full border-b border-border-light dark:border-border-dark bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md transition-colors">
-      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16 gap-2 sm:gap-4">
+      <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between h-16 gap-3 sm:gap-4">
           
-          {/* Logo & Brand (Solid horizontal lockup, shrink-0) */}
+          {/* Logo & Brand (Aafaq Identity) */}
           <Link
             to="/"
             className="flex items-center gap-2.5 shrink-0 group focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-green rounded-lg py-1"
           >
-            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-brand-green flex items-center justify-center text-white shadow-sm shrink-0 group-hover:scale-105 transition-transform">
-              <BookOpen className="w-4 h-4 sm:w-5 sm:h-5 text-brand-goldLight" />
+            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-brand-green flex items-center justify-center shadow-sm shrink-0 group-hover:scale-105 transition-transform overflow-hidden p-1.5 border border-brand-gold/30">
+              <img src="/favicon.svg" alt="Aafaq Logo" className="w-full h-full object-contain" />
             </div>
 
             <div className="flex items-center gap-2 shrink-0">
-              <span className="font-bold text-base sm:text-lg tracking-tight text-text-light dark:text-text-dark whitespace-nowrap">
-                Quran &amp; Science
+              <span className="font-extrabold text-lg sm:text-xl tracking-tight text-text-light dark:text-text-dark whitespace-nowrap">
+                Aafaq
               </span>
-              <span className="font-arabic text-xs font-bold px-2.5 py-1 rounded-xl bg-surfaceElevated-light dark:bg-surfaceElevated-dark border border-border-light dark:border-border-dark text-brand-green dark:text-emerald-400 whitespace-nowrap hidden sm:inline-flex items-center gap-1.5 shadow-xs">
-                <span className="w-1.5 h-1.5 rounded-full bg-brand-gold shrink-0"></span>
-                <span>القرآن والعلم</span>
+              <span className="font-arabic text-sm font-bold text-brand-green dark:text-emerald-400">
+                آفاق
+              </span>
+              <span className="font-sans text-[11px] font-semibold px-2 py-0.5 rounded-full bg-brand-green/10 text-brand-green dark:text-emerald-400 whitespace-nowrap hidden 2xl:inline-block">
+                Quran &amp; Science
               </span>
             </div>
           </Link>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden xl:flex items-center gap-1">
+          <nav className="hidden xl:flex items-center gap-0.5 2xl:gap-1">
             {navLinks.map((link) => {
               const active = isActive(link.to);
               return (
                 <Link
                   key={link.to}
                   to={link.to}
-                  className={`px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium flex items-center gap-1.5 transition-colors whitespace-nowrap ${
+                  className={`px-2.5 2xl:px-3 py-1.5 rounded-lg text-xs 2xl:text-sm font-medium flex items-center gap-1.5 transition-colors whitespace-nowrap ${
                     active
                       ? 'bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 font-semibold'
                       : 'text-text-mutedLight dark:text-text-mutedDark hover:text-text-light dark:hover:text-text-dark hover:bg-black/5 dark:hover:bg-white/5'
@@ -88,6 +94,18 @@ export const Header: React.FC = () => {
 
           {/* Right Controls & Utilities */}
           <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+            {/* Instagram Social Link */}
+            <a
+              href={APP_CONFIG.instagramUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Follow Aafaq on Instagram (@aafaq.app)"
+              className="p-2 rounded-lg text-text-mutedLight dark:text-text-mutedDark hover:text-[#E1306C] dark:hover:text-[#F77737] hover:bg-black/5 dark:hover:bg-white/5 transition-all group"
+              title="Instagram @aafaq.app"
+            >
+              <Instagram className="w-4 h-4 group-hover:scale-110 transition-transform" />
+            </a>
+
             <Link
               to="/search"
               aria-label="Search topics and verses"
@@ -159,6 +177,17 @@ export const Header: React.FC = () => {
                 </Link>
               );
             })}
+          </div>
+          <div className="pt-2 border-t border-border-light dark:border-border-dark">
+            <a
+              href={APP_CONFIG.instagramUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full flex items-center justify-center gap-2 p-2.5 rounded-xl border border-border-light dark:border-border-dark text-xs font-semibold text-text-light dark:text-text-dark hover:border-[#E1306C] hover:text-[#E1306C] transition-all bg-surfaceElevated-light dark:bg-surfaceElevated-dark"
+            >
+              <Instagram className="w-4 h-4 text-[#E1306C]" />
+              <span>Follow @aafaq.app on Instagram</span>
+            </a>
           </div>
         </div>
       )}

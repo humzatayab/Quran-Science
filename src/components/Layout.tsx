@@ -3,7 +3,8 @@ import { Outlet, Link } from 'react-router-dom';
 import { Header } from './Header';
 import { BottomNav } from './BottomNav';
 import { useSettings } from '../hooks/useSettings';
-import { BookOpen, ShieldCheck } from 'lucide-react';
+import { BookOpen, ShieldCheck, Instagram } from 'lucide-react';
+import { APP_CONFIG } from '../config';
 
 export const Layout: React.FC = () => {
   const { language } = useSettings();
@@ -16,16 +17,16 @@ export const Layout: React.FC = () => {
     >
       <Header />
 
-      <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 pb-24 lg:pb-12">
+      <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 pb-8">
         <Outlet />
       </main>
 
-      <footer className="border-t border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark py-8 px-4 sm:px-6 lg:px-8 text-xs text-text-mutedLight dark:text-text-mutedDark hidden lg:block">
+      <footer className="border-t border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark py-8 px-4 sm:px-6 lg:px-8 text-xs text-text-mutedLight dark:text-text-mutedDark pb-28 lg:pb-8">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 flex-wrap justify-center md:justify-start">
             <BookOpen className="w-4 h-4 text-brand-green dark:text-emerald-400" />
             <span className="font-semibold text-text-light dark:text-text-dark">
-              Quran &amp; Science Reference
+              Aafaq (آفاق) • Quran &amp; Science
             </span>
             <span>•</span>
             <span className="flex items-center gap-1">
@@ -34,7 +35,7 @@ export const Layout: React.FC = () => {
             </span>
           </div>
 
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-3 sm:gap-4 flex-wrap justify-center">
             <Link to="/methodology" className="hover:underline">
               Methodology &amp; Standards
             </Link>
@@ -44,9 +45,20 @@ export const Layout: React.FC = () => {
             <Link to="/settings" className="hover:underline">
               Settings
             </Link>
+            <a
+              href={APP_CONFIG.instagramUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Follow Aafaq on Instagram (@aafaq.app)"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-border-light dark:border-border-dark bg-surfaceElevated-light dark:bg-surfaceElevated-dark hover:border-[#E1306C] hover:text-[#E1306C] text-text-light dark:text-text-dark transition-all font-semibold group shadow-xs"
+              title="Instagram @aafaq.app"
+            >
+              <Instagram className="w-4 h-4 text-[#E1306C] group-hover:scale-110 transition-transform" />
+              <span>@aafaq.app</span>
+            </a>
           </div>
 
-          <div className="flex items-center gap-1 text-[11px]">
+          <div className="flex items-center gap-1 text-[11px] justify-center">
             <span>100% Offline-First</span>
             <span>•</span>
             <span>No CDNs</span>

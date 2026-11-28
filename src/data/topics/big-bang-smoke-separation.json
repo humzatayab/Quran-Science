@@ -78,6 +78,141 @@
     "ur": "لغتِ عرب میں 'رتق' کا معنی بند اور پیوستہ ہونا ہے اور 'فتق' کا معنی شگاف کر کے الگ کرنا ہے۔ یہ الفاظ قدیم و جدید دونوں ادوار کے فہم کے مطابق انتہائی موزوں اور حکمت سے بھرپور ہیں۔"
   },
   "interpretationStrength": "explicit",
-  "tags": ["astronomy", "big-bang", "cosmology", "dukhan", "primordial-universe"],
-  "relatedTopicIds": ["expanding-universe", "gravity-sky-without-pillars"]
+  "tags": [
+    "astronomy",
+    "big-bang",
+    "cosmology",
+    "dukhan",
+    "primordial-universe"
+  ],
+  "relatedTopicIds": [
+    "expanding-universe",
+    "gravity-sky-without-pillars"
+  ],
+  "scienceStatus": "accepted-theory",
+  "learningPathIds": [
+    "cosmos"
+  ],
+  "tafsirSnippets": [
+    {
+      "surah": 21,
+      "ayah": 30,
+      "scholar": "Ibn Kathir",
+      "sourceTitle": "Tafsir al-Qur'an al-Azim",
+      "text": {
+        "en": "Commenting on 'the heavens and earth were joined together (ratqan)': 'They were originally one integrated mass, touching each other, then He separated them and made between them space.'",
+        "ur": "ابن کثیر آیت 'رتقاً' کے تحت فرماتے ہیں: آسمان اور زمین آپس میں جڑے ہوئے ایک متصل وجود تھے، پھر اللہ تعالیٰ نے ان کو الگ الگ کر کے ان کے درمیان فضا قائم فرمائی۔"
+      }
+    }
+  ],
+  "objections": [
+    {
+      "question": {
+        "en": "Does the Quranic term 'dukhan' (smoke) literally mean the early ionized plasma of the universe?",
+        "ur": "کیا قرآنی لفظ 'دخان' (دھواں) جدید فلکیات کے گیسی پلازما پر ہو بہو صادق آتا ہے؟"
+      },
+      "response": {
+        "en": "Classical Arabic 'dukhan' describes a hot, opaque, gaseous dispersion carrying particulate matter. Modern astrophysics describes the primordial universe prior to 380,000 years as an opaque, hot, ionized hydrogen/helium gas and photon plasma. The term 'dukhan' is the most accurate pre-modern observational analogue to describe an opaque, hot, gaseous cosmic fluid.",
+        "ur": "عربی لغت میں دخان گرم، دھندلی اور گیسی حالت کو کہتے ہیں۔ کائنات کے ابتدائی 380,000 سالوں میں تمام مادہ ایک کثیف اور غیر شفاف گرم گیسی پلازما پر مشتمل تھا، جس کے لیے انسانی زبان میں دخان سب سے بہترین تشبیہ ہے۔"
+      },
+      "sources": [
+        {
+          "title": "Weinberg, S. 'The First Three Minutes: A Modern View of the Origin of the Universe'",
+          "url": "https://doi.org/10.1063/1.3037684"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bb-q1",
+      "question": {
+        "en": "What Arabic term in Quran 21:30 describes the initial joined, cohesive singularity?",
+        "ur": "سورۃ الانبیاء (21:30) میں کائنات کی ابتدائی متصل اور جڑی ہوئی حالت کے لیے کون سا لفظ استعمال ہوا؟"
+      },
+      "options": [
+        {
+          "en": "Ratqan (رَتْقًا)",
+          "ur": "رَتْقًا (بندھا / جڑا ہوا)"
+        },
+        {
+          "en": "Fatqan (فَتْقًا)",
+          "ur": "فَتْقًا (پھاڑا ہوا)"
+        },
+        {
+          "en": "Dukhan (دُخَانٍ)",
+          "ur": "دُخَانٍ (دھواں)"
+        },
+        {
+          "en": "Falak (فَلَكٍ)",
+          "ur": "فَلَكٍ (مدار)"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "'Ratq' in Arabic signifies two things stitched or fused into an unbroken single mass, which God then separated ('fataq').",
+        "ur": "عربی زبان میں 'رتق' آپس میں پیوست یا سلے ہوئے وجود کو کہتے ہیں جسے بعد میں کھولا (فتق) گیا۔"
+      }
+    },
+    {
+      "id": "bb-q2",
+      "question": {
+        "en": "Who first proposed the Big Bang model under the name 'Primeval Atom'?",
+        "ur": "بگ بینگ کا ماڈل سب سے پہلے 'ابتدائی ایٹم' کے نام سے کس نے پیش کیا؟"
+      },
+      "options": [
+        {
+          "en": "Albert Einstein",
+          "ur": "البرٹ آئن سٹائن"
+        },
+        {
+          "en": "Georges Lemaître",
+          "ur": "جارج لیماتر"
+        },
+        {
+          "en": "Stephen Hawking",
+          "ur": "سٹیفن ہاکنگ"
+        },
+        {
+          "en": "Carl Sagan",
+          "ur": "کارل ساگان"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Belgian physicist and priest Georges Lemaître proposed in 1931 that the universe expanded from an ultra-dense initial state.",
+        "ur": "بیلجیم کے ماہرِ طبیعیات جارج لیماتر نے 1931ء میں ابتدائی ایٹم کا نظریہ پیش کیا تھا۔"
+      }
+    },
+    {
+      "id": "bb-q3",
+      "question": {
+        "en": "What was the state of the universe prior to cosmic recombination at 380,000 years?",
+        "ur": "بگ بینگ کے ابتدائی 380,000 سال تک کائنات کس حالت میں تھی؟"
+      },
+      "options": [
+        {
+          "en": "Solid cold rocks and iron",
+          "ur": "ٹھوس ٹھنڈی چٹانیں اور لوہا"
+        },
+        {
+          "en": "Hot, opaque ionized gas/plasma",
+          "ur": "گرم، دھندلا اور غیر شفاف آئنائزڈ گیسی پلازما"
+        },
+        {
+          "en": "Empty vacuum with no energy",
+          "ur": "خالی خلا جس میں کوئی توانائی نہ تھی"
+        },
+        {
+          "en": "Fully formed galaxies and oceans",
+          "ur": "مکمل تیار کہکشائیں اور سمندر"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "The early universe was an opaque fog of ionized gas (cosmic smoke) that light could not penetrate until atoms formed at recombination.",
+        "ur": "ابتدائی دور میں کائنات گرم گیسی پلازما (دخان) پر مشتمل تھی جس سے روشنی آزادانہ سفر نہیں کر سکتی تھی۔"
+      }
+    }
+  ]
 }

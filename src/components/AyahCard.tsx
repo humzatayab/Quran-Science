@@ -1,9 +1,10 @@
 import React, { useState } from 'react';
-import { Copy, Check, Bookmark, BookOpen, Info } from 'lucide-react';
+import { Copy, Check, Bookmark, BookOpen, Info, Share2 } from 'lucide-react';
 import { ResolvedAyah } from '../types';
 import { useSettings } from '../hooks/useSettings';
 import { useBookmarks } from '../hooks/useBookmarks';
 import { formatAyahWithEndMarker } from '../lib/arabicUtils';
+import { ShareCardModal } from './ShareCardModal';
 
 interface AyahCardProps {
   ayah: ResolvedAyah;
@@ -13,6 +14,7 @@ interface AyahCardProps {
 
 export const AyahCard: React.FC<AyahCardProps> = ({ ayah, topicTitle, topicSlug }) => {
   const [copied, setCopied] = useState(false);
+  const [shareModalOpen, setShareModalOpen] = useState(false);
   const { arabicFontSize, translationFontSize, showTranslations, showUrdu, showEnglish } = useSettings();
   const { isAyahBookmarked, toggleAyahBookmark } = useBookmarks();
 
@@ -69,6 +71,16 @@ export const AyahCard: React.FC<AyahCardProps> = ({ ayah, topicTitle, topicSlug 
 
         <div className="flex items-center gap-1 shrink-0">
           <button
+            onClick={() => setShareModalOpen(true)}
+            className="p-1.5 rounded-lg border border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:text-brand-green hover:bg-black/5 dark:hover:bg-white/5 text-xs font-medium flex items-center gap-1 transition-all"
+            title="Create and share visual image card"
+            aria-label="Share as image"
+          >
+            <Share2 className="w-4 h-4 text-brand-gold" />
+            <span className="hidden sm:inline text-[11px]">Card</span>
+          </button>
+
+          <button
             onClick={handleCopy}
             className={`p-1.5 rounded-lg border text-xs font-medium flex items-center gap-1 transition-all ${
               copied
@@ -98,9 +110,9 @@ export const AyahCard: React.FC<AyahCardProps> = ({ ayah, topicTitle, topicSlug 
       </div>
 
       {/* Primary Quranic Arabic Text in minimal dedicated reading card */}
-      <div className="p-4 sm:p-6 rounded-2xl bg-surfaceElevated-light/80 dark:bg-surfaceElevated-dark/80 border border-border-light dark:border-border-dark shadow-xs">
+      <div className="p-5 sm:p-8 rounded-2xl bg-surfaceElevated-light dark:bg-surfaceElevated-dark border border-border-light dark:border-border-dark shadow-xs transition-all">
         <div
-          className="font-arabic text-text-light dark:text-text-dark text-center px-1 sm:px-4 leading-loose transition-all select-text"
+          className="font-arabic text-text-light dark:text-text-dark text-center px-1 sm:px-4 leading-[2.6] sm:leading-[2.8] transition-all select-text font-normal"
           style={{ fontSize: `${arabicFontSize}px` }}
           dir="rtl"
         >
@@ -131,7 +143,7 @@ export const AyahCard: React.FC<AyahCardProps> = ({ ayah, topicTitle, topicSlug 
                 اردو ترجمہ (فتح محمد جالندھری)
               </span>
               <p
-                className="font-urdu text-brand-green dark:text-emerald-400 font-medium"
+                className="font-urdu text-brand-green dark:text-emerald-400 font-medium leading-[2.9] sm:leading-[3.1] overflow-visible py-1"
                 style={{ fontSize: `${translationFontSize + 2}px` }}
               >
                 "{ayah.translationUr}"
@@ -142,8 +154,8 @@ export const AyahCard: React.FC<AyahCardProps> = ({ ayah, topicTitle, topicSlug 
       )}
 
       {/* Relevance & Tafsir Box */}
-      <div className="p-3.5 sm:p-4 rounded-xl bg-surfaceElevated-light dark:bg-surfaceElevated-dark space-y-2 text-xs">
-        <div className="space-y-1">
+      <div className="p-4 sm:p-5 rounded-xl bg-surfaceElevated-light dark:bg-surfaceElevated-dark space-y-2 text-xs">
+        <div className="space-y-1.5">
           <div className="flex items-center gap-1.5 font-bold text-brand-green dark:text-emerald-400">
             <Info className="w-3.5 h-3.5" />
             <span>Scientific &amp; Thematic Correlation</span>
@@ -152,26 +164,34 @@ export const AyahCard: React.FC<AyahCardProps> = ({ ayah, topicTitle, topicSlug 
             {ayah.relevance.en}
           </p>
           {ayah.relevance.ur && (
-            <p className="font-urdu text-text-mutedLight dark:text-text-mutedDark pt-1" dir="rtl">
+            <p className="font-urdu text-text-mutedLight dark:text-text-mutedDark pt-1.5 leading-[2.8] overflow-visible" dir="rtl">
               {ayah.relevance.ur}
             </p>
           )}
         </div>
 
         {ayah.tafsirNote && (
-          <div className="pt-2 border-t border-border-light dark:border-border-dark space-y-1">
+          <div className="pt-2.5 border-t border-border-light dark:border-border-dark space-y-1.5">
             <span className="font-bold text-brand-gold">Scholarly Tafsir Note:</span>
             <p className="text-text-mutedLight dark:text-text-mutedDark leading-relaxed">
               {ayah.tafsirNote.en}
             </p>
             {ayah.tafsirNote.ur && (
-              <p className="font-urdu text-text-mutedLight dark:text-text-mutedDark pt-1" dir="rtl">
+              <p className="font-urdu text-text-mutedLight dark:text-text-mutedDark pt-1.5 leading-[2.8] overflow-visible" dir="rtl">
                 {ayah.tafsirNote.ur}
               </p>
             )}
           </div>
         )}
       </div>
+
+      {/* Share Image Card Modal */}
+      <ShareCardModal
+        isOpen={shareModalOpen}
+        onClose={() => setShareModalOpen(false)}
+        ayah={ayah}
+        topicTitle={topicTitle}
+      />
     </div>
   );
 };

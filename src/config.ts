@@ -20,7 +20,18 @@ export const APP_CONFIG = {
     surahNameAr: 'فصلت',
   },
   reportErrorEmail: 'feedback@aafaq-app.org',
+  feedbackEmail: 'feedback@aafaq-app.org',
+  instagramUrl: 'https://www.instagram.com/aafaq.app/',
+  instagramHandle: '@aafaq.app',
   version: '2.0.0',
   license: 'MIT',
   githubUrl: 'https://github.com/aafaq/aafaq',
 };
+
+/**
+ * Primary deployment domain URL (used for SEO canonical and Open Graph meta tags).
+ * Update this single constant once your production domain is configured on Vercel:
+ * e.g., 'https://aafaq.vercel.app' or 'https://aafaq-app.org'
+ */
+export const SITE_URL = 'https://aafaq.vercel.app';
+

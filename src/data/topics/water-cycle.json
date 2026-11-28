@@ -86,6 +86,143 @@
     "ur": "قرآن کریم نے بارش کی تشکیل سے لے کر زیرِ زمین پانی کے ذخیرہ بننے تک کے تمام اہم مراحل کو اس دور میں واضح کیا جب دنیا ارسطو کے غلط مفروضوں میں مبتلا تھی۔"
   },
   "interpretationStrength": "explicit",
-  "tags": ["earth-science", "water-cycle", "hydrology", "clouds", "rain", "meteorology"],
-  "relatedTopicIds": ["mountains-as-stabilizers", "barrier-between-seas"]
+  "tags": [
+    "earth-science",
+    "water-cycle",
+    "hydrology",
+    "clouds",
+    "rain",
+    "meteorology"
+  ],
+  "relatedTopicIds": [
+    "mountains-as-stabilizers",
+    "barrier-between-seas"
+  ],
+  "scienceStatus": "established",
+  "learningPathIds": [
+    "earth-oceans",
+    "nature-creation"
+  ],
+  "tafsirSnippets": [
+    {
+      "surah": 39,
+      "ayah": 21,
+      "scholar": "Ibn Kathir",
+      "sourceTitle": "Tafsir al-Qur'an al-Azim",
+      "text": {
+        "en": "On 'fasalakahu yanabi'a fi al-ard': 'He caused this water to seep into the earth, collecting in subterranean reservoirs and veins so people may access it via springs and wells.'",
+        "ur": "ابن کثیر فرماتے ہیں: اللہ نے بارش کے پانی کو زمین میں داخل کر کے زیرِ زمین چشموں اور ذخائر میں محفوظ کیا تاکہ لوگ کنوؤں اور چشموں سے فائدہ اٹھا سکیں۔"
+      }
+    }
+  ],
+  "objections": [
+    {
+      "question": {
+        "en": "Did ancient civilizations already understand subterranean aquifer infiltration?",
+        "ur": "کیا قدیم تہذیبیں زیرِ زمین آبی ذخائر اور بارش کے نظام کو پہلے سے مکمل سمجھتی تھیں؟"
+      },
+      "response": {
+        "en": "No. Until Bernard Palissy in 1580, the prevailing Greek philosophical belief (Aristotle, Seneca) was that springs were fed directly by sea water pushed upwards under subterranean pressure and condensed in underground caverns. The Quran's explicit description of rainwater driving springs and aquifers (Surah 39:21) preceded modern hydrological validation by over 900 years.",
+        "ur": "نہیں، 1580ء میں برنارڈ پالیسی کی تحقیق سے قبل ارسطو اور قدیم فلاسفہ کا ماننا تھا کہ چشمے سمندر کے پانی سے زیرِ زمین دباؤ کے تحت بنتے ہیں۔ قرآن نے بارش سے زیرِ زمین ذخائر بننے کا اصول اس سے 900 سال پہلے بیان کیا۔"
+      },
+      "sources": [
+        {
+          "title": "Biswas, A.K. 'History of Hydrology', North-Holland Publishing",
+          "url": "https://www.worldcat.org/title/history-of-hydrology/oclc/105437"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "wat-q1",
+      "question": {
+        "en": "What was the dominant Greek philosophical belief about freshwater springs before the 16th century?",
+        "ur": "سولہویں صدی سے پہلے چشموں کے میٹھے پانی کے بارے میں یونانی فلسفیوں کا کیا نظریہ تھا؟"
+      },
+      "options": [
+        {
+          "en": "They originate from atmospheric rainwater infiltration",
+          "ur": "وہ بارش کے پانی کے زمین میں جذب ہونے سے بنتے ہیں"
+        },
+        {
+          "en": "They originate from subterranean ocean water pushed into underground caves",
+          "ur": "وہ سمندر کے پانی کے زیرِ زمین غاروں میں ٹھنڈا ہونے سے بنتے ہیں"
+        },
+        {
+          "en": "They are created by melting comets",
+          "ur": "وہ دومکیت کے پگھلنے سے بنتے ہیں"
+        },
+        {
+          "en": "They were permanently created at Earth's formation and never replenish",
+          "ur": "وہ زمین کی تخلیق کے وقت بنے تھے اور کبھی دوبارہ نہیں بھرتے"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Aristotle and Pliny believed springs arose directly from seawater forced underground, whereas the Quran correctly linked them to rainwater infiltration.",
+        "ur": "ارسطو اور قدیم فلاسفہ کا خیال تھا کہ چشمے سمندر کے پانی سے بنتے ہیں، جبکہ قرآن نے انہیں بارش کے زمینی نفوذ سے جوڑا۔"
+      }
+    },
+    {
+      "id": "wat-q2",
+      "question": {
+        "en": "Which scientist in 1580 correctly documented the modern hydrological water cycle?",
+        "ur": "کس سائنسدان نے 1580ء میں جدید آبی چکر (Water Cycle) کو درست طور پر دستاویزی شکل دی؟"
+      },
+      "options": [
+        {
+          "en": "Bernard Palissy",
+          "ur": "برنارڈ پالیسی"
+        },
+        {
+          "en": "René Descartes",
+          "ur": "رینے ڈیکارٹ"
+        },
+        {
+          "en": "Blaise Pascal",
+          "ur": "بلیز پاسکل"
+        },
+        {
+          "en": "Robert Boyle",
+          "ur": "رابرٹ بوئل"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Bernard Palissy was the first European scientist to demonstrate that springs are fed solely by rain and snow infiltration.",
+        "ur": "برنارڈ پالیسی پہلے سائنسدان تھے جنہوں نے ثابت کیا کہ چشمے بارش اور برف کے پانی کے زمین میں جذب ہونے سے بنتے ہیں۔"
+      }
+    },
+    {
+      "id": "wat-q3",
+      "question": {
+        "en": "What critical biological mechanism is described in Surah 30:48 regarding precipitation?",
+        "ur": "سورۃ الروم (30:48) میں بارش برسنے کے کون سے مرحلے کو بیان کیا گیا ہے؟"
+      },
+      "options": [
+        {
+          "en": "Winds driving clouds, their spreading and fragmentation into droplets",
+          "ur": "ہواؤں کا بادلوں کو اٹھانا، پھیلانا اور قطروں کی شکل میں برسانا"
+        },
+        {
+          "en": "Instantaneous spontaneous water generation",
+          "ur": "پانی کا اچانک خود بخود پیدا ہونا"
+        },
+        {
+          "en": "Ocean evaporation without clouds",
+          "ur": "بغیر بادلوں کے سمندر سے پانی اٹھنا"
+        },
+        {
+          "en": "Continental drift",
+          "ur": "براعظموں کا کھسکنا"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Surah 30:48 outlines the precise meteorological progression: wind dispersal, cloud formation, layering, and water droplets emerging.",
+        "ur": "سورۃ الروم کی آیت میں موسمیاتی مراحل: ہوا کا چلنا، بادلوں کا اٹھنا، پھیلنا اور بارش کا برسنا ترتیب وار بیان ہوا ہے۔"
+      }
+    }
+  ]
 }

@@ -1,0 +1,20 @@
+{
+  "id": "nature-creation",
+  "slug": "nature-creation",
+  "title": {
+    "en": "Nature & Creation",
+    "ur": "فطرت اور تخلیق",
+    "ar": "الطبيعة والخلق"
+  },
+  "description": {
+    "en": "Marvel at the intricate mathematical waggle dance of honeybees, planetary atmospheric retention, and the cosmic forging of heavy elements.",
+    "ur": "شہد کی مکھیوں کی حیرت انگیز ریاضیاتی ساخت، کرۂ ارض کی حفاظتی فضا اور بھاری دھاتوں کی تخلیق کے مظاہر دیکھیں۔"
+  },
+  "icon": "Trees",
+  "topicIds": [
+    "water-cycle",
+    "honey-bee-and-healing",
+    "gravity-sky-without-pillars",
+    "iron-sent-down"
+  ]
+}

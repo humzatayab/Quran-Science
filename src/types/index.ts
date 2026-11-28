@@ -9,6 +9,8 @@ export type CategoryId =
 
 export type InterpretationStrength = 'explicit' | 'indicative' | 'debated';
 
+export type ScienceStatus = 'established' | 'accepted-theory' | 'active-research';
+
 export type HadithGrade = 'Sahih' | 'Hasan' | 'Daif';
 
 export type UrduFontFamily = 'jameel' | 'noto-nastaliq' | 'clean';
@@ -17,6 +19,47 @@ export interface LocalizedString {
   en: string;
   ur: string;
   ar?: string;
+  [lang: string]: string | undefined;
+}
+
+export interface ObjectionItem {
+  question: LocalizedString;
+  response: LocalizedString;
+  sources?: Array<{
+    title: string;
+    url?: string;
+  }>;
+}
+
+export interface TafsirSnippet {
+  surah: number;
+  ayah: number;
+  scholar: string;
+  text: LocalizedString;
+  sourceTitle: string;
+}
+
+export interface ReviewerInfo {
+  name: string;
+  credential: string;
+  date: string;
+}
+
+export interface QuizQuestion {
+  id: string;
+  question: LocalizedString;
+  options: LocalizedString[];
+  correctIndex: number;
+  explanation: LocalizedString;
+}
+
+export interface LearningPath {
+  id: string;
+  slug: string;
+  title: LocalizedString;
+  description: LocalizedString;
+  icon: string;
+  topicIds: string[];
 }
 
 export interface DiscoveryItem {
@@ -91,6 +134,12 @@ export interface Topic {
     ur: string;
   };
   interpretationStrength: InterpretationStrength;
+  scienceStatus: ScienceStatus;
+  objections: ObjectionItem[];
+  tafsirSnippets?: TafsirSnippet[];
+  reviewedBy?: ReviewerInfo;
+  quiz: QuizQuestion[];
+  learningPathIds?: string[];
   tags: string[];
   relatedTopicIds: string[];
 }

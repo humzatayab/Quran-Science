@@ -1,0 +1,20 @@
+{
+  "id": "earth-oceans",
+  "slug": "earth-oceans",
+  "title": {
+    "en": "Earth & Oceans",
+    "ur": "زمین اور سمندر",
+    "ar": "الأرض والمحيطات"
+  },
+  "description": {
+    "en": "Investigate pycnocline halocline oceanic barriers, hydrological cycles, isostatic mountain roots, and the cosmic origin of terrestrial iron.",
+    "ur": "سمندروں کے درمیان قدرتی رکاوٹوں، آبی چکر، پہاڑوں کی گہری جڑوں اور آسمانی لوہے کے حیرت انگیز سائنسی حقائق جانیے۔"
+  },
+  "icon": "Waves",
+  "topicIds": [
+    "water-cycle",
+    "barrier-between-seas",
+    "mountains-as-stabilizers",
+    "iron-sent-down"
+  ]
+}

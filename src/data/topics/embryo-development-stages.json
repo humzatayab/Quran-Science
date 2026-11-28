@@ -96,6 +96,143 @@
     "ur": "'علقہ' کے تینوں لغوی معانی (جونک، لٹکتی ہوئی چیز، خون کا لوتھڑا) 24 دن کے جنین پر ہو بہو صادق آتے ہیں۔ جدید ہسٹولوجی نے بھی تصدیق کی ہے کہ کارٹیلیج اور ہڈیوں کا خاکہ بننے کے بعد اس پر عضلات اور پٹھے لپیٹے جاتے ہیں۔"
   },
   "interpretationStrength": "explicit",
-  "tags": ["medicine", "embryology", "biology", "keith-moore", "alaqah", "mudghah", "human-development"],
-  "relatedTopicIds": ["honey-bee-and-healing", "water-cycle"]
+  "tags": [
+    "medicine",
+    "embryology",
+    "biology",
+    "keith-moore",
+    "alaqah",
+    "mudghah",
+    "human-development"
+  ],
+  "relatedTopicIds": [
+    "honey-bee-and-healing",
+    "water-cycle"
+  ],
+  "scienceStatus": "established",
+  "learningPathIds": [
+    "human-body"
+  ],
+  "tafsirSnippets": [
+    {
+      "surah": 23,
+      "ayah": 12,
+      "scholar": "Ibn Kathir",
+      "sourceTitle": "Tafsir al-Qur'an al-Azim",
+      "text": {
+        "en": "On the stages of man in Surah 23:12-14: 'He fashioned the nutfah into an 'alaqah (clinging leech-like clot), then into a mudghah (chewed-like lump of flesh), then clothed the bones with flesh.'",
+        "ur": "ابن کثیر فرماتے ہیں: نطفے کو علقہ (چمٹنے والا لوتھڑا)، پھر مضغہ (چبائے ہوئے گوشت کا لوتھڑا)، پھر ہڈیاں بنا کر ان پر گوشت چڑھایا۔"
+      }
+    }
+  ],
+  "objections": [
+    {
+      "question": {
+        "en": "Did the Quran borrow embryo stages from ancient Greek physicians Galen or Aristotle?",
+        "ur": "کیا قرآن کے بیان کردہ جنینی مراحل قدیم یونانی طبیب جالینوس یا ارسطو سے لیے گئے ہیں؟"
+      },
+      "response": {
+        "en": "Detailed historical comparative analysis by medical embryologists shows Galen proposed four arbitrary stages based on liver/heart formation without magnification. In contrast, the Quranic terminology ('alaqah' = clinging leech-like structure; 'mudghah' = chewed lump with somite indentations) reflects accurate microscopic morphological realities at days 24-28 that were completely unknown before the invention of optical microscopy in the 17th century.",
+        "ur": "طبی تقابلی جائزے سے ثابت ہے کہ جالینوس اور ارسطو کے نظریات خوردبین نہ ہونے کی وجہ سے قیاسی اور ناقص تھے۔ قرآن کی اصطلاحات (علقہ اور مضغہ) 24 سے 28 دن کے جنین کی خوردبینی شکل (لیچ نما چمٹنے اور دانتوں کے نشان جیسے سومائٹس) سے کامل مشابہت رکھتی ہیں جو سترہویں صدی سے پہلے معلوم نہیں تھیں۔"
+      },
+      "sources": [
+        {
+          "title": "Moore, K.L. 'The Developing Human: Clinically Oriented Embryology', Saunders",
+          "url": "https://www.elsevier.com/books/the-developing-human/moore/978-0-323-61154-1"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "emb-q1",
+      "question": {
+        "en": "What does the Arabic word 'alaqah' (عَلَقَة) accurately depict at days 22-26 of embryogenesis?",
+        "ur": "جنین کے 22 سے 26 دنوں کے مرحلے پر لفظ 'عَلَقَة' کن سائنسی حقائق کو بیان کرتا ہے؟"
+      },
+      "options": [
+        {
+          "en": "A clinging leech-like entity embedded in the uterine wall",
+          "ur": "رحم سے چمٹا ہوا جونک نما وجود جو خون چوستا ہے"
+        },
+        {
+          "en": "A fully formed swimming child",
+          "ur": "ایک مکمل تیرتا ہوا بچہ"
+        },
+        {
+          "en": "Dry skeletal bones",
+          "ur": "خشک ہڈیاں"
+        },
+        {
+          "en": "A completely unattached egg",
+          "ur": "بغیر جڑا ہوا انڈہ"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Medical embryologists noted that an early embryo physically resembles a leech ('alaqah') in shape and clings to the uterine lining while drawing maternal nutrients.",
+        "ur": "طبی ماہرین نے تصدیق کی کہ اس مرحلے پر جنین ظاہری شکل میں جونک جیسا ہوتا ہے اور رحم کی دیوار سے چمٹ کر خون سے غذا لیتا ہے۔"
+      }
+    },
+    {
+      "id": "emb-q2",
+      "question": {
+        "en": "What structural feature of the 28-day embryo justifies the descriptive term 'mudghah' (مُضْغَة)?",
+        "ur": "28 دن کے جنین کی کون سی جسمانی ساخت اسے 'مُضْغَة' (چبائے ہوئے گوشت) سے مشابہ بناتی ہے؟"
+      },
+      "options": [
+        {
+          "en": "Segmented blocks of tissue called somites resembling teeth marks",
+          "ur": "سومائٹس (Somites) کی ابھری ہوئی قطاریں جو دانتوں کے نشان جیسی لگتی ہیں"
+        },
+        {
+          "en": "The presence of full adult teeth",
+          "ur": "مکمل دانتوں کی موجودگی"
+        },
+        {
+          "en": "A transparent liquid envelope",
+          "ur": "ایک شفاف مائع تھیلی"
+        },
+        {
+          "en": "Hard calcified skull bone",
+          "ur": "کھوپڑی کی ٹھوس ہڈی"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The regular paired somite bumps along the embryonic spine closely resemble teeth indentations on a chewed piece of gum or flesh.",
+        "ur": "جنین کی پشت پر ابھرنے والے سومائٹس دانتوں سے چبائے ہوئے لوتھڑے کی طرح باقاعدہ نشانات دکھاتے ہیں۔"
+      }
+    },
+    {
+      "id": "emb-q3",
+      "question": {
+        "en": "Which world-renowned anatomy professor acknowledged the accuracy of Quranic embryology in 1981?",
+        "ur": "کس عالمی شہرت یافتہ اناٹومی کے پروفیسر نے 1981ء میں قرآنی جنینیات کی درستگی کی توثیق کی؟"
+      },
+      "options": [
+        {
+          "en": "Dr. Keith L. Moore (University of Toronto)",
+          "ur": "ڈاکٹر کیتھ ایل مور (ٹورانٹو یونیورسٹی)"
+        },
+        {
+          "en": "Dr. Alexander Fleming",
+          "ur": "ڈاکٹر الیگزینڈر فلیمنگ"
+        },
+        {
+          "en": "Dr. Jonas Salk",
+          "ur": "ڈاکٹر جونس سالک"
+        },
+        {
+          "en": "Dr. Louis Pasteur",
+          "ur": "ڈاکٹر لوئی پاسچر"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Dr. Keith L. Moore, author of 'The Developing Human', acknowledged that the Quranic descriptions could not have been known through 7th-century science.",
+        "ur": "طبی درسی کتب کے مصنف ڈاکٹر کیتھ ایل مور نے اعتراف کیا کہ ساتویں صدی میں خوردبین کے بغیر یہ معلومات ممکن نہ تھیں۔"
+      }
+    }
+  ]
 }

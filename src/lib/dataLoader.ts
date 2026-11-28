@@ -17,6 +17,12 @@ import barrierTopic from '../data/topics/barrier-between-seas.json';
 import orbitsTopic from '../data/topics/orbits-sun-moon.json';
 import honeyBeeTopic from '../data/topics/honey-bee-and-healing.json';
 
+// Import learning paths
+import cosmosPath from '../data/paths/cosmos.json';
+import humanBodyPath from '../data/paths/human-body.json';
+import earthOceansPath from '../data/paths/earth-oceans.json';
+import natureCreationPath from '../data/paths/nature-creation.json';
+
 import {
   Topic,
   ResolvedTopic,
@@ -25,7 +31,15 @@ import {
   SurahMeta,
   CategoryMeta,
   CategoryId,
+  LearningPath,
 } from '../types';
+
+const learningPathsList: LearningPath[] = [
+  cosmosPath as LearningPath,
+  humanBodyPath as LearningPath,
+  earthOceansPath as LearningPath,
+  natureCreationPath as LearningPath,
+];
 
 const rawTopicsList: Topic[] = [
   gravityTopic as Topic,
@@ -142,6 +156,8 @@ export function getTopicBySlug(slug: string): ResolvedTopic | undefined {
   return found ? resolveTopic(found) : undefined;
 }
 
+export const getTopicById = getTopicBySlug;
+
 /**
  * Get topics by category
  */
@@ -188,4 +204,25 @@ export function getCategory(id: CategoryId): CategoryMeta | undefined {
  */
 export function getHadithsForTopic(topicSlug: string) {
   return hadithData.filter((h) => h.topicSlug === topicSlug);
+}
+
+/**
+ * Get all available learning paths
+ */
+export function getLearningPaths(): LearningPath[] {
+  return learningPathsList;
+}
+
+/**
+ * Get a learning path by ID or slug
+ */
+export function getLearningPath(idOrSlug: string): LearningPath | undefined {
+  return learningPathsList.find((p) => p.id === idOrSlug || p.slug === idOrSlug);
+}
+
+/**
+ * Get all learning paths that include a specific topic ID
+ */
+export function getTopicLearningPaths(topicId: string): LearningPath[] {
+  return learningPathsList.filter((p) => p.topicIds.includes(topicId));
 }

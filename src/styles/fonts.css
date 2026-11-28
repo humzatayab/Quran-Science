@@ -3,7 +3,27 @@
 /* Official Quran.com King Fahd Glorious Quran Complex Uthmanic Hafs Font */
 @font-face {
   font-family: 'UthmanicHafs';
-  src: url('/fonts/uthmanic-hafs.woff2') format('woff2');
+  src: url('/fonts/uthmanic-hafs.woff2') format('woff2'),
+       url('/fonts/uthmanic-hafs-v09.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Secondary alias for King Fahd Complex */
+@font-face {
+  font-family: 'KFGQPC Uthmanic Script HAFS';
+  src: url('/fonts/uthmanic-hafs.woff2') format('woff2'),
+       url('/fonts/uthmanic-hafs-v09.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* King Fahd Complex Uthman Taha Naskh */
+@font-face {
+  font-family: 'Uthman Taha Naskh';
+  src: url('/fonts/uthman-taha-naskh.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;

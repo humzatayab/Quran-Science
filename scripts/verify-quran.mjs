@@ -14,6 +14,8 @@ const topicsIndexPath = path.join(rootDir, 'src', 'data', 'topics', 'index.json'
 const topicsDir = path.join(rootDir, 'src', 'data', 'topics');
 const hadithPath = path.join(rootDir, 'src', 'data', 'hadith', 'hadith-data.json');
 const categoriesPath = path.join(rootDir, 'src', 'data', 'categories.json');
+const pathsIndexPath = path.join(rootDir, 'src', 'data', 'paths', 'index.json');
+const pathsDir = path.join(rootDir, 'src', 'data', 'paths');
 
 let errors = [];
 let passedChecks = 0;
@@ -27,8 +29,18 @@ function assert(condition, message) {
   }
 }
 
+function checkNoTodo(obj, context) {
+  if (typeof obj === 'string') {
+    assert(!obj.includes('TODO'), `Placeholder "TODO" detected in ${context}: "${obj.slice(0, 50)}"`);
+  } else if (Array.isArray(obj)) {
+    obj.forEach((item, idx) => checkNoTodo(item, `${context}[${idx}]`));
+  } else if (obj && typeof obj === 'object') {
+    Object.keys(obj).forEach((key) => checkNoTodo(obj[key], `${context}.${key}`));
+  }
+}
+
 console.log('================================================================');
-console.log('       QURAN & SCIENCE SCRIPTURE & TOPIC VALIDATION SUITE        ');
+console.log('       AAFAQ (آفاق) - SCRIPTURE & SCIENTIFIC VALIDATION SUITE     ');
 console.log('================================================================\n');
 
 // 1. Verify Quran Datasets
@@ -53,7 +65,7 @@ console.log('\n2. Checking Scientific Categories...');
 assert(fs.existsSync(categoriesPath), 'categories.json exists');
 const categories = JSON.parse(fs.readFileSync(categoriesPath, 'utf8'));
 assert(categories.length >= 6, `Categories count >= 6 (found ${categories.length})`);
-const validCategoryIds = new Set(categories.map(c => c.id));
+const validCategoryIds = new Set(categories.map((c) => c.id));
 
 // 3. Verify Hadith Dataset
 console.log('\n3. Checking Authentic Hadith Dataset...');
@@ -67,14 +79,35 @@ hadithList.forEach((h, idx) => {
   assert(h.englishText && h.englishText.length > 0, `Hadith #${idx} has English text`);
 });
 
-// 4. Verify Topics & Referential Integrity
-console.log('\n4. Checking Topics and Ayah References...');
+// 4. Verify Learning Paths
+console.log('\n4. Checking Curated Learning Paths...');
+assert(fs.existsSync(pathsIndexPath), 'paths/index.json exists');
+const pathIds = JSON.parse(fs.readFileSync(pathsIndexPath, 'utf8'));
+assert(pathIds.length >= 4, `At least 4 learning paths defined (found ${pathIds.length})`);
+const validPathIds = new Set(pathIds);
+
+// 5. Verify Topics & Referential Integrity
+console.log('\n5. Checking Topics and Advanced Schema Requirements...');
 assert(fs.existsSync(topicsIndexPath), 'topics/index.json exists');
 const topicSlugs = JSON.parse(fs.readFileSync(topicsIndexPath, 'utf8'));
 assert(topicSlugs.length >= 10, `At least 10 topics defined in index.json (found ${topicSlugs.length})`);
+const validTopicIds = new Set(topicSlugs);
+
+// Check that all learning paths reference existing topics
+for (const pId of pathIds) {
+  const pFile = path.join(pathsDir, `${pId}.json`);
+  assert(fs.existsSync(pFile), `Learning path file exists: ${pId}.json`);
+  const pathData = JSON.parse(fs.readFileSync(pFile, 'utf8'));
+  assert(pathData.title?.en && pathData.title?.ur, `Path '${pId}' has titles in EN and UR`);
+  assert(Array.isArray(pathData.topicIds) && pathData.topicIds.length > 0, `Path '${pId}' has topicIds`);
+  for (const tId of pathData.topicIds) {
+    assert(validTopicIds.has(tId), `Path '${pId}' references existing topicId '${tId}'`);
+  }
+}
 
 let totalAyatChecked = 0;
 let totalDiscoveriesChecked = 0;
+let totalQuizQuestionsChecked = 0;
 
 for (const slug of topicSlugs) {
   const topicFile = path.join(topicsDir, `${slug}.json`);
@@ -86,10 +119,23 @@ for (const slug of topicSlugs) {
   assert(topic.title?.en && topic.title?.ur && topic.title?.ar, `Topic '${slug}' has titles in EN, UR, and AR`);
   assert(topic.summary?.en && topic.summary?.ur, `Topic '${slug}' has summary in EN and UR`);
   assert(topic.scienceExplanation?.en && topic.scienceExplanation?.ur, `Topic '${slug}' has science explanation in EN and UR`);
-  assert(['explicit', 'indicative', 'debated'].includes(topic.interpretationStrength), `Topic '${slug}' has valid interpretationStrength: ${topic.interpretationStrength}`);
+  assert(
+    ['established', 'accepted-theory', 'active-research'].includes(topic.scienceStatus),
+    `Topic '${slug}' has valid scienceStatus (found '${topic.scienceStatus}')`
+  );
+  assert(
+    ['explicit', 'indicative', 'debated'].includes(topic.interpretationStrength),
+    `Topic '${slug}' has valid interpretationStrength: ${topic.interpretationStrength}`
+  );
+
+  // Check no TODO placeholders in user-facing strings
+  checkNoTodo(topic, `topic.${slug}`);
 
   // Check discoveries
   assert(Array.isArray(topic.discovery) && topic.discovery.length > 0, `Topic '${slug}' has at least one scientific discovery`);
+  if (topic.interpretationStrength === 'explicit') {
+    assert(topic.discovery.length >= 1, `Topic '${slug}' with explicit correlation has at least 1 cited source`);
+  }
   for (const disc of topic.discovery) {
     totalDiscoveriesChecked++;
     assert(disc.scientist && disc.scientist.length > 0, `Topic '${slug}' discovery has scientist`);
@@ -119,6 +165,46 @@ for (const slug of topicSlugs) {
     }
   }
 
+  // Check Tafsir Snippets
+  if (Array.isArray(topic.tafsirSnippets)) {
+    for (const ts of topic.tafsirSnippets) {
+      const key = `${ts.surah}:${ts.ayah}`;
+      assert(quranArabic[key] !== undefined, `Topic '${slug}' tafsirSnippet references valid ayah ${key}`);
+      assert(ts.scholar && ts.scholar.length > 0, `Topic '${slug}' tafsirSnippet has scholar`);
+      assert(ts.text?.en && ts.text?.ur, `Topic '${slug}' tafsirSnippet has text in EN and UR`);
+    }
+  }
+
+  // Check Objections
+  if (Array.isArray(topic.objections)) {
+    for (const obj of topic.objections) {
+      assert(obj.question?.en && obj.question?.ur, `Topic '${slug}' objection has question in EN and UR`);
+      assert(obj.response?.en && obj.response?.ur, `Topic '${slug}' objection has response in EN and UR`);
+    }
+  }
+
+  // Check Quiz Questions
+  assert(Array.isArray(topic.quiz) && topic.quiz.length >= 3, `Topic '${slug}' has at least 3 quiz questions (found ${topic.quiz?.length || 0})`);
+  if (Array.isArray(topic.quiz)) {
+    for (const q of topic.quiz) {
+      totalQuizQuestionsChecked++;
+      assert(q.question?.en && q.question?.ur, `Topic '${slug}' quiz has question in EN and UR`);
+      assert(Array.isArray(q.options) && q.options.length >= 3, `Topic '${slug}' quiz question has at least 3 options`);
+      assert(
+        q.correctIndex >= 0 && q.correctIndex < q.options.length,
+        `Topic '${slug}' quiz question correctIndex (${q.correctIndex}) is within options bounds (0-${q.options.length - 1})`
+      );
+      assert(q.explanation?.en && q.explanation?.ur, `Topic '${slug}' quiz question has explanation in EN and UR`);
+    }
+  }
+
+  // Check Learning Path IDs
+  if (Array.isArray(topic.learningPathIds)) {
+    for (const lpId of topic.learningPathIds) {
+      assert(validPathIds.has(lpId), `Topic '${slug}' learningPathId '${lpId}' exists in paths/index.json`);
+    }
+  }
+
   // Check scholarly note if provided
   if (topic.scholarlyNote) {
     assert(topic.scholarlyNote.en && topic.scholarlyNote.ur, `Topic '${slug}' scholarlyNote has EN and UR`);
@@ -128,8 +214,10 @@ for (const slug of topicSlugs) {
 console.log('\n================================================================');
 console.log(`SUMMARY: ${passedChecks} checks passed. ${errors.length} errors found.`);
 console.log(`Verified ${topicSlugs.length} topics across ${validCategoryIds.size} scientific categories.`);
+console.log(`Verified ${pathIds.length} curated learning paths.`);
 console.log(`Verified ${totalAyatChecked} Quranic ayat against Tanzil.net database.`);
 console.log(`Verified ${totalDiscoveriesChecked} scientific discoveries and peer citations.`);
+console.log(`Verified ${totalQuizQuestionsChecked} educational quiz questions.`);
 console.log('================================================================\n');
 
 if (errors.length > 0) {

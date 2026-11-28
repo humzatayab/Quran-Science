@@ -11,6 +11,9 @@ import { QuranBrowser } from './pages/QuranBrowser';
 import { Methodology } from './pages/Methodology';
 import { About } from './pages/About';
 import { Settings } from './pages/Settings';
+import { LearningPaths } from './pages/LearningPaths';
+import { PathDetail } from './pages/PathDetail';
+import { Quiz } from './pages/Quiz';
 import { NotFound } from './pages/NotFound';
 import { useSettings, applyThemeToDocument, applyLanguageToDocument, applyUrduFontToDocument, applyArabicFontToDocument } from './hooks/useSettings';
 
@@ -40,6 +43,9 @@ export const App: React.FC = () => {
           <Route index element={<Home />} />
           <Route path="topics" element={<Topics />} />
           <Route path="topics/:slug" element={<TopicDetail />} />
+          <Route path="topics/:slug/quiz" element={<Quiz />} />
+          <Route path="paths" element={<LearningPaths />} />
+          <Route path="paths/:id" element={<PathDetail />} />
           <Route path="category/:id" element={<Category />} />
           <Route path="search" element={<Search />} />
           <Route path="bookmarks" element={<Bookmarks />} />

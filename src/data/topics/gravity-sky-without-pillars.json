@@ -78,6 +78,144 @@
     "ur": "نحوی اعتبار سے 'ترونها' کی تفسیر میں دو آراء ہیں: ایک یہ کہ ستون تو ہیں مگر غیر مرئی ہیں، اور دوسری یہ کہ ستون سرے سے ہیں ہی نہیں۔ دونوں ہی صورتوں میں سائنسی حقیقت کے ساتھ کوئی تضاد واقع نہیں ہوتا۔"
   },
   "interpretationStrength": "indicative",
-  "tags": ["physics", "gravity", "cosmology", "newton", "einstein", "astronomy"],
-  "relatedTopicIds": ["expanding-universe", "orbits-sun-moon", "big-bang-smoke-separation"]
+  "tags": [
+    "physics",
+    "gravity",
+    "cosmology",
+    "newton",
+    "einstein",
+    "astronomy"
+  ],
+  "relatedTopicIds": [
+    "expanding-universe",
+    "orbits-sun-moon",
+    "big-bang-smoke-separation"
+  ],
+  "scienceStatus": "established",
+  "learningPathIds": [
+    "cosmos",
+    "nature-creation"
+  ],
+  "tafsirSnippets": [
+    {
+      "surah": 13,
+      "ayah": 2,
+      "scholar": "Ibn Kathir",
+      "sourceTitle": "Tafsir al-Qur'an al-Azim",
+      "text": {
+        "en": "Ibn Kathir quotes Ibn Abbas and Mujahid: 'There are pillars, but you do not see them', or 'He raised them without pillars altogether as you can clearly observe.' Both readings emphasize the invisible equilibrium holding celestial bodies.",
+        "ur": "ابن کثیر حضرت ابن عباس اور مجاہد سے نقل کرتے ہیں کہ: آسمانوں کے ستون ہیں لیکن تم انہیں نہیں دیکھ سکتے (قوتِ جاذبہ)، یا وہ سرے سے بغیر ستونوں کے قائم ہیں۔ دونوں مفاہیم غیر مرئی توازن کو واضح کرتے ہیں۔"
+      }
+    }
+  ],
+  "objections": [
+    {
+      "question": {
+        "en": "Does the ayah imply the sky is a solid physical ceiling?",
+        "ur": "کیا اس آیت سے یہ مراد لی جا سکتی ہے کہ آسمان کوئی ٹھوس مادی چھت ہے جسے ستونوں کی ضرورت ہو؟"
+      },
+      "response": {
+        "en": "In classical Arabic, 'sama'' encompasses everything elevated above the observer—including the celestial spheres and cosmic space. Classical mufassirun like Ibn Abbas noted that celestial bodies are held aloft by an unseen force decreed by Allah ('amad tarawnaha' - pillars you cannot see), which aligns remarkably with gravitational fields holding planets and stars in stable orbital balance.",
+        "ur": "عربی میں 'سماء' اوپر کی ہر بلندی اور وسعت کو کہتے ہیں۔ مفسرین نے واضح کیا کہ اجرامِ فلکی بغیر کسی نظر آنے والے سہارے کے ایک پوشیدہ توازن اور ربط (کشش ثقل) سے اپنے اپنے مدار میں قائم ہیں۔"
+      },
+      "sources": [
+        {
+          "title": "Tafsir al-Tabari (Surah 13:2)",
+          "url": "https://tafsir.app/tabari/13/2"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "grav-q1",
+      "question": {
+        "en": "What invisible natural force keeps planets and stars in stable cosmological orbits?",
+        "ur": "سیاروں اور ستاروں کو ان کے مداروں میں کون سی غیر مرئی قدرتی قوت سنبھالے ہوئے ہے؟"
+      },
+      "options": [
+        {
+          "en": "Atmospheric pressure",
+          "ur": "ہوائی دباؤ"
+        },
+        {
+          "en": "Gravitational field force",
+          "ur": "کششِ ثقل (گریویٹیشنل فورس)"
+        },
+        {
+          "en": "Centrifugal magnetic friction",
+          "ur": "مقناطیسی رگڑ"
+        },
+        {
+          "en": "Cosmic solar wind",
+          "ur": "شمسی ہوائیں"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Gravity acts across the vacuum of space without any physical pillars, holding celestial bodies in stable orbital equilibrium as described by Newton and Einstein.",
+        "ur": "کشش ثقل بغیر کسی مادی ستون کے خلا کے آر پار اثر کرتی ہے اور تمام اجرامِ فلکی کو توازن میں رکھتی ہے۔"
+      }
+    },
+    {
+      "id": "grav-q2",
+      "question": {
+        "en": "How did classical exegete Ibn Abbas explain 'bi-ghayri 'amadin tarawnaha'?",
+        "ur": "حضرت ابن عباس نے 'بِغَيْرِ عَمَدٍ تَرَوْنَهَا' کی کیا تشریح فرمائی؟"
+      },
+      "options": [
+        {
+          "en": "There are pillars, but they are invisible to human sight",
+          "ur": "ستون موجود ہیں لیکن وہ انسانوں کی آنکھوں سے پوشیدہ ہیں"
+        },
+        {
+          "en": "The sky has physical wooden poles on mountains",
+          "ur": "پہاڑوں پر لکڑی کے ستون ہیں"
+        },
+        {
+          "en": "The Earth is floating on a whale",
+          "ur": "زمین مچھلی پر تیر رہی ہے"
+        },
+        {
+          "en": "Gravity does not exist",
+          "ur": "کشش ثقل کا کوئی وجود نہیں"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Ibn Abbas stated that celestial spheres have pillars that you cannot see, prefiguring the concept of invisible tensile gravitational fields.",
+        "ur": "ابن عباس سے منقول ہے کہ آسمانوں کے ایسے ستون ہیں جنہیں تم دیکھ نہیں سکتے، جو غیر مرئی قوتوں کی طرف اشارہ ہے۔"
+      }
+    },
+    {
+      "id": "grav-q3",
+      "question": {
+        "en": "Which scientist unified celestial planetary motion with terrestrial gravity in 1687?",
+        "ur": "کس سائنسدان نے 1687ء میں آسمانی سیاروں اور زمینی کشش ثقل کے قانون کو یکجا کیا؟"
+      },
+      "options": [
+        {
+          "en": "Galileo Galilei",
+          "ur": "گیلیلیو گیلیلی"
+        },
+        {
+          "en": "Isaac Newton",
+          "ur": "آئزک نیوٹن"
+        },
+        {
+          "en": "Johannes Kepler",
+          "ur": "یوہانس کیپلر"
+        },
+        {
+          "en": "Nicolaus Copernicus",
+          "ur": "نکولس کوپرنیکس"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Sir Isaac Newton published the law of universal gravitation in his Principia Mathematica in 1687.",
+        "ur": "سر آئزک نیوٹن نے 1687ء میں اپنی کتاب پرنسپیا میں کائناتی کشش ثقل کا قانون شائع کیا۔"
+      }
+    }
+  ]
 }

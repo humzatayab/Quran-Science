@@ -1,5 +1,5 @@
 import React from 'react';
-import { useParams, useNavigate, Link } from 'react-router-dom';
+import { useParams, useNavigate, Link, useSearchParams } from 'react-router-dom';
 import {
   ArrowLeft,
   Share2,
@@ -11,21 +11,51 @@ import {
   ChevronRight,
   ShieldCheck,
   Bookmark,
+  Award,
+  AlertCircle,
+  Map,
+  ArrowRight,
+  UserCheck,
 } from 'lucide-react';
-import { getTopicBySlug as getTopic } from '../lib/dataLoader';
+import { getTopicBySlug as getTopic, getLearningPath } from '../lib/dataLoader';
 import { AyahCard } from '../components/AyahCard';
 import { HadithCard } from '../components/HadithCard';
 import { DiscoveryTimeline } from '../components/DiscoveryTimeline';
 import { ScholarlyNote } from '../components/ScholarlyNote';
+import { StatusBadge } from '../components/StatusBadge';
+import { TafsirSnippets } from '../components/TafsirSnippets';
+import { ObjectionsAccordion } from '../components/ObjectionsAccordion';
 import { useBookmarks } from '../hooks/useBookmarks';
+import { APP_CONFIG } from '../config';
 
 export const TopicDetail: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
   const navigate = useNavigate();
   const { isTopicBookmarked, toggleTopicBookmark } = useBookmarks();
+  const [searchParams] = useSearchParams();
+
+  const currentPathId = searchParams.get('path');
+  const currentPath = currentPathId ? getLearningPath(currentPathId) : undefined;
 
   const topic = slug ? getTopic(slug) : undefined;
   const isBookmarked = topic ? isTopicBookmarked(topic.slug) : false;
+
+  let prevTopicInPath: { slug: string; title: string } | null = null;
+  let nextTopicInPath: { slug: string; title: string } | null = null;
+
+  if (currentPath && topic) {
+    const idx = currentPath.topicIds.indexOf(topic.id);
+    if (idx > 0) {
+      const prevId = currentPath.topicIds[idx - 1];
+      const prevT = getTopic(prevId);
+      if (prevT) prevTopicInPath = { slug: prevT.slug, title: prevT.title.en };
+    }
+    if (idx >= 0 && idx < currentPath.topicIds.length - 1) {
+      const nextId = currentPath.topicIds[idx + 1];
+      const nextT = getTopic(nextId);
+      if (nextT) nextTopicInPath = { slug: nextT.slug, title: nextT.title.en };
+    }
+  }
 
   if (!topic) {
     return (
@@ -125,6 +155,7 @@ export const TopicDetail: React.FC = () => {
           <span className="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-md bg-brand-green/10 text-brand-green dark:text-emerald-400">
             {topic.category.replace('-', ' ')}
           </span>
+          <StatusBadge status={topic.scienceStatus || 'established'} />
           <span
             className={`text-xs font-bold px-3 py-1 rounded-full capitalize ${
               topic.interpretationStrength === 'explicit'
@@ -143,7 +174,7 @@ export const TopicDetail: React.FC = () => {
 
           {/* Urdu Title with generous dedicated vertical padding */}
           <div className="pt-2 pb-1" dir="rtl">
-            <h2 className="font-urdu text-xl sm:text-2xl md:text-3xl text-brand-green dark:text-emerald-400 font-bold">
+            <h2 className="font-urdu text-xl sm:text-2xl md:text-3xl text-brand-green dark:text-emerald-400 font-bold leading-[2.6] py-1">
               {topic.title.ur}
             </h2>
           </div>
@@ -187,7 +218,7 @@ export const TopicDetail: React.FC = () => {
         {topic.scienceExplanation.ur && (
           <div className="pt-2">
             <div
-              className="p-5 sm:p-6 rounded-2xl bg-surfaceElevated-light dark:bg-surfaceElevated-dark border border-border-light dark:border-border-dark space-y-3 shadow-xs"
+              className="p-5 sm:p-7 rounded-2xl bg-surfaceElevated-light dark:bg-surfaceElevated-dark border border-border-light dark:border-border-dark space-y-3 shadow-xs"
               dir="rtl"
             >
               <div className="flex items-center justify-between gap-2 pb-2 border-b border-black/5 dark:border-white/5">
@@ -200,7 +231,7 @@ export const TopicDetail: React.FC = () => {
                 </span>
               </div>
 
-              <p className="font-urdu text-sm sm:text-base text-text-light dark:text-text-dark font-medium select-text">
+              <p className="font-urdu text-sm sm:text-base text-text-light dark:text-text-dark font-medium select-text leading-[2.9] sm:leading-[3.2] py-2 overflow-visible">
                 {topic.scienceExplanation.ur}
               </p>
             </div>
@@ -257,9 +288,48 @@ export const TopicDetail: React.FC = () => {
         </section>
       )}
 
+      {/* Classical Tafsir Exegesis Snippets */}
+      {topic.tafsirSnippets && topic.tafsirSnippets.length > 0 && (
+        <TafsirSnippets snippets={topic.tafsirSnippets} />
+      )}
+
       {/* Scholarly Exegetical Note */}
       {topic.scholarlyNote && (
         <ScholarlyNote note={topic.scholarlyNote} strength={topic.interpretationStrength} />
+      )}
+
+      {/* Counter-Arguments & Scholarly Objections Accordion */}
+      {topic.objections && topic.objections.length > 0 && (
+        <ObjectionsAccordion objections={topic.objections} />
+      )}
+
+      {/* Interactive Quiz Mode CTA */}
+      {topic.quiz && topic.quiz.length > 0 && (
+        <section className="p-6 sm:p-7 rounded-2xl border-2 border-brand-green/20 dark:border-emerald-500/20 bg-gradient-to-br from-brand-green/5 via-surface-light to-brand-gold/5 dark:from-brand-green/10 dark:via-surface-dark dark:to-brand-gold/10 space-y-4 shadow-sm no-print">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div className="space-y-1.5">
+              <div className="flex items-center gap-2 text-brand-green dark:text-emerald-400 font-bold text-sm">
+                <Award className="w-5 h-5 text-brand-gold" />
+                <span>Test Your Understanding</span>
+              </div>
+              <h3 className="text-base sm:text-lg font-bold text-text-light dark:text-text-dark">
+                Take the Topic Quiz ({topic.quiz.length} Questions)
+              </h3>
+              <p className="text-xs text-text-mutedLight dark:text-text-mutedDark">
+                Evaluate your grasp of the scientific concepts, empirical history, and Quranic correlations.
+              </p>
+            </div>
+
+            <Link
+              to={`/topics/${topic.slug}/quiz`}
+              className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-brand-green text-white text-xs sm:text-sm font-bold shadow-md hover:bg-brand-green/90 transition-all shrink-0 active:scale-95"
+            >
+              <Award className="w-4 h-4" />
+              <span>Start Quiz</span>
+              <ChevronRight className="w-4 h-4" />
+            </Link>
+          </div>
+        </section>
       )}
 
       {/* Scientific Literature Citations (Stored as text for 100% offline access) */}
@@ -297,6 +367,97 @@ export const TopicDetail: React.FC = () => {
             </li>
           ))}
         </ul>
+      </section>
+
+      {/* Scholarly Reviewer Verification (Shown only if present) */}
+      {topic.reviewedBy && (
+        <section className="p-4 sm:p-5 rounded-xl border border-emerald-500/30 bg-emerald-500/5 flex items-center gap-3">
+          <div className="w-9 h-9 rounded-full bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
+            <UserCheck className="w-5 h-5" />
+          </div>
+          <div className="text-xs space-y-0.5">
+            <div className="font-bold text-text-light dark:text-text-dark flex items-center gap-1.5">
+              <span>Academic Peer Review:</span>
+              <span className="text-emerald-600 dark:text-emerald-400">{topic.reviewedBy.name}</span>
+            </div>
+            <p className="text-text-mutedLight dark:text-text-mutedDark text-[11px]">
+              {topic.reviewedBy.credential} • Verified {topic.reviewedBy.date}
+            </p>
+          </div>
+        </section>
+      )}
+
+      {/* Learning Path Progression Navigation (If viewing within a Path) */}
+      {currentPath && (
+        <section className="p-4 sm:p-5 rounded-2xl border border-brand-gold/30 bg-brand-gold/5 space-y-3 no-print">
+          <div className="flex items-center justify-between text-xs">
+            <div className="flex items-center gap-2 font-bold text-brand-gold">
+              <Map className="w-4 h-4" />
+              <span>Learning Path: {currentPath.title.en}</span>
+            </div>
+            <Link
+              to={`/paths/${currentPath.id}`}
+              className="text-brand-green dark:text-emerald-400 hover:underline font-semibold"
+            >
+              View Full Path
+            </Link>
+          </div>
+
+          <div className="flex items-center justify-between gap-2 pt-1">
+            {prevTopicInPath ? (
+              <Link
+                to={`/topics/${prevTopicInPath.slug}?path=${currentPath.id}`}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-xs font-semibold hover:border-brand-green transition-all"
+              >
+                <ArrowLeft className="w-3.5 h-3.5" />
+                <span className="truncate max-w-[140px] sm:max-w-none">Prev: {prevTopicInPath.title}</span>
+              </Link>
+            ) : (
+              <div />
+            )}
+
+            {nextTopicInPath && (
+              <Link
+                to={`/topics/${nextTopicInPath.slug}?path=${currentPath.id}`}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-brand-green text-white text-xs font-semibold shadow-sm hover:bg-brand-green/90 transition-all"
+              >
+                <span className="truncate max-w-[140px] sm:max-w-none">Next: {nextTopicInPath.title}</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+            )}
+          </div>
+        </section>
+      )}
+
+      {/* Report an Error Section (Mailto with offline fallback) */}
+      <section className="p-4 rounded-xl border border-border-light dark:border-border-dark bg-surfaceElevated-light dark:bg-surfaceElevated-dark flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs no-print">
+        <div className="space-y-0.5">
+          <span className="font-bold text-text-light dark:text-text-dark flex items-center gap-1.5">
+            <AlertCircle className="w-3.5 h-3.5 text-text-mutedLight dark:text-text-mutedDark" />
+            <span>Spotted an inaccuracy or interpretive error?</span>
+          </span>
+          <p className="text-text-mutedLight dark:text-text-mutedDark text-[11px]">
+            Help maintain rigorous scientific accuracy and authentic tafsir.
+          </p>
+        </div>
+
+        <div className="flex items-center gap-2 shrink-0">
+          <a
+            href={`mailto:${APP_CONFIG.feedbackEmail}?subject=Correction%20Report:%20${encodeURIComponent(
+              topic.title.en
+            )}%20(ID:%20${topic.id})&body=Topic:%20${encodeURIComponent(
+              topic.title.en
+            )}%0D%0AURL:%20${encodeURIComponent(
+              window.location.href
+            )}%0D%0A%0D%0APlease%20describe%20the%20error%20or%20suggested%20correction:`}
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark hover:border-brand-green text-text-light dark:text-text-dark font-medium transition-colors"
+          >
+            <span>Report Error</span>
+          </a>
+          <span className="text-[11px] text-text-mutedLight dark:text-text-mutedDark font-mono">
+            {APP_CONFIG.feedbackEmail}
+          </span>
+        </div>
       </section>
 
       {/* Related Topics Cross Links */}

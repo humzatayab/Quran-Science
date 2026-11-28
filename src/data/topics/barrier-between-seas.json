@@ -86,6 +86,142 @@
     "ur": "قرآن کریم کا دو نمکین سمندروں کے درمیان صرف 'برزخ' کا ذکر کرنا، جبکہ میٹھے دریا اور نمکین سمندر کے درمیان 'حجراً محجوراً' (روک ٹوک والا پردہ) کا اضافہ کرنا غیر معمولی ہے۔ دریا کے دہانے پر حیاتیاتی لحاظ سے ایک زبردست قدرتی حفاظتی زون ہوتا ہے تاکہ میٹھے پانی کی مچھلیاں نمکین پانی کے مہلک اثر سے محفوظ رہیں۔"
   },
   "interpretationStrength": "explicit",
-  "tags": ["oceanography", "seas", "halocline", "pycnocline", "marine-biology", "estuary"],
-  "relatedTopicIds": ["water-cycle", "mountains-as-stabilizers"]
+  "tags": [
+    "oceanography",
+    "seas",
+    "halocline",
+    "pycnocline",
+    "marine-biology",
+    "estuary"
+  ],
+  "relatedTopicIds": [
+    "water-cycle",
+    "mountains-as-stabilizers"
+  ],
+  "scienceStatus": "established",
+  "learningPathIds": [
+    "earth-oceans"
+  ],
+  "tafsirSnippets": [
+    {
+      "surah": 55,
+      "ayah": 19,
+      "scholar": "Ibn Kathir",
+      "sourceTitle": "Tafsir al-Qur'an al-Azim",
+      "text": {
+        "en": "On 'maraja al-bahrayni yaltaqiyan, baynahuma barzakhun la yabghiyan': 'He released the two seas meeting each other, yet between them is an unseen barrier preventing one from overpowering or altering the other.'",
+        "ur": "ابن کثیر فرماتے ہیں: دونوں سمندر آپس میں ملتے ہیں لیکن ان کے درمیان ایک ایسا برزخ (آڑ) ہے کہ ایک کا پانی دوسرے کی خاصیت کو خراب نہیں کرتا۔"
+      }
+    }
+  ],
+  "objections": [
+    {
+      "question": {
+        "en": "Is the oceanic barrier a physical solid wall, or a fluid dynamic density zone?",
+        "ur": "کیا سمندروں کے درمیان رکاوٹ کوئی مادی دیوار ہے یا مائع کی کثافت کا قدرتی دباؤ؟"
+      },
+      "response": {
+        "en": "It is a physical fluid dynamic boundary (pycnocline and halocline). The Quran uses the term 'barzakh' (an partition or barrier), not a stone wall. Oceanographic surveys in the Strait of Gibraltar show that Mediterranean water and Atlantic water maintain distinct salinity, density, and temperature for hundreds of kilometers due to surface tension and interfacial density gradients, exactly as described.",
+        "ur": "یہ مائع کی کثافت اور نمکیات کا ایک قدرتی سائنسی بارڈر ہے۔ قرآن نے 'برزخ' یعنی رکاوٹ کا لفظ استعمال کیا ہے۔ آبنائے جبرالٹر میں بحرِ اوقیانوس اور بحیرہ روم کا پانی آپس میں ملنے کے باوجود اپنی الگ خصوصیات قائم رکھتا ہے۔"
+      },
+      "sources": [
+        {
+          "title": "Gross, M.G. 'Oceanography: A View of the Earth', Prentice-Hall",
+          "url": "https://www.sciencedirect.com/science/book/9780136296591"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bar-q1",
+      "question": {
+        "en": "What oceanographic term describes the density-driven boundary layer separating distinct water masses?",
+        "ur": "دو مختلف سمندری پانیوں کے درمیان کثافت کے فرق سے بننے والی رکاوٹ کو کیا کہتے ہیں؟"
+      },
+      "options": [
+        {
+          "en": "Pycnocline / Halocline",
+          "ur": "پکنوکلائن / ہیلوکلائن"
+        },
+        {
+          "en": "Troposphere",
+          "ur": "ٹروپوسفیئر"
+        },
+        {
+          "en": "Hydraulic Bore",
+          "ur": "ہائیڈرولک بور"
+        },
+        {
+          "en": "Bathypelagic Trench",
+          "ur": "خندق"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "A halocline is a steep salinity gradient and a pycnocline is a density gradient that acts as an invisible barrier preventing rapid homogenization.",
+        "ur": "پکنوکلائن اور ہیلوکلائن سمندری پانیوں کی کثافت اور نمکیات کا وہ توازن ہے جو انہیں فوری طور پر یکجان ہونے سے روکتا ہے۔"
+      }
+    },
+    {
+      "id": "bar-q2",
+      "question": {
+        "en": "Where was the oceanic water-mass boundary famously documented by oceanographer Jacques Cousteau?",
+        "ur": "ماہرِ بحریات یاک کوستو نے سمندری پانیوں کے اس غیر مرئی بارڈر کا مشاہدہ کہاں کیا تھا؟"
+      },
+      "options": [
+        {
+          "en": "The Strait of Gibraltar",
+          "ur": "آبنائے جبرالٹر (بحیرہ روم و بحرِ اوقیانوس)"
+        },
+        {
+          "en": "Lake Michigan",
+          "ur": "مشی گن جھیل"
+        },
+        {
+          "en": "The Amazon River basin",
+          "ur": "دریائے ایمیزون"
+        },
+        {
+          "en": "The Dead Sea",
+          "ur": "بحیرہ مردار"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The Strait of Gibraltar features a classic oceanic barrier where dense Mediterranean water enters the Atlantic while preserving its individuality.",
+        "ur": "آبنائے جبرالٹر میں بحیرہ روم کا نمکین پانی اور بحرِ اوقیانوس کا پانی ملتے ہوئے بھی اپنی ساخت برقرار رکھتے ہیں۔"
+      }
+    },
+    {
+      "id": "bar-q3",
+      "question": {
+        "en": "What Arabic term is used in Surah 55:20 for the invisible partition between two seas?",
+        "ur": "سورۃ الرحمٰن (55:20) میں دو سمندروں کے درمیان رکاوٹ کے لیے کون سا لفظ آیا ہے؟"
+      },
+      "options": [
+        {
+          "en": "Jidar (جِدَار - masonry wall)",
+          "ur": "جِدَار (اینٹوں کی دیوار)"
+        },
+        {
+          "en": "Barzakh (بَرْزَخ - partition/barrier)",
+          "ur": "بَرْزَخ (پردہ / رکاوٹ)"
+        },
+        {
+          "en": "Bahr (بَحْر - sea)",
+          "ur": "بَحْر (سمندر)"
+        },
+        {
+          "en": "Hajar (حَجَر - stone)",
+          "ur": "حَجَر (پتھر)"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "'Barzakh' signifies an intangible boundary or partition that prevents mutual transgression ('la yabghiyan').",
+        "ur": "لفظ 'برزخ' غیر مادی آڑ یا پردے کو کہتے ہیں جو دونوں کو ایک دوسرے پر غلبہ پانے سے روکتا ہے۔"
+      }
+    }
+  ]
 }

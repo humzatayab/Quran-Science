@@ -1,0 +1,20 @@
+{
+  "id": "cosmos",
+  "slug": "cosmos",
+  "title": {
+    "en": "Cosmos & Astrophysics",
+    "ur": "کائنات اور فلکی طبیعیات",
+    "ar": "الكون والفيزياء الفلكية"
+  },
+  "description": {
+    "en": "Explore the origin of the universe, cosmic metric expansion, celestial orbits, and the invisible gravitational forces that hold stars in equilibrium.",
+    "ur": "کائنات کے آغاز، وسعت، ستاروں اور سیاروں کے مدار، اور کشش ثقل کے غیر مرئی ستونوں کے حقائق دریافت کریں۔"
+  },
+  "icon": "Orbit",
+  "topicIds": [
+    "expanding-universe",
+    "big-bang-smoke-separation",
+    "orbits-sun-moon",
+    "gravity-sky-without-pillars"
+  ]
+}
