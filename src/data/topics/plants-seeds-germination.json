@@ -1,0 +1,183 @@
+{
+  "id": "plants-seeds-germination",
+  "slug": "plants-seeds-germination",
+  "category": "biology",
+  "evidenceType": "scientific",
+  "title": {
+    "en": "Seed Germination & Photosynthetic Chlorophyll",
+    "ur": "بیج کا شگاف، روئیدگی اور کلوروفل (سبز مادہ)",
+    "ar": "انفلاق الحب والنوى ومادة الكلوروفيل الخضراء"
+  },
+  "summary": {
+    "en": "Quranic descriptions of the splitting of dormant seeds and date-stones (faliq al-habb) and the emergence of green matter (khadiran) producing layered grain, reflecting plant physiology and photosynthesis.",
+    "ur": "قرآن مجید کا خشک دانے اور گٹھلی کو چیر کر پودا نکالنے (فالق الحب والنویٰ) اور اس سے سرسبز مادہ (خضراً) پیدا کر کے تہوں میں بندھے دانے اگانے کا بیان، جو نباتیات اور ضیائی تالیف (فوٹوسنتھیسز) کے عمل کا عکاس ہے۔"
+  },
+  "scienceExplanation": {
+    "en": "In plant biology, seed germination begins when a metabolically dormant embryo undergoes imbibition, absorbing water through its seed coat (testa). Hydraulic turgor pressure causes the embryo's radicle to cleave and rupture the seed coat—a precise physical phenomenon described in the Quran as 'faliq al-habb wa'n-nawa' (cleaver of grain and fruit-stones). Once emerged, plant cells rapidly synthesize chlorophyll within chloroplasts, creating green vegetative tissue ('khadiran'). Through oxygenic photosynthesis, this green pigment captures solar photons to convert ambient carbon dioxide and water into complex carbohydrates, ultimately producing compact, clustered seed ears and grains ('habban mutarakiban').",
+    "ur": "نباتیات میں بیج کا اگنا اس وقت شروع ہوتا ہے جب بے حس و حرکت بیج پانی جذب کرتا ہے، جس سے اندرونی دباؤ کے تحت بیج کی بیرونی سخت پرت (غلاف) پھٹ جاتی ہے—قرآن مجید نے اس طبعی حقیقت کو 'فَالِقُ الْحَبِّ وَالنَّوَىٰ' (دانے اور گٹھلی کو پھاڑنے والا) کے الفاظ میں بیان فرمایا ہے۔ نکلنے کے فوراً بعد پودے کے خلیات سبز مادہ (کلوروفل) بناتے ہیں جسے قرآن نے 'خَضِرًا' کہا ہے۔ یہ سبز مادہ سورج کی روشنی سے خوراک تیار کر کے گندم اور اناج کی گتھم گتھا بالیاں ('حَبًّا مُّتَرَاكِبًا') تیار کرتا ہے۔"
+  },
+  "discovery": [
+    {
+      "scientist": "Lincoln Taiz & Eduardo Zeiger (Plant Physiologists)",
+      "year": 2002,
+      "institution": "University of California, Santa Cruz",
+      "description": {
+        "en": "Documented the cellular biomechanics of seed dormancy breakage, water imbibition, embryo rupture of the testa, and plastid differentiation into photosynthesizing chloroplasts.",
+        "ur": "بیج کے پھٹنے، پانی کے نفوذ سے خلیاتی دباؤ پیدا ہونے اور پودے کے خلیات میں کلوروفل بننے کے تفصیلی سائنسی و کیمیائی مراحل کی تحقیق۔"
+      },
+      "sourceTitle": "Taiz, L., & Zeiger, E. (2002/2015). Plant Physiology and Development. Sinauer Associates / Oxford University Press"
+    },
+    {
+      "scientist": "Jan Ingenhousz & Joseph Priestley",
+      "year": 1779,
+      "institution": "Royal Society of London",
+      "description": {
+        "en": "Discovered that only the green parts of plants (chlorophyll-containing tissues) absorb light to generate organic matter and release oxygen in the presence of sunlight.",
+        "ur": "ثابت کیا کہ سورج کی روشنی میں پودوں کے صرف سبز حصے (خضراً/کلوروفل) ہی فضا سے گیس جذب کر کے خوراک اور آکسیجن پیدا کرتے ہیں۔"
+      },
+      "sourceTitle": "Ingenhousz, J. (1779). Experiments upon Vegetables, Discovering Their Great Power of Purifying the Common Air in the Sun-shine"
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 6,
+      "ayah": 95,
+      "relevance": {
+        "en": "Uses the exact technical participle 'Faliq' (the Cleaver/Splitter) of grain and date-stones, capturing the physical rupture of the seed coat during germination.",
+        "ur": "دانے اور گٹھلی کے پھٹنے اور اس سے حیات نمودار ہونے کے لیے صریح لفظ 'فَالِقُ الْحَبِّ وَالنَّوَىٰ' استعمال فرماتا ہے۔"
+      }
+    },
+    {
+      "surah": 6,
+      "ayah": 99,
+      "relevance": {
+        "en": "Sequentially describes rainfall awakening plant growth, producing 'khadiran' (green chlorophyllous matter) from which dense layered grains ('habban mutarakiban') are assembled.",
+        "ur": "بارش کے ذریعے روئیدگی، پھر اس سے سبز مادے (خَضِرًا) کا ظہور، اور پھر اس کی مدد سے جڑے ہوئے دانوں اور نخلستانوں کی تشکیل کا مربوط نباتاتی تذکرہ۔"
+      }
+    }
+  ],
+  "hadith": [],
+  "scholarlyNote": {
+    "en": "Classical commentators such as Ibn Kathir and al-Alusi noted that 'al-khadir' refers to the vivid green shoot that emerges first from the moist soil, which then branches and develops into the mature ear (sunbulah). The text emphasizes observable natural progression as an invitation to contemplate divine design.",
+    "ur": "علامہ ابن کثیر اور آلوسی نے تفسیر میں لکھا ہے کہ 'الخضر' سے مراد وہ سرسبز و شاداب نرم کونپل ہے جو بیج کے پھٹنے پر سب سے پہلے زمین سے برآمد ہوتی ہے اور پھر تنے اور بالیوں کی شکل اختیار کرتی ہے۔ یہ کلام مشاہداتی حقیقت سے معرفتِ الٰہی کی دعوت دیتا ہے۔"
+  },
+  "interpretationStrength": "indicative",
+  "scienceStatus": "established",
+  "objections": [
+    {
+      "question": {
+        "en": "Could any 7th-century agriculturalist have known that seeds split open when planted in wet soil?",
+        "ur": "کیا ساتویں صدی کے کسی بھی کسان کے لیے بیج کا پھٹنا ایک عام مشاہداتی بات نہیں تھی؟"
+      },
+      "response": {
+        "en": "Yes; ancient farmers observed seeds sprouting. The Quran presents this not as a secret laboratory discovery, but as an undeniable, observable sign of resurrection—drawing human minds from a universally visible biological marvel (cleaving of dormant seeds) to the Creator's power.",
+        "ur": "جی ہاں، کسان بیج کے اگنے کا مشاہدہ کرتے تھے۔ قرآن مجید نے اسے کسی مخفی سائنسی راز کے بجائے روزمرہ مشاہدے میں آنے والی ایک روشن نشانی کے طور پر پیش کیا ہے تاکہ انسان مردہ بیج سے زندہ پودے کا نکلنا دیکھ کر قیامت کے دن دوبارہ جی اٹھنے پر غور کرے۔"
+      }
+    },
+    {
+      "question": {
+        "en": "Does the word 'khadiran' specifically mean the chemical molecule chlorophyll?",
+        "ur": "کیا لفظ 'خَضِرًا' سے مراد کیمیائی مالیکیول کلوروفل ہی ہے؟"
+      },
+      "response": {
+        "en": "No; 'khadiran' is classical Arabic for green vegetation or green substance. While chlorophyll is the physical pigment responsible for this green color and photosynthetic food production, Aafaq honestly avoids retrofitting modern biochemical nomenclature onto universal Arabic terminology.",
+        "ur": "نہیں؛ 'خَضِرًا' عربی زبان میں ہر سبز مادے یا پودے کی سرسبز کونپل کو کہتے ہیں۔ اگرچہ سائنسی طور پر اس سبز رنگ اور خوراک سازی کی بنیاد کلوروفل مالیکیول ہے، مگر آفاق جدید کیمیائی اصطلاحات کو زبردستی قرآنی متن پر تھوپنے سے گریز کرتا ہے۔"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "ps-q1",
+      "question": {
+        "en": "What biological process occurs when a dormant seed absorbs water and its outer coat cleaves open to allow embryo emergence?",
+        "ur": "جب خشک بیج پانی جذب کرتا ہے اور اس کا بیرونی غلاف پھٹ کر پودا نکلتا ہے تو اس حیاتیاتی عمل کو کیا کہتے ہیں؟"
+      },
+      "options": [
+        {
+          "en": "Germination (روئیدگی / اگاؤ)",
+          "ur": "جرمینیشن (روئیدگی و اگاؤ)"
+        },
+        {
+          "en": "Fermentation",
+          "ur": "خمیر کا بننا"
+        },
+        {
+          "en": "Sedimentation",
+          "ur": "تہہ نشینی"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Germination encompasses imbibition, metabolic reactivation, and the physical rupture of the seed coat (faliq al-habb).",
+        "ur": "جرمینیشن کے عمل میں بیج پانی چوستا ہے اور اس کا غلاف چیر کر نئی کونپل باہر نکلتی ہے۔"
+      }
+    },
+    {
+      "id": "ps-q2",
+      "question": {
+        "en": "In Surah al-An'am (6:99), what is described as coming forth first before clustered grains are produced?",
+        "ur": "سورۃ الانعام (6:99) کے مطابق تہوں میں بندھے دانے پیدا ہونے سے پہلے کیا چیز برآمد ہوتی ہے؟"
+      },
+      "options": [
+        {
+          "en": "Khadiran (green vegetative shoots / سبز مادہ)",
+          "ur": "خَضِرًا (سبز کونپلیں یا مادہ)"
+        },
+        {
+          "en": "Molten lava",
+          "ur": "پگھلا ہوا لاوا"
+        },
+        {
+          "en": "Metallic copper",
+          "ur": "پگھلا ہوا تانبا"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The ayah explicitly outlines the sequence: water causes growth, producing 'khadiran' (green shoots), from which 'habban mutarakiban' (dense grain) is formed.",
+        "ur": "آیت مبارکہ نباتاتی ترتیب بیان کرتی ہے: پانی سے سبز مادہ (خضراً) نکلتا ہے جو آگے چل کر غلہ اور بالیاں تیار کرتا ہے۔"
+      }
+    },
+    {
+      "id": "ps-q3",
+      "question": {
+        "en": "What is the primary role of chlorophyll in green plant tissues?",
+        "ur": "پودوں کے سبز خلیات میں کلوروفل کا بنیادی کام کیا ہوتا ہے؟"
+      },
+      "options": [
+        {
+          "en": "Capturing sunlight to convert carbon dioxide and water into sugars via photosynthesis",
+          "ur": "سورج کی روشنی جذب کر کے پانی اور کاربن ڈائی آکسائیڈ سے خوراک تیار کرنا"
+        },
+        {
+          "en": "Preventing plants from absorbing water",
+          "ur": "پودوں کو پانی چوسنے سے روکنا"
+        },
+        {
+          "en": "Freezing soil moisture",
+          "ur": "زمین کی نمی کو برف میں بدلنا"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Chlorophyll pigments absorb solar photons to drive photosynthesis, manufacturing the sugars and starches found in grains.",
+        "ur": "کلوروفل ضیائی تالیف (فوٹوسنتھیسز) کے ذریعے پودے کے لیے اناج اور شکر تیار کرتا ہے۔"
+      }
+    }
+  ],
+  "tags": [
+    "biology",
+    "botany",
+    "photosynthesis",
+    "germination",
+    "chlorophyll",
+    "seeds"
+  ],
+  "learningPathIds": [
+    "nature-creation"
+  ],
+  "relatedTopicIds": [
+    "water-cycle",
+    "pairs-in-all-creation"
+  ]
+}
