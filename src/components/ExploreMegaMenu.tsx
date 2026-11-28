@@ -20,18 +20,35 @@ import { APP_CONFIG } from '../config';
 interface ExploreMegaMenuProps {
   isOpen: boolean;
   onClose: () => void;
+  onMouseEnter?: () => void;
+  onMouseLeave?: () => void;
 }
 
-export const ExploreMegaMenu: React.FC<ExploreMegaMenuProps> = ({ isOpen, onClose }) => {
+export const ExploreMegaMenu: React.FC<ExploreMegaMenuProps> = ({
+  isOpen,
+  onClose,
+  onMouseEnter,
+  onMouseLeave,
+}) => {
   if (!isOpen) return null;
 
   return (
-    <div
-      className="absolute top-full left-0 right-0 pt-2 z-50 animate-in fade-in-50 slide-in-from-top-2 duration-200"
-      onMouseLeave={onClose}
-    >
-      <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="rounded-3xl border border-border-light dark:border-border-dark bg-surface-light/98 dark:bg-surface-dark/98 backdrop-blur-2xl shadow-2xl p-6 sm:p-8 space-y-6 overflow-hidden">
+    <>
+      {/* Backdrop overlay for focus and contrast */}
+      <div
+        className="fixed inset-0 top-16 bg-black/40 dark:bg-black/60 backdrop-blur-xs z-40 animate-in fade-in duration-150"
+        onClick={onClose}
+        aria-hidden="true"
+      />
+
+      {/* Full-width Mega Menu Container */}
+      <div
+        className="absolute top-full left-0 right-0 w-full pt-2 z-50 animate-in fade-in-50 slide-in-from-top-2 duration-200 pointer-events-auto"
+        onMouseEnter={onMouseEnter}
+        onMouseLeave={onMouseLeave}
+      >
+        <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="rounded-3xl border border-border-light dark:border-border-dark sepia:border-border-sepia bg-surface-light dark:bg-surface-dark sepia:bg-surface-sepia shadow-2xl p-6 sm:p-8 space-y-6 overflow-hidden ring-1 ring-black/5 dark:ring-white/10">
           
           {/* Top Header Strip inside Mega Menu */}
           <div className="flex items-center justify-between pb-4 border-b border-border-light dark:border-border-dark flex-wrap gap-2">
@@ -311,5 +328,6 @@ export const ExploreMegaMenu: React.FC<ExploreMegaMenuProps> = ({ isOpen, onClos
         </div>
       </div>
     </div>
-  );
+  </>
+);
 };

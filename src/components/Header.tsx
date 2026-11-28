@@ -26,6 +26,7 @@ export const Header: React.FC = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [megaMenuOpen, setMegaMenuOpen] = useState(false);
   const timeoutRef = useRef<NodeJS.Timeout | null>(null);
+  const headerRef = useRef<HTMLElement>(null);
 
   const location = useLocation();
   const { language } = useSettings();
@@ -36,15 +37,36 @@ export const Header: React.FC = () => {
     setMobileMenuOpen(false);
   }, [location.pathname]);
 
+  // Click outside and escape key handling
+  useEffect(() => {
+    const handleClickOutside = (e: MouseEvent) => {
+      if (headerRef.current && !headerRef.current.contains(e.target as Node)) {
+        setMegaMenuOpen(false);
+      }
+    };
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setMegaMenuOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    document.addEventListener('keydown', handleKeyDown);
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside);
+      document.removeEventListener('keydown', handleKeyDown);
+    };
+  }, []);
+
   const handleMouseEnter = () => {
     if (timeoutRef.current) clearTimeout(timeoutRef.current);
     setMegaMenuOpen(true);
   };
 
   const handleMouseLeave = () => {
+    if (timeoutRef.current) clearTimeout(timeoutRef.current);
     timeoutRef.current = setTimeout(() => {
       setMegaMenuOpen(false);
-    }, 180);
+    }, 250);
   };
 
   const isExploreActive =
@@ -55,7 +77,10 @@ export const Header: React.FC = () => {
     location.pathname.startsWith('/bookmarks');
 
   return (
-    <header className="sticky top-0 z-40 w-full border-b border-border-light dark:border-border-dark bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md transition-colors">
+    <header
+      ref={headerRef}
+      className="relative sticky top-0 z-40 w-full border-b border-border-light dark:border-border-dark bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md transition-colors"
+    >
       <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 gap-3 sm:gap-4">
           
@@ -124,12 +149,6 @@ export const Header: React.FC = () => {
                   }`}
                 />
               </button>
-
-              {/* Theme-Aware Explore Mega Menu */}
-              <ExploreMegaMenu
-                isOpen={megaMenuOpen}
-                onClose={() => setMegaMenuOpen(false)}
-              />
             </div>
 
             {/* 3. About */}
@@ -304,6 +323,14 @@ export const Header: React.FC = () => {
           </div>
         </div>
       )}
+
+      {/* Theme-Aware Explore Mega Menu (Full Header Width) */}
+      <ExploreMegaMenu
+        isOpen={megaMenuOpen}
+        onClose={() => setMegaMenuOpen(false)}
+        onMouseEnter={handleMouseEnter}
+        onMouseLeave={handleMouseLeave}
+      />
     </header>
   );
 };
