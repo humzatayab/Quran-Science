@@ -86,5 +86,16 @@
     "englishText": "Indeed, the majesty and equilibrium of creation bears witness to the Majesty of the Creator.",
     "urduText": "بے شک مخلوقات کی عظمت اور ان کا باوقار توازن خالقِ کائنات کی عظمت کا واضح ثبوت ہے۔",
     "topicSlug": "gravity-sky-without-pillars"
+  },
+  {
+    "id": "bukhari-5728",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 76,
+    "hadithNumber": 5728,
+    "grade": "Sahih",
+    "arabicText": "إِذَا سَمِعْتُمْ بِالطَّاعُونِ بِأَرْضٍ فَلاَ تَدْخُلُوهَا، وَإِذَا وَقَعَ بِأَرْضٍ وَأَنْتُمْ بِهَا فَلاَ تَخْرُجُوا مِنْهَا",
+    "englishText": "If you hear of an outbreak of plague in a land, do not enter it; and if it breaks out in a land while you are in it, do not leave it.",
+    "urduText": "جب تم کسی علاقے میں طاعون (یا وبائی مرض) پھیلنے کی خبر سنو تو وہاں مت جاؤ، اور اگر وہ اس سرزمین میں واقع ہو جائے جہاں تم موجود ہو تو وہاں سے فرار ہو کر مت نکلو۔",
+    "topicSlug": "plague-quarantine"
   }
 ]

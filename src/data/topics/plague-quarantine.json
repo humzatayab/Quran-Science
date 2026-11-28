@@ -1,0 +1,183 @@
+{
+  "id": "plague-quarantine",
+  "slug": "plague-quarantine",
+  "category": "health-lifestyle",
+  "evidenceType": "public-health",
+  "medicalDisclaimer": true,
+  "title": {
+    "en": "Epidemic Containment & Quarantine Principles",
+    "ur": "وبائی امراض اور قرنطینہ کے احتیاطی اصول",
+    "ar": "إدارة الأوبئة ومبادئ الحجر الصحي"
+  },
+  "summary": {
+    "en": "Prophetic containment guidelines advising individuals neither to enter an infected area nor flee from it, anticipating fundamental principles of epidemiological quarantine.",
+    "ur": "وبائی امراض کے پھیلاؤ کو روکنے کے لیے رسول اللہ ﷺ کی زریں ہدایات: متاثرہ علاقے میں داخل نہ ہونا اور وہاں سے فرار نہ ہونا، جو جدید وبائیات (ایپیڈیمیولوجی) اور قرنطینہ کا بنیادی ستون ہے۔"
+  },
+  "scienceExplanation": {
+    "en": "In public health and epidemiology, the R0 (basic reproduction number) of an infectious disease depends directly on contact rates between infectious and susceptible hosts. Restricting ingress and egress from epidemic epicenters—known historically as quarantine and cordon sanitaire—prevents the geographic propagation of pathogens. Modern mathematical modeling of contagion confirms that localized containment during the early phase of an outbreak is the most effective intervention to flatten transmission curves before pharmaceutical treatments can be deployed.",
+    "ur": "طبیعی اور عوامی صحت کی سائنس (ایپیڈیمیولوجی) میں متعدی امراض کے پھیلاؤ کی شرح متاثرہ افراد اور صحت مند آبادی کے باہمی اختلاط پر منحصر ہوتی ہے۔ متاثرہ خطے کی آمد و رفت محدود کرنے (قرنطینہ) سے وائرس یا بیکٹیریا کے جغرافیائی پھیلاؤ کو روکا جاتا ہے۔ وبائی ماڈلنگ سے یہ ثابت ہے کہ وبا کے ابتدائی مراحل میں مقامی سطح پر نقل و حرکت روکنا سب سے مؤثر ترین سائنسی حکمتِ عملی ہے۔"
+  },
+  "confidenceNotes": {
+    "en": "The Hadith establishes a practical preventative protocol of movement restriction during infectious contagion (quarantine). It should not be anachronistically claimed to describe microscopic germ theory, bacterial genetics, or modern virology, but rather recognized as an enlightened early public health containment measure.",
+    "ur": "یہ حدیث مبارکہ متعدی امراض کے دوران نقل و حرکت روکنے کا ایک مستند انتظامی اور احتیاطی ضابطہ پیش کرتی ہے۔ اس سے خردبینی جراثیمی علم (جرم تھیوری) اخذ کرنا علمی دیانت کے خلاف ہے، البتہ اسے وبائی روک تھام کی ابتدائی تاریخی اور دور رس حکمتِ عملی کے طور پر دیکھا جانا چاہیے۔"
+  },
+  "discovery": [
+    {
+      "scientist": "World Health Organization (WHO) & International Sanitary Regulations",
+      "year": 1851,
+      "institution": "First International Sanitary Conference, Paris",
+      "description": {
+        "en": "Formulated international epidemiological quarantine frameworks to prevent transboundary transmission of cholera and plague via travel containment.",
+        "ur": "ہیضہ اور طاعون جیسی وبائی بیماریوں کے سرحد پار پھیلاؤ کو روکنے کے لیے سفر پر پابندی اور قرنطینہ کے بین الاقوامی ضوابط وضع کیے گئے۔"
+      },
+      "sourceTitle": "WHO International Health Regulations (IHR) Historical Archive & Public Health Milestones"
+    },
+    {
+      "scientist": "Centers for Disease Control and Prevention (CDC)",
+      "year": 1946,
+      "institution": "U.S. Department of Health and Human Services",
+      "description": {
+        "en": "Established modern contact tracing, non-pharmaceutical containment, and localized isolation protocols as primary defense against infectious respiratory and zoonotic pathogens.",
+        "ur": "متعدی بیماریوں کے خلاف ابتدائی دفاع کے طور پر غیر ادویاتی اقدامات، تنہائی اور قرنطینہ کے سائنسی اصولوں کی توثیق۔"
+      },
+      "sourceTitle": "CDC Principles of Epidemiology in Public Health Practice (Third Edition)"
+    }
+  ],
+  "ayat": [],
+  "hadith": [
+    {
+      "collection": "Sahih al-Bukhari",
+      "bookNumber": 76,
+      "hadithNumber": 5728,
+      "grade": "Sahih",
+      "arabicText": "إِذَا سَمِعْتُمْ بِالطَّاعُونِ بِأَرْضٍ فَلاَ تَدْخُلُوهَا، وَإِذَا وَقَعَ بِأَرْضٍ وَأَنْتُمْ بِهَا فَلاَ تَخْرُجُوا مِنْهَا",
+      "englishText": "If you hear of an outbreak of plague in a land, do not enter it; and if it breaks out in a land while you are in it, do not leave it.",
+      "urduText": "جب تم کسی علاقے میں طاعون (یا وبائی مرض) پھیلنے کی خبر سنو تو وہاں مت جاؤ، اور اگر وہ اس سرزمین میں واقع ہو جائے جہاں تم موجود ہو تو وہاں سے فرار ہو کر مت نکلو۔",
+      "relevance": {
+        "en": "Explicitly codifies two-way movement restriction during epidemics: prohibiting inbound travel to protect the uninfected, and outbound travel to protect surrounding populations.",
+        "ur": "وبائی خطوں کے لیے دو طرفہ نقل و حرکت کی ممانعت کا قطعی اصول: باہر کے لوگوں کو اندر جانے سے روکنا تاکہ وہ محفوظ رہیں، اور اندر والوں کو باہر نکلنے سے روکنا تاکہ دیگر بستیاں محفوظ رہیں۔"
+      }
+    }
+  ],
+  "scholarlyNote": {
+    "en": "Scholars like Ibn Hajar al-Asqalani in Fath al-Bari noted that staying within the plague region combines reliance upon Allah (tawakkul) with ethical civic duty to prevent transmitting affliction to others.",
+    "ur": "حافظ ابن حجر عسقلانی نے فتح الباری میں وضاحت فرمائی ہے کہ وبائی علاقے میں ٹھہرنا توکل علی اللہ کے ساتھ ساتھ اخلاقی اور سماجی ذمہ داری ہے تاکہ دیگر بے خبر انسانوں تک بیماری منتقل نہ ہو۔"
+  },
+  "interpretationStrength": "indicative",
+  "scienceStatus": "established",
+  "objections": [
+    {
+      "question": {
+        "en": "Does restricting flight from an infected land contradict human self-preservation?",
+        "ur": "کیا وبائی علاقے سے نہ بھاگنے کا حکم انسانی تحفظِ جان کے فطری تقاضے کے خلاف نہیں؟"
+      },
+      "response": {
+        "en": "No; epidemiological containment prioritizes collective population survival. Asymptomatic individuals fleeing a hotspot inevitably introduce the pathogen into naive communities, causing catastrophic amplification. Within the quarantined zone, individuals are instructed to seek medical treatment and maintain hygiene.",
+        "ur": "جی نہیں، وبائیات کی رو سے اجتماعی تحفظ انفرادی فرار پر مقدم ہے۔ بظاہر تندرست لیکن متاثرہ افراد کے فرار سے وبا وسیع تر آبادیوں میں تباہی پھیلاتی ہے۔ قرنطینہ کے اندر رہتے ہوئے علاج معالجہ کروانے کی پوری اجازت ہے۔"
+      }
+    },
+    {
+      "question": {
+        "en": "Did early Muslims consider this instruction purely theological or practical?",
+        "ur": "کیا ابتدائی مسلمانوں نے اس حکم کو محض ایک مذہبی عقیدہ سمجھا یا ایک عملی حکمتِ عملی؟"
+      },
+      "response": {
+        "en": "Historical records of the Plague of 'Amwas (639 CE) show Caliph Umar ibn al-Khattab and companion Abu Ubaydah debating this exact text upon reaching the borders of Syria, deciding to turn the army back in accordance with the Prophet's instruction, proving it was applied as practical state policy.",
+        "ur": "تاریخی شواہد، بالخصوص طاعونِ عمواس (18ھ) کے موقع پر حضرت عمر فاروق رضی اللہ عنہ کا شام کی سرحد سے واپس لوٹنا اس بات کا تاریخی ثبوت ہے کہ صحابہ کرام نے اسے عملی ریاستی و طبی حکمتِ عملی کے طور پر نافذ کیا۔"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "pq-q1",
+      "question": {
+        "en": "What is the primary epidemiological purpose of restricting movement into and out of an epidemic epicenter?",
+        "ur": "کسی وبائی مرکز سے آمد و رفت روکنے کا بنیادی سائنسی مقصد کیا ہوتا ہے؟"
+      },
+      "options": [
+        {
+          "en": "To stop the geographical transmission of pathogens to uninfected populations",
+          "ur": "غیر متاثرہ علاقوں تک متعدی جراثیم کے جغرافیائی پھیلاؤ کو روکنا"
+        },
+        {
+          "en": "To punish the residents of the infected area",
+          "ur": "متاثرہ علاقے کے لوگوں کو سزا دینا"
+        },
+        {
+          "en": "To allow the pathogen to mutate freely",
+          "ur": "وائرس کو آزادانہ تبدیل ہونے دینا"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Containment limits the effective contact rate between infected carriers and susceptible hosts across wider geographies.",
+        "ur": "قرنطینہ کا مقصد متاثرہ افراد کے ملاپ کو محدود کر کے بیماری کے وسیع جغرافیائی پھیلاؤ کا سدِ باب کرنا ہے۔"
+      }
+    },
+    {
+      "id": "pq-q2",
+      "question": {
+        "en": "Which Sahih hadith collection records the instruction not to enter or exit a plague-stricken land?",
+        "ur": "وبائی علاقے میں نہ جانے اور وہاں سے نہ نکلنے کی حدیث مبارکہ کس مستند کتاب میں مروی ہے؟"
+      },
+      "options": [
+        {
+          "en": "Sahih al-Bukhari & Sahih Muslim",
+          "ur": "صحیح بخاری اور صحیح مسلم"
+        },
+        {
+          "en": "Only unverified oral folklore",
+          "ur": "صرف غیر تصدیق شدہ زبانی روایتیں"
+        },
+        {
+          "en": "Apocryphal medical treatises",
+          "ur": "غیر مستند طبی رسائل"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The hadith is Sahih and agreed upon (Muttafaqun 'Alayh) in both Bukhari (5728) and Muslim (2218).",
+        "ur": "یہ حدیث مبارکہ متفق علیہ ہے اور صحیح بخاری و صحیح مسلم دونوں کے اعلیٰ ترین معیار پر ثابت ہے۔"
+      }
+    },
+    {
+      "id": "pq-q3",
+      "question": {
+        "en": "Does academic honesty allow claiming this hadith describes 19th-century bacterial biology?",
+        "ur": "کیا علمی دیانت اس بات کی اجازت دیتی ہے کہ اس حدیث کو انیسویں صدی کی بیکٹیریالوجی کا مکمل بیان قرار دیا جائے؟"
+      },
+      "options": [
+        {
+          "en": "No; it provides an enlightened practical containment protocol, not microscopic biology",
+          "ur": "نہیں؛ یہ وبائی روک تھام کی بصیرت انگیز عملی ہدایت ہے، خردبینی لیبارٹری سائنس نہیں"
+        },
+        {
+          "en": "Yes; it contains full chemical formulas for antibiotics",
+          "ur": "ہاں؛ اس میں اینٹی بائیوٹکس کے کیمیائی فارمولے درج ہیں"
+        },
+        {
+          "en": "Yes; it outlines genome sequencing",
+          "ur": "ہاں؛ اس میں جینوم سیکوینسنگ کا خاکہ ہے"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Aafaq maintains strict scholarly integrity: the hadith offers profound preventative protocol without anachronistically claiming microscopic discoveries.",
+        "ur": "آفاق علمی دیانت کو مقدم رکھتا ہے: حدیث مبارکہ میں قرنطینہ کا انقلابی اصول موجود ہے، مگر اسے بغیر ثبوت کے مالیکیولر سائنس سے تعبیر نہیں کرنا چاہیے۔"
+      }
+    }
+  ],
+  "tags": [
+    "quarantine",
+    "epidemiology",
+    "public-health",
+    "hadith",
+    "preventative-medicine"
+  ],
+  "learningPathIds": [
+    "health-lifestyle"
+  ],
+  "relatedTopicIds": [
+    "honey-bee-and-healing"
+  ]
+}

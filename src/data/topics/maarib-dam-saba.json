@@ -1,0 +1,183 @@
+{
+  "id": "maarib-dam-saba",
+  "slug": "maarib-dam-saba",
+  "category": "history",
+  "evidenceType": "archaeological",
+  "title": {
+    "en": "The Great Dam of Ma'rib & Sabaean Civil Engineering",
+    "ur": "سدِ مأرب، قومِ سبا اور قدیم ہائیڈرولک انجینئرنگ",
+    "ar": "سد مأرب العظيم وهندسة الري السبئية"
+  },
+  "summary": {
+    "en": "The Quranic account of the kingdom of Saba' and the breach of their great dam (Sayl al-'Arim), corroborating monumental hydraulic engineering and breach layers excavated in Yemen.",
+    "ur": "قرآن مجید میں قومِ سبا، ان کے دائیں اور بائیں کے دو نخلستانوں اور ان کے عظیم بند کے ٹوٹنے (سیلِ عرم) کا تذکرہ، جس کی تصدیق یمن میں واقع سدِ مأرب کے آثارِ قدیمہ اور کتبات سے ہوتی ہے۔"
+  },
+  "scienceExplanation": {
+    "en": "The Kingdom of Saba' (ancient Sheba, in modern-day Yemen) flourished as an agricultural and mercantile powerhouse through monumental hydraulic engineering. Between the 8th and 6th centuries BCE, the Sabaeans constructed the Great Dam of Ma'rib across Wadi Dhana—an earthen dyke exceeding 600 meters in length and over 15 meters in height, faced with dressed stone and flanked by monumental northern and southern masonry sluices. These twin sluices distributed seasonal monsoon flash floods into an intricate canal network irrigating over 9,600 hectares, precisely matching the Quranic description of 'gardens to the right and left'. Sedimentological cores and South Arabian epigraphic inscriptions document recurrent breaches and repairs culminating in a catastrophic terminal failure during the 6th century CE that permanently salinized and desiccated the oasis.",
+    "ur": "یمن میں واقع قدیم سلطنتِ سبا نے وادی اذنہ کے مقام پر تاریخی سدِ مأرب تعمیر کیا۔ یہ بند 600 میٹر سے زائد طویل اور 15 میٹر اونچا تھا، جس کے دائیں اور بائیں پتھروں سے بنے دو عظیم دروازے (شمالی اور جنوبی سلائس گیٹس) تھے جو سیلابی پانی کو نہروں کے جال کے ذریعے 9,600 ہیکٹر رقبے پر پھیلے دو وسیع نخلستانوں تک پہنچاتے تھے۔ یہ ساخت ہو بہو قرآنی الفاظ 'دائیں اور بائیں کے دو باغ' کے مطابق ہے۔ کتبات اور ارضیاتی کھدائیوں سے ثابت ہے کہ بار بار کی دراڑوں اور آخر کار چھٹی صدی عیسوی میں بند کے حتمی ٹوٹنے سے یہ پورا زرخیز علاقہ بنجر ہو گیا۔"
+  },
+  "discovery": [
+    {
+      "scientist": "German Archaeological Institute (DAI) & Ueli Brunner",
+      "year": 1983,
+      "institution": "Deutsches Archäologisches Institut",
+      "description": {
+        "en": "Conducted systematic topographical, stratigraphical, and hydraulic mapping of the Great Dam of Ma'rib, documenting the monumental northern and southern distribution sluices.",
+        "ur": "سدِ مأرب کے ہائیڈرولک نظام، شمالی اور جنوبی دروازوں اور زرعی نہری نظام کا تفصیلی سائنسی اور ارضیاتی نقشہ تیار کیا۔"
+      },
+      "sourceTitle": "Brunner, U. (1983). Die Erforschung der antiken Oase von Marib mit Hilfe des Luftbildes. Archäologische Berichte aus dem Yemen"
+    },
+    {
+      "scientist": "American Foundation for the Study of Man (AFSM) & Wendell Phillips",
+      "year": 1951,
+      "institution": "AFSM Archaeological Expedition to Ma'rib",
+      "description": {
+        "en": "Excavated epigraphic inscriptions and monumental masonry in Ma'rib, translating Sabaean Royal inscriptions that explicitly record breach disasters and reconstruction campaigns.",
+        "ur": "مأرب میں آثارِ قدیمہ کی کھدائی کے دوران سبائی شاہی کتبات دریافت کیے جن میں بند کے ٹوٹنے اور اس کی مرمت کی تفاصیل درج تھیں۔"
+      },
+      "sourceTitle": "Phillips, W. (1955). Qataban and Sheba: Exploring the Ancient Kingdoms on the Biblical Spice Routes of Arabia"
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 34,
+      "ayah": 15,
+      "relevance": {
+        "en": "Describes the lush twin garden systems on the right and left flanks, corresponding to the northern and southern canal oases supplied by the Ma'rib dam's twin sluices.",
+        "ur": "سدِ مأرب کے دونوں کناروں پر موجود شمالی اور جنوبی نہری نخلستانوں کی ہو بہو تصویر کشی کرتا ہے جو دائیں اور بائیں جانب دو وسیع سرسبز خطوں پر مشتمل تھے۔"
+      }
+    },
+    {
+      "surah": 34,
+      "ayah": 16,
+      "relevance": {
+        "en": "Explicitly names 'Sayl al-'Arim' (the flood of the dam/embankment) and the subsequent collapse of the irrigation economy into arid desert vegetation.",
+        "ur": "سیلِ عرم (بند کے ٹوٹنے سے آنے والے تباہ کن سیلاب) اور اس کے نتیجے میں سرسبز نخلستانوں کے خاردار جھاڑیوں اور بنجر بیریوں میں بدلنے کا تاریخی بیان۔"
+      }
+    }
+  ],
+  "hadith": [],
+  "scholarlyNote": {
+    "en": "Linguistically, 'al-'Arim' (العرم) was recognized by early Arab lexicographers and classical exegetes like al-Tabari as meaning an engineered dyke or dam (al-musannat). South Arabian epigraphic inscriptions confirmed that the Sabaean term ''rmn' directly signifies an embankment dam, confirming the exact historical reference.",
+    "ur": "لغوی اور تفسیری اعتبار سے امام طبری اور مفسرین نے واضح کیا کہ 'العرم' سے مراد پانی کا روکا ہوا بند ہے۔ بعد میں جب ماہرینِ آثارِ قدیمہ نے جنوبی عرب کے قدیم سبائی کتبات پڑھے تو ان میں بند کے لیے 'ع ر م ن' (العرم) کا لفظ ہی پایا گیا۔"
+  },
+  "interpretationStrength": "explicit",
+  "scienceStatus": "established",
+  "objections": [
+    {
+      "question": {
+        "en": "Is the flood described in Surah Saba an isolated miraculous deluge or a structural engineering failure?",
+        "ur": "کیا سورۂ سبا میں مذکور سیلاب کوئی غیر معمولی معجزانہ طوفان تھا یا ایک منظم ڈیم کا اسٹرکچرل فیلیر؟"
+      },
+      "response": {
+        "en": "The Quran identifies it specifically as 'Sayl al-'Arim'—a flood caused by the breach of the dam. Archaeological strata confirm that heavy silt accumulation raised the reservoir bed, increasing hydrostatic pressure during exceptional rainfall events until the masonry gave way.",
+        "ur": "قرآن مجید نے اسے خاص طور پر 'سیلِ عرم' (ڈیم کا سیلاب) کہا ہے۔ ارضیاتی تحقیقات بتاتی ہیں کہ ڈیم کے پیچھے صدیوں کی مٹی جمنے سے تالاب بھر چکا تھا، جس کے باعث شدید بارشوں میں دیوار دباؤ برداشت نہ کر سکی اور ٹوٹ گئی۔"
+      }
+    },
+    {
+      "question": {
+        "en": "Could the Prophet Muhammad (peace be upon him) have visited Ma'rib to inspect these ruins?",
+        "ur": "کیا نبی کریم ﷺ نے خود مأرب جا کر ان کھنڈرات کا مشاہدہ کیا تھا؟"
+      },
+      "response": {
+        "en": "No; historical and biographical records confirm the Prophet never traveled to Southern Arabia (Yemen), which was separated from the Hijaz by vast desert expanses and mountain ranges. The precise details of Sabaean hydraulic geography reflect divine revelation.",
+        "ur": "تاریخی اور سیرت کی کتب گواہ ہیں کہ رسول اللہ ﷺ نے کبھی یمن کا سفر نہیں کیا۔ مأرب اور حجاز کے درمیان سینکڑوں میل کے دشوار گزار صحرا اور پہاڑ حائل تھے۔ اتنی باریک ہائیڈرولک تفصیلات وحیِ الٰہی کی صداقت کا ثبوت ہیں۔"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "md-q1",
+      "question": {
+        "en": "What does the term 'al-'Arim' (العرم) in Surah Saba 34:16 signify in South Arabian epigraphy and Arabic lexicography?",
+        "ur": "سورۂ سبا (34:16) میں لفظ 'العرم' کا سبائی کتبات اور عربی لغت میں کیا مفہوم ہے؟"
+      },
+      "options": [
+        {
+          "en": "An engineered earthen and stone embankment dam",
+          "ur": "پتھروں اور مٹی سے تعمیر کردہ انجینئرنگ بند (ڈیم)"
+        },
+        {
+          "en": "A mythical sea creature",
+          "ur": "کوئی افسانوی سمندری مخلوق"
+        },
+        {
+          "en": "A type of wooden sailing vessel",
+          "ur": "لکڑی کی بادبانی کشتی"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Both classical lexicography and Sabaean inscriptions confirm ''rmn' denotes an engineered reservoir dam.",
+        "ur": "کلاسیکی عربی اور سبائی کتبات دونوں میں العرم سے مراد پانی کا مصنوعی بند (ڈیم) ہے۔"
+      }
+    },
+    {
+      "id": "md-q2",
+      "question": {
+        "en": "Which geographical feature of the Ma'rib dam corresponds to the Quranic mention of 'gardens on the right and left'?",
+        "ur": "سدِ مأرب کی کون سی تعمیراتی خصوصیت قرآن کی بیان کردہ 'دائیں اور بائیں کے دو باغوں' کے مطابق ہے؟"
+      },
+      "options": [
+        {
+          "en": "The monumental northern and southern masonry sluice systems irrigating twin oasis fields",
+          "ur": "شمالی اور جنوبی پتھریلے دروازے جو دونوں جانب دو الگ الگ وسیع نخلستانوں کو سیراب کرتے تھے"
+        },
+        {
+          "en": "Underground gold mines",
+          "ur": "زیرِ زمین سونے کی کانیں"
+        },
+        {
+          "en": "Two hanging bridges across the sea",
+          "ur": "سمندر کے اوپر دو معلق پل"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The dam channeled water via northern and southern masonry sluices to irrigate two vast agricultural plains on either side of Wadi Dhana.",
+        "ur": "ڈیم کے دائیں اور بائیں دو بڑے کینال سسٹم تھے جو وادی کے دونوں اطراف کے نخلستانوں کو پانی پہنچاتے تھے۔"
+      }
+    },
+    {
+      "id": "md-q3",
+      "question": {
+        "en": "In which modern country are the ruins of the Great Dam of Ma'rib located?",
+        "ur": "سدِ مأرب کے تاریخی آثارِ قدیمہ آج کس ملک میں واقع ہیں؟"
+      },
+      "options": [
+        {
+          "en": "Yemen",
+          "ur": "یمن"
+        },
+        {
+          "en": "Egypt",
+          "ur": "مصر"
+        },
+        {
+          "en": "Morocco",
+          "ur": "مراکش"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The ruins of the Great Dam of Ma'rib stand in the Marib Governorate of modern Yemen.",
+        "ur": "سدِ مأرب کے آثارِ قدیمہ موجودہ یمن کے صوبہ مأرب میں واقع ہیں۔"
+      }
+    }
+  ],
+  "tags": [
+    "history",
+    "archaeology",
+    "saba",
+    "yemen",
+    "civil-engineering",
+    "hydraulics"
+  ],
+  "learningPathIds": [
+    "history-archaeology"
+  ],
+  "relatedTopicIds": [
+    "iron-sent-down",
+    "water-cycle"
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": "stars-celestial-navigation",
+  "slug": "stars-celestial-navigation",
+  "category": "astronomy",
+  "evidenceType": "scientific",
+  "title": {
+    "en": "Stellar Positions & Celestial Navigation",
+    "ur": "ستاروں کے مقامات اور فلکی جہاز رانی (رہنمائی)",
+    "ar": "مواقع النجوم والملاحة الفلكية"
+  },
+  "summary": {
+    "en": "The Quranic declaration that stars serve as precise navigational guides across the darkness of land and sea, reflecting the geometrical foundations of sidereal navigation and spherical trigonometry.",
+    "ur": "قرآن مجید کا یہ بصیرت افروز اعلان کہ ستارے خشکی اور سمندروں کی تاریکیوں میں انسانوں کے لیے درست رہنمائی کا ذریعہ ہیں، جو فلکی جہاز رانی (سلوبل نیویگیشن) اور کروی جیومیٹری کی بنیاد ہے۔"
+  },
+  "scienceExplanation": {
+    "en": "Celestial navigation is the science and practice of position fixing using observations of celestial bodies. Because Earth rotates on an axis aligned closely with Polaris (Alpha Ursae Minoris, the North Star) in the Northern Hemisphere and the Southern Cross (Crux) in the Southern Hemisphere, the angular elevation (altitude) of circumpolar stars above the true horizon provides an observer's exact geographic latitude without electronic instrumentation. Furthermore, the sidereal rising and setting azimuths of distinct constellations offer unchanging directional references across featureless deserts and open oceans. Medieval Islamic astronomers, notably Ahmad ibn Majid and al-Battani, perfected spherical astrolabes, sextants, and star tables (Zij) to determine orientation, directly answering the Quranic sign of stellar guidance.",
+    "ur": "فلکی جہاز رانی (سیلسٹیل نیویگیشن) وہ سائنس ہے جس میں ستاروں کی مدد سے زمین پر درست مقام کا تعین کیا جاتا ہے۔ چونکہ زمین کا محوری جھکاؤ شمالی نصف کرۂ میں قطبی ستارے (Polaris) اور جنوبی نصف کرۂ میں سدرن کراس کے عین متوازی ہے، اس لیے افق سے ستارے کی بلندی (Altitude) سمندر یا صحرا میں مسافر کو بغیر کسی اوزار کے اس کا درست عرض بلد (Latitude) بتا دیتی ہے۔ صدیوں سے ریگستانوں اور کھلے سمندروں میں سمت جاننے کے لیے ستاروں کے مدار انسان کے رہنما رہے ہیں۔"
+  },
+  "discovery": [
+    {
+      "scientist": "Nathaniel Bowditch & U.S. National Geospatial-Intelligence Agency",
+      "year": 1802,
+      "institution": "National Imagery and Mapping Agency / NOAA",
+      "description": {
+        "en": "Codified the mathematical principles of celestial navigation, altitude intercept method, and spherical triangles for oceanic and desert orientation using stellar coordinates.",
+        "ur": "ستاروں کے محوری زاویوں کی مدد سے سمندری اور زمینی سمتوں کے تعین کے ریاضیاتی اصولوں اور کروی مثلثات کو باقاعدہ کتابی شکل میں مدون کیا۔"
+      },
+      "sourceTitle": "Bowditch, N. (1802/2019). The American Practical Navigator (Pub No. 9). National Geospatial-Intelligence Agency"
+    },
+    {
+      "scientist": "Ahmad ibn Majid al-Najdi (Master Navigator)",
+      "year": 1490,
+      "institution": "Arabian Maritime Navigation Tradition, Gulf of Oman",
+      "description": {
+        "en": "Authored the definitive treatise on Indian Ocean stellar navigation (Kitab al-Fawa'id), detailing star altitudes (kamal measurements) for route reckoning across land and sea.",
+        "ur": "بحر ہند کے عظیم عرب جہاز راں جنہوں نے ستاروں کی بلندی کی پیمائش کے ذریعے سمندری اور زمینی راستوں کا معتبر ترین علمی انسائیکلوپیڈیا (کتاب الفوائد) تحریر کیا۔"
+      },
+      "sourceTitle": "Ibn Majid, A. (1490). Kitab al-Fawa'id fi Usul 'Ilm al-Bahr wa'l-Qawa'id (Book of Principles of Maritime Knowledge)"
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 6,
+      "ayah": 97,
+      "relevance": {
+        "en": "Directly affirms that stars were divinely designed as navigation aids to guide travelers through the pitch darkness of both trackless desert land and open sea.",
+        "ur": "واضح طور پر اعلان فرماتا ہے کہ ستاروں کی تخلیق کا ایک نمایاں مقصد یہ ہے کہ خشکی (صحراؤں) اور سمندر کی تاریکیوں میں ان سے راستے معلوم کیے جائیں۔"
+      }
+    },
+    {
+      "surah": 16,
+      "ayah": 16,
+      "relevance": {
+        "en": "Pairs terrestrial terrain landmarks with celestial stellar guides, stating 'and by the stars they are guided'.",
+        "ur": "زمین کے زمینی نشانات (پہاڑوں وغیرہ) کے ساتھ آسمانی ستاروں کو بطور قطعی رہنما ذکر فرماتا ہے: 'اور وہ ستاروں سے بھی رہنمائی حاصل کرتے ہیں'۔"
+      }
+    }
+  ],
+  "hadith": [],
+  "scholarlyNote": {
+    "en": "Classical scholars like Qatadah and al-Bukhari in his Sahih emphasized that stars have three primary divinely appointed purposes: adornment for the heavens, missiles against eavesdropping devils, and navigational markers to determine direction (qiblah and journey paths). Islam strictly demarcated observational astronomy ('ilm al-falak, which is praiseworthy) from astrological divination (tanjeem, which is forbidden).",
+    "ur": "امام بخاری نے صحیح بخاری میں حضرت قتادہ کا قول نقل کیا ہے کہ اللہ تعالیٰ نے ستاروں کو تین مقاصد کے لیے پیدا فرمایا: آسمان کی زینت، شیاطین کے لیے مار، اور راستوں کی رہنمائی کے لیے نشانات۔ اسلام نے علمِ فلکیات (ریاضیاتی مشاہدہ) کو مستحسن اور علمِ نجوم (دست شناسی یا فال گیری) کو باطل قرار دے کر ان میں واضح فرق قائم کیا۔"
+  },
+  "interpretationStrength": "explicit",
+  "scienceStatus": "established",
+  "objections": [
+    {
+      "question": {
+        "en": "Since GPS and satellite systems guide modern navigation, is stellar navigation obsolete?",
+        "ur": "جب جدید دور میں جی پی ایس اور سیٹلائٹ موجود ہیں تو کیا ستاروں سے رہنمائی ایک غیر متعلقہ چیز نہیں ہو گئی؟"
+      },
+      "response": {
+        "en": "No; all naval academies (including the U.S. Navy and British Royal Navy) require officers to master sextant celestial navigation because satellites are vulnerable to cyber jamming, EMP bursts, and power failures. The stars remain the immutable, un-jammable backup navigation grid of planet Earth.",
+        "ur": "جی نہیں؛ دنیا کی تمام جدید ترین بحری افواج اپنے افسران کو سیکسٹنٹ کے ذریعے ستاروں سے سمت معلوم کرنا لازمی سکھاتی ہیں، کیونکہ سیٹلائٹ سگنلز جام ہو سکتے ہیں یا بجلی بند ہو سکتی ہے، مگر ستاروں کا نظام کبھی جام یا خاموش نہیں ہوتا۔"
+      }
+    },
+    {
+      "question": {
+        "en": "Does using stars for navigation border on astrology?",
+        "ur": "کیا ستاروں سے راستہ تلاش کرنا علمِ نجوم یا زائچہ شناسی کے زمرے میں نہیں آتا؟"
+      },
+      "response": {
+        "en": "Not at all. Navigation relies on empirical physical geometry and spherical trigonometry (the predictable physical coordinates of stars). Astrology falsely claims stars influence human destiny and moral fate, which Islam categorically rejects.",
+        "ur": "ہرگز نہیں؛ نیویگیشن خالصتاً ریاضی، کروی جیومیٹری اور ستاروں کے مستقل طبعی مقامات پر مبنی سائنس ہے۔ علمِ نجوم یہ جھوٹا دعویٰ کرتا ہے کہ ستارے انسانوں کی تقدیر پر اثر انداز ہوتے ہیں، جس کی اسلام میں سختی سے ممانعت ہے۔"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "sn-q1",
+      "question": {
+        "en": "Which star in the Northern Hemisphere remains nearly fixed directly above Earth's rotational axis, providing a reliable true north reference?",
+        "ur": "شمالی نصف کرۂ میں زمین کے محوری جھکاؤ کے عین اوپر واقع کون سا ستارہ حقیقی شمال کا مستقل اور درست حوالہ فراہم کرتا ہے؟"
+      },
+      "options": [
+        {
+          "en": "Polaris (the North Star / قطبی ستارہ)",
+          "ur": "قطبی ستارہ (Polaris)"
+        },
+        {
+          "en": "Sirius (المرزم)",
+          "ur": "شعریٰ یمانی (Sirius)"
+        },
+        {
+          "en": "Betelgeuse",
+          "ur": "ابط الجوزاء (Betelgeuse)"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Polaris is positioned within 1 degree of the North Celestial Pole, allowing navigators to determine true north and observer latitude directly from its altitude.",
+        "ur": "قطبی ستارہ زمین کے شمالی قطب کے عین اوپر واقع ہے، جس سے رات کے وقت حقیقی شمال اور اپنے مقام کا عرض بلد معلوم ہو جاتا ہے۔"
+      }
+    },
+    {
+      "id": "sn-q2",
+      "question": {
+        "en": "Which 15th-century Arabian navigator authored the famous 'Kitab al-Fawa'id' on stellar ocean navigation in the Indian Ocean?",
+        "ur": "پندرہویں صدی کے کس مایہ ناز عرب جہاز راں نے بحر ہند میں ستاروں کی مدد سے بحری سفر پر 'کتاب الفوائد' تصنیف کی؟"
+      },
+      "options": [
+        {
+          "en": "Ahmad ibn Majid",
+          "ur": "احمد بن ماجد"
+        },
+        {
+          "en": "Sinbad the Sailor",
+          "ur": "سندباد جہازی"
+        },
+        {
+          "en": "Christopher Columbus",
+          "ur": "کرسٹوفر کولمبس"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Ahmad ibn Majid was the legendary master navigator (Mu'allim al-Bahr) who perfected navigation by star altitudes.",
+        "ur": "احمد بن ماجد بحر ہند کے عظیم رہنما تھے جنہوں نے ستاروں کی بلندی ناپ کر جہاز چلانے کے مستند اصول مرتب کیے۔"
+      }
+    },
+    {
+      "id": "sn-q3",
+      "question": {
+        "en": "According to Surah al-An'am (6:97), in which two environments are stars stated as guides through darkness?",
+        "ur": "سورۃ الانعام (6:97) کے مطابق ستارے کن دو ماحولیاتی مقامات کی تاریکیوں میں رہنمائی کا ذریعہ ہیں؟"
+      },
+      "options": [
+        {
+          "en": "Both the land (desert plains) and the sea (open waters)",
+          "ur": "خشکی (صحرا و بیابان) اور تری (سمندر) دونوں میں"
+        },
+        {
+          "en": "Only under deep caves",
+          "ur": "صرف گہری غاروں میں"
+        },
+        {
+          "en": "Only within indoor rooms",
+          "ur": "صرف بند کمروں کے اندر"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The ayah explicitly mentions 'in the darknesses of the land and sea' (في ظلمات البر والبحر).",
+        "ur": "قرآن مجید کے الفاظ صریح ہیں: 'فِي ظُلُمَاتِ الْبَرِّ وَالْبَحْرِ' (خشکی اور سمندر کی تاریکیوں میں)۔"
+      }
+    }
+  ],
+  "tags": [
+    "astronomy",
+    "navigation",
+    "stars",
+    "polaris",
+    "desert",
+    "maritime"
+  ],
+  "learningPathIds": [
+    "cosmos"
+  ],
+  "relatedTopicIds": [
+    "orbits-sun-moon"
+  ]
+}
