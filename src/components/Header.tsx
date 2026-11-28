@@ -1,49 +1,58 @@
-import React, { useState } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import {
-  BookOpen,
   Compass,
-  Bookmark,
   Search,
   Settings as SettingsIcon,
   Menu,
   X,
   Sparkles,
   HelpCircle,
-  Map,
+  Info,
+  ChevronDown,
   Instagram,
+  BookOpen,
+  Map,
+  Bookmark,
 } from 'lucide-react';
 import { ThemeToggle } from './ThemeToggle';
 import { LanguageSelector } from './LanguageSelector';
 import { OfflineBadge } from './OfflineBadge';
+import { ExploreMegaMenu } from './ExploreMegaMenu';
 import { useSettings } from '../hooks/useSettings';
 import { APP_CONFIG } from '../config';
 
 export const Header: React.FC = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [megaMenuOpen, setMegaMenuOpen] = useState(false);
+  const timeoutRef = useRef<NodeJS.Timeout | null>(null);
+
   const location = useLocation();
   const { language } = useSettings();
 
-  const navLinks = [
-    { to: '/', label: 'Home', labelUr: 'صفحۂ اول', labelAr: 'الرئيسية', icon: <Sparkles className="w-4 h-4" /> },
-    { to: '/topics', label: 'Topics', labelUr: 'موضوعات', labelAr: 'المواضيع', icon: <Compass className="w-4 h-4" /> },
-    { to: '/paths', label: 'Paths', labelUr: 'سفرِ علم', labelAr: 'المسارات', icon: <Map className="w-4 h-4" /> },
-    { to: '/quran', label: 'Quran', labelUr: 'قرآن کریم', labelAr: 'القرآن الكريم', icon: <BookOpen className="w-4 h-4" /> },
-    { to: '/explore', label: 'Explore', labelUr: 'اشاریہ', labelAr: 'استكشاف', icon: <Compass className="w-4 h-4" /> },
-    { to: '/bookmarks', label: 'Bookmarks', labelUr: 'محفوظات', labelAr: 'الإشارات المرجعية', icon: <Bookmark className="w-4 h-4" /> },
-    { to: '/methodology', label: 'Methodology', labelUr: 'طریقۂ کار', labelAr: 'المنهجية', icon: <HelpCircle className="w-4 h-4" /> },
-  ];
+  // Close menus on page route changes
+  useEffect(() => {
+    setMegaMenuOpen(false);
+    setMobileMenuOpen(false);
+  }, [location.pathname]);
 
-  const getLocalizedNavLabel = (item: (typeof navLinks)[0]) => {
-    if (language === 'ur') return item.labelUr;
-    if (language === 'ar') return item.labelAr;
-    return item.label;
+  const handleMouseEnter = () => {
+    if (timeoutRef.current) clearTimeout(timeoutRef.current);
+    setMegaMenuOpen(true);
   };
 
-  const isActive = (path: string) => {
-    if (path === '/' && location.pathname !== '/') return false;
-    return location.pathname.startsWith(path);
+  const handleMouseLeave = () => {
+    timeoutRef.current = setTimeout(() => {
+      setMegaMenuOpen(false);
+    }, 180);
   };
+
+  const isExploreActive =
+    location.pathname.startsWith('/explore') ||
+    location.pathname.startsWith('/topics') ||
+    location.pathname.startsWith('/paths') ||
+    location.pathname.startsWith('/quran') ||
+    location.pathname.startsWith('/bookmarks');
 
   return (
     <header className="sticky top-0 z-40 w-full border-b border-border-light dark:border-border-dark bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md transition-colors">
@@ -74,25 +83,80 @@ export const Header: React.FC = () => {
             </span>
           </Link>
 
-          {/* Desktop Navigation Links */}
-          <nav className="hidden xl:flex items-center gap-0.5 2xl:gap-1">
-            {navLinks.map((link) => {
-              const active = isActive(link.to);
-              return (
-                <Link
-                  key={link.to}
-                  to={link.to}
-                  className={`px-2.5 2xl:px-3 py-1.5 rounded-lg text-xs 2xl:text-sm font-medium flex items-center gap-1.5 transition-colors whitespace-nowrap ${
-                    active
-                      ? 'bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 font-semibold'
-                      : 'text-text-mutedLight dark:text-text-mutedDark hover:text-text-light dark:hover:text-text-dark hover:bg-black/5 dark:hover:bg-white/5'
+          {/* Desktop Navigation Links: Exactly 4 Items (Home, Explore MegaMenu, Methodology, About) */}
+          <nav className="hidden md:flex items-center gap-1 lg:gap-2">
+            {/* 1. Home */}
+            <Link
+              to="/"
+              className={`px-3 py-1.5 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-1.5 transition-colors whitespace-nowrap ${
+                location.pathname === '/'
+                  ? 'bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 font-bold'
+                  : 'text-text-mutedLight dark:text-text-mutedDark hover:text-text-light dark:hover:text-text-dark hover:bg-black/5 dark:hover:bg-white/5'
+              }`}
+            >
+              <Sparkles className="w-4 h-4" />
+              <span>{language === 'ur' ? 'صفحۂ اول' : language === 'ar' ? 'الرئيسية' : 'Home'}</span>
+            </Link>
+
+            {/* 2. Explore (with Interactive Mega Menu on Hover/Click) */}
+            <div
+              className="relative"
+              onMouseEnter={handleMouseEnter}
+              onMouseLeave={handleMouseLeave}
+            >
+              <button
+                type="button"
+                onClick={() => setMegaMenuOpen(!megaMenuOpen)}
+                className={`px-3 py-1.5 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-1.5 transition-all whitespace-nowrap ${
+                  isExploreActive || megaMenuOpen
+                    ? 'bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 font-bold shadow-xs'
+                    : 'text-text-mutedLight dark:text-text-mutedDark hover:text-text-light dark:hover:text-text-dark hover:bg-black/5 dark:hover:bg-white/5'
+                }`}
+                aria-expanded={megaMenuOpen}
+              >
+                <Compass className="w-4 h-4" />
+                <span>{language === 'ur' ? 'اشاریہ و دریافت' : language === 'ar' ? 'استكشاف' : 'Explore'}</span>
+                <ChevronDown
+                  className={`w-3.5 h-3.5 transition-transform duration-200 ${
+                    megaMenuOpen
+                      ? 'rotate-180 text-brand-green dark:text-emerald-400'
+                      : 'text-text-mutedLight dark:text-text-mutedDark'
                   }`}
-                >
-                  {link.icon}
-                  <span>{getLocalizedNavLabel(link)}</span>
-                </Link>
-              );
-            })}
+                />
+              </button>
+
+              {/* Theme-Aware Explore Mega Menu */}
+              <ExploreMegaMenu
+                isOpen={megaMenuOpen}
+                onClose={() => setMegaMenuOpen(false)}
+              />
+            </div>
+
+            {/* 3. About */}
+            <Link
+              to="/about"
+              className={`px-3 py-1.5 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-1.5 transition-colors whitespace-nowrap ${
+                location.pathname.startsWith('/about')
+                  ? 'bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 font-bold'
+                  : 'text-text-mutedLight dark:text-text-mutedDark hover:text-text-light dark:hover:text-text-dark hover:bg-black/5 dark:hover:bg-white/5'
+              }`}
+            >
+              <Info className="w-4 h-4" />
+              <span>{language === 'ur' ? 'تعارف' : language === 'ar' ? 'عن آفاق' : 'About'}</span>
+            </Link>
+
+            {/* 4. Methodology */}
+            <Link
+              to="/methodology"
+              className={`px-3 py-1.5 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-1.5 transition-colors whitespace-nowrap ${
+                location.pathname.startsWith('/methodology')
+                  ? 'bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 font-bold'
+                  : 'text-text-mutedLight dark:text-text-mutedDark hover:text-text-light dark:hover:text-text-dark hover:bg-black/5 dark:hover:bg-white/5'
+              }`}
+            >
+              <HelpCircle className="w-4 h-4" />
+              <span>{language === 'ur' ? 'طریقۂ کار' : language === 'ar' ? 'المنهجية' : 'Methodology'}</span>
+            </Link>
           </nav>
 
           {/* Right Controls & Utilities */}
@@ -140,7 +204,7 @@ export const Header: React.FC = () => {
             {/* Mobile Menu Button */}
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="xl:hidden p-2 rounded-lg text-text-mutedLight dark:text-text-mutedDark hover:text-text-light dark:hover:text-text-dark focus:outline-none"
+              className="md:hidden p-2 rounded-lg text-text-mutedLight dark:text-text-mutedDark hover:text-text-light dark:hover:text-text-dark focus:outline-none"
               aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
             >
               {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -151,7 +215,7 @@ export const Header: React.FC = () => {
 
       {/* Mobile Drawer Menu */}
       {mobileMenuOpen && (
-        <div className="xl:hidden border-b border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark px-4 pt-3 pb-5 space-y-3">
+        <div className="md:hidden border-b border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark px-4 pt-3 pb-5 space-y-3">
           <div className="flex items-center justify-between pb-3 border-b border-border-light dark:border-border-dark">
             <OfflineBadge />
             <ThemeToggle />
@@ -162,24 +226,70 @@ export const Header: React.FC = () => {
           </div>
 
           <div className="grid grid-cols-2 gap-2 pt-2">
-            {navLinks.map((link) => {
-              const active = isActive(link.to);
-              return (
-                <Link
-                  key={link.to}
-                  to={link.to}
-                  onClick={() => setMobileMenuOpen(false)}
-                  className={`p-2.5 rounded-lg text-xs sm:text-sm font-medium flex items-center gap-2 ${
-                    active
-                      ? 'bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 font-semibold'
-                      : 'text-text-light dark:text-text-dark hover:bg-black/5 dark:hover:bg-white/5'
-                  }`}
-                >
-                  {link.icon}
-                  <span>{getLocalizedNavLabel(link)}</span>
-                </Link>
-              );
-            })}
+            <Link
+              to="/"
+              onClick={() => setMobileMenuOpen(false)}
+              className="p-2.5 rounded-xl text-xs sm:text-sm font-medium flex items-center gap-2 hover:bg-black/5 dark:hover:bg-white/5"
+            >
+              <Sparkles className="w-4 h-4 text-brand-green" />
+              <span>Home</span>
+            </Link>
+            <Link
+              to="/topics"
+              onClick={() => setMobileMenuOpen(false)}
+              className="p-2.5 rounded-xl text-xs sm:text-sm font-medium flex items-center gap-2 hover:bg-black/5 dark:hover:bg-white/5"
+            >
+              <Compass className="w-4 h-4 text-brand-green" />
+              <span>Topics (16)</span>
+            </Link>
+            <Link
+              to="/paths"
+              onClick={() => setMobileMenuOpen(false)}
+              className="p-2.5 rounded-xl text-xs sm:text-sm font-medium flex items-center gap-2 hover:bg-black/5 dark:hover:bg-white/5"
+            >
+              <Map className="w-4 h-4 text-blue-500" />
+              <span>Paths (4)</span>
+            </Link>
+            <Link
+              to="/quran"
+              onClick={() => setMobileMenuOpen(false)}
+              className="p-2.5 rounded-xl text-xs sm:text-sm font-medium flex items-center gap-2 hover:bg-black/5 dark:hover:bg-white/5"
+            >
+              <BookOpen className="w-4 h-4 text-amber-500" />
+              <span>Quran Browser</span>
+            </Link>
+            <Link
+              to="/bookmarks"
+              onClick={() => setMobileMenuOpen(false)}
+              className="p-2.5 rounded-xl text-xs sm:text-sm font-medium flex items-center gap-2 hover:bg-black/5 dark:hover:bg-white/5"
+            >
+              <Bookmark className="w-4 h-4 text-emerald-500" />
+              <span>Bookmarks</span>
+            </Link>
+            <Link
+              to="/methodology"
+              onClick={() => setMobileMenuOpen(false)}
+              className="p-2.5 rounded-xl text-xs sm:text-sm font-medium flex items-center gap-2 hover:bg-black/5 dark:hover:bg-white/5"
+            >
+              <HelpCircle className="w-4 h-4 text-brand-gold" />
+              <span>Methodology</span>
+            </Link>
+            <Link
+              to="/about"
+              onClick={() => setMobileMenuOpen(false)}
+              className="p-2.5 rounded-xl text-xs sm:text-sm font-medium flex items-center gap-2 hover:bg-black/5 dark:hover:bg-white/5"
+            >
+              <Info className="w-4 h-4 text-purple-500" />
+              <span>About</span>
+            </Link>
+            <Link
+              to="/settings"
+              onClick={() => setMobileMenuOpen(false)}
+              className="p-2.5 rounded-xl text-xs sm:text-sm font-medium flex items-center gap-2 hover:bg-black/5 dark:hover:bg-white/5"
+            >
+              <SettingsIcon className="w-4 h-4 text-gray-500" />
+              <span>Settings</span>
+            </Link>
           </div>
           <div className="pt-2 border-t border-border-light dark:border-border-dark">
             <a

@@ -1,0 +1,315 @@
+import React from 'react';
+import { Link } from 'react-router-dom';
+import {
+  Compass,
+  Map,
+  Layers,
+  BookOpen,
+  Search,
+  Sparkles,
+  Bookmark,
+  Award,
+  Settings as SettingsIcon,
+  ArrowRight,
+  ShieldCheck,
+  Instagram,
+  Zap,
+} from 'lucide-react';
+import { APP_CONFIG } from '../config';
+
+interface ExploreMegaMenuProps {
+  isOpen: boolean;
+  onClose: () => void;
+}
+
+export const ExploreMegaMenu: React.FC<ExploreMegaMenuProps> = ({ isOpen, onClose }) => {
+  if (!isOpen) return null;
+
+  return (
+    <div
+      className="absolute top-full left-0 right-0 pt-2 z-50 animate-in fade-in-50 slide-in-from-top-2 duration-200"
+      onMouseLeave={onClose}
+    >
+      <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="rounded-3xl border border-border-light dark:border-border-dark bg-surface-light/98 dark:bg-surface-dark/98 backdrop-blur-2xl shadow-2xl p-6 sm:p-8 space-y-6 overflow-hidden">
+          
+          {/* Top Header Strip inside Mega Menu */}
+          <div className="flex items-center justify-between pb-4 border-b border-border-light dark:border-border-dark flex-wrap gap-2">
+            <div className="flex items-center gap-2.5">
+              <div className="w-8 h-8 rounded-xl bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 flex items-center justify-center">
+                <Compass className="w-4 h-4" />
+              </div>
+              <div>
+                <h3 className="text-sm font-bold text-text-light dark:text-text-dark flex items-center gap-2">
+                  <span>Explore Aafaq Knowledge Network</span>
+                  <span className="font-urdu text-sm font-bold text-brand-green dark:text-emerald-400" dir="rtl">
+                    اشاریہ و علمی ذخائر
+                  </span>
+                </h3>
+                <p className="text-[11px] text-text-mutedLight dark:text-text-mutedDark">
+                  Comprehensive offline-first mapping of Quranic wisdom, authentic Hadith &amp; empirical science
+                </p>
+              </div>
+            </div>
+
+            <div className="flex items-center gap-2 text-xs font-semibold text-text-mutedLight dark:text-text-mutedDark">
+              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+              <span>100% Offline Database</span>
+            </div>
+          </div>
+
+          {/* 3 Main Curated Columns */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+            
+            {/* Column 1: Empirical Science & Research */}
+            <div className="space-y-3">
+              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-brand-green dark:text-emerald-400 pb-1 border-b border-brand-green/15 dark:border-emerald-500/20">
+                <Compass className="w-4 h-4" />
+                <span>Science &amp; Research (علم و تحقیق)</span>
+              </div>
+
+              <div className="space-y-1.5">
+                <Link
+                  to="/topics"
+                  onClick={onClose}
+                  className="group flex items-start gap-3 p-3 rounded-2xl hover:bg-black/5 dark:hover:bg-white/5 transition-all border border-transparent hover:border-border-light dark:hover:border-border-dark"
+                >
+                  <div className="w-9 h-9 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                    <Compass className="w-4 h-4" />
+                  </div>
+                  <div className="min-w-0 flex-1">
+                    <div className="flex items-center justify-between gap-1">
+                      <span className="text-xs font-bold text-text-light dark:text-text-dark group-hover:text-brand-green dark:group-hover:text-emerald-400 transition-colors">
+                        Scientific Topics Catalog
+                      </span>
+                      <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-brand-green/10 text-brand-green dark:text-emerald-400">
+                        16 Topics
+                      </span>
+                    </div>
+                    <p className="text-[11px] text-text-mutedLight dark:text-text-mutedDark line-clamp-2 mt-0.5">
+                      Peer-reviewed empirical studies mapped to verified Tanzil Quran ayat and authentic Hadith.
+                    </p>
+                  </div>
+                </Link>
+
+                <Link
+                  to="/paths"
+                  onClick={onClose}
+                  className="group flex items-start gap-3 p-3 rounded-2xl hover:bg-black/5 dark:hover:bg-white/5 transition-all border border-transparent hover:border-border-light dark:hover:border-border-dark"
+                >
+                  <div className="w-9 h-9 rounded-xl bg-blue-500/10 text-blue-600 dark:text-blue-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                    <Map className="w-4 h-4" />
+                  </div>
+                  <div className="min-w-0 flex-1">
+                    <div className="flex items-center justify-between gap-1">
+                      <span className="text-xs font-bold text-text-light dark:text-text-dark group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+                        Curated Learning Paths
+                      </span>
+                      <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-blue-500/10 text-blue-600 dark:text-blue-400">
+                        4 Paths
+                      </span>
+                    </div>
+                    <p className="text-[11px] text-text-mutedLight dark:text-text-mutedDark line-clamp-2 mt-0.5">
+                      Step-by-step journeys: Cosmos &amp; Astrophysics, Human Body, Earth &amp; Creation.
+                    </p>
+                  </div>
+                </Link>
+
+                <Link
+                  to="/explore"
+                  onClick={onClose}
+                  className="group flex items-start gap-3 p-3 rounded-2xl hover:bg-black/5 dark:hover:bg-white/5 transition-all border border-transparent hover:border-border-light dark:hover:border-border-dark"
+                >
+                  <div className="w-9 h-9 rounded-xl bg-teal-500/10 text-teal-600 dark:text-teal-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                    <Layers className="w-4 h-4" />
+                  </div>
+                  <div className="min-w-0 flex-1">
+                    <span className="text-xs font-bold text-text-light dark:text-text-dark group-hover:text-teal-600 dark:group-hover:text-teal-400 transition-colors">
+                      Domain Explorer &amp; Categories
+                    </span>
+                    <p className="text-[11px] text-text-mutedLight dark:text-text-mutedDark line-clamp-2 mt-0.5">
+                      Browse research by Physics, Astronomy, Biology, Geology, Medicine &amp; Oceanography.
+                    </p>
+                  </div>
+                </Link>
+              </div>
+            </div>
+
+            {/* Column 2: Scripture & Revelation */}
+            <div className="space-y-3">
+              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-brand-gold pb-1 border-b border-brand-gold/20">
+                <BookOpen className="w-4 h-4" />
+                <span>Scripture &amp; Revelation (قرآن و سنّت)</span>
+              </div>
+
+              <div className="space-y-1.5">
+                <Link
+                  to="/quran"
+                  onClick={onClose}
+                  className="group flex items-start gap-3 p-3 rounded-2xl hover:bg-black/5 dark:hover:bg-white/5 transition-all border border-transparent hover:border-border-light dark:hover:border-border-dark"
+                >
+                  <div className="w-9 h-9 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                    <BookOpen className="w-4 h-4" />
+                  </div>
+                  <div className="min-w-0 flex-1">
+                    <div className="flex items-center justify-between gap-1">
+                      <span className="text-xs font-bold text-text-light dark:text-text-dark group-hover:text-brand-gold transition-colors">
+                        The Noble Quran Browser
+                      </span>
+                      <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-brand-gold/15 text-amber-800 dark:text-amber-300">
+                        114 Surahs
+                      </span>
+                    </div>
+                    <p className="text-[11px] text-text-mutedLight dark:text-text-mutedDark line-clamp-2 mt-0.5">
+                      Verified King Fahd Uthmani script, translations &amp; cross-referenced study badges.
+                    </p>
+                  </div>
+                </Link>
+
+                <Link
+                  to="/search"
+                  onClick={onClose}
+                  className="group flex items-start gap-3 p-3 rounded-2xl hover:bg-black/5 dark:hover:bg-white/5 transition-all border border-transparent hover:border-border-light dark:hover:border-border-dark"
+                >
+                  <div className="w-9 h-9 rounded-xl bg-rose-500/10 text-rose-600 dark:text-rose-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                    <Search className="w-4 h-4" />
+                  </div>
+                  <div className="min-w-0 flex-1">
+                    <span className="text-xs font-bold text-text-light dark:text-text-dark group-hover:text-rose-600 dark:group-hover:text-rose-400 transition-colors">
+                      Search &amp; Quick Verse Jump
+                    </span>
+                    <p className="text-[11px] text-text-mutedLight dark:text-text-mutedDark line-clamp-2 mt-0.5">
+                      Instant verse reference jumps (e.g. 12:56) and multilingual word searches.
+                    </p>
+                  </div>
+                </Link>
+
+                <Link
+                  to="/explore"
+                  onClick={onClose}
+                  className="group flex items-start gap-3 p-3 rounded-2xl hover:bg-black/5 dark:hover:bg-white/5 transition-all border border-transparent hover:border-border-light dark:hover:border-border-dark"
+                >
+                  <div className="w-9 h-9 rounded-xl bg-purple-500/10 text-purple-600 dark:text-purple-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                    <Sparkles className="w-4 h-4" />
+                  </div>
+                  <div className="min-w-0 flex-1">
+                    <div className="flex items-center justify-between gap-1">
+                      <span className="text-xs font-bold text-text-light dark:text-text-dark group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors">
+                        Surah Badges &amp; Annotations
+                      </span>
+                      <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-purple-500/10 text-purple-600 dark:text-purple-400">
+                        180+ Entries
+                      </span>
+                    </div>
+                    <p className="text-[11px] text-text-mutedLight dark:text-text-mutedDark line-clamp-2 mt-0.5">
+                      Stories, prophets, duas, sajdah ayat, legal rulings &amp; signs of nature.
+                    </p>
+                  </div>
+                </Link>
+              </div>
+            </div>
+
+            {/* Column 3: Personal Study & Display Tools */}
+            <div className="space-y-3">
+              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-text-light dark:text-text-dark pb-1 border-b border-border-light dark:border-border-dark">
+                <Zap className="w-4 h-4 text-brand-gold" />
+                <span>Personal Study &amp; Tools (اوزار)</span>
+              </div>
+
+              <div className="space-y-1.5">
+                <Link
+                  to="/bookmarks"
+                  onClick={onClose}
+                  className="group flex items-start gap-3 p-3 rounded-2xl hover:bg-black/5 dark:hover:bg-white/5 transition-all border border-transparent hover:border-border-light dark:hover:border-border-dark"
+                >
+                  <div className="w-9 h-9 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                    <Bookmark className="w-4 h-4" />
+                  </div>
+                  <div className="min-w-0 flex-1">
+                    <span className="text-xs font-bold text-text-light dark:text-text-dark group-hover:text-brand-green dark:group-hover:text-emerald-400 transition-colors">
+                      Saved Bookmarks &amp; Ayat
+                    </span>
+                    <p className="text-[11px] text-text-mutedLight dark:text-text-mutedDark line-clamp-2 mt-0.5">
+                      Your personal repository of saved verses, studies, and notes for offline reference.
+                    </p>
+                  </div>
+                </Link>
+
+                <Link
+                  to="/topics"
+                  onClick={onClose}
+                  className="group flex items-start gap-3 p-3 rounded-2xl hover:bg-black/5 dark:hover:bg-white/5 transition-all border border-transparent hover:border-border-light dark:hover:border-border-dark"
+                >
+                  <div className="w-9 h-9 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                    <Award className="w-4 h-4" />
+                  </div>
+                  <div className="min-w-0 flex-1">
+                    <span className="text-xs font-bold text-text-light dark:text-text-dark group-hover:text-brand-gold transition-colors">
+                      Topic Knowledge Quizzes
+                    </span>
+                    <p className="text-[11px] text-text-mutedLight dark:text-text-mutedDark line-clamp-2 mt-0.5">
+                      48+ multiple-choice tests to challenge and verify comprehension of Quran &amp; science.
+                    </p>
+                  </div>
+                </Link>
+
+                <Link
+                  to="/settings"
+                  onClick={onClose}
+                  className="group flex items-start gap-3 p-3 rounded-2xl hover:bg-black/5 dark:hover:bg-white/5 transition-all border border-transparent hover:border-border-light dark:hover:border-border-dark"
+                >
+                  <div className="w-9 h-9 rounded-xl bg-gray-500/10 text-gray-600 dark:text-gray-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                    <SettingsIcon className="w-4 h-4" />
+                  </div>
+                  <div className="min-w-0 flex-1">
+                    <span className="text-xs font-bold text-text-light dark:text-text-dark group-hover:text-brand-green dark:group-hover:text-emerald-400 transition-colors">
+                      Preferences &amp; Typography
+                    </span>
+                    <p className="text-[11px] text-text-mutedLight dark:text-text-mutedDark line-clamp-2 mt-0.5">
+                      Adjust script size (28-40px), choose Screen Nastaliq or Jameel, and toggle dark mode.
+                    </p>
+                  </div>
+                </Link>
+              </div>
+            </div>
+
+          </div>
+
+          {/* Bottom Banner inside Mega Menu */}
+          <div className="pt-4 border-t border-border-light dark:border-border-dark flex items-center justify-between flex-wrap gap-4 text-xs text-text-mutedLight dark:text-text-mutedDark bg-surfaceElevated-light/50 dark:bg-surfaceElevated-dark/50 -mx-6 sm:-mx-8 -mb-6 sm:-mb-8 p-4 sm:px-8">
+            <div className="flex items-center gap-2 flex-wrap">
+              <ShieldCheck className="w-4 h-4 text-brand-gold" />
+              <span className="font-semibold text-text-light dark:text-text-dark">
+                Verified Tanzil.net Scripture
+              </span>
+              <span>•</span>
+              <span>Zero CDNs • Zero Tracking • 100% Offline-First</span>
+            </div>
+
+            <div className="flex items-center gap-3">
+              <a
+                href={APP_CONFIG.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-text-light dark:text-text-dark hover:text-[#E1306C] transition-colors font-semibold"
+              >
+                <Instagram className="w-3.5 h-3.5 text-[#E1306C]" />
+                <span>@aafaq.app</span>
+              </a>
+              <span>•</span>
+              <Link
+                to="/about"
+                onClick={onClose}
+                className="hover:text-brand-green dark:hover:text-emerald-400 hover:underline flex items-center gap-1 font-semibold"
+              >
+                <span>About Aafaq</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  );
+};

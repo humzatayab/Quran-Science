@@ -402,8 +402,8 @@ export async function renderAyahCardCanvas(
   // 4. Header: Official Brand Logo & Topic / Context Subtitle
   const logoSrc =
     theme === 'dark'
-      ? '/Logo/card-logo-light-trimmed.png'
-      : '/Logo/card-logo-dark-trimmed.png';
+      ? '/Logo/card-logo-dark-trimmed.png'
+      : '/Logo/card-logo-light-trimmed.png';
   const logoImg = await loadCanvasImage(logoSrc);
 
   const logoH = Math.max(30, Math.round(38 * plan.scale));
