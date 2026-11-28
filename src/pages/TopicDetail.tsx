@@ -26,6 +26,7 @@ import { StatusBadge } from '../components/StatusBadge';
 import { TafsirSnippets } from '../components/TafsirSnippets';
 import { ObjectionsAccordion } from '../components/ObjectionsAccordion';
 import { UrduExplanationDropdown } from '../components/UrduExplanationDropdown';
+import { HealthDisclaimer } from '../components/HealthDisclaimer';
 import { useBookmarks } from '../hooks/useBookmarks';
 import { APP_CONFIG } from '../config';
 
@@ -150,12 +151,22 @@ export const TopicDetail: React.FC = () => {
         </div>
       </div>
 
+      {/* Reusable Health & Lifestyle Medical Disclaimer */}
+      {(topic.medicalDisclaimer || topic.category === 'health-lifestyle') && (
+        <HealthDisclaimer />
+      )}
+
       {/* Header and Title Block */}
       <header className="space-y-4 pb-6 border-b border-border-light dark:border-border-dark">
         <div className="flex flex-wrap items-center gap-2">
           <span className="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-md bg-brand-green/10 text-brand-green dark:text-emerald-400">
             {topic.category.replace('-', ' ')}
           </span>
+          {topic.evidenceType && (
+            <span className="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-600 dark:text-blue-400 border border-blue-500/20">
+              {topic.evidenceType.replace('-', ' ')}
+            </span>
+          )}
           <StatusBadge status={topic.scienceStatus || 'established'} />
           <span
             className={`text-xs font-bold px-3 py-1 rounded-full capitalize ${
@@ -251,28 +262,48 @@ export const TopicDetail: React.FC = () => {
         <DiscoveryTimeline discoveries={topic.discovery} />
       )}
 
+      {/* Confidence Notes & Scope Boundaries (if present) */}
+      {topic.confidenceNotes && (
+        <div className="p-4 sm:p-5 rounded-2xl border border-border-light dark:border-border-dark bg-surfaceElevated-light dark:bg-surfaceElevated-dark space-y-2 shadow-xs">
+          <div className="text-xs font-bold uppercase tracking-wider text-text-light dark:text-text-dark flex items-center gap-1.5">
+            <AlertCircle className="w-4 h-4 text-brand-gold" />
+            <span>Scope &amp; Scientific Boundaries (تحقیقی حدود و وسعت)</span>
+          </div>
+          <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark leading-relaxed">
+            {topic.confidenceNotes.en}
+          </p>
+          {topic.confidenceNotes.ur && (
+            <p className="font-urdu text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark leading-[2.6] pt-1" dir="rtl">
+              {topic.confidenceNotes.ur}
+            </p>
+          )}
+        </div>
+      )}
+
       {/* Relevant Quranic Ayat Cards (Hydrated from verified Tanzil database) */}
-      <section className="space-y-4">
-        <div className="flex items-center justify-between pb-1 border-b border-border-light dark:border-border-dark">
-          <div className="flex items-center gap-2">
-            <BookOpen className="w-5 h-5 text-brand-green dark:text-emerald-400" />
-            <h2 className="text-base sm:text-lg font-bold text-text-light dark:text-text-dark">
-              Ayat Related to this Topic ({topic.ayat.length})
-            </h2>
+      {topic.ayat && topic.ayat.length > 0 && (
+        <section className="space-y-4">
+          <div className="flex items-center justify-between pb-1 border-b border-border-light dark:border-border-dark">
+            <div className="flex items-center gap-2">
+              <BookOpen className="w-5 h-5 text-brand-green dark:text-emerald-400" />
+              <h2 className="text-base sm:text-lg font-bold text-text-light dark:text-text-dark">
+                Ayat Related to this Topic ({topic.ayat.length})
+              </h2>
+            </div>
+
+            <span className="text-[11px] font-semibold text-brand-gold flex items-center gap-1">
+              <ShieldCheck className="w-3.5 h-3.5" />
+              <span>Tanzil.net Verified Uthmani Script</span>
+            </span>
           </div>
 
-          <span className="text-[11px] font-semibold text-brand-gold flex items-center gap-1">
-            <ShieldCheck className="w-3.5 h-3.5" />
-            <span>Tanzil.net Verified Uthmani Script</span>
-          </span>
-        </div>
-
-        <div className="space-y-5">
-          {topic.ayat.map((ayah, idx) => (
-            <AyahCard key={idx} ayah={ayah} topicTitle={topic.title.en} topicSlug={topic.slug} />
-          ))}
-        </div>
-      </section>
+          <div className="space-y-5">
+            {topic.ayat.map((ayah, idx) => (
+              <AyahCard key={idx} ayah={ayah} topicTitle={topic.title.en} topicSlug={topic.slug} />
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Relevant Authentic Hadiths */}
       {topic.hadith.length > 0 && (

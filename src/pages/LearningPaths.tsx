@@ -9,6 +9,9 @@ import {
   TreePine,
   ArrowRight,
   BookOpen,
+  Landmark,
+  HeartPulse,
+  Scale,
 } from 'lucide-react';
 import { getLearningPaths } from '../lib/dataLoader';
 import { usePathProgress } from '../hooks/usePathProgress';
@@ -20,6 +23,9 @@ const PATH_ICONS: Record<string, React.ReactNode> = {
   Globe2: <Globe2 className="w-6 h-6" />,
   Tree: <TreePine className="w-6 h-6" />,
   TreePine: <TreePine className="w-6 h-6" />,
+  Landmark: <Landmark className="w-6 h-6" />,
+  HeartPulse: <HeartPulse className="w-6 h-6" />,
+  Scale: <Scale className="w-6 h-6" />,
 };
 
 export const LearningPaths: React.FC = () => {

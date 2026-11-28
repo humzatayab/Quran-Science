@@ -2,8 +2,10 @@ import React, { useState } from 'react';
 import { Filter, Layers } from 'lucide-react';
 import { getAllTopics, getCategories } from '../lib/dataLoader';
 import { TopicCard } from '../components/TopicCard';
+import { useSettings } from '../hooks/useSettings';
 
 export const Topics: React.FC = () => {
+  const { language } = useSettings();
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
   const [filterStrength, setFilterStrength] = useState<string>('all');
 
@@ -16,15 +18,36 @@ export const Topics: React.FC = () => {
     return matchesCat && matchesStrength;
   });
 
+  const title =
+    language === 'ur'
+      ? 'علمی موضوعات'
+      : language === 'ar'
+      ? 'المواضيع المعرفية'
+      : 'Knowledge Topics';
+
+  const subtitle =
+    language === 'ur'
+      ? `قرآن مجید، مستند احادیث اور علمی و سائنسی حقائق پر مشتمل ${allTopics.length} جامع موضوعات کا تفصیلی جائزہ۔`
+      : language === 'ar'
+      ? `استكشف ${allTopics.length} موضوعاً شاملاً يربط نصوص القرآن والحديث بالعلوم والتاريخ والحياة.`
+      : `Explore ${allTopics.length} comprehensive investigations mapping Quranic wisdom and authentic Hadith to verified science, history, and human knowledge.`;
+
   return (
     <div className="space-y-6 sm:space-y-8 animate-in fade-in duration-200">
       {/* Title & Description */}
       <div className="space-y-2 pb-4 border-b border-border-light dark:border-border-dark">
-        <h1 className="text-2xl sm:text-3xl font-extrabold text-text-light dark:text-text-dark tracking-tight">
-          Scientific Research Topics
-        </h1>
+        <div className="flex items-center justify-between gap-3 flex-wrap">
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-text-light dark:text-text-dark tracking-tight">
+            {title}
+          </h1>
+          {language !== 'ur' && (
+            <span className="font-urdu text-xl text-brand-green dark:text-emerald-400 font-bold" dir="rtl">
+              علمی موضوعات
+            </span>
+          )}
+        </div>
         <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark">
-          Explore {allTopics.length} comprehensive investigations mapping modern empirical science to verified Tanzil Quranic ayat and authentic Hadith.
+          {subtitle}
         </p>
       </div>
 

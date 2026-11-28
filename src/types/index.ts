@@ -5,7 +5,18 @@ export type CategoryId =
   | 'earth-science'
   | 'medicine'
   | 'oceanography'
-  | 'cosmology';
+  | 'history'
+  | 'environment'
+  | 'health-lifestyle'
+  | 'math-time'
+  | 'technology';
+
+export type EvidenceType =
+  | 'scientific'
+  | 'historical'
+  | 'archaeological'
+  | 'mathematical'
+  | 'public-health';
 
 export type InterpretationStrength = 'explicit' | 'indicative' | 'debated';
 
@@ -149,6 +160,13 @@ export interface Topic {
   tags: string[];
   relatedTopicIds: string[];
   urduExplainer?: UrduExplainer;
+  medicalDisclaimer?: boolean;
+  evidenceType?: EvidenceType;
+  confidenceNotes?: {
+    en: string;
+    ur: string;
+  };
+  draft?: boolean;
 }
 
 export interface ResolvedTopic extends Omit<Topic, 'ayat'> {

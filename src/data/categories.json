@@ -88,5 +88,80 @@
     },
     "iconName": "Waves",
     "color": "cyan"
+  },
+  {
+    "id": "history",
+    "slug": "history",
+    "title": {
+      "en": "History & Archaeology",
+      "ur": "تاریخ و آثارِ قدیمہ",
+      "ar": "التاريخ والآثار"
+    },
+    "description": {
+      "en": "Civilizations, archaeological excavations, ancient dams, and documented historical events.",
+      "ur": "قدیم تہذیبیں، آثارِ قدیمہ کی کھدائیاں، تاریخی بند اور دستاویزی تاریخی شواہد۔"
+    },
+    "iconName": "Landmark",
+    "color": "amber"
+  },
+  {
+    "id": "environment",
+    "slug": "environment",
+    "title": {
+      "en": "Environment & Balance",
+      "ur": "ماحولیات و توازن",
+      "ar": "البيئة والتوازن"
+    },
+    "description": {
+      "en": "Ecological equilibrium (Mizan), planetary ecosystems, environmental stewardship, and natural order.",
+      "ur": "قدرتی ماحولیاتی توازن (میزان)، زمینی نظام، قدرتی وسائل کا تحفظ اور کائناتی اعتدال۔"
+    },
+    "iconName": "Leaf",
+    "color": "emerald"
+  },
+  {
+    "id": "health-lifestyle",
+    "slug": "health-lifestyle",
+    "title": {
+      "en": "Health & Lifestyle",
+      "ur": "صحت و طرزِ زندگی",
+      "ar": "الصحة ونمط الحياة"
+    },
+    "description": {
+      "en": "Hadith-guided wellness, preventative health measures, oral hygiene, and quarantine protocols.",
+      "ur": "احادیثِ نبویہ ﷺ کی روشنی میں صحت، احتیاطی تدابیر، حفظانِ صحت اور وبائی ضوابط۔"
+    },
+    "iconName": "Activity",
+    "color": "rose"
+  },
+  {
+    "id": "math-time",
+    "slug": "math-time",
+    "title": {
+      "en": "Math, Time & Calendar",
+      "ur": "ریاضی، وقت و تقویم",
+      "ar": "الرياضيات والوقت والتقويم"
+    },
+    "description": {
+      "en": "Synodic lunar calendar, celestial reckoning, fractional distributions, and mathematical structures.",
+      "ur": "قمری تقویم، چاند کی منازل، کائناتی وقت کا حساب اور حسابی و تقسیمی اصول۔"
+    },
+    "iconName": "Clock",
+    "color": "purple"
+  },
+  {
+    "id": "technology",
+    "slug": "technology",
+    "title": {
+      "en": "Technology & Human Progress",
+      "ur": "ٹیکنالوجی و انسانی ترقی",
+      "ar": "التكنولوجيا والتقدم البشري"
+    },
+    "description": {
+      "en": "Metallurgy, engineering wonders, instrumental measurements, and technological civilizational advancements.",
+      "ur": "دھات کاری، انجینئرنگ کے شاہکار، پیمائشی اوزار اور انسانی تمدن کی تکنیکی ترقی۔"
+    },
+    "iconName": "Cpu",
+    "color": "indigo"
   }
 ]

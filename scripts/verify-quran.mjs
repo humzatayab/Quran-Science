@@ -131,8 +131,10 @@ for (const slug of topicSlugs) {
     `Topic '${slug}' has valid interpretationStrength: ${topic.interpretationStrength}`
   );
 
-  // Check no TODO placeholders in user-facing strings
-  checkNoTodo(topic, `topic.${slug}`);
+  // Check no TODO placeholders in non-draft topics
+  if (!topic.draft) {
+    checkNoTodo(topic, `topic.${slug}`);
+  }
 
   // Check discoveries
   assert(Array.isArray(topic.discovery) && topic.discovery.length > 0, `Topic '${slug}' has at least one scientific discovery`);
@@ -146,16 +148,25 @@ for (const slug of topicSlugs) {
     assert(disc.sourceTitle && disc.sourceTitle.length > 0, `Topic '${slug}' discovery has sourceTitle citation`);
   }
 
-  // Check Quran Ayat references against Tanzil dataset
-  assert(Array.isArray(topic.ayat) && topic.ayat.length > 0, `Topic '${slug}' has at least one Quran ayah`);
-  for (const ref of topic.ayat) {
-    totalAyatChecked++;
-    const key = `${ref.surah}:${ref.ayah}`;
-    assert(ref.surah >= 1 && ref.surah <= 114, `Topic '${slug}' ayah ref ${key} has valid surah number (1-114)`);
-    assert(quranArabic[key] !== undefined, `Topic '${slug}' ayah ref ${key} exists in verified Tanzil Arabic Quran`);
-    assert(quranEn[key] !== undefined, `Topic '${slug}' ayah ref ${key} exists in Sahih International Quran`);
-    assert(quranUr[key] !== undefined, `Topic '${slug}' ayah ref ${key} exists in Jalandhry Urdu Quran`);
-    assert(ref.relevance?.en && ref.relevance?.ur, `Topic '${slug}' ayah ref ${key} has relevance explanation in EN and UR`);
+  // Check scripture references: must have at least one ayah or one hadith
+  const hasAyat = Array.isArray(topic.ayat) && topic.ayat.length > 0;
+  const hasHadith = Array.isArray(topic.hadith) && topic.hadith.length > 0;
+  assert(
+    hasAyat || hasHadith,
+    `Topic '${slug}' must have at least one Quran ayah or one Hadith reference`
+  );
+
+  // Check Quran Ayat references against Tanzil dataset (if present)
+  if (hasAyat) {
+    for (const ref of topic.ayat) {
+      totalAyatChecked++;
+      const key = `${ref.surah}:${ref.ayah}`;
+      assert(ref.surah >= 1 && ref.surah <= 114, `Topic '${slug}' ayah ref ${key} has valid surah number (1-114)`);
+      assert(quranArabic[key] !== undefined, `Topic '${slug}' ayah ref ${key} exists in verified Tanzil Arabic Quran`);
+      assert(quranEn[key] !== undefined, `Topic '${slug}' ayah ref ${key} exists in Sahih International Quran`);
+      assert(quranUr[key] !== undefined, `Topic '${slug}' ayah ref ${key} exists in Jalandhry Urdu Quran`);
+      assert(ref.relevance?.en && ref.relevance?.ur, `Topic '${slug}' ayah ref ${key} has relevance explanation in EN and UR`);
+    }
   }
 
   // Check Hadith references
@@ -166,6 +177,23 @@ for (const slug of topicSlugs) {
       assert(['Sahih', 'Hasan'].includes(h.grade), `Topic '${slug}' hadith has authentic grade (${h.grade})`);
       assert(h.relevance?.en && h.relevance?.ur, `Topic '${slug}' hadith has relevance in EN and UR`);
     }
+  }
+
+  // Validate optional evidenceType
+  const validEvidenceTypes = ['scientific', 'historical', 'archaeological', 'mathematical', 'public-health'];
+  if (topic.evidenceType) {
+    assert(
+      validEvidenceTypes.includes(topic.evidenceType),
+      `Topic '${slug}' has valid evidenceType (found '${topic.evidenceType}')`
+    );
+  }
+
+  // Enforce medical disclaimer for health-lifestyle category
+  if (topic.category === 'health-lifestyle') {
+    assert(
+      topic.medicalDisclaimer === true,
+      `Topic '${slug}' in category 'health-lifestyle' must have medicalDisclaimer: true`
+    );
   }
 
   // Check Tafsir Snippets

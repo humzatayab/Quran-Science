@@ -74,7 +74,7 @@ export const InstallPrompt: React.FC = () => {
         <div>
           <span className="font-bold">Install Offline App</span>
           <p className="text-xs text-text-mutedLight dark:text-text-mutedDark">
-            Access all 10 topics and 6,236 ayat offline from your home screen.
+            Access all knowledge topics and 6,236 ayat offline from your home screen.
           </p>
         </div>
       </div>

@@ -5,24 +5,6 @@ import surahsData from '../data/quran/surahs.json';
 import categoriesData from '../data/categories.json';
 import hadithData from '../data/hadith/hadith-data.json';
 
-// Import individual topic files
-import gravityTopic from '../data/topics/gravity-sky-without-pillars.json';
-import expandingUniverseTopic from '../data/topics/expanding-universe.json';
-import bigBangTopic from '../data/topics/big-bang-smoke-separation.json';
-import waterCycleTopic from '../data/topics/water-cycle.json';
-import mountainsTopic from '../data/topics/mountains-as-stabilizers.json';
-import embryoTopic from '../data/topics/embryo-development-stages.json';
-import ironTopic from '../data/topics/iron-sent-down.json';
-import barrierTopic from '../data/topics/barrier-between-seas.json';
-import orbitsTopic from '../data/topics/orbits-sun-moon.json';
-import honeyBeeTopic from '../data/topics/honey-bee-and-healing.json';
-
-// Import learning paths
-import cosmosPath from '../data/paths/cosmos.json';
-import humanBodyPath from '../data/paths/human-body.json';
-import earthOceansPath from '../data/paths/earth-oceans.json';
-import natureCreationPath from '../data/paths/nature-creation.json';
-
 import {
   Topic,
   ResolvedTopic,
@@ -34,25 +16,16 @@ import {
   LearningPath,
 } from '../types';
 
-const learningPathsList: LearningPath[] = [
-  cosmosPath as LearningPath,
-  humanBodyPath as LearningPath,
-  earthOceansPath as LearningPath,
-  natureCreationPath as LearningPath,
-];
+// Data-driven dynamic imports via Vite for 100% offline access
+const topicModules = import.meta.glob('../data/topics/*.json', { eager: true }) as Record<string, any>;
+const rawTopicsList: Topic[] = Object.entries(topicModules)
+  .filter(([filePath]) => !filePath.endsWith('index.json'))
+  .map(([_, mod]) => (mod.default || mod) as Topic);
 
-const rawTopicsList: Topic[] = [
-  gravityTopic as Topic,
-  expandingUniverseTopic as Topic,
-  bigBangTopic as Topic,
-  waterCycleTopic as Topic,
-  mountainsTopic as Topic,
-  embryoTopic as Topic,
-  ironTopic as Topic,
-  barrierTopic as Topic,
-  orbitsTopic as Topic,
-  honeyBeeTopic as Topic,
-];
+const pathModules = import.meta.glob('../data/paths/*.json', { eager: true }) as Record<string, any>;
+const learningPathsList: LearningPath[] = Object.entries(pathModules)
+  .filter(([filePath]) => !filePath.endsWith('index.json'))
+  .map(([_, mod]) => (mod.default || mod) as LearningPath);
 
 const quranArabic = quranArabicData as Record<string, string>;
 const quranEn = quranEnData as Record<string, string>;
@@ -114,7 +87,7 @@ export function getSurahAyat(surahNumber: number): AyahData[] {
  * This guarantees no Quran text is hardcoded or typed from memory.
  */
 export function resolveTopic(topic: Topic): ResolvedTopic {
-  const resolvedAyat: ResolvedAyah[] = topic.ayat.map((ref) => {
+  const resolvedAyat: ResolvedAyah[] = (topic.ayat || []).map((ref) => {
     const ayahData = getAyah(ref.surah, ref.ayah);
     const surahMeta = getSurah(ref.surah);
 
@@ -138,7 +111,7 @@ export function resolveTopic(topic: Topic): ResolvedTopic {
  * Get all topics fully hydrated with verified scripture texts
  */
 export function getAllTopics(): ResolvedTopic[] {
-  return rawTopicsList.map(resolveTopic);
+  return rawTopicsList.filter((t) => !t.draft).map(resolveTopic);
 }
 
 /**

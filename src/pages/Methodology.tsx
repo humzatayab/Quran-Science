@@ -101,12 +101,64 @@ export const Methodology: React.FC = () => {
           <div className="p-4 rounded-xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark space-y-2">
             <h3 className="font-bold text-sm text-text-light dark:text-text-dark">Hadith &amp; Scientific Data</h3>
             <ul className="space-y-1 text-text-mutedLight dark:text-text-mutedDark">
-              <li>• <strong>Hadith:</strong> Authentic collections (Sahih Bukhari, Sahih Muslim) with explicit grading.</li>
+              <li>• <strong>Hadith:</strong> Authentic collections (Sahih al-Bukhari, Sahih Muslim) with explicit verification and grading.</li>
               <li>• <strong>Science:</strong> Peer-reviewed publications, university textbooks, NASA, and recognized research bodies.</li>
-              <li>• Includes name of scientist, discovery year, and academic citation.</li>
+              <li>• Includes name of researcher/institution, discovery year, and academic citation.</li>
             </ul>
           </div>
         </div>
+      </section>
+
+      {/* Evidence Types & Multidisciplinary Epistemology */}
+      <section className="space-y-4">
+        <h2 className="text-lg font-bold text-text-light dark:text-text-dark flex items-center gap-2">
+          <Scale className="w-5 h-5 text-brand-green dark:text-emerald-400" />
+          <span>Evidence Categories &amp; Multidisciplinary Scope</span>
+        </h2>
+        <p className="text-sm text-text-mutedLight dark:text-text-mutedDark leading-relaxed">
+          As Aafaq expands beyond natural science to encompass the full spectrum of Quranic and Prophetic knowledge, topics are tagged with an <strong>evidenceType</strong> reflecting their domain:
+        </p>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+          <div className="p-3.5 rounded-xl border border-border-light dark:border-border-dark bg-surfaceElevated-light dark:bg-surfaceElevated-dark space-y-1">
+            <span className="font-bold text-brand-green dark:text-emerald-400">1. Scientific Evidence</span>
+            <p className="text-text-mutedLight dark:text-text-mutedDark">
+              Empirical physics, cosmology, biology, geology, and medicine verified through observational or experimental consensus.
+            </p>
+          </div>
+
+          <div className="p-3.5 rounded-xl border border-border-light dark:border-border-dark bg-surfaceElevated-light dark:bg-surfaceElevated-dark space-y-1">
+            <span className="font-bold text-amber-600 dark:text-amber-400">2. Historical &amp; Archaeological Evidence</span>
+            <p className="text-text-mutedLight dark:text-text-mutedDark">
+              Historical and archaeological topics (e.g. the Great Dam of Ma'rib, the Byzantine-Sasanian conflict) are evaluated using epigraphic inscriptions, excavations, and historiographical sources rather than laboratory science.
+            </p>
+          </div>
+
+          <div className="p-3.5 rounded-xl border border-border-light dark:border-border-dark bg-surfaceElevated-light dark:bg-surfaceElevated-dark space-y-1">
+            <span className="font-bold text-purple-600 dark:text-purple-400">3. Mathematical Evidence</span>
+            <p className="text-text-mutedLight dark:text-text-mutedDark">
+              Rigorous calendar calculations (synodic lunar months), astronomical reckoning, and structural fractional distributions.
+            </p>
+          </div>
+
+          <div className="p-3.5 rounded-xl border border-border-light dark:border-border-dark bg-surfaceElevated-light dark:bg-surfaceElevated-dark space-y-1">
+            <span className="font-bold text-rose-600 dark:text-rose-400">4. Public Health &amp; Lifestyle</span>
+            <p className="text-text-mutedLight dark:text-text-mutedDark">
+              Preventative health protocols (quarantine principles, oral hygiene) rooted in authentic Hadith. Accompanied by mandatory educational medical disclaimers.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Hadith-Only Topics & Academic Transparency */}
+      <section className="space-y-3">
+        <h2 className="text-lg font-bold text-text-light dark:text-text-dark flex items-center gap-2">
+          <BookOpen className="w-5 h-5 text-brand-gold" />
+          <span>Hadith-Only Topics &amp; Scientific Boundaries</span>
+        </h2>
+        <p className="text-sm text-text-mutedLight dark:text-text-mutedDark leading-relaxed">
+          Where a knowledge topic is grounded exclusively in the authentic Sunnah (such as quarantine instructions or miswak usage), the platform transparently classifies it as a Hadith-focused topic without artificially attaching unrelated Quranic verses. We state plainly what the text commands as practical guidance without making anachronistic claims of modern germ theory or molecular biology.
+        </p>
       </section>
     </div>
   );

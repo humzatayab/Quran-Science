@@ -13,10 +13,15 @@ import {
   Globe2,
   HeartPulse,
   Waves,
+  Landmark,
+  Leaf,
+  Activity,
+  Clock,
+  Cpu,
 } from 'lucide-react';
 import { getAllTopics, getCategories, getLearningPaths } from '../lib/dataLoader';
 import { TopicCard } from '../components/TopicCard';
-import { Map, Orbit, Dna, TreePine } from 'lucide-react';
+import { Map, Orbit, Dna, TreePine, Scale } from 'lucide-react';
 
 export const Home: React.FC = () => {
   const navigate = useNavigate();
@@ -36,6 +41,11 @@ export const Home: React.FC = () => {
       case 'earth-science': return <Globe2 className="w-5 h-5" />;
       case 'medicine': return <HeartPulse className="w-5 h-5" />;
       case 'oceanography': return <Waves className="w-5 h-5" />;
+      case 'history': return <Landmark className="w-5 h-5" />;
+      case 'environment': return <Leaf className="w-5 h-5" />;
+      case 'health-lifestyle': return <Activity className="w-5 h-5" />;
+      case 'math-time': return <Clock className="w-5 h-5" />;
+      case 'technology': return <Cpu className="w-5 h-5" />;
       default: return <Compass className="w-5 h-5" />;
     }
   };
@@ -257,6 +267,12 @@ export const Home: React.FC = () => {
                     <Dna className="w-5 h-5" />
                   ) : lp.id === 'earth-oceans' ? (
                     <Globe2 className="w-5 h-5" />
+                  ) : lp.id === 'history-archaeology' ? (
+                    <Landmark className="w-5 h-5" />
+                  ) : lp.id === 'health-lifestyle' ? (
+                    <HeartPulse className="w-5 h-5" />
+                  ) : lp.id === 'math-time-balance' ? (
+                    <Scale className="w-5 h-5" />
                   ) : (
                     <TreePine className="w-5 h-5" />
                   )}

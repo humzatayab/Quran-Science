@@ -1,0 +1,17 @@
+{
+  "id": "history-archaeology",
+  "slug": "history-archaeology",
+  "title": {
+    "en": "History & Archaeology",
+    "ur": "تاریخ اور آثارِ قدیمہ",
+    "ar": "التاريخ والآثار"
+  },
+  "description": {
+    "en": "Explore ancient civilizations, historical conflicts, engineering feats, and archaeological discoveries documented in scripture.",
+    "ur": "قرآن مجید میں مذکور قدیم اقوام، تاریخی فتوحات، انجینئرنگ کے نمونوں اور آثارِ قدیمہ کی کھدائیوں کے شواہد کا مطالعہ کریں۔"
+  },
+  "icon": "Landmark",
+  "topicIds": [
+    "iron-sent-down"
+  ]
+}

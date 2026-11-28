@@ -16,6 +16,7 @@ import {
   Zap,
 } from 'lucide-react';
 import { APP_CONFIG } from '../config';
+import { getAllTopics, getLearningPaths } from '../lib/dataLoader';
 
 interface ExploreMegaMenuProps {
   isOpen: boolean;
@@ -31,6 +32,9 @@ export const ExploreMegaMenu: React.FC<ExploreMegaMenuProps> = ({
   onMouseLeave,
 }) => {
   if (!isOpen) return null;
+
+  const topicsCount = getAllTopics().length;
+  const pathsCount = getLearningPaths().length;
 
   return (
     <>
@@ -97,10 +101,10 @@ export const ExploreMegaMenu: React.FC<ExploreMegaMenuProps> = ({
                   <div className="min-w-0 flex-1">
                     <div className="flex items-center justify-between gap-1">
                       <span className="text-xs font-bold text-text-light dark:text-text-dark group-hover:text-brand-green dark:group-hover:text-emerald-400 transition-colors">
-                        Scientific Topics Catalog
+                        Knowledge Topics Catalog
                       </span>
                       <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-brand-green/10 text-brand-green dark:text-emerald-400">
-                        16 Topics
+                        {topicsCount} Topics
                       </span>
                     </div>
                     <p className="text-[11px] text-text-mutedLight dark:text-text-mutedDark line-clamp-2 mt-0.5">
@@ -123,7 +127,7 @@ export const ExploreMegaMenu: React.FC<ExploreMegaMenuProps> = ({
                         Curated Learning Paths
                       </span>
                       <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-blue-500/10 text-blue-600 dark:text-blue-400">
-                        4 Paths
+                        {pathsCount} Paths
                       </span>
                     </div>
                     <p className="text-[11px] text-text-mutedLight dark:text-text-mutedDark line-clamp-2 mt-0.5">

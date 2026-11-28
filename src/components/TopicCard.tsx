@@ -2,14 +2,25 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ChevronRight, BookOpen, Calendar } from 'lucide-react';
 import { ResolvedTopic } from '../types';
+import { StatusBadge } from './StatusBadge';
+import { useSettings } from '../hooks/useSettings';
 
 interface TopicCardProps {
   topic: ResolvedTopic;
 }
 
 export const TopicCard: React.FC<TopicCardProps> = ({ topic }) => {
-  const primaryDiscovery = topic.discovery[0];
-  const ayahCount = topic.ayat.length;
+  const { language } = useSettings();
+  const primaryDiscovery = topic.discovery?.[0];
+  const ayahCount = topic.ayat?.length || 0;
+  const hadithCount = topic.hadith?.length || 0;
+
+  const readTopicLabel =
+    language === 'ur'
+      ? 'موضوع کا مطالعہ'
+      : language === 'ar'
+      ? 'قراءة الموضوع'
+      : 'Read topic';
 
   return (
     <Link
@@ -17,11 +28,19 @@ export const TopicCard: React.FC<TopicCardProps> = ({ topic }) => {
       className="p-4 sm:p-5 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark hover:border-brand-green dark:hover:border-emerald-500 shadow-sm hover:shadow-md transition-all group flex flex-col justify-between"
     >
       <div className="space-y-3">
-        {/* Category & Correlation Tier */}
-        <div className="flex items-center justify-between gap-2">
-          <span className="text-[11px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-md bg-brand-green/10 text-brand-green dark:text-emerald-400">
-            {topic.category.replace('-', ' ')}
-          </span>
+        {/* Category & Status & Correlation Tier */}
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex flex-wrap items-center gap-1.5">
+            <span className="text-[11px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-md bg-brand-green/10 text-brand-green dark:text-emerald-400">
+              {topic.category.replace('-', ' ')}
+            </span>
+            {topic.evidenceType && (
+              <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md bg-blue-500/10 text-blue-600 dark:text-blue-400 border border-blue-500/20">
+                {topic.evidenceType.replace('-', ' ')}
+              </span>
+            )}
+            <StatusBadge status={topic.scienceStatus || 'established'} showTooltip={false} />
+          </div>
 
           <span
             className={`text-[10px] sm:text-[11px] font-bold px-2 py-0.5 rounded-full capitalize ${
@@ -63,7 +82,13 @@ export const TopicCard: React.FC<TopicCardProps> = ({ topic }) => {
         <div className="flex items-center gap-2 text-brand-gold font-medium truncate">
           <span className="inline-flex items-center gap-1">
             <BookOpen className="w-3.5 h-3.5" />
-            <span>{ayahCount} {ayahCount === 1 ? 'Ayah' : 'Ayat'}</span>
+            {ayahCount > 0 ? (
+              <span>{ayahCount} {ayahCount === 1 ? 'Ayah' : 'Ayat'}</span>
+            ) : hadithCount > 0 ? (
+              <span>{hadithCount} {hadithCount === 1 ? 'Hadith' : 'Ahadith'}</span>
+            ) : (
+              <span>Documented</span>
+            )}
           </span>
           {primaryDiscovery && (
             <span className="hidden sm:inline-flex items-center gap-1 opacity-80">
@@ -74,7 +99,7 @@ export const TopicCard: React.FC<TopicCardProps> = ({ topic }) => {
         </div>
 
         <span className="font-semibold text-brand-green dark:text-emerald-400 flex items-center gap-1 shrink-0 text-xs">
-          <span>Read Study</span>
+          <span>{readTopicLabel}</span>
           <ChevronRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
         </span>
       </div>
