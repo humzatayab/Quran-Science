@@ -44,6 +44,12 @@ export const Home: React.FC = () => {
     <div className="space-y-10 sm:space-y-12 animate-in fade-in duration-200">
       {/* Hero Section */}
       <section className="text-center max-w-3xl mx-auto space-y-4 pt-2 sm:pt-6 px-1">
+        <div className="flex justify-center mb-1">
+          <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-3xl overflow-hidden border-2 border-brand-gold/40 shadow-md p-0.5 bg-brand-green/10">
+            <img src="/logo-app.png" alt="Aafaq Logo" className="w-full h-full object-cover rounded-[22px]" />
+          </div>
+        </div>
+
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 text-xs font-semibold tracking-wide">
           <ShieldCheck className="w-3.5 h-3.5" />
           <span>Tanzil.net Verified Uthmani Quran &amp; Authentic Hadith</span>

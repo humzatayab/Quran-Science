@@ -21,7 +21,7 @@ export interface ShareCardOptions {
   transLang?: TranslationLang;
 }
 
-interface ThemePalette {
+export interface ThemePalette {
   bgColor: string;
   cardBg: string;
   borderColor: string;
@@ -33,27 +33,27 @@ interface ThemePalette {
 
 export const THEME_PALETTES: Record<CardTheme, ThemePalette> = {
   dark: {
-    bgColor: '#121614',
-    cardBg: '#1A211D',
-    borderColor: '#2A3630',
+    bgColor: '#0E1310',
+    cardBg: '#151D18',
+    borderColor: '#26342B',
     textColor: '#FFFFFF',
-    mutedColor: '#A0AEC0',
+    mutedColor: '#9EABA2',
     brandGreen: '#2B7A66',
     brandGold: '#C9A95C',
   },
   light: {
-    bgColor: '#F4F4F0',
+    bgColor: '#F0EFE9',
     cardBg: '#FFFFFF',
-    borderColor: '#E2E8F0',
+    borderColor: '#E2E0D8',
     textColor: '#1A202C',
     mutedColor: '#718096',
     brandGreen: '#1F5C4D',
     brandGold: '#B8964B',
   },
   sepia: {
-    bgColor: '#EDE5D4',
-    cardBg: '#F6F1E7',
-    borderColor: '#DDD1BD',
+    bgColor: '#E8DFC8',
+    cardBg: '#F5EEDC',
+    borderColor: '#D8CCA8',
     textColor: '#3D3328',
     mutedColor: '#706050',
     brandGreen: '#215A4B',
@@ -62,7 +62,72 @@ export const THEME_PALETTES: Record<CardTheme, ThemePalette> = {
 };
 
 /**
- * Helper to wrap text inside canvas context and return rendered height
+ * Draws the official Instagram camera glyph on HTML5 Canvas using vector primitives.
+ */
+function drawInstagramLogo(
+  ctx: CanvasRenderingContext2D,
+  x: number,
+  y: number,
+  size: number,
+  color: string
+): void {
+  ctx.save();
+  ctx.strokeStyle = color;
+  ctx.fillStyle = color;
+  ctx.lineWidth = size * 0.11;
+  ctx.lineCap = 'round';
+  ctx.lineJoin = 'round';
+
+  // Outer rounded square
+  ctx.beginPath();
+  ctx.roundRect(x - size / 2, y - size / 2, size, size, size * 0.28);
+  ctx.stroke();
+
+  // Lens circle
+  ctx.beginPath();
+  ctx.arc(x, y, size * 0.25, 0, Math.PI * 2);
+  ctx.stroke();
+
+  // Flash dot
+  ctx.beginPath();
+  ctx.arc(x + size * 0.26, y - size * 0.26, size * 0.065, 0, Math.PI * 2);
+  ctx.fill();
+
+  ctx.restore();
+}
+
+/**
+ * Measures the wrapped text height without rendering it onto canvas.
+ */
+export function measureWrappedText(
+  ctx: CanvasRenderingContext2D,
+  text: string,
+  maxWidth: number,
+  lineHeight: number
+): number {
+  if (!text || !text.trim()) return 0;
+  const words = text.split(/\s+/).filter(Boolean);
+  if (words.length === 0) return 0;
+
+  let line = '';
+  let linesCount = 0;
+
+  for (let n = 0; n < words.length; n++) {
+    const testLine = line + words[n] + ' ';
+    const metrics = ctx.measureText(testLine);
+    if (metrics.width > maxWidth && n > 0) {
+      linesCount++;
+      line = words[n] + ' ';
+    } else {
+      line = testLine;
+    }
+  }
+  linesCount++;
+  return linesCount * lineHeight;
+}
+
+/**
+ * Helper to wrap and paint text inside canvas context, returning the final bottom Y coordinate.
  */
 export function wrapCanvasText(
   ctx: CanvasRenderingContext2D,
@@ -70,57 +135,154 @@ export function wrapCanvasText(
   x: number,
   y: number,
   maxWidth: number,
-  lineHeight: number,
-  dryRun = false
+  lineHeight: number
 ): number {
-  const words = text.split(/\s+/);
+  const words = text.split(/\s+/).filter(Boolean);
+  if (words.length === 0) return y;
+
   let line = '';
   let currentY = y;
 
   for (let n = 0; n < words.length; n++) {
     const testLine = line + words[n] + ' ';
     const metrics = ctx.measureText(testLine);
-    const testWidth = metrics.width;
-    if (testWidth > maxWidth && n > 0) {
-      if (!dryRun) ctx.fillText(line.trim(), x, currentY);
+    if (metrics.width > maxWidth && n > 0) {
+      ctx.fillText(line.trim(), x, currentY);
       line = words[n] + ' ';
       currentY += lineHeight;
     } else {
       line = testLine;
     }
   }
-  if (!dryRun) ctx.fillText(line.trim(), x, currentY);
+  ctx.fillText(line.trim(), x, currentY);
   return currentY + lineHeight;
 }
 
 /**
- * Calculates optimal font size for Quranic Arabic so even exceptionally long verses
- * like Surah Al-Baqarah 2:282 fit within the allocated height without clipping.
+ * Scale tiers evaluated in sequence from largest/spacious down to compact.
  */
-function calculateOptimalArabicFontSize(
-  ctx: CanvasRenderingContext2D,
-  arabicText: string,
-  maxWidth: number,
-  availableHeight: number
-): { fontSize: number; lineHeight: number } {
-  // Test from large down to compact
-  const sizes = [46, 40, 36, 32, 28, 25, 22, 19];
+const SCALE_TIERS = [1.0, 0.92, 0.84, 0.76, 0.68, 0.60, 0.52, 0.45, 0.38];
 
-  for (const size of sizes) {
-    const lineHeight = Math.round(size * 1.85);
-    ctx.font = `normal ${size}px "UthmanicHafs", "KFGQPC Uthmanic Script HAFS", "Amiri", serif`;
-    const heightUsed = wrapCanvasText(ctx, arabicText, 0, 0, maxWidth, lineHeight, true);
-
-    if (heightUsed <= availableHeight || size === sizes[sizes.length - 1]) {
-      return { fontSize: size, lineHeight };
-    }
-  }
-
-  return { fontSize: 24, lineHeight: 45 };
+interface LayoutPlan {
+  scale: number;
+  arabicFontSize: number;
+  arabicLineHeight: number;
+  arabicHeight: number;
+  transFontSize: number;
+  transLineHeight: number;
+  enHeight: number;
+  urHeight: number;
+  headerHeight: number;
+  badgeHeight: number;
+  dividerHeight: number;
+  footerHeight: number;
+  totalContentHeight: number;
 }
 
 /**
- * Renders an Ayah Card onto the provided HTML5 Canvas.
+ * Two-pass measurement: finds the optimal scale factor where the full content
+ * fits comfortably within the height budget with zero overflow.
+ */
+function computeOptimalLayout(
+  ctx: CanvasRenderingContext2D,
+  arabicText: string,
+  translationEn: string | undefined,
+  translationUr: string | undefined,
+  transLang: TranslationLang,
+  maxContentWidth: number,
+  maxAllowedHeight: number
+): LayoutPlan {
+  const drawEnglish = (transLang === 'en' || transLang === 'both') && !!translationEn;
+  const drawUrdu = (transLang === 'ur' || transLang === 'both') && !!translationUr;
+
+  for (let i = 0; i < SCALE_TIERS.length; i++) {
+    const scale = SCALE_TIERS[i];
+    const isLastTier = i === SCALE_TIERS.length - 1;
+
+    const arabicFontSize = Math.round(44 * scale);
+    const arabicLineHeight = Math.round(arabicFontSize * 1.82);
+
+    const transFontSize = Math.round(26 * scale);
+    const transLineHeight = Math.round(transFontSize * 1.8);
+
+    const headerHeight = Math.round(80 * scale);
+    const badgeHeight = Math.round(60 * scale);
+    const dividerHeight = Math.round(34 * scale);
+    const footerHeight = Math.round(50 * scale);
+
+    // Measure Arabic height
+    ctx.font = `normal ${arabicFontSize}px "UthmanicHafs", "KFGQPC Uthmanic Script HAFS", "Amiri", serif`;
+    const arabicHeight = measureWrappedText(ctx, arabicText, maxContentWidth, arabicLineHeight);
+
+    // Measure English translation height
+    let enHeight = 0;
+    if (drawEnglish && translationEn) {
+      ctx.font = `italic ${transFontSize}px "Inter", sans-serif`;
+      enHeight =
+        measureWrappedText(ctx, `"${translationEn}"`, maxContentWidth - 30, transLineHeight) +
+        Math.round(28 * scale); // + label
+    }
+
+    // Measure Urdu translation height
+    let urHeight = 0;
+    if (drawUrdu && translationUr) {
+      const urFontSize = Math.round(transFontSize * 1.08);
+      const urLineHeight = Math.round(urFontSize * 1.88);
+      ctx.font = `normal ${urFontSize}px "Noto Sans Arabic", "Jameel Noori Nastaleeq", sans-serif`;
+      urHeight =
+        measureWrappedText(ctx, `"${translationUr}"`, maxContentWidth - 30, urLineHeight) +
+        Math.round(32 * scale); // + label
+    }
+
+    const totalContentHeight =
+      headerHeight +
+      badgeHeight +
+      arabicHeight +
+      dividerHeight +
+      enHeight +
+      urHeight +
+      footerHeight;
+
+    if (totalContentHeight <= maxAllowedHeight || isLastTier) {
+      return {
+        scale,
+        arabicFontSize,
+        arabicLineHeight,
+        arabicHeight,
+        transFontSize,
+        transLineHeight,
+        enHeight,
+        urHeight,
+        headerHeight,
+        badgeHeight,
+        dividerHeight,
+        footerHeight,
+        totalContentHeight,
+      };
+    }
+  }
+
+  // Fallback
+  return {
+    scale: 0.5,
+    arabicFontSize: 22,
+    arabicLineHeight: 40,
+    arabicHeight: 200,
+    transFontSize: 14,
+    transLineHeight: 26,
+    enHeight: 100,
+    urHeight: 100,
+    headerHeight: 60,
+    badgeHeight: 45,
+    dividerHeight: 25,
+    footerHeight: 40,
+    totalContentHeight: 670,
+  };
+}
+
+/**
+ * Renders an Ayah Card onto the provided HTML5 Canvas with vertical centering,
+ * adaptive box boundaries, and Instagram attribution watermark.
  */
 export async function renderAyahCardCanvas(
   canvas: HTMLCanvasElement,
@@ -158,138 +320,234 @@ export async function renderAyahCardCanvas(
   ctx.fillStyle = palette.bgColor;
   ctx.fillRect(0, 0, width, height);
 
-  // 2. Draw card container with generous margin and rounded corners
-  const margin = 48;
-  const cardWidth = width - margin * 2;
-  const cardHeight = height - margin * 2;
+  // 2. Measure & Plan Layout
+  const arabicWithEndMarker = `${ayah.arabic} ۝`;
+  const maxContentWidth = 860;
 
+  // Height budget inside the card
+  const maxAllowedHeight = aspectRatio === 'square' ? 760 : 1450;
+
+  const plan = computeOptimalLayout(
+    ctx,
+    arabicWithEndMarker,
+    ayah.translationEn,
+    ayah.translationUr,
+    transLang,
+    maxContentWidth,
+    maxAllowedHeight
+  );
+
+  // 3. Compute Card Container Dimensions & Position
+  let cardWidth = 980;
+  let cardHeight = 980;
+  let cardX = (width - cardWidth) / 2;
+  let cardY = (height - cardHeight) / 2;
+
+  if (aspectRatio === 'story') {
+    cardWidth = 960;
+    // In Story mode, make the card box height adapt gracefully to the content
+    // while maintaining elegant top and bottom margins (centered on the screen)
+    const idealHeight = plan.totalContentHeight + 170;
+    cardHeight = Math.min(1760, Math.max(1150, idealHeight));
+    cardX = (width - cardWidth) / 2;
+    cardY = (height - cardHeight) / 2;
+  } else {
+    // In Square mode (1:1), keep the card strictly 1:1 (980x980) centered in 1080x1080
+    cardWidth = 980;
+    cardHeight = 980;
+    cardX = (width - cardWidth) / 2;
+    cardY = (height - cardHeight) / 2;
+  }
+
+  // Draw Card Container Box
   ctx.fillStyle = palette.cardBg;
   ctx.strokeStyle = palette.borderColor;
   ctx.lineWidth = 4;
   ctx.beginPath();
-  ctx.roundRect(margin, margin, cardWidth, cardHeight, 36);
+  ctx.roundRect(cardX, cardY, cardWidth, cardHeight, 36);
   ctx.fill();
   ctx.stroke();
 
-  // 3. Top Header: Aafaq Brand + Subtitle / Context
-  const contentStartY = aspectRatio === 'square' ? 120 : 240;
+  // Content start Y (strictly vertically centered inside the card box)
+  const contentStartY = cardY + (cardHeight - plan.totalContentHeight) / 2;
+  let currentY = contentStartY;
 
+  // 4. Header: Brand Title & Topic / Context Subtitle
   ctx.direction = 'ltr';
   ctx.textAlign = 'center';
   ctx.fillStyle = palette.brandGold;
-  ctx.font = 'bold 30px "Inter", sans-serif';
-  ctx.fillText('AAFAQ  •  آفاق', width / 2, contentStartY);
+  const brandFontSize = Math.max(22, Math.round(28 * plan.scale));
+  ctx.font = `bold ${brandFontSize}px "Inter", sans-serif`;
+  currentY += brandFontSize;
+  ctx.fillText('AAFAQ  •  آفاق', width / 2, currentY);
 
   ctx.fillStyle = palette.mutedColor;
-  ctx.font = '500 22px "Inter", sans-serif';
+  const subFontSize = Math.max(16, Math.round(20 * plan.scale));
+  ctx.font = `500 ${subFontSize}px "Inter", sans-serif`;
+  currentY += subFontSize + 14;
   const subtitle =
     annotationTitle ||
     (topicTitle ? `Topic: ${topicTitle}` : 'Quran & Verified Knowledge');
-  ctx.fillText(subtitle, width / 2, contentStartY + 42);
+  ctx.fillText(subtitle, width / 2, currentY);
 
-  // 4. Surah : Ayah Pill Badge
-  const badgeY = contentStartY + 104;
-  const badgeWidth = 440;
-  const badgeHeight = 52;
+  // 5. Surah : Ayah Pill Badge
+  currentY += 32;
+  const badgeWidth = Math.min(cardWidth - 100, Math.max(380, Math.round(440 * plan.scale)));
+  const badgeHeight = Math.max(42, Math.round(50 * plan.scale));
+  const badgeRadius = badgeHeight / 2;
+
   ctx.fillStyle = palette.brandGreen;
   ctx.beginPath();
-  ctx.roundRect(width / 2 - badgeWidth / 2, badgeY - 32, badgeWidth, badgeHeight, 26);
+  ctx.roundRect(width / 2 - badgeWidth / 2, currentY - badgeHeight / 2, badgeWidth, badgeHeight, badgeRadius);
   ctx.fill();
 
   ctx.fillStyle = '#FFFFFF';
-  ctx.font = 'bold 20px "Inter", monospace';
+  const badgeFontSize = Math.max(15, Math.round(19 * plan.scale));
+  ctx.font = `bold ${badgeFontSize}px "Inter", monospace`;
   const surahLabel = `SURAH ${ayah.surah}:${ayah.ayah}  •  ${ayah.surahNameEnglish.toUpperCase()}`;
-  ctx.fillText(surahLabel, width / 2, badgeY + 4);
+  ctx.fillText(surahLabel, width / 2, currentY + badgeFontSize * 0.35);
 
-  // 5. Quranic Arabic Text (Auto-scaling for long ayat like 2:282)
-  const arabicStartY = badgeY + 85;
-  const maxContentWidth = cardWidth - 110;
-  // Calculate vertical space budget for Arabic
-  const maxArabicHeight = aspectRatio === 'square' ? 380 : 800;
+  currentY += badgeHeight / 2 + 36;
 
-  const arabicWithEndMarker = `${ayah.arabic} ۝`;
-  const { fontSize: arabicFontSize, lineHeight: arabicLineHeight } =
-    calculateOptimalArabicFontSize(ctx, arabicWithEndMarker, maxContentWidth, maxArabicHeight);
-
+  // 6. Quranic Arabic Text
   ctx.direction = 'rtl';
   ctx.textAlign = 'center';
   ctx.fillStyle = palette.textColor;
-  ctx.font = `normal ${arabicFontSize}px "UthmanicHafs", "KFGQPC Uthmanic Script HAFS", "Amiri", serif`;
+  ctx.font = `normal ${plan.arabicFontSize}px "UthmanicHafs", "KFGQPC Uthmanic Script HAFS", "Amiri", serif`;
 
-  let currentY = arabicStartY + arabicFontSize;
+  currentY += plan.arabicFontSize * 0.9;
   currentY = wrapCanvasText(
     ctx,
     arabicWithEndMarker,
     width / 2,
     currentY,
     maxContentWidth,
-    arabicLineHeight
+    plan.arabicLineHeight
   );
 
-  // Decorative divider
-  currentY += 20;
+  // Decorative Divider
+  currentY += 14;
   ctx.strokeStyle = palette.borderColor;
   ctx.lineWidth = 2;
   ctx.beginPath();
-  ctx.moveTo(width / 2 - 140, currentY);
-  ctx.lineTo(width / 2 + 140, currentY);
+  ctx.moveTo(width / 2 - 130, currentY);
+  ctx.lineTo(width / 2 + 130, currentY);
   ctx.stroke();
-  currentY += 38;
+  currentY += 32;
 
-  // 6. Translation Section
+  // 7. Translations Section
   const drawEnglish = (transLang === 'en' || transLang === 'both') && !!ayah.translationEn;
   const drawUrdu = (transLang === 'ur' || transLang === 'both') && !!ayah.translationUr;
 
-  if (drawEnglish) {
+  if (drawEnglish && ayah.translationEn) {
     ctx.direction = 'ltr';
     ctx.textAlign = 'center';
     ctx.fillStyle = palette.mutedColor;
-    ctx.font = 'bold 18px "Inter", sans-serif';
+    const labelSize = Math.max(12, Math.round(15 * plan.scale));
+    ctx.font = `bold ${labelSize}px "Inter", sans-serif`;
     ctx.fillText('SAHIH INTERNATIONAL TRANSLATION', width / 2, currentY);
-    currentY += 34;
+    currentY += labelSize + 16;
 
     ctx.fillStyle = palette.textColor;
-    const enFontSize = arabicFontSize <= 25 ? 20 : 26;
-    ctx.font = `italic ${enFontSize}px "Inter", sans-serif`;
+    ctx.font = `italic ${plan.transFontSize}px "Inter", sans-serif`;
+    currentY += plan.transFontSize * 0.8;
     currentY = wrapCanvasText(
       ctx,
       `"${ayah.translationEn}"`,
       width / 2,
       currentY,
       maxContentWidth - 30,
-      Math.round(enFontSize * 1.5)
+      plan.transLineHeight
     );
-    currentY += 24;
+    currentY += 18;
   }
 
-  if (drawUrdu) {
+  if (drawUrdu && ayah.translationUr) {
     ctx.direction = 'rtl';
     ctx.textAlign = 'center';
     ctx.fillStyle = palette.brandGreen;
-    ctx.font = 'bold 20px "Noto Sans Arabic", sans-serif';
+    const labelSize = Math.max(14, Math.round(17 * plan.scale));
+    ctx.font = `bold ${labelSize}px "Noto Sans Arabic", sans-serif`;
     ctx.fillText('اردو ترجمہ (فتح محمد جالندھری)', width / 2, currentY);
-    currentY += 38;
+    currentY += labelSize + 18;
 
     ctx.fillStyle = palette.textColor;
-    const urFontSize = arabicFontSize <= 25 ? 24 : 30;
+    const urFontSize = Math.round(plan.transFontSize * 1.08);
+    const urLineHeight = Math.round(urFontSize * 1.88);
     ctx.font = `normal ${urFontSize}px "Noto Sans Arabic", "Jameel Noori Nastaleeq", sans-serif`;
+    currentY += urFontSize * 0.9;
     currentY = wrapCanvasText(
       ctx,
       `"${ayah.translationUr}"`,
       width / 2,
       currentY,
       maxContentWidth - 30,
-      Math.round(urFontSize * 1.9)
+      urLineHeight
     );
+    currentY += 20;
   }
 
-  // 7. Footer Watermark
+  // 8. Footer Watermark with Instagram Handle
+  // Placed at the bottom inside the card with generous breathing room
+  const footerY = cardY + cardHeight - 38;
+
+  ctx.save();
   ctx.direction = 'ltr';
   ctx.textAlign = 'center';
-  const footerY = height - margin - 35;
+
+  const brandPart = 'Aafaq (آفاق)';
+  const igPart = '@aafaq.app';
+  const scripturePart = 'Verified Tanzil.net Scripture';
+
+  const fontBase = '500 16px "Inter", sans-serif';
+  const fontIg = 'bold 16px "Inter", sans-serif';
+
+  ctx.font = fontBase;
+  const brandWidth = ctx.measureText(brandPart).width;
+  const dotWidth = ctx.measureText('   •   ').width;
+  const scriptureWidth = ctx.measureText(scripturePart).width;
+
+  ctx.font = fontIg;
+  const igWidth = ctx.measureText(igPart).width;
+  const igIconSize = 18;
+  const igIconGap = 6;
+
+  const totalFooterWidth =
+    brandWidth + dotWidth + igIconSize + igIconGap + igWidth + dotWidth + scriptureWidth;
+
+  let footX = (width - totalFooterWidth) / 2;
+
+  // 1) Brand
+  ctx.font = fontBase;
   ctx.fillStyle = palette.mutedColor;
-  ctx.font = '500 18px "Inter", sans-serif';
-  ctx.fillText('Aafaq (آفاق) • 100% Offline Reference • Verified Tanzil.net Scripture', width / 2, footerY);
+  ctx.textAlign = 'left';
+  ctx.fillText(brandPart, footX, footerY);
+  footX += brandWidth;
+
+  // Dot
+  ctx.fillText('   •   ', footX, footerY);
+  footX += dotWidth;
+
+  // 2) Instagram Camera Icon
+  drawInstagramLogo(ctx, footX + igIconSize / 2, footerY - 5, igIconSize, palette.brandGold);
+  footX += igIconSize + igIconGap;
+
+  // 3) Instagram Username (@aafaq.app) in Brand Gold
+  ctx.font = fontIg;
+  ctx.fillStyle = palette.brandGold;
+  ctx.fillText(igPart, footX, footerY);
+  footX += igWidth;
+
+  // Dot
+  ctx.font = fontBase;
+  ctx.fillStyle = palette.mutedColor;
+  ctx.fillText('   •   ', footX, footerY);
+  footX += dotWidth;
+
+  // 4) Scripture note
+  ctx.fillText(scripturePart, footX, footerY);
+
+  ctx.restore();
 }
 
 /**

@@ -7,9 +7,9 @@ export const About: React.FC = () => {
   return (
     <div className="max-w-3xl mx-auto space-y-8 animate-in fade-in duration-200">
       <div className="pb-4 border-b border-border-light dark:border-border-dark space-y-2">
-        <div className="flex items-center gap-2">
-          <div className="w-10 h-10 rounded-xl bg-brand-green flex items-center justify-center p-1.5 border border-brand-gold/30 shadow-sm">
-            <img src="/favicon.svg" alt="Aafaq Logo" className="w-full h-full object-contain" />
+        <div className="flex items-center gap-3">
+          <div className="w-12 h-12 rounded-2xl flex items-center justify-center border border-brand-gold/40 shadow-sm overflow-hidden">
+            <img src="/logo-app.png" alt="Aafaq Logo" className="w-full h-full object-cover" />
           </div>
           <div>
             <h1 className="text-3xl font-extrabold text-text-light dark:text-text-dark">
@@ -68,6 +68,14 @@ export const About: React.FC = () => {
         <p>
           Engineered with an uncompromising offline-first philosophy, every ayah cited is dynamically resolved from verified digital archives (Tanzil.net), accompanied by authentic Hadith collections (with strict grading), and paired with documented scientific literature citations from bodies like NASA and peer-reviewed journals.
         </p>
+
+        <div className="flex flex-col items-center justify-center py-6 my-4 p-6 rounded-3xl bg-surfaceElevated-light/50 dark:bg-surfaceElevated-dark/50 border border-border-light dark:border-border-dark text-center not-prose">
+          <img src="/logo-vertical-dark.png" alt="Aafaq Brand Lockup" className="h-28 hidden dark:block object-contain" />
+          <img src="/logo-vertical-light.png" alt="Aafaq Brand Lockup" className="h-28 block dark:hidden object-contain" />
+          <p className="text-[11px] text-text-mutedLight dark:text-text-mutedDark mt-3 font-mono font-semibold tracking-wider uppercase">
+            Official Brand Mark &amp; Identity
+          </p>
+        </div>
 
         <div className="p-5 rounded-2xl bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark space-y-3 not-prose my-6 shadow-sm">
           <h3 className="font-bold text-base text-text-light dark:text-text-dark">App Pillars</h3>

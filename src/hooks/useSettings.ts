@@ -16,18 +16,19 @@ interface SettingsState extends AppSettings {
 }
 
 const DEFAULT_SETTINGS: AppSettings = {
-  theme: 'light',
+  theme: 'dark',
   language: 'en',
   arabicFontSize: 30, // Optimized default size for crystal-clear tashkeel identification
   translationFontSize: 16,
-  urduFont: 'clean', // Ultra-minimal, crisp & effortlessly readable modern Urdu by default
+  urduFont: 'noto-nastaliq', // Default Screen Nastaliq typography
   arabicFont: 'uthmanic', // Official Quran.com King Fahd Complex Uthmanic Hafs by default
   showTranslations: true,
   showUrdu: true,
   showEnglish: true,
 };
 
-const STORAGE_KEY = 'aafaq_settings_v2';
+const STORAGE_KEY = 'aafaq_settings_v3';
+const LEGACY_STORAGE_KEY_V2 = 'aafaq_settings_v2';
 const LEGACY_STORAGE_KEY = 'quran_science_settings_v1';
 
 const getInitialSettings = (): AppSettings => {
@@ -36,6 +37,19 @@ const getInitialSettings = (): AppSettings => {
     if (saved) {
       return { ...DEFAULT_SETTINGS, ...JSON.parse(saved) };
     }
+    // Migrate v2 storage to new dark mode + Screen Nastaliq defaults
+    const savedV2 = localStorage.getItem(LEGACY_STORAGE_KEY_V2);
+    if (savedV2) {
+      const parsed = JSON.parse(savedV2);
+      const migrated: AppSettings = {
+        ...DEFAULT_SETTINGS,
+        ...parsed,
+        theme: parsed.theme === 'light' ? 'dark' : (parsed.theme || 'dark'),
+        urduFont: parsed.urduFont === 'clean' ? 'noto-nastaliq' : (parsed.urduFont || 'noto-nastaliq'),
+      };
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(migrated));
+      return migrated;
+    }
     // Check legacy storage for backward compatibility, ensuring arabicFont is upgraded to uthmanic
     const legacySaved = localStorage.getItem(LEGACY_STORAGE_KEY);
     if (legacySaved) {
@@ -43,6 +57,8 @@ const getInitialSettings = (): AppSettings => {
       const migrated: AppSettings = {
         ...DEFAULT_SETTINGS,
         ...parsed,
+        theme: 'dark',
+        urduFont: 'noto-nastaliq',
         arabicFont: 'uthmanic', // Upgrade to Quran.com Uthmanic Hafs
         arabicFontSize: Math.max(parsed.arabicFontSize || 30, 28),
       };

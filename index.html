@@ -1,10 +1,31 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en" dir="ltr" class="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
     <meta name="theme-color" content="#1F5C4D" />
     <meta name="description" content="Aafaq (آفاق) - Quran and Science at a glance. An offline-first reference mapping scientific topics to verified Quran ayat and authentic Hadith." />
+    
+    <!-- Instant theme initialization to eliminate theme flicker -->
+    <script>
+      (function() {
+        try {
+          var s = localStorage.getItem('aafaq_settings_v3') || localStorage.getItem('aafaq_settings_v2');
+          var theme = s ? JSON.parse(s).theme : 'dark';
+          var root = document.documentElement;
+          root.classList.remove('dark', 'sepia');
+          if (theme === 'sepia') {
+            root.classList.add('sepia');
+          } else if (theme === 'light') {
+            // Light mode: no class
+          } else {
+            root.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
     
     <!-- PWA & Mobile Web App Meta -->
     <meta name="mobile-web-app-capable" content="yes" />
@@ -12,8 +33,9 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Aafaq" />
     
+    <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
 
     <!-- Open Graph / Social Sharing (Zero External CDN) -->

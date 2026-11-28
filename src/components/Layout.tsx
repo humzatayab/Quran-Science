@@ -3,7 +3,7 @@ import { Outlet, Link } from 'react-router-dom';
 import { Header } from './Header';
 import { BottomNav } from './BottomNav';
 import { useSettings } from '../hooks/useSettings';
-import { BookOpen, ShieldCheck, Instagram } from 'lucide-react';
+import { ShieldCheck, Instagram } from 'lucide-react';
 import { APP_CONFIG } from '../config';
 
 export const Layout: React.FC = () => {
@@ -23,8 +23,11 @@ export const Layout: React.FC = () => {
 
       <footer className="border-t border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark py-8 px-4 sm:px-6 lg:px-8 text-xs text-text-mutedLight dark:text-text-mutedDark pb-28 lg:pb-8">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
-          <div className="flex items-center gap-2 flex-wrap justify-center md:justify-start">
-            <BookOpen className="w-4 h-4 text-brand-green dark:text-emerald-400" />
+          <div className="flex items-center gap-2.5 flex-wrap justify-center md:justify-start">
+            <div className="flex items-center shrink-0">
+              <img src="/Logo/logo-light-trimmed.png" alt="Aafaq Logo" className="hidden dark:block h-6 w-auto object-contain" />
+              <img src="/Logo/logo-dark-trimmed.png" alt="Aafaq Logo" className="block dark:hidden h-6 w-auto object-contain" />
+            </div>
             <span className="font-semibold text-text-light dark:text-text-dark">
               Aafaq (آفاق) • Quran &amp; Science
             </span>

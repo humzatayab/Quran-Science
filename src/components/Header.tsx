@@ -50,26 +50,28 @@ export const Header: React.FC = () => {
       <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 gap-3 sm:gap-4">
           
-          {/* Logo & Brand (Aafaq Identity) */}
+          {/* Logo & Brand (Aafaq Identity) - Theme Adaptive Official Brand Mark */}
           <Link
             to="/"
             className="flex items-center gap-2.5 shrink-0 group focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-green rounded-lg py-1"
+            title="Aafaq (آفاق) - Quran and Science at a glance"
           >
-            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-brand-green flex items-center justify-center shadow-sm shrink-0 group-hover:scale-105 transition-transform overflow-hidden p-1.5 border border-brand-gold/30">
-              <img src="/favicon.svg" alt="Aafaq Logo" className="w-full h-full object-contain" />
-            </div>
+            {/* Dark Theme: Light Mint Calligraphy & Wordmark */}
+            <img
+              src="/Logo/logo-light-trimmed.png"
+              alt="Aafaq (آفاق)"
+              className="hidden dark:block h-9 sm:h-10 w-auto object-contain group-hover:scale-105 transition-transform"
+            />
+            {/* Light & Sepia Theme: Deep Forest Green Calligraphy & Wordmark */}
+            <img
+              src="/Logo/logo-dark-trimmed.png"
+              alt="Aafaq (آفاق)"
+              className="block dark:hidden h-9 sm:h-10 w-auto object-contain group-hover:scale-105 transition-transform"
+            />
 
-            <div className="flex items-center gap-2 shrink-0">
-              <span className="font-extrabold text-lg sm:text-xl tracking-tight text-text-light dark:text-text-dark whitespace-nowrap">
-                Aafaq
-              </span>
-              <span className="font-arabic text-sm font-bold text-brand-green dark:text-emerald-400">
-                آفاق
-              </span>
-              <span className="font-sans text-[11px] font-semibold px-2 py-0.5 rounded-full bg-brand-green/10 text-brand-green dark:text-emerald-400 whitespace-nowrap hidden 2xl:inline-block">
-                Quran &amp; Science
-              </span>
-            </div>
+            <span className="font-sans text-[11px] font-semibold px-2 py-0.5 rounded-full bg-brand-green/10 text-brand-green dark:text-emerald-400 whitespace-nowrap hidden sm:inline-block border border-brand-green/20">
+              Quran &amp; Science
+            </span>
           </Link>
 
           {/* Desktop Navigation Links */}
