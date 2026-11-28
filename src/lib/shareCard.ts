@@ -96,6 +96,33 @@ function drawInstagramLogo(
   ctx.restore();
 }
 
+const imageCache: Record<string, HTMLImageElement> = {};
+
+/**
+ * Loads an image from a URL and caches it in memory for instant canvas re-renders.
+ */
+export function loadCanvasImage(src: string): Promise<HTMLImageElement | null> {
+  if (typeof window === 'undefined' || typeof Image === 'undefined') {
+    return Promise.resolve(null);
+  }
+  if (imageCache[src]) {
+    return Promise.resolve(imageCache[src]);
+  }
+
+  return new Promise((resolve) => {
+    const img = new Image();
+    img.crossOrigin = 'anonymous';
+    img.onload = () => {
+      imageCache[src] = img;
+      resolve(img);
+    };
+    img.onerror = () => {
+      resolve(null);
+    };
+    img.src = src;
+  });
+}
+
 /**
  * Measures the wrapped text height without rendering it onto canvas.
  */
@@ -372,19 +399,39 @@ export async function renderAyahCardCanvas(
   const contentStartY = cardY + (cardHeight - plan.totalContentHeight) / 2;
   let currentY = contentStartY;
 
-  // 4. Header: Brand Title & Topic / Context Subtitle
+  // 4. Header: Official Brand Logo & Topic / Context Subtitle
+  const logoSrc =
+    theme === 'dark'
+      ? '/Logo/card-logo-light-trimmed.png'
+      : '/Logo/card-logo-dark-trimmed.png';
+  const logoImg = await loadCanvasImage(logoSrc);
+
+  const logoH = Math.max(30, Math.round(38 * plan.scale));
+  // Trimmed card logo has aspect ratio 2161 / 367 = 5.89
+  const logoW = Math.round(logoH * 5.89);
+
+  if (logoImg) {
+    const logoX = (width - logoW) / 2;
+    ctx.drawImage(logoImg, logoX, currentY, logoW, logoH);
+    currentY += logoH + 16;
+  } else {
+    // Fallback if image not yet loaded
+    ctx.direction = 'ltr';
+    ctx.textAlign = 'center';
+    ctx.fillStyle = palette.brandGold;
+    const brandFontSize = Math.max(22, Math.round(28 * plan.scale));
+    ctx.font = `bold ${brandFontSize}px "Inter", sans-serif`;
+    currentY += brandFontSize;
+    ctx.fillText('AAFAQ  •  آفاق', width / 2, currentY);
+    currentY += 14;
+  }
+
   ctx.direction = 'ltr';
   ctx.textAlign = 'center';
-  ctx.fillStyle = palette.brandGold;
-  const brandFontSize = Math.max(22, Math.round(28 * plan.scale));
-  ctx.font = `bold ${brandFontSize}px "Inter", sans-serif`;
-  currentY += brandFontSize;
-  ctx.fillText('AAFAQ  •  آفاق', width / 2, currentY);
-
   ctx.fillStyle = palette.mutedColor;
   const subFontSize = Math.max(16, Math.round(20 * plan.scale));
   ctx.font = `500 ${subFontSize}px "Inter", sans-serif`;
-  currentY += subFontSize + 14;
+  currentY += subFontSize;
   const subtitle =
     annotationTitle ||
     (topicTitle ? `Topic: ${topicTitle}` : 'Quran & Verified Knowledge');
@@ -487,7 +534,7 @@ export async function renderAyahCardCanvas(
     currentY += 20;
   }
 
-  // 8. Footer Watermark with Instagram Handle
+  // 8. Footer Watermark with Official Brand Logo & Instagram Handle
   // Placed at the bottom inside the card with generous breathing room
   const footerY = cardY + cardHeight - 38;
 
@@ -495,7 +542,8 @@ export async function renderAyahCardCanvas(
   ctx.direction = 'ltr';
   ctx.textAlign = 'center';
 
-  const brandPart = 'Aafaq (آفاق)';
+  const footerLogoH = 18;
+  const footerLogoW = Math.round(footerLogoH * 5.89);
   const igPart = '@aafaq.app';
   const scripturePart = 'Verified Tanzil.net Scripture';
 
@@ -503,7 +551,6 @@ export async function renderAyahCardCanvas(
   const fontIg = 'bold 16px "Inter", sans-serif';
 
   ctx.font = fontBase;
-  const brandWidth = ctx.measureText(brandPart).width;
   const dotWidth = ctx.measureText('   •   ').width;
   const scriptureWidth = ctx.measureText(scripturePart).width;
 
@@ -512,19 +559,28 @@ export async function renderAyahCardCanvas(
   const igIconSize = 18;
   const igIconGap = 6;
 
+  const brandItemWidth = logoImg ? footerLogoW : ctx.measureText('Aafaq (آفاق)').width;
+
   const totalFooterWidth =
-    brandWidth + dotWidth + igIconSize + igIconGap + igWidth + dotWidth + scriptureWidth;
+    brandItemWidth + dotWidth + igIconSize + igIconGap + igWidth + dotWidth + scriptureWidth;
 
   let footX = (width - totalFooterWidth) / 2;
 
-  // 1) Brand
+  // 1) Brand Logo Image in Footer (replaces plain text 'Aafaq (آفاق)')
+  if (logoImg) {
+    ctx.drawImage(logoImg, footX, footerY - footerLogoH + 3, footerLogoW, footerLogoH);
+  } else {
+    ctx.font = fontBase;
+    ctx.fillStyle = palette.mutedColor;
+    ctx.textAlign = 'left';
+    ctx.fillText('Aafaq (آفاق)', footX, footerY);
+  }
+  footX += brandItemWidth;
+
+  // Dot
   ctx.font = fontBase;
   ctx.fillStyle = palette.mutedColor;
   ctx.textAlign = 'left';
-  ctx.fillText(brandPart, footX, footerY);
-  footX += brandWidth;
-
-  // Dot
   ctx.fillText('   •   ', footX, footerY);
   footX += dotWidth;
 
