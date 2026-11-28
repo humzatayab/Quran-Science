@@ -1,0 +1,91 @@
+{
+  "id": "water-cycle",
+  "slug": "water-cycle",
+  "category": "earth-science",
+  "title": {
+    "en": "The Hydrological Water Cycle",
+    "ur": "بارش اور پانی کا ہائیڈرولوجیکل چکر",
+    "ar": "دورة الماء والرياح الملاقح"
+  },
+  "summary": {
+    "en": "The cyclical meteorological mechanism of wind-driven cloud condensation, rain precipitation, and subterranean aquifer percolation.",
+    "ur": "ہواؤں کے ذریعے بادلوں کی تشکیل، بارش کا برسنا اور زمین کے اندر چشموں اور زیرِ زمین پانی کا قدرتی ذخیرہ۔"
+  },
+  "scienceExplanation": {
+    "en": "The modern hydrological cycle describes solar-driven evaporation from oceans and bodies of water, atmospheric transport of moisture by winds, nucleation and coalescence into fragmented rainclouds, precipitation, and subsequent subterranean percolation into underground freshwater aquifers and springs. Until the late 17th century, European philosophers (including Aristotle and Descartes) mistakenly believed underground springs were fed directly by subterranean ocean condensation rather than rainwater.",
+    "ur": "ہائیڈرولوجی کے مطابق سورج کی حرارت سے سمندروں کا پانی بخارات بن کر اڑتا ہے، ہوائیں بادلوں کو اکٹھا کرتی ہیں اور بارش برستی ہے۔ یہ بارش زمین کے اندر جذب ہو کر زیرِ زمین چشموں اور میٹھے پانی کے ذخائر بناتی ہے۔ سترہویں صدی تک مغرب میں یہ غلط نظریہ رائج تھا کہ چشمے سمندر کے اندرونی راستوں سے ابلتے ہیں۔"
+  },
+  "discovery": [
+    {
+      "scientist": "Bernard Palissy",
+      "year": 1580,
+      "institution": "Académie des Tuileries (France)",
+      "description": {
+        "en": "First European naturalist to correctly propose that rainfall alone feeds underground springs and river systems.",
+        "ur": "پہلا مغربی سائنسدان جس نے واضح کیا کہ چشمے اور ندیاں دراصل بارش کے پانی سے سیراب ہوتی ہیں۔"
+      },
+      "sourceTitle": "Discours Admirables de la Nature des Eaux et Fontaines",
+      "sourceUrl": "https://gallica.bnf.fr/ark:/12148/bpt6k52571x"
+    },
+    {
+      "scientist": "Pierre Perrault & Edmé Mariotte",
+      "year": 1674,
+      "institution": "Académie Royale des Sciences (Paris)",
+      "description": {
+        "en": "Conducted the first quantitative measurements of rainfall and river discharge in the Seine basin, empirically establishing the modern water balance.",
+        "ur": "دریاؤں اور بارش کے پانی کی پیمائش کر کے ہائیڈرولوجیکل سائیکل کا سائنسی و مقداری ثبوت پیش کیا۔"
+      },
+      "sourceTitle": "De l'origine des fontaines",
+      "sourceUrl": "https://archive.org/details/deloriginedesfo00perr"
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 30,
+      "ayah": 48,
+      "relevance": {
+        "en": "Outlines the precise meteorological sequence: winds stirring clouds, spreading them in the atmosphere, breaking them into fragments (kisafan), and droplets emerging from within.",
+        "ur": "ہواؤں کا چلنا، بادلوں کا فضا میں پھیلنا، ان کا ٹکڑے ٹکڑے ہونا اور ان کے اندر سے بارش کے قطرات نکلنے کی ہو بہو ترتیب۔"
+      }
+    },
+    {
+      "surah": 39,
+      "ayah": 21,
+      "relevance": {
+        "en": "Explicitly describes rain descending from the sky and then permeating the earth to flow as subterranean springs (yanabi'a fi al-ard).",
+        "ur": "بارش کے پانی کا زمین میں داخل ہو کر چشموں کی صورت میں جاری ہونے کا صریح بیان۔"
+      },
+      "tafsirNote": {
+        "en": "Classical commentators like Al-Zamakhshari and Ibn Kathir noted that rainwater penetrates deep porous strata of the soil to feed aquifers.",
+        "ur": "مفسرین نے اس سے زمین کی تہوں میں پانی کا محفوظ ہونا اور پھر چشموں کے ذریعے نمودار ہونا مراد لیا ہے۔"
+      }
+    },
+    {
+      "surah": 23,
+      "ayah": 18,
+      "relevance": {
+        "en": "Mentions sending down water with measure and lodging it in the earth (fa-askannahu fi al-ard), aligning with aquifer storage.",
+        "ur": "پانی کو ایک مقررہ پیمانے پر نازل کرنا اور پھر زمین کے پیٹ میں ٹھہرانا۔"
+      }
+    }
+  ],
+  "hadith": [
+    {
+      "collection": "Sahih al-Bukhari",
+      "bookNumber": 59,
+      "hadithNumber": 3207,
+      "grade": "Sahih",
+      "relevance": {
+        "en": "Relates to the divine stewardship and vital necessity of water systems across all biological life.",
+        "ur": "پانی اور فطری نعمتوں کی افادیت پر عمومی دلالت۔"
+      }
+    }
+  ],
+  "scholarlyNote": {
+    "en": "The Quran's portrayal of the water cycle is comprehensive and remarkably precise, correctly describing atmospheric wind fertilization (15:22), cloud fragmentation, and groundwater aquifer replenishment centuries before European quantitative hydrology.",
+    "ur": "قرآن کریم نے بارش کی تشکیل سے لے کر زیرِ زمین پانی کے ذخیرہ بننے تک کے تمام اہم مراحل کو اس دور میں واضح کیا جب دنیا ارسطو کے غلط مفروضوں میں مبتلا تھی۔"
+  },
+  "interpretationStrength": "explicit",
+  "tags": ["earth-science", "water-cycle", "hydrology", "clouds", "rain", "meteorology"],
+  "relatedTopicIds": ["mountains-as-stabilizers", "barrier-between-seas"]
+}

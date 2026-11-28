@@ -1,0 +1,83 @@
+{
+  "id": "gravity-sky-without-pillars",
+  "slug": "gravity-sky-without-pillars",
+  "category": "physics",
+  "title": {
+    "en": "Gravity & The Sky Held Without Pillars",
+    "ur": "کششِ ثقل اور بغیر ستونوں کے آسمان کا قائم رہنا",
+    "ar": "الجاذبية وحفظ السماء بغير عمد"
+  },
+  "summary": {
+    "en": "Celestial spheres and celestial dynamics held in equilibrium by invisible universal gravitational force fields rather than physical pillars.",
+    "ur": "آسمانی اجرام اور کائناتی نظام کا کسی ظاہری ستون کے بغیر کششِ ثقل کے پوشیدہ اصول کے تحت متوازن رہنا۔"
+  },
+  "scienceExplanation": {
+    "en": "In classical mechanics and astrophysics, planetary systems, stars, and galaxies do not require mechanical support structures. Instead, invisible gravitational fields—described first by Isaac Newton's universal gravitation and later refined by Albert Einstein as the curvature of four-dimensional spacetime—hold planets in orbit and prevent celestial bodies from collapsing into or colliding destructively with each other.",
+    "ur": "جدید طبیعات کے مطابق سیارے، ستارے اور کہکشائیں کسی مادی یا ظاہری ستون کے محتاج نہیں ہیں۔ اسحاق نیوٹن کے قانونِ کششِ ثقل اور بعد میں البرٹ آئن سٹائن کے نظریہ اضافیت کے مطابق کشش کی غیر مرئی قوت اجرامِ فلکی کو اپنے اپنے مدار میں متوازن رکھتی ہے اور زمین پر آسمانی ملبے کے بے لگام گرنے سے مانع ہے۔"
+  },
+  "discovery": [
+    {
+      "scientist": "Sir Isaac Newton",
+      "year": 1687,
+      "institution": "University of Cambridge / Royal Society",
+      "description": {
+        "en": "Formulated the Law of Universal Gravitation, demonstrating that celestial bodies are governed by mathematical gravitational attraction across vacuum.",
+        "ur": "کششِ ثقل کا عالمگیر قانون وضع کیا جس نے ثابت کیا کہ خلا میں اجرامِ فلکی بغیر کسی سہارے کے کشش کی قوت سے جڑے ہیں۔"
+      },
+      "sourceTitle": "Philosophiae Naturalis Principia Mathematica",
+      "sourceUrl": "https://cudl.lib.cam.ac.uk/view/PR-ADV-B-00039-00001/1"
+    },
+    {
+      "scientist": "Albert Einstein",
+      "year": 1915,
+      "institution": "Prussian Academy of Sciences",
+      "description": {
+        "en": "Published General Relativity, modeling gravity as the geometric warping of spacetime curvature.",
+        "ur": "نظریہ اضافیتِ عامہ پیش کیا جس نے کششِ ثقل کو مکان و زمان کے خم (Spacetime curvature) کے طور پر واضح کیا۔"
+      },
+      "sourceTitle": "Annalen der Physik",
+      "sourceUrl": "https://doi.org/10.1002/andp.19163540702"
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 13,
+      "ayah": 2,
+      "relevance": {
+        "en": "Highlights that the celestial heavens are elevated and held 'without pillars that you can see' (bi-ghayri 'amadin tarawnaha), corresponding to invisible gravitational equilibrium.",
+        "ur": "فرمایا کہ اللہ نے آسمانوں کو ایسے بغیر ستونوں کے بلند کیا جنہیں تم دیکھ سکو، جو کہ کششِ ثقل کی غیر مرئی قوت سے کامل مطابقت رکھتا ہے۔"
+      },
+      "tafsirNote": {
+        "en": "Early commentators including Ibn Abbas and Mujahid offered two linguistic interpretations: either there are no pillars at all, or there are invisible pillars (pillars you cannot see, i.e., forces).",
+        "ur": "حضرت ابن عباس اور مجاہد سے دو اقوال منقول ہیں: یا تو سرے سے کوئی ستون نہیں یا ایسے ستون (قوتیں) ہیں جو انسانوں کو نظر نہیں آتیں۔"
+      }
+    },
+    {
+      "surah": 22,
+      "ayah": 65,
+      "relevance": {
+        "en": "Mentions that God restrains the sky from falling upon the earth except by His decree, describing the atmospheric and orbital balance that prevents planetary collision.",
+        "ur": "اس بات کا تذکرہ کہ اللہ آسمان کو زمین پر گرنے سے روکے ہوئے ہے، جو فلکیاتی توازن اور تحفظ کی غمازی کرتا ہے۔"
+      }
+    }
+  ],
+  "hadith": [
+    {
+      "collection": "Sunan Abi Dawud",
+      "bookNumber": 42,
+      "hadithNumber": 4700,
+      "grade": "Sahih",
+      "relevance": {
+        "en": "Reflects on the magnificent, ordered scale of the heavens and the precision of cosmic creation.",
+        "ur": "آسمانوں اور زمین کے بے مثال توازن اور قدرتِ الٰہی کی عظمت پر دلالت کرتی ہے۔"
+      }
+    }
+  ],
+  "scholarlyNote": {
+    "en": "Classical scholars debated whether 'tarawnaha' qualifies 'pillars' (meaning there are invisible pillars/supports) or is a standalone observation (there are no pillars, as you can see). Both grammatical readings are recognized in standard Arabic tafsir, and modern scholars highlight that unseen gravitational laws perfectly embody this description.",
+    "ur": "نحوی اعتبار سے 'ترونها' کی تفسیر میں دو آراء ہیں: ایک یہ کہ ستون تو ہیں مگر غیر مرئی ہیں، اور دوسری یہ کہ ستون سرے سے ہیں ہی نہیں۔ دونوں ہی صورتوں میں سائنسی حقیقت کے ساتھ کوئی تضاد واقع نہیں ہوتا۔"
+  },
+  "interpretationStrength": "indicative",
+  "tags": ["physics", "gravity", "cosmology", "newton", "einstein", "astronomy"],
+  "relatedTopicIds": ["expanding-universe", "orbits-sun-moon", "big-bang-smoke-separation"]
+}

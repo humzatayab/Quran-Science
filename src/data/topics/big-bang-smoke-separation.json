@@ -1,0 +1,83 @@
+{
+  "id": "big-bang-smoke-separation",
+  "slug": "big-bang-smoke-separation",
+  "category": "astronomy",
+  "title": {
+    "en": "The Primordial Universe (Big Bang & Separation)",
+    "ur": "بگ بینگ، ابتدائی دھواں اور آسمان و زمین کی جدائی",
+    "ar": "الرتق والفتق والدخان الكوني"
+  },
+  "summary": {
+    "en": "Cosmological origins from an integrated singularity that expanded and cooled through an early opaque gaseous/plasma epoch (smoke).",
+    "ur": "کائنات کی پیدائش کا آغاز ایک جڑے ہوئے نقطے سے ہوا جو الگ ہوا اور اپنے ابتدائی دور میں گرم گیسی دھوئیں پر مشتمل تھا۔"
+  },
+  "scienceExplanation": {
+    "en": "The standard Lambda-CDM cosmological model describes an initial singularity approximately 13.8 billion years ago where all matter, energy, space, and time were compressed into a single integrated state. This expanded rapidly in the Big Bang. In the early epoch (prior to recombination around 380,000 years post-bang), the entire universe consisted of a hot, dense, opaque ionized gaseous plasma—accurately characterized as cosmic smoke—before cooling allowed stars, planets, and galaxies to coalesce.",
+    "ur": "جدید فلکیات کے مطابق تقریباً 13.8 ارب سال قبل کائنات ایک انتہائی کثیف نقطے پر سمٹی ہوئی تھی جسے 'بگ بینگ' کے ذریعے کھولا اور الگ کیا گیا۔ ابتدائی دور میں کائنات ایک شدید گرم گیسی پلازما پر مشتمل تھی جسے سائنسی اصطلاح میں کائناتی دھواں (Cosmic Smoke/Gas) کہا جاتا ہے، جس کے بعد ستارے اور زمین جیسے اجرامِ فلکی وجود میں آئے۔"
+  },
+  "discovery": [
+    {
+      "scientist": "Georges Lemaître",
+      "year": 1931,
+      "institution": "Catholic University of Louvain",
+      "description": {
+        "en": "Proposed the 'Primeval Atom' hypothesis, the foundational framework of the modern Big Bang theory.",
+        "ur": "ابتدائی ایٹم کا نظریہ پیش کیا جو بعد میں بگ بینگ تھیوری کی بنیاد بنا۔"
+      },
+      "sourceTitle": "Nature",
+      "sourceUrl": "https://doi.org/10.1038/127706b0"
+    },
+    {
+      "scientist": "Arno Penzias & Robert Wilson",
+      "year": 1965,
+      "institution": "Bell Laboratories",
+      "description": {
+        "en": "Discovered the Cosmic Microwave Background (CMB) radiation, confirming the hot primordial origin of the cosmos (Nobel Prize in Physics 1978).",
+        "ur": "کائناتی مائیکرو ویو تابکاری دریافت کر کے بگ بینگ کے بعد ابتدائی کائناتی حالت کا غیر متنازع ثبوت فراہم کیا۔"
+      },
+      "sourceTitle": "The Astrophysical Journal",
+      "sourceUrl": "https://doi.org/10.1086/148307"
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 21,
+      "ayah": 30,
+      "relevance": {
+        "en": "States that the heavens and earth were once a joined entity (ratqan) and then cleaved apart (fataqnahuma), alongside water being the foundation of all life.",
+        "ur": "بیان فرمایا کہ آسمان اور زمین آپس میں جڑے ہوئے تھے (رتقاً) پھر ہم نے ان کو پھاڑ کر الگ کیا (ففتقناهما) اور ہر جاندار کو پانی سے پیدا کیا۔"
+      },
+      "tafsirNote": {
+        "en": "Classical scholars like Ibn Abbas described 'ratq' as being coalesced together as one mass before being separated into distinct celestial and terrestrial domains.",
+        "ur": "حضرت ابن عباس نے فرمایا کہ آسمان اور زمین سب ایک ساتھ جڑے ہوئے تھے، پھر اللہ نے انہیں الگ الگ فرمایا۔"
+      }
+    },
+    {
+      "surah": 41,
+      "ayah": 11,
+      "relevance": {
+        "en": "Describes the early cosmic heaven as 'smoke' (dukhan) prior to the organization of celestial structures, matching the primordial opaque ionized plasma era.",
+        "ur": "آسمان کے ابتدائی مرحلے کو 'دخان' (دھواں/گیس) قرار دیا جب وہ ابھی ٹھوس اجرام کی شکل میں تشکیل نہیں پایا تھا۔"
+      }
+    }
+  ],
+  "hadith": [
+    {
+      "collection": "Sahih al-Bukhari",
+      "bookNumber": 59,
+      "hadithNumber": 3191,
+      "grade": "Sahih",
+      "relevance": {
+        "en": "Relates the ontological sequence of the creation of heavens and earth by divine will.",
+        "ur": "کائنات اور آسمانوں کی بتدریج تخلیق کے مرحلے کی توثیق۔"
+      }
+    }
+  ],
+  "scholarlyNote": {
+    "en": "Tafsir scholars note that 'ratq' signifies joined/fused and 'fatq' signifies separation. While 7th-century readers understood this visually as the sky separating from the ground so rain could fall, modern cosmological science reveals that matter and energy literally expanded outwards from an indivisible singularity.",
+    "ur": "لغتِ عرب میں 'رتق' کا معنی بند اور پیوستہ ہونا ہے اور 'فتق' کا معنی شگاف کر کے الگ کرنا ہے۔ یہ الفاظ قدیم و جدید دونوں ادوار کے فہم کے مطابق انتہائی موزوں اور حکمت سے بھرپور ہیں۔"
+  },
+  "interpretationStrength": "explicit",
+  "tags": ["astronomy", "big-bang", "cosmology", "dukhan", "primordial-universe"],
+  "relatedTopicIds": ["expanding-universe", "gravity-sky-without-pillars"]
+}

@@ -1,0 +1,177 @@
+import React, { useState } from 'react';
+import { Copy, Check, Bookmark, BookOpen, Info } from 'lucide-react';
+import { ResolvedAyah } from '../types';
+import { useSettings } from '../hooks/useSettings';
+import { useBookmarks } from '../hooks/useBookmarks';
+import { formatAyahWithEndMarker } from '../lib/arabicUtils';
+
+interface AyahCardProps {
+  ayah: ResolvedAyah;
+  topicTitle?: string;
+  topicSlug?: string;
+}
+
+export const AyahCard: React.FC<AyahCardProps> = ({ ayah, topicTitle, topicSlug }) => {
+  const [copied, setCopied] = useState(false);
+  const { arabicFontSize, translationFontSize, showTranslations, showUrdu, showEnglish } = useSettings();
+  const { isAyahBookmarked, toggleAyahBookmark } = useBookmarks();
+
+  const isBookmarked = isAyahBookmarked(ayah.surah, ayah.ayah);
+
+  const formattedArabic = formatAyahWithEndMarker(ayah.arabic, ayah.ayah);
+
+  const handleCopy = () => {
+    let text = `${formattedArabic}\n\n`;
+    if (showEnglish && ayah.translationEn) {
+      text += `"${ayah.translationEn}"\n(Sahih International)\n\n`;
+    }
+    if (showUrdu && ayah.translationUr) {
+      text += `"${ayah.translationUr}"\n(فتح محمد جالندھری)\n\n`;
+    }
+    text += `[Surah ${ayah.surah}:${ayah.ayah} - ${ayah.surahNameEnglish}]`;
+    if (topicTitle) {
+      text += `\nTopic: ${topicTitle}`;
+    }
+
+    navigator.clipboard.writeText(text);
+    setCopied(true);
+    setTimeout(() => setCopied(false), 2000);
+  };
+
+  const handleBookmarkToggle = () => {
+    toggleAyahBookmark({
+      id: `${ayah.surah}:${ayah.ayah}`,
+      surah: ayah.surah,
+      ayah: ayah.ayah,
+      surahName: ayah.surahNameEnglish,
+      arabic: ayah.arabic,
+      translationEn: ayah.translationEn,
+      translationUr: ayah.translationUr,
+      topicSlug,
+      topicTitle,
+      savedAt: Date.now(),
+    });
+  };
+
+  return (
+    <div className="p-4 sm:p-6 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark space-y-4 shadow-sm hover:border-brand-green/40 dark:hover:border-emerald-500/40 transition-all">
+      {/* Header bar: Reference badge and quick actions */}
+      <div className="flex items-center justify-between pb-3 border-b border-border-light dark:border-border-dark gap-2">
+        <div className="flex items-center gap-2 flex-wrap">
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 text-xs font-mono font-bold tracking-tight">
+            <BookOpen className="w-3.5 h-3.5" />
+            <span>Surah {ayah.surah}:{ayah.ayah}</span>
+          </span>
+          <span className="text-xs font-medium text-text-mutedLight dark:text-text-mutedDark">
+            {ayah.surahNameEnglish} ({ayah.surahNameArabic})
+          </span>
+        </div>
+
+        <div className="flex items-center gap-1 shrink-0">
+          <button
+            onClick={handleCopy}
+            className={`p-1.5 rounded-lg border text-xs font-medium flex items-center gap-1 transition-all ${
+              copied
+                ? 'bg-emerald-500 text-white border-emerald-500'
+                : 'border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:text-brand-green hover:bg-black/5 dark:hover:bg-white/5'
+            }`}
+            title="Copy verse and translation"
+            aria-label="Copy verse"
+          >
+            {copied ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
+            <span className="hidden sm:inline text-[11px]">{copied ? 'Copied' : 'Copy'}</span>
+          </button>
+
+          <button
+            onClick={handleBookmarkToggle}
+            className={`p-1.5 rounded-lg border text-xs font-medium transition-all ${
+              isBookmarked
+                ? 'bg-brand-gold text-white border-brand-gold shadow-sm'
+                : 'border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:text-brand-gold hover:bg-black/5 dark:hover:bg-white/5'
+            }`}
+            title={isBookmarked ? 'Remove bookmark' : 'Bookmark verse'}
+            aria-label="Bookmark verse"
+          >
+            <Bookmark className={`w-4 h-4 ${isBookmarked ? 'fill-current' : ''}`} />
+          </button>
+        </div>
+      </div>
+
+      {/* Primary Quranic Arabic Text in minimal dedicated reading card */}
+      <div className="p-4 sm:p-6 rounded-2xl bg-surfaceElevated-light/80 dark:bg-surfaceElevated-dark/80 border border-border-light dark:border-border-dark shadow-xs">
+        <div
+          className="font-arabic text-text-light dark:text-text-dark text-center px-1 sm:px-4 leading-loose transition-all select-text"
+          style={{ fontSize: `${arabicFontSize}px` }}
+          dir="rtl"
+        >
+          {formattedArabic}
+        </div>
+      </div>
+
+      {/* Translations Area */}
+      {showTranslations && (
+        <div className="space-y-4 pt-3 border-t border-border-light dark:border-border-dark">
+          {showEnglish && ayah.translationEn && (
+            <div className="space-y-1">
+              <span className="text-[10px] font-bold uppercase tracking-wider text-text-mutedLight dark:text-text-mutedDark">
+                English (Sahih International)
+              </span>
+              <p
+                className="text-text-light dark:text-text-dark leading-relaxed font-sans"
+                style={{ fontSize: `${translationFontSize}px` }}
+              >
+                "{ayah.translationEn}"
+              </p>
+            </div>
+          )}
+
+          {showUrdu && ayah.translationUr && (
+            <div className="space-y-1.5 pt-1" dir="rtl">
+              <span className="text-[10px] font-bold uppercase tracking-wider text-text-mutedLight dark:text-text-mutedDark">
+                اردو ترجمہ (فتح محمد جالندھری)
+              </span>
+              <p
+                className="font-urdu text-brand-green dark:text-emerald-400 font-medium"
+                style={{ fontSize: `${translationFontSize + 2}px` }}
+              >
+                "{ayah.translationUr}"
+              </p>
+            </div>
+          )}
+        </div>
+      )}
+
+      {/* Relevance & Tafsir Box */}
+      <div className="p-3.5 sm:p-4 rounded-xl bg-surfaceElevated-light dark:bg-surfaceElevated-dark space-y-2 text-xs">
+        <div className="space-y-1">
+          <div className="flex items-center gap-1.5 font-bold text-brand-green dark:text-emerald-400">
+            <Info className="w-3.5 h-3.5" />
+            <span>Scientific &amp; Thematic Correlation</span>
+          </div>
+          <p className="text-text-light dark:text-text-dark leading-relaxed">
+            {ayah.relevance.en}
+          </p>
+          {ayah.relevance.ur && (
+            <p className="font-urdu text-text-mutedLight dark:text-text-mutedDark pt-1" dir="rtl">
+              {ayah.relevance.ur}
+            </p>
+          )}
+        </div>
+
+        {ayah.tafsirNote && (
+          <div className="pt-2 border-t border-border-light dark:border-border-dark space-y-1">
+            <span className="font-bold text-brand-gold">Scholarly Tafsir Note:</span>
+            <p className="text-text-mutedLight dark:text-text-mutedDark leading-relaxed">
+              {ayah.tafsirNote.en}
+            </p>
+            {ayah.tafsirNote.ur && (
+              <p className="font-urdu text-text-mutedLight dark:text-text-mutedDark pt-1" dir="rtl">
+                {ayah.tafsirNote.ur}
+              </p>
+            )}
+          </div>
+        )}
+      </div>
+    </div>
+  );
+};

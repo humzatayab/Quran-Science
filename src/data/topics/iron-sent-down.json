@@ -1,0 +1,75 @@
+{
+  "id": "iron-sent-down",
+  "slug": "iron-sent-down",
+  "category": "physics",
+  "title": {
+    "en": "Iron Sent Down (Supernova Nucleosynthesis)",
+    "ur": "لوہے کا آسمان سے اتارا جانا (سپر نووا نیوکلیوسینتھسز)",
+    "ar": "إنزال الحديد من السماء وبأسه الشديد"
+  },
+  "summary": {
+    "en": "Astrophysical nucleosynthesis establishes that iron cannot be synthesized within earth or typical stars, but was forged in catastrophic supernova stellar explosions and delivered to earth.",
+    "ur": "فلکی طبیعیات کے مطابق لوہا زمین پر پیدا نہیں ہوا بلکہ کائنات کے دور دراز کے مرتے ہوئے عظیم ستاروں (سپر نووا) کے دھماکوں سے بن کر زمین پر برسا۔"
+  },
+  "scienceExplanation": {
+    "en": "In nuclear astrophysics, the binding energy per nucleon peaks at iron-56 (56Fe). Consequently, fusing iron requires more energy than it produces, bringing stellar fusion to an end. Iron cannot be formed under the temperature and pressure conditions of early proto-Earth or medium stars like the Sun. Instead, all terrestrial iron was synthesized in the cores of ancient massive dying stars and violently scattered across interstellar space by catastrophic core-collapse supernova explosions, which then accreted onto developing planets. Hence, iron was literally delivered from space.",
+    "ur": "ایٹمی طبیعیات کے مطابق لوہا (Iron-56) تمام عناصر میں سب سے زیادہ مستحکم نیوکلیائی بائنڈنگ انرجی رکھتا ہے۔ سورج جیسے درمیانے ستارے یا ابتدائی زمین کا درجہ حرارت اور دباؤ لوہا پیدا کرنے کی سکت نہیں رکھتے۔ کائنات کا تمام لوہا قدیم عظیم ستاروں کے اندرونی قلب میں بنا اور سپر نووا دھماکوں کے ذریعے خلا میں بکھر کر زمین کی تشکیل کے وقت اس پر برسا، یعنی یہ زمینی عنصر نہیں بلکہ بیرونی کائنات سے اتارا گیا ہے۔"
+  },
+  "discovery": [
+    {
+      "scientist": "Sir Fred Hoyle",
+      "year": 1946,
+      "institution": "University of Cambridge",
+      "description": {
+        "en": "First proposed that elements heavier than helium up to iron are forged in the extremely hot cores of massive evolving stars.",
+        "ur": "سب سے پہلے نظریہ پیش کیا کہ لوہا جیسے بھاری عناصر دیوہیکل ستاروں کے اندر انتہائی درجہ حرارت پر بنتے ہیں۔"
+      },
+      "sourceTitle": "Monthly Notices of the Royal Astronomical Society (MNRAS)",
+      "sourceUrl": "https://doi.org/10.1093/mnras/106.5.343"
+    },
+    {
+      "scientist": "E. Margaret Burbidge, G. R. Burbidge, William A. Fowler & Fred Hoyle",
+      "year": 1957,
+      "institution": "Kellogg Radiation Laboratory / Cambridge University",
+      "description": {
+        "en": "Published the seminal B2FH paper detailing the complete physics of stellar nucleosynthesis and supernova iron synthesis (Nobel Prize in Physics 1983 to Fowler).",
+        "ur": "مشہور B2FH مقالہ شائع کیا جس نے سپر نووا دھماکوں میں لوہے کی تخلیق اور کائنات میں اس کے پھیلاؤ کا جامع سائنسی نظام پیش کیا۔"
+      },
+      "sourceTitle": "Reviews of Modern Physics",
+      "sourceUrl": "https://doi.org/10.1103/RevModPhys.29.547"
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 57,
+      "ayah": 25,
+      "relevance": {
+        "en": "Explicitly uses the verb 'wa-anzalna al-hadida' (وَأَنزَلْنَا الْحَدِيدَ - 'and We sent down iron'), wherein is great military might (ba'sun shadidun) and myriad benefits for humankind.",
+        "ur": "قرآن کریم نے فرمایا: 'اور ہم نے لوہا اتارا جس میں شدید طاقت اور انسانوں کے لیے بہت سے فائدے ہیں'۔"
+      },
+      "tafsirNote": {
+        "en": "Classical commentators like Al-Razi noted that 'anzalna' can signify divine provision or physical sending down; modern scientists highlight the literal physical descent from stellar explosions.",
+        "ur": "مفسرین نے 'انزلنا' سے نعمت کی فراہمی یا حقیقت میں آسمان سے اتارنے دونوں مفاہیم بیان کیے ہیں۔ سائنسی نقطہ نظر سے لوہے کا آسمان سے زمین پر گرنا ایک ثابت شدہ حقیقت ہے۔"
+      }
+    }
+  ],
+  "hadith": [
+    {
+      "collection": "Sahih al-Bukhari",
+      "bookNumber": 59,
+      "hadithNumber": 3191,
+      "grade": "Sahih",
+      "relevance": {
+        "en": "Underlines the universal creation of celestial and terrestrial provisions according to exact divine wisdom.",
+        "ur": "کائنات کے اجرام اور وسائل کی تخلیق میں الٰہی ترتیب کا ذکر۔"
+      }
+    }
+  ],
+  "scholarlyNote": {
+    "en": "In Arabic rhetoric, 'anzala' (sent down) is sometimes used metaphorically for divine blessings (e.g. cattle in 39:6). However, the specific phrasing with iron gains profound literal depth when paired with astrophysics: iron is the only common terrestrial element whose physical origin requires interstellar ejection from supernova cataclysms.",
+    "ur": "اگرچہ عربی میں 'انزلنا' کا استعمال نعمت پیدا کرنے کے مجازی معنی میں بھی آتا ہے (جیسے چوپایوں کے لیے)، لیکن فلکیاتی علوم کے مطابق لوہے پر اس کا لفظی اور مادی اطلاق بھی سو فیصد سچ ثابت ہوتا ہے کیونکہ زمین خود کبھی لوہا پیدا نہیں کر سکتی تھی۔"
+  },
+  "interpretationStrength": "indicative",
+  "tags": ["physics", "astronomy", "iron", "supernova", "nucleosynthesis", "materials-science"],
+  "relatedTopicIds": ["big-bang-smoke-separation", "mountains-as-stabilizers"]
+}

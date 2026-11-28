@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="128" fill="#1F5C4D"/>
+  <circle cx="256" cy="256" r="210" stroke="#B8964B" stroke-width="6" stroke-dasharray="16 12" opacity="0.6"/>
+  <!-- Open Book Symbol -->
+  <path d="M256 340V160C230 142 195 138 150 138C105 138 70 148 70 148V348C70 348 105 338 150 338C195 338 230 352 256 370C282 352 317 338 362 338C407 338 442 348 442 348V148C442 148 407 138 362 138C317 138 282 142 256 160Z" fill="#FAFAF8" stroke="#B8964B" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Science Atomic Orbit Rings -->
+  <ellipse cx="256" cy="240" rx="90" ry="32" stroke="#B8964B" stroke-width="8" transform="rotate(-30 256 240)"/>
+  <ellipse cx="256" cy="240" rx="90" ry="32" stroke="#B8964B" stroke-width="8" transform="rotate(30 256 240)"/>
+  <circle cx="256" cy="240" r="14" fill="#B8964B"/>
+</svg>

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "physics",
+    "slug": "physics",
+    "title": {
+      "en": "Physics & Mechanics",
+      "ur": "طبیعیات و حرکیات",
+      "ar": "الفيزياء والميكانيكا"
+    },
+    "description": {
+      "en": "Fundamental laws of physical forces, gravity, atomic structures, and celestial motion.",
+      "ur": "طبیعی قوتوں، کششِ ثقل، ایٹمی ساخت اور حرکت کے بنیادی سائنسی قوانین۔"
+    },
+    "iconName": "Atom",
+    "color": "emerald"
+  },
+  {
+    "id": "astronomy",
+    "slug": "astronomy",
+    "title": {
+      "en": "Astronomy & Cosmology",
+      "ur": "فلکیات و علم الہیئت",
+      "ar": "الفلك وعلم الكون"
+    },
+    "description": {
+      "en": "Cosmological origin, expanding universe, celestial orbits, stellar furnaces, and space physics.",
+      "ur": "کائنات کی پیدائش، مسلسل پھیلاؤ، فلکی مدار اور ستاروں کا سائنسی مطالعہ۔"
+    },
+    "iconName": "Sparkles",
+    "color": "blue"
+  },
+  {
+    "id": "biology",
+    "slug": "biology",
+    "title": {
+      "en": "Biology & Zoology",
+      "ur": "حیاتیات و نباتات",
+      "ar": "الأحياء والحيوان"
+    },
+    "description": {
+      "en": "Life sciences, botany, animal navigation, aquatic origin of living organisms, and biological systems.",
+      "ur": "زندہ اجسام، نباتات، حیوانات کی فطری رہنمائی اور پانی سے حیات کے آغاز کا مطالعہ۔"
+    },
+    "iconName": "Eye",
+    "color": "amber"
+  },
+  {
+    "id": "earth-science",
+    "slug": "earth-science",
+    "title": {
+      "en": "Earth Science & Geology",
+      "ur": "ارضیات و موسمیات",
+      "ar": "علوم الأرض والجيولوجيا"
+    },
+    "description": {
+      "en": "Plate tectonics, mountain isostasy, atmospheric layers, and hydrological water cycles.",
+      "ur": "زمین کی ساخت، پہاڑوں کی جڑیں، فضائی تہیں اور بارش کا قدرتی نظام۔"
+    },
+    "iconName": "Globe2",
+    "color": "teal"
+  },
+  {
+    "id": "medicine",
+    "slug": "medicine",
+    "title": {
+      "en": "Medicine & Embryology",
+      "ur": "طب و جنینیات",
+      "ar": "الطب وعلم الأجنة"
+    },
+    "description": {
+      "en": "Human embryogenesis, developmental stages, sensory maturation, and physiological anatomy.",
+      "ur": "انسانی جنین کی تخلیق کے مراحل، اعضاء کی نشوونما اور طبی حقائق۔"
+    },
+    "iconName": "HeartPulse",
+    "color": "rose"
+  },
+  {
+    "id": "oceanography",
+    "slug": "oceanography",
+    "title": {
+      "en": "Oceanography & Hydrology",
+      "ur": "سمندریات و آبی ذخائر",
+      "ar": "علم المحيطات والبحار"
+    },
+    "description": {
+      "en": "Marine haloclines, internal deep-sea waves, surface tension barriers, and ocean strata.",
+      "ur": "سمندری حد فاصل، اندرونی لہریں اور سمندروں کے درمیان نمکیاتی توازن کا سائنسی مطالعہ۔"
+    },
+    "iconName": "Waves",
+    "color": "cyan"
+  }
+]

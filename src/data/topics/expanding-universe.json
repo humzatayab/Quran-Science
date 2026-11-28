@@ -1,0 +1,75 @@
+{
+  "id": "expanding-universe",
+  "slug": "expanding-universe",
+  "category": "astronomy",
+  "title": {
+    "en": "The Expanding Universe",
+    "ur": "کائنات کا مسلسل پھیلاؤ",
+    "ar": "اتساع الكون وتمدده"
+  },
+  "summary": {
+    "en": "Astrophysical cosmology demonstrates that the universe is not static but continuously expanding in metric dimensions.",
+    "ur": "جدید فلکیاتی مشاہدات نے ثابت کیا ہے کہ کائنات جامد نہیں بلکہ خلا کے تمام حصوں میں مسلسل پھیل رہی ہے۔"
+  },
+  "scienceExplanation": {
+    "en": "Prior to the 20th century, physics presumed a static, unmoving cosmos. In the late 1920s, astronomer Edwin Hubble and theoretical physicist Georges Lemaître established that distant galaxies are receding from our vantage point with radial velocities proportional to their distance. This demonstrated that spacetime itself is stretching outwards. In 1998, measurements of distant Type Ia supernovae proved that this cosmological expansion is currently accelerating due to dark energy.",
+    "ur": "بیسویں صدی کے اوائل تک سائنسدان کائنات کو ساکن سمجھتے تھے۔ 1929ء میں ایڈون ہبل اور جارج لیماتر نے ثابت کیا کہ دور دراز کہکشائیں ہم سے تیزی سے دور جا رہی ہیں اور کائنات مسلسل وسیع ہو رہی ہے۔ 1998ء میں سپر نووا کے مشاہدات نے ثابت کیا کہ یہ پھیلاؤ تاریک توانائی (Dark Energy) کی وجہ سے تیز تر ہو رہا ہے۔"
+  },
+  "discovery": [
+    {
+      "scientist": "Edwin Hubble & Georges Lemaître",
+      "year": 1929,
+      "institution": "Mount Wilson Observatory / Carnegie Institution",
+      "description": {
+        "en": "Formulated Hubble's Law by observing Doppler redshift across distant extragalactic nebulae.",
+        "ur": "کہکشاؤں کی روشنی میں ریڈ شفٹ کا مشاہدہ کر کے کائنات کے پھیلاؤ کا قانون دریافت کیا۔"
+      },
+      "sourceTitle": "Proceedings of the National Academy of Sciences (PNAS)",
+      "sourceUrl": "https://doi.org/10.1073/pnas.15.3.168"
+    },
+    {
+      "scientist": "Saul Perlmutter, Brian Schmidt & Adam Riess",
+      "year": 1998,
+      "institution": "Supernova Cosmology Project & High-Z Supernova Search Team",
+      "description": {
+        "en": "Discovered the accelerating expansion of the universe using distant Type Ia supernovae (Nobel Prize in Physics 2011).",
+        "ur": "سپر نووا مشاہدات کے ذریعے کائنات کے پھیلاؤ میں اسراع (Acceleration) دریافت کیا جس پر 2011ء کا نوبل انعام ملا۔"
+      },
+      "sourceTitle": "The Astronomical Journal",
+      "sourceUrl": "https://doi.org/10.1086/300499"
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 51,
+      "ayah": 47,
+      "relevance": {
+        "en": "Uses the active participle 'lamosi'un' (لَمُوسِعُونَ) from the root w-s-', signifying continuous dynamic expansion and vast enlargement of the heaven.",
+        "ur": "لفظ 'لموسعون' اسم فاعل ہے جو عربی قواعد میں مسلسل وسعت اور پھیلانے کے عمل کو بیان کرتا ہے۔"
+      },
+      "tafsirNote": {
+        "en": "Classical commentators like Ibn Kathir and Al-Tabari interpreted this as God having immense vastness and creative capacity. Modern Arabic linguists and exegetes note that the active participle specifically conveys continuous progressive expansion.",
+        "ur": "کلاسیکی مفسرین نے اس سے اللہ کی بے پایاں وسعت اور قدرت مراد لی، جبکہ جدید مفسرین عربی زبان کے نحوی اسلوب کے مطابق اسے کائنات کے مسلسل پھیلاؤ پر دلالت قرار دیتے ہیں۔"
+      }
+    }
+  ],
+  "hadith": [
+    {
+      "collection": "Sahih al-Bukhari",
+      "bookNumber": 59,
+      "hadithNumber": 3191,
+      "grade": "Sahih",
+      "relevance": {
+        "en": "Affirms the cosmological beginning and creation of the universe from a singular divine beginning.",
+        "ur": "کائنات کی ابتدائی تخلیق اور وقت کے آغاز کی طرف اشارہ ہے۔"
+      }
+    }
+  ],
+  "scholarlyNote": {
+    "en": "While the primary message of Surah 51:47 emphasizes divine majesty and unlimited capability, the morphological derivation of 'mūsi'ūn' perfectly corresponds to the cosmic stretching discovered by modern astronomy without violating traditional tafsir principles.",
+    "ur": "اس آیت کا بنیادی پیغام قدرتِ باری تعالیٰ کی وسعت ہے، تاہم لغوی اعتبار سے 'موسعون' کا صیغہ جدید سائنسی مشاہدے کے ساتھ مکمل ہم آہنگ ہے بغیر اس کے کہ کلام میں کوئی غیر فطری تاویل کی جائے۔"
+  },
+  "interpretationStrength": "explicit",
+  "tags": ["astronomy", "cosmology", "hubble", "dark-energy", "expanding-universe"],
+  "relatedTopicIds": ["big-bang-smoke-separation", "gravity-sky-without-pillars"]
+}

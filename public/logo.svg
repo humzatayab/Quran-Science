@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1F5C4D"/>
+      <stop offset="100%" stop-color="#143D33"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5C778"/>
+      <stop offset="50%" stop-color="#B8964B"/>
+      <stop offset="100%" stop-color="#8C6E2A"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F7E7B4" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#B8964B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Squircle Base -->
+  <rect width="512" height="512" rx="128" fill="url(#bgGrad)"/>
+  
+  <!-- Subtle Outer Rim -->
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="none" stroke="url(#goldGrad)" stroke-width="3" opacity="0.4"/>
+
+  <!-- Cosmic Horizon Glow -->
+  <circle cx="256" cy="270" r="140" fill="url(#sunGlow)"/>
+
+  <!-- Celestial Horizon Arcs (Aafaq - The Horizons) -->
+  <path d="M 96 350 Q 256 220 416 350" fill="none" stroke="url(#goldGrad)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M 140 375 Q 256 270 372 375" fill="none" stroke="#E5C778" stroke-width="6" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Geometric 8-point Guiding Star of Science & Wisdom -->
+  <g transform="translate(256, 190)">
+    <!-- Vertical and Horizontal diamond rays -->
+    <path d="M 0 -58 L 14 -14 L 58 0 L 14 14 L 0 58 L -14 14 L -58 0 L -14 -14 Z" fill="url(#goldGrad)"/>
+    <!-- Diagonal rays -->
+    <path d="M 0 -40 L 10 -10 L 40 0 L 10 10 L 0 40 L -10 10 L -40 0 L -10 -10 Z" fill="#F7E7B4" transform="rotate(45)" opacity="0.85"/>
+    <!-- Star Center Core -->
+    <circle cx="0" cy="0" r="7" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Crescent Integration (Reflecting Islamic Heritage & Cosmic Order) -->
+  <path d="M 230 155 A 48 48 0 1 0 290 225 A 40 40 0 1 1 230 155 Z" fill="url(#goldGrad)" opacity="0.3"/>
+
+  <!-- Elegant Horizon Base Beam -->
+  <line x1="160" y1="410" x2="352" y2="410" stroke="url(#goldGrad)" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+</svg>
