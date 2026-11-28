@@ -1,0 +1,198 @@
+{
+  "id": "inheritance-mathematical-fractions",
+  "slug": "inheritance-mathematical-fractions",
+  "category": "math-time",
+  "evidenceType": "mathematical",
+  "title": {
+    "en": "Inheritance Systems & Mathematical Fractions",
+    "ur": "قرآنی وراثت اور کسروں (حصص) کا حسابی نظام",
+    "ar": "علم الفرائض والحساب الكسري الرياضي"
+  },
+  "summary": {
+    "en": "The Quranic inheritance law (Ilm al-Fara'id) establishes an exact closed system of fractional shares (1/2, 1/4, 1/8, 2/3, 1/3, 1/6) whose mathematical solutions historically catalyzed the birth of algebra by al-Khwarizmi.",
+    "ur": "قرآنی احکامِ وراثت (علم الفرائض) کا کسروں (1/2، 1/4، 1/8، 2/3، 1/3، 1/6) پر مبنی دقیق ریاضیاتی نظام، جس کے حسابی حل نے تاریخ میں الخوارزمی کے ہاتھوں علم الجبر (Algebra) کی بنیاد رکھی۔"
+  },
+  "confidenceNotes": {
+    "en": "This study analyzes the mathematical structure, lowest common denominators, and historical role of Islamic inheritance law in the genesis of algebra. It is an educational overview, not a legal or fiqh ruling; consult a qualified Islamic scholar for real-world estate execution.",
+    "ur": "یہ تحقیقی مطالعہ علم الفرائض کی ریاضیاتی ساخت، ذواضعاف اقل اور الجبرا کے تاریخی ارتقاء کی تعلیمی وضاحت ہے، کوئی فقہی یا شرعی فتویٰ نہیں ہے۔ حقیقی ترکے کی تقسیم کے لیے مستند مفتی یا عالمِ دین سے رجوع فرمائیں۔"
+  },
+  "scienceExplanation": {
+    "en": "The mathematical architecture of Islamic inheritance law (Ilm al-Fara'id) is formulated around six canonical fractional values categorized into two geometric series: (1/2, 1/4, 1/8) and (2/3, 1/3, 1/6). To distribute an estate among multiple coexisting beneficiaries, early jurists and mathematicians had to determine the lowest common denominator (LCM) of these combinations—typically yielding bases of 6, 12, or 24. When the sum of allocated fractions exceeds unity (∑ f_i > 1) due to combinations of primary fixed-share heirs (ashab al-furud), the principle of 'Awl (عول, proportional scaling) adjusts the denominator upward (e.g., from 6 to 7, 8, 9, or 10; from 12 to 13, 15, or 17; or from 24 to 27) without altering the relative ratios of the heirs, precisely mirroring modern proportional bankruptcy apportionment. Conversely, when fractions sum to less than unity with no residuary heirs, the principle of Radd (رد) redistributes the remainder proportionally. Historically, the demanding multi-variable linear problems and testamentary bequests (wasaya) arising from these rules directly motivated Muhammad ibn Musa al-Khwarizmi in Baghdad (ca. 820 CE) to systematically formalize the operations of completion (al-jabr) and balancing (al-muqabala), creating the independent science of Algebra.",
+    "ur": "اسلامی قانونِ وراثت (علم الفرائض) کی ریاضیاتی بنیاد چھ مخصوص حسابی کسروں (Fractions) پر رکھی گئی ہے، جو دو جیومیٹرک سلسلوں پر مشتمل ہیں: پہلا سلسلہ (1/2، 1/4، 1/8) اور دوسرا سلسلہ (2/3، 1/3، 1/6)۔ جب ایک ہی ترکے میں مختلف وارثین جمع ہوں تو ان کے درمیان مال کی منصفانہ تقسیم کے لیے ریاضیاتی ذواضعاف اقل (LCM / Lowest Common Denominator) نکالنا لازم ہوتا ہے، جو عموماً 6، 12 یا 24 کی بنیاد پر قائم ہوتا ہے۔ بعض اوقات جب مخصوص قرآنی حصہ داروں (اصحاب الفروض) کے کسروں کا مجموعہ ترکے کی اکائی (1) سے بڑھ جائے، تو صحابۂ کرام (خصوصاً حضرت عمر اور حضرت علیؓ) کے اجماع سے 'عول' (Awl) کا ریاضیاتی اصول نافذ ہوا، جس میں نسبتی تناسب بدلے بغیر مخرج (Denominator) کو بڑھا دیا جاتا ہے (جیسے 6 کو 7 یا 12 کو 13 وغیرہ)۔ یہ طریقہ جدید مالیات میں دیوالیہ پن یا شیئرز کی پرو ریٹا (Pro-rata) کٹوتی کے عین مطابق ہے۔ اسی طرح اگر کچھ مال بچ جائے تو 'رد' (Radd) کے ذریعے اسے نسبتی حساب سے واپس لوٹایا جاتا ہے۔ انہی پیچیدہ حسابی مسائل کے حل کے لیے نویں صدی کے عظیم مسلم ریاضی دان محمد بن موسیٰ الخوارزمی نے بغداد کے بیت الحکمہ میں اپنی تاریخی کتاب تحریر کی جس نے دنیا کو 'الجبر' (Algebra) کا علم عطا کیا۔"
+  },
+  "discovery": [
+    {
+      "scientist": "Muhammad ibn Musa al-Khwarizmi",
+      "year": 820,
+      "institution": "Bayt al-Hikmah (House of Wisdom), Abbasid Baghdad",
+      "description": {
+        "en": "Formalized linear algebraic equations and algorithms in 'Al-Kitab al-Mukhtasar fi Hisab al-Jabr wa'l-Muqabala', dedicating approximately half of the foundational treatise to solving intricate inheritance fractions and testamentary bequests.",
+        "ur": "علم الجبر پر اپنی شہرۂ آفاق کتاب میں الجبرا کے باقاعدہ مساواتی اصول وضع کیے، اور اس کتاب کا تقریباً نصف حصہ قرآنی وراثت، وصیتوں اور کسروں کے پیچیدہ حسابی حل کے لیے مخصوص کیا۔"
+      },
+      "sourceTitle": "Al-Khwarizmi, M. (ca. 820). Al-Kitab al-Mukhtasar fi Hisab al-Jabr wa'l-Muqabala (Trans. F. Rosen, 1831, London: Oriental Translation Fund)."
+    },
+    {
+      "scientist": "Roshdi Rashed",
+      "year": 1994,
+      "institution": "Centre National de la Recherche Scientifique (CNRS), Paris",
+      "description": {
+        "en": "Provided comprehensive academic proof demonstrating how the arithmetic imperatives of Islamic inheritance law served as the primary catalyst for the development of medieval algebra and fractional computation.",
+        "ur": "تاریخی اور سائنسی دستاویزات سے ثابت کیا کہ اسلامی قانونِ وراثت کے کسراتی مطالبات قرون وسطیٰ میں الجبرا اور جدید حسابیات کے ظہور کا بنیادی متحرک محرک بنے۔"
+      },
+      "sourceTitle": "Rashed, R. (1994). The Development of Arabic Mathematics: Between Arithmetic and Algebra. Kluwer Academic Publishers / Springer."
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 4,
+      "ayah": 11,
+      "relevance": {
+        "en": "Defines the exact mathematical partitions for offspring and parents, codifying canonical fractions of 1/2, 2/3, 1/3, and 1/6.",
+        "ur": "اولاد اور والدین کے درمیان ترکے کی تقسیم کے قطعی حسابی حصص مقرر فرماتا ہے جن میں 1/2، 2/3، 1/3 اور 1/6 کی کسریں شامل ہیں۔"
+      }
+    },
+    {
+      "surah": 4,
+      "ayah": 12,
+      "relevance": {
+        "en": "Establishes spousal and maternal sibling shares, introducing binary fractions of 1/2, 1/4, 1/8, and conditional branching based on descendants.",
+        "ur": "میاں بیوی اور اخیافی بہن بھائیوں کے وراثتی حصص قائم کرتا ہے، جس میں 1/2، 1/4 اور 1/8 کی کسریں اولاد کے ہونے یا نہ ہونے کی شرائط کے ساتھ واضح کی گئی ہیں۔"
+      }
+    }
+  ],
+  "hadith": [],
+  "scholarlyNote": {
+    "en": "Classical scholars termed inheritance law 'half of all knowledge' (nisf al-ilm) because it governs the transition of worldly property upon mortality and demands mastery of both sacred text and arithmetic. Jurists like Zayd ibn Thabit, Ali ibn Abi Talib, and later al-Rahbi (author of the famous Rahbiyyah didactic poem on Fara'id) formalized these fractional algorithms centuries before formal algebra entered European curricula.",
+    "ur": "احادیث اور اقوالِ سلف میں علم الفرائض کو 'نصف علم' کہا گیا ہے کیونکہ یہ موت کے بعد اموال کی منتقلی کا انتظام کرتا ہے اور اس میں وحی کے ساتھ ساتھ ریاضی کی مہارت درکار ہوتی ہے۔ حضرت زید بن ثابت، حضرت علی بن ابی طالب، اور بعد میں امام رحبی نے ان اصولوں کو منظوم اور حسابی شکل میں مدون کیا، جو یورپی یونیورسٹیوں میں الجبرا کی آمد سے صدیاں پہلے مسلم دنیا میں پڑھائے جا رہے تھے۔"
+  },
+  "interpretationStrength": "indicative",
+  "scienceStatus": "established",
+  "objections": [
+    {
+      "question": {
+        "en": "Does the legal adjustment known as 'Awl imply that the mathematical fractions in Surah An-Nisa were calculated incorrectly because they can sum to greater than 1?",
+        "ur": "کیا عول کا اصول یہ ظاہر کرتا ہے کہ سورۂ نساء کے حصص کا حسابی مجموعہ 1 سے زیادہ ہو جاتا ہے تو اس میں کوئی حسابی تضاد ہے؟"
+      },
+      "response": {
+        "en": "No; in legal apportionment and fractional arithmetic, prescribed shares define relative proportional entitlements among competing classes of heirs, rather than static pieces of a predetermined single denominator. When multiple primary heirs coexist (such as a husband, mother, and two sisters, whose shares sum to 1/2 + 1/3 + 2/3 = 9/6), the Sahaba unanimously applied 'Awl, which normalizes the fractions by expanding the denominator to the sum of the numerators (9). This maintains exact relative equity among all claimants, identical to modern bankruptcy settlement where creditors receive pro-rata payouts when claims exceed available assets.",
+        "ur": "جی نہیں؛ قانونی اور ریاضیاتی تقسیم میں مقررہ کسریں وارثین کے باہمی استحقاق کا نسبتی تناسب (Ratio) ظاہر کرتی ہیں۔ جب ایک ہی صورت میں شوہر (1/2)، ماں (1/3) اور دو بہنیں (2/3) جمع ہوں تو ان کا مجموعہ 9/6 بنتا ہے۔ صحابۂ کرام نے کامل اجماع سے 'عول' نافذ کیا جس میں مخرج کو 6 سے بڑھا کر 9 کر دیا جاتا ہے۔ اس سے تمام وارثوں کا باہمی تناسب بالکل برقرار رہتا ہے اور ہر ایک کے حصے میں یکساں شرح سے کمی ہوتی ہے، بالکل اسی طرح جیسے جدید قانون میں اگر قرض زیادہ اور جائیداد کم ہو تو تمام قرض خواہوں کو پرو ریٹا شرح سے ادائیگی کی جاتی ہے۔"
+      }
+    },
+    {
+      "question": {
+        "en": "Why does a son receive twice the share of a daughter in verse 4:11?",
+        "ur": "سورۂ نساء (4:11) میں بیٹے کا حصہ بیٹی کے مقابلے میں دوگنا کیوں رکھا گیا ہے؟"
+      },
+      "response": {
+        "en": "In Islamic jurisprudence, inheritance shares are intrinsically coupled with mandatory financial obligations (Nafaqah). A Muslim male is legally mandated to financially maintain his wife, children, elderly parents, and unmarried sisters throughout his entire life, whereas a Muslim female retains 100% independent ownership of her inheritance and earnings with zero mandatory financial maintenance obligations towards anyone. Furthermore, in over thirty distinct estate scenarios documented in Fara'id literature, a female inherits an equal share to a male, inherits more than a male, or inherits while a corresponding male heir receives nothing.",
+        "ur": "اسلامی معاشیات اور شریعت میں وراثت کا تعلق مالی ذمہ داریوں (نفقہ) سے براہِ راست جڑا ہوا ہے۔ شریعت میں مرد پر بیوی، بچوں، بوڑھے والدین اور غیر شادی شدہ بہنوں کا تمام تر مالی خرچ اٹھانا شرعاً فرض ہے، جبکہ عورت کی کمائی اور وراثت پر کسی دوسرے کا کوئی حق نہیں ہوتا اور اس پر کسی کا نفقہ لازم نہیں۔ مزید برآں، علم الفرائض کے 30 سے زائد ایسے نقشے ہیں جہاں عورت مرد کے برابر وراثت پاتی ہے، یا مرد سے زیادہ پاتی ہے، یا عورت کو حصہ ملتا ہے اور مرد محروم رہتا ہے۔"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "faraid-q1",
+      "question": {
+        "en": "Which historic foundational branch of mathematics was developed systematically by al-Khwarizmi to solve complex Quranic inheritance shares?",
+        "ur": "قرآنی وراثت اور کسروں کے پیچیدہ حسابی مسائل کو حل کرنے کے لیے الخوارزمی نے منظم طور پر ریاضی کی کون سی بنیادی شاخ ایجاد کی؟"
+      },
+      "options": [
+        {
+          "en": "Algebra (Al-Jabr wa'l-Muqabala)",
+          "ur": "علم الجبر (Algebra)"
+        },
+        {
+          "en": "Differential Calculus",
+          "ur": "ڈفرینشل کیلکولس"
+        },
+        {
+          "en": "Quantum Mechanics",
+          "ur": "کوانٹم میکینکس"
+        },
+        {
+          "en": "Analytical Geometry",
+          "ur": "تجزیاتی جیومیٹری"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Al-Khwarizmi explicitly stated in his introduction that his treatise was designed to solve practical calculation needs, prominently including estate distribution and fractional bequests.",
+        "ur": "الخوارزمی نے اپنی کتاب کے دیباچے میں واضح لکھا کہ اس علم کا ایک بڑا مقصد وراثت اور وصیتوں کے حسابی مسائل کا آسان اور منظم حل فراہم کرنا ہے۔"
+      }
+    },
+    {
+      "id": "faraid-q2",
+      "question": {
+        "en": "What does the mathematical principle of 'Awl (عول) accomplish when the sum of prescribed inheritance fractions exceeds 1?",
+        "ur": "علم الفرائض میں 'عول' کا ریاضیاتی اصول کیا کرتا ہے جب مقررہ کسروں کا مجموعہ ترکے کی اکائی (1) سے بڑھ جائے؟"
+      },
+      "options": [
+        {
+          "en": "Proportionally expands the common denominator, distributing the deficit fairly across all heirs without changing their relative ratios",
+          "ur": "مخرج کو نسبتی طور پر بڑھا دیتا ہے، جس سے وارثین کے باہمی تناسب کو بدلے بغیر کمی سب پر یکساں شرح سے تقسیم ہو جاتی ہے"
+        },
+        {
+          "en": "Cancels the shares of all female beneficiaries",
+          "ur": "خواتین کے تمام حصص منسوخ کر دیتا ہے"
+        },
+        {
+          "en": "Disregards the Quranic fractions completely",
+          "ur": "قرآنی کسروں کو مکمل طور پر نظر انداز کر دیتا ہے"
+        },
+        {
+          "en": "Gives the entire estate to the state treasury",
+          "ur": "سارا ترکہ سرکاری خزانے میں جمع کرا دیتا ہے"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "'Awl scales up the denominator to match the sum of numerators, ensuring exact proportional deficit distribution, precisely like modern pro-rata bankruptcy law.",
+        "ur": "عول کے تحت مخرج کو شمار کنندگان کے مجموعے کے برابر کر دیا جاتا ہے، جس سے ہر وارث کو اس کے استحقاق کے عین تناسب سے ترکہ ملتا ہے۔"
+      }
+    },
+    {
+      "id": "faraid-q3",
+      "question": {
+        "en": "Which of the following represents the two primary geometric sequences of fractions specified in Surah An-Nisa?",
+        "ur": "سورۂ نساء میں بیان کردہ وراثت کے چھ بنیادی حصص کن دو حسابی سلسلوں پر مشتمل ہیں؟"
+      },
+      "options": [
+        {
+          "en": "(1/2, 1/4, 1/8) and (2/3, 1/3, 1/6)",
+          "ur": "(1/2، 1/4، 1/8) اور (2/3، 1/3، 1/6)"
+        },
+        {
+          "en": "(1/5, 1/10, 1/20) and (1/7, 1/14, 1/21)",
+          "ur": "(1/5، 1/10، 1/20) اور (1/7، 1/14، 1/21)"
+        },
+        {
+          "en": "(1/3, 1/9, 1/27) and (1/2, 1/4, 1/16)",
+          "ur": "(1/3، 1/9، 1/27) اور (1/2، 1/4، 1/16)"
+        },
+        {
+          "en": "(1/10, 2/10, 3/10) and (4/10, 5/10, 6/10)",
+          "ur": "(1/10، 2/10، 3/10) اور (4/10، 5/10، 6/10)"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The six canonical Quranic shares (al-furud al-muqaddarah) are divided into the halving sequence (1/2, 1/4, 1/8) and the two-thirds halving sequence (2/3, 1/3, 1/6).",
+        "ur": "قرآنی اصحاب الفروض کے چھ مخصوص حصص نصف کا سلسلہ (1/2، 1/4، 1/8) اور دو تہائی کا سلسلہ (2/3، 1/3، 1/6) ہیں۔"
+      }
+    }
+  ],
+  "tags": [
+    "inheritance",
+    "mathematics",
+    "fractions",
+    "algebra",
+    "faraid",
+    "al-khwarizmi"
+  ],
+  "relatedTopicIds": [
+    "lunar-calendar-twelve-months"
+  ],
+  "learningPathIds": [
+    "math-time-balance"
+  ]
+}

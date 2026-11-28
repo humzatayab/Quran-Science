@@ -1,0 +1,213 @@
+{
+  "id": "ecological-balance-mizan",
+  "slug": "ecological-balance-mizan",
+  "category": "environment",
+  "evidenceType": "scientific",
+  "title": {
+    "en": "Cosmic & Ecological Balance (Al-Mizan)",
+    "ur": "کائناتی اور ماحولیاتی توازن (المیزان)",
+    "ar": "الميزان البيئي والتوازن الكوني"
+  },
+  "summary": {
+    "en": "The Quranic paradigm of 'Al-Mizan' (the cosmic and terrestrial balance) and 'Mawzun' (everything created in measured equilibrium), prefiguring ecological homeostasis, biogeochemical cycles, and the perils of anthropocentric environmental degradation.",
+    "ur": "قرآنی تصورِ 'میزان' (کائناتی و ارضی توازن) اور ہر شے کا 'موزون' (مقررہ ناپ اور توازن) پر پیدا ہونا، جو ماحولیاتی توازن (Ecological Homeostasis) اور حیاتیاتی چکروں کے سائنسی حقائق کی عکاسی کرتا ہے۔"
+  },
+  "scienceExplanation": {
+    "en": "In modern ecology and Earth systems science, ecological balance refers to dynamic equilibrium (homeostasis) within ecosystems, where biological communities, energy flows, and abiotic chemical cycles operate in sustainable equilibrium. Biogeochemical cycles—most notably the carbon cycle, nitrogen cycle, phosphorus cycle, and global hydrological cycle—maintain precise atmospheric and oceanic stoichiometry necessary for biosphere survival. Trophic cascades and predator-prey dynamics regulate population densities, preventing catastrophic species depletion or boom-and-bust ecosystem collapse. The Quran repeatedly asserts that God established the cosmos upon a precise balance ('al-mizan' in 55:7) and warned humanity not to transgress or violate this equilibrium (55:8–9), while emphasizing that Earth produces all flora in measured, balanced proportions ('mawzun' in 15:19). Modern planetary boundary science confirms that when human industrial activity transgresses these natural thresholds (through deforestation, biodiversity loss, chemical pollution, and greenhouse gas disruption), the systemic homeostatic balance unravels, causing desertification, ocean acidification, and climate chaos.",
+    "ur": "جدید ایکولوجی اور زمینی علوم میں ماحولیاتی توازن (Ecological Equilibrium) اس متحرک اور مستحکم نظام کو کہتے ہیں جس کے تحت جاندار، توانائی کا بہاؤ اور کیمیائی اجزاء ایک پائیدار توازن میں رہتے ہیں۔ زمین پر کاربن، نائٹروجن، فاسفورس اور پانی کے چکر (Biogeochemical Cycles) فضا اور سمندروں کے کیمیائی تناسب کو بالکل متوازن رکھتے ہیں تاکہ حیات برقرار رہ سکے۔ فوڈ چین اور شکاری و شکار کے تعلقات کسی بھی نسل کو ضرورت سے زیادہ بڑھنے یا مٹ جانے سے روکتے ہیں۔ قرآن مجید بار بار یہ حقیقت بیان فرماتا ہے کہ اللہ تعالیٰ نے کائنات کو ایک قطعی توازن (المیزان) پر قائم فرمایا (سورۂ رحمن 55:7) اور انسان کو تاکیدی حکم دیا کہ اس میزان اور توازن میں حد سے تجاوز نہ کرو اور نہ اس میں بگاڑ پیدا کرو (55:8-9)، نیز زمین سے ہر نباتات کو ایک معین اور ناپے تلے اندازے (موزون) سے پیدا فرمایا (سورۂ حجر 15:19)۔ عصرِ حاضر میں ماحولیاتی سائنس نے ثابت کیا ہے کہ جب انسان جنگلات کی بے دریغ کٹائی، زہریلی گیسوں کے اخراج اور سمندری آلودگی کے ذریعے اس فطری توازن کو توڑتا ہے تو اس کا نتیجہ موسمیاتی تغیر اور قدرتی آفات کی صورت میں بھگتنا پڑتا ہے۔"
+  },
+  "discovery": [
+    {
+      "scientist": "Eugene P. Odum",
+      "year": 1971,
+      "institution": "University of Georgia, Institute of Ecology",
+      "description": {
+        "en": "Pioneered foundational concepts of ecosystem ecology, demonstrating how biogeochemical cycles, energy flow thermodynamics, and feedback loops sustain dynamic ecological homeostasis.",
+        "ur": "ایکولوجی کی بنیادی کتاب میں ثابت کیا کہ کس طرح حیاتیاتی کیمیائی چکر اور خود کار توازن ماحولیاتی نظاموں کو تباہی سے بچا کر متوازن رکھتے ہیں۔"
+      },
+      "sourceTitle": "Odum, E. P. (1971). Fundamentals of Ecology (3rd ed.). W.B. Saunders Company."
+    },
+    {
+      "scientist": "Johan Rockström & Will Steffen et al.",
+      "year": 2009,
+      "institution": "Stockholm Resilience Centre, Stockholm University",
+      "description": {
+        "en": "Identified and quantified nine planetary boundaries (biophysical thresholds) regulating Earth system resilience, warning that transgressing these balances destabilizes the global biosphere.",
+        "ur": "زمین کے نو اہم قدرتی ماحولیاتی توازنوں (پلانیٹری باؤنڈریز) کی پیمائش کی اور خبردار کیا کہ ان توازنوں کی خلاف ورزی عالمی آب و ہوا کو ناقابل تلافی نقصان پہنچائے گی۔"
+      },
+      "sourceTitle": "Rockström, J., et al. (2009). Planetary Boundaries: Exploring the Safe Operating Space for Humanity. Ecology and Society, 14(2), 32."
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 55,
+      "ayah": 7,
+      "relevance": {
+        "en": "Affirms that God raised the celestial firmament and established within creation the universal principle of balance (al-Mizan).",
+        "ur": "بیان فرماتا ہے کہ اللہ نے آسمان کو بلند فرمایا اور کائنات میں عدل اور توازن (المیزان) کو قائم کیا۔"
+      }
+    },
+    {
+      "surah": 55,
+      "ayah": 8,
+      "relevance": {
+        "en": "Issues an explicit moral and physical injunction commanding humanity never to transgress or destabilize this balance.",
+        "ur": "انسان کو تاکیدی حکم دیتا ہے کہ اس کائناتی توازن میں کسی صورت حد سے تجاوز نہ کرو۔"
+      }
+    },
+    {
+      "surah": 55,
+      "ayah": 9,
+      "relevance": {
+        "en": "Directs the establishment of justice and equitable weight, forbidding actions that compromise or diminish the balance.",
+        "ur": "انصاف کے ساتھ تول قائم کرنے کا حکم دیتا ہے اور توازن میں کمی اور بگاڑ پیدا کرنے سے منع فرماتا ہے۔"
+      }
+    },
+    {
+      "surah": 15,
+      "ayah": 19,
+      "relevance": {
+        "en": "Describes the terrestrial ecosystem, stating that the Earth was spread, anchored with mountains, and caused to produce every living vegetation in exact measured proportion (mawzun).",
+        "ur": "زمین کے ماحولیاتی نظام کا ذکر کرتے ہوئے فرماتا ہے کہ ہم نے زمین میں ہر نباتات کو ایک مقررہ اور متوازن ناپ (موزون) کے ساتھ اگایا۔"
+      }
+    }
+  ],
+  "hadith": [],
+  "scholarlyNote": {
+    "en": "Classical commentators such as Al-Tabari and Ibn Kathir explained 'al-mizan' in Surah Ar-Rahman as universal justice and cosmic order (al-adl), signifying that God created every component of the universe in exact measure and harmony. Contemporary environmental theologians highlight that 'al-mizan' provides a profound Islamic ecological ethic: humans as vicegerents (khulafa') are divinely commanded to preserve this harmony rather than exploit natural resources to the point of systemic ruin.",
+    "ur": "امام طبری اور حافظ ابن کثیر فرماتے ہیں کہ سورۂ رحمن میں 'المیزان' سے مراد کائناتی عدل اور کامل نظم ہے، یعنی اللہ نے کائنات کی ہر مخلوق اور ہر نظام کو عین ناپ تول اور توازن کے ساتھ پیدا کیا ہے۔ معاصر اسلامی محققین نے واضح کیا ہے کہ یہ آیات اسلامی ماحولیاتی اخلاقیات کی بنیادی اساس ہیں: انسان بحیثیت خلیفۃ الارض اس توازن کا امین ہے اور اسے زمین کے قدرتی وسائل اور حیاتیاتی نظام کو برباد کرنے کی قطعی ممانعت ہے۔"
+  },
+  "interpretationStrength": "indicative",
+  "scienceStatus": "established",
+  "objections": [
+    {
+      "question": {
+        "en": "Do natural ecosystems maintain a static, delicate balance, or are they constantly shifting and subject to violent disturbances?",
+        "ur": "کیا قدرتی ماحولیاتی نظام کسی ساکت و نازک توازن میں رہتے ہیں یا وہ طوفانوں اور زلزلوں جیسے قدرتی حوادث سے مسلسل بدلتے رہتے ہیں؟"
+      },
+      "response": {
+        "en": "Modern ecological science clarifies that ecosystem balance is not a fragile, rigid static state, but a dynamic equilibrium governed by resilient feedback loops. Ecosystems naturally absorb forest fires, volcanic cycles, and seasonal shifts through regenerative adaptations. The Quranic term 'mawzun' (measured, proportioned) precisely conveys this resilient proportion. It is persistent anthropogenic over-extraction and toxic emissions that overwhelm these feedback mechanisms, causing systemic collapse.",
+        "ur": "جدید ماحولیاتی سائنس واضح کرتی ہے کہ ایکولوجیکل توازن کوئی ساکت یا جامد حالت نہیں بلکہ ایک متحرک توازن (Dynamic Equilibrium) ہے جو قدرتی تبدیلیوں (جیسے موسمی اتار چڑھاؤ یا قدرتی آگ) کو اپنے لچکدار نظام سے سنبھال لیتا ہے۔ قرآنی لفظ 'موزون' (ناپا تلا، متناسب) اسی لچکدار توازن کو ظاہر کرتا ہے۔ خرابی تب پیدا ہوتی ہے جب انسان اپنی خود غرضی اور بے تحاشا آلودگی کے ذریعے اس توازن کے برداشت کرنے کی حد کو توڑ دیتا ہے۔"
+      }
+    },
+    {
+      "question": {
+        "en": "Did classical commentators interpret 'mizan' exclusively as a commercial measuring scale for merchants?",
+        "ur": "کیا قدیم مفسرین نے سورۂ رحمن میں 'میزان' سے مراد صرف دکانداروں کی ترازو لی تھی؟"
+      },
+      "response": {
+        "en": "No; classical authorities like Ibn Abbas, Mujahid, and al-Qurtubi noted that while verse 9 applies the principle to social commerce (justice in weighing), verse 7 references the cosmic balance placed concurrently with the heavens ('and the heaven He raised and imposed the balance'). Thus, justice in human trade is the ethical microcosm of the grand cosmological and biological equilibrium established by God across the universe.",
+        "ur": "جی نہیں؛ حضرت عبداللہ بن عباس، مجاہد اور علامہ قرطبی نے واضح کیا کہ آیت 9 میں اگرچہ تجارتی ترازو میں ناپ تول کا ذکر ہے، مگر آیت 7 میں آسمانوں کے ساتھ جس میزان کا ذکر ہے وہ کائناتی اور آفاقی عدل و توازن ہے۔ یعنی انسانی تجارت میں دیانت داری دراصل کائنات کے اس عظیم ماحولیاتی اور فلکیاتی توازن کا ہی ایک عملی عکس ہے۔"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "mizan-q1",
+      "question": {
+        "en": "In ecology and Earth science, what term describes the dynamic self-regulating stability maintained by natural ecosystems and biogeochemical cycles?",
+        "ur": "ماحولیاتی سائنس میں قدرتی نظاموں اور حیاتیاتی چکروں کے ذریعے قائم رہنے والے متحرک خود کار توازن کو کیا کہا جاتا ہے؟"
+      },
+      "options": [
+        {
+          "en": "Ecological homeostasis / Dynamic equilibrium",
+          "ur": "ماحولیاتی ہومیوسٹاسس / متحرک توازن (Dynamic Equilibrium)"
+        },
+        {
+          "en": "Thermodynamic stagnation",
+          "ur": "تھرموڈائنامک جمود"
+        },
+        {
+          "en": "Atmospheric combustion",
+          "ur": "فضائی احتراق"
+        },
+        {
+          "en": "Linear entropy acceleration",
+          "ur": "خطی انٹروپی کا پھیلاؤ"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Ecological homeostasis is the capacity of ecosystems to maintain functional stability through internal negative feedback mechanisms.",
+        "ur": "ماحولیاتی ہومیوسٹاسس وہ صلاحیت ہے جس کے تحت قدرتی نظام اپنے اندرونی فیڈ بیک کے ذریعے مستقل توازن برقرار رکھتے ہیں۔"
+      }
+    },
+    {
+      "id": "mizan-q2",
+      "question": {
+        "en": "What Arabic word is used in Surah Al-Hijr (15:19) to describe the measured, proportioned creation of plants and resources upon the earth?",
+        "ur": "سورۂ حجر (15:19) میں زمین پر اگنے والی نباتات کے متوازن اور نپے تلے اندازے کے لیے کون سا قرآنی لفظ استعمال ہوا ہے؟"
+      },
+      "options": [
+        {
+          "en": "Mawzun (مَوْزُون - measured, well-balanced)",
+          "ur": "مَوْزُون (ناپا تلا، متوازن)"
+        },
+        {
+          "en": "Majnoon (مَجْنُون)",
+          "ur": "مجنون"
+        },
+        {
+          "en": "Ma'loom (مَعْلُوم)",
+          "ur": "معلوم"
+        },
+        {
+          "en": "Manqool (مَنْقُول)",
+          "ur": "منقول"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The verse states: 'wa-anbatna feeha min kulli shay'in mawzun' (and We caused to grow therein of everything well-balanced / in measured proportion).",
+        "ur": "قرآن کریم کا ارشاد ہے: 'وَأَنۢبَتْنَا فِيهَا مِن كُلِّ شَىْءٍۢ مَّوْزُونٍۢ' یعنی ہم نے زمین میں ہر چیز متوازن اور ناپ تول کے ساتھ اگائی۔"
+      }
+    },
+    {
+      "id": "mizan-q3",
+      "question": {
+        "en": "What explicit moral and stewardship injunction is given regarding the balance in Surah Ar-Rahman (55:8)?",
+        "ur": "سورۂ رحمن (55:8) میں کائناتی توازن (میزان) کے بارے میں انسان کو کیا اخلاقی حکم دیا گیا ہے؟"
+      },
+      "options": [
+        {
+          "en": "That you not transgress or disrupt within the balance",
+          "ur": "کہ توازن اور میزان میں حد سے تجاوز نہ کرو"
+        },
+        {
+          "en": "That you exploit natural resources without limit",
+          "ur": "کہ قدرتی وسائل کو بغیر کسی پابندی کے استعمال کرو"
+        },
+        {
+          "en": "That you build artificial weather controls",
+          "ur": "کہ مصنوعی موسمی کنٹرول بناؤ"
+        },
+        {
+          "en": "That you disregard planetary feedback loops",
+          "ur": "کہ قدرتی فیڈ بیک کو نظر انداز کرو"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Surah Ar-Rahman (55:8) commands: 'Alla tatghaw fil-mizan' (That you not transgress within the balance).",
+        "ur": "سورۂ رحمن میں صریح حکم ہے: 'أَلَّا تَطْغَوْا۟ فِى ٱلْمِيزَانِ' یعنی میزان میں حد سے آگے نہ بڑھو۔"
+      }
+    }
+  ],
+  "tags": [
+    "environment",
+    "ecology",
+    "balance",
+    "mizan",
+    "biodiversity",
+    "sustainability",
+    "homeostasis"
+  ],
+  "relatedTopicIds": [
+    "plants-seeds-germination",
+    "hydrological-water-cycle"
+  ],
+  "learningPathIds": [
+    "math-time-balance",
+    "nature-creation"
+  ]
+}

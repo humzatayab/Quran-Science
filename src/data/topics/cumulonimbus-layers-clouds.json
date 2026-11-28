@@ -1,0 +1,189 @@
+{
+  "id": "cumulonimbus-layers-clouds",
+  "slug": "cumulonimbus-layers-clouds",
+  "category": "earth-science",
+  "evidenceType": "scientific",
+  "title": {
+    "en": "Cumulonimbus Clouds, Hail & Lightning Electrification",
+    "ur": "کمولونمبس بادل، ژالہ باری (اولے) اور بجلی کا کوندنا",
+    "ar": "سحب الركام، البَرَد والكهرباء الرعدية"
+  },
+  "summary": {
+    "en": "The Quranic depiction of convective cloud dynamics: low-level driving, horizontal coalescence, vertical stacking into mountainous masses (rukam), supercooled hail generation, and intra-cloud lightning charge transfer.",
+    "ur": "قرآن مجید میں بارش کے طوفانی بادلوں کا اعجاز نما بیان: بادلوں کا چلنا، آپس میں جڑنا، پہاڑ نما تہوں (رکاما) میں بلند ہونا، اولوں کی تخلیق اور گرج چمک کی برقی رو کا پیدا ہونا۔"
+  },
+  "scienceExplanation": {
+    "en": "In physical meteorology and cloud physics, cumulonimbus (thunderstorm) clouds are the only cloud systems capable of producing hail and lightning. Their formation follows the precise stages outlined in Quran 24:43: (1) Initial wind convergence drives small cumulus clouds together ('yuzji sahaban'); (2) Coalescence merges these isolated updraft cells into a consolidated convective system ('yu'allifu baynahu'); (3) Powerful vertical updrafts—often exceeding 30 to 40 meters per second—stack water droplets and moisture vertically into a towering, mountainous mass ('yaj'aluhu rukaman'), frequently reaching 12 to 18 kilometers into the tropopause, visually and structurally resembling titanic mountain peaks ('jibal'). Within the sub-freezing upper chambers of these cloud mountains (temperatures dropping below -40°C), supercooled liquid water freezes onto ice embryos to generate concentric layers of hail ('barad'). As graupel (soft hail) and hail pellets collide with ascending lighter ice crystals in the presence of supercooled droplets, an electric charge separation occurs via the non-inductive thermoelectric mechanism: the descending heavier hail acquires a negative charge while the rising ice crystals acquire a positive charge. This monumental dipole polarization produces electrostatic potential differences exceeding hundreds of millions of volts, discharging as blinding lightning bolts ('sana barqihi') that momentarily blind observers.",
+    "ur": "طبیعی موسمیات (Physical Meteorology) اور کلاؤڈ فزکس میں 'کمولونمبس' (Cumulonimbus) وہ طوفانی بادل ہیں جو ژالہ باری (اولے) اور آسمانی بجلی پیدا کرتے ہیں۔ ان کی تشکیل بالکل انہی مراحل سے گزرتی ہے جو سورۂ نور (24:43) میں بیان ہوئے ہیں: (1) ابتدائی ہوائیں بکھرے ہوئے چھوٹے بادلوں کو آگے دھکیلتی ہیں ('يُزْجِى سَحَابًا')؛ (2) پھر یہ بادل آپس میں مل کر ایک مشترکہ کلاؤڈ سسٹم بناتے ہیں ('يُؤَلِّفُ بَيْنَهُ')؛ (3) طاقتور عمودی ہوائی جھکڑ (Updrafts)—جن کی رفتار 100 کلومیٹر فی گھنٹہ سے تجاوز کر جاتی ہے—پانی کے بخارات کو اوپر اٹھا کر تہہ در تہہ بٹھاتے ہیں جس سے وہ بادل ایک گھنے پہاڑ کی طرح بلند ہو جاتا ہے ('يَجْعَلُهُ رُكَامًا')، اور یہ بادل فضا میں 12 سے 18 کلومیٹر اونچائی تک جا پہنچتے ہیں جہاں وہ ہوائی جہاز یا بلندی سے بالکل برفیلے پہاڑوں جیسے دکھائی دیتے ہیں ('جِبَالٍ فِيهَا مِن بَرَدٍ')۔ منفی 40 ڈگری سینٹی گریڈ کی بلندی پر شدید سرد پانی کے قطرے برف بن کر اولوں (Hail) میں ڈھلتے ہیں۔ جب یہ وزنی اولے نیچے گرتے ہوئے اوپر اٹھنے والی ہلکی برف کے ذرات سے ٹکراتے ہیں تو برقی چارج الگ ہو جاتا ہے: اولوں پر منفی اور ہلکے ذرات پر مثبت چارج جمع ہو جاتا ہے۔ اس کے نتیجے میں کروڑوں وولٹ کی طاقتور آسمانی بجلی چمکتی ہے جس کی روشنی آنکھوں کو خیرہ کر دیتی ہے ('سَنَا بَرْقِهِ يَذْهَبُ بِٱلْأَبْصَٰرِ')۔"
+  },
+  "discovery": [
+    {
+      "scientist": "John M. Wallace & Peter V. Hobbs",
+      "year": 2006,
+      "institution": "University of Washington / Academic Press",
+      "description": {
+        "en": "Provided comprehensive microphysical analysis of convective cloud vertical development, graupel/hail stone accretion thermodynamics, and non-inductive charge separation in thunderstorms.",
+        "ur": "کلاؤڈ فزکس میں بادلوں کی عمودی بلندی، اولوں کے بننے کے عمل اور گرج چمک کے دوران چارج کی برقی تقسیم کے سائنسی قوانین واضح کیے۔"
+      },
+      "sourceTitle": "Wallace, J. M., & Hobbs, P. V. (2006). Atmospheric Science: An Introductory Survey (2nd ed.). Academic Press / Elsevier."
+    },
+    {
+      "scientist": "C. Donald Ahrens & Robert Henson",
+      "year": 2018,
+      "institution": "American Meteorological Society / Cengage Learning",
+      "description": {
+        "en": "Empirically documented cumulonimbus convective anvil dynamics, demonstrating how ice-graupel collisions generate multi-megavolt electrostatic differentials leading to optical lightning flashes.",
+        "ur": "سیٹلائٹ اور راڈار کے مشاہدات سے ثابت کیا کہ کس طرح طوفانی بادلوں کے اندر برف اور اولوں کی باہمی رگڑ سے شدید بجلی کے جھٹکے اور چمک پیدا ہوتی ہے۔"
+      },
+      "sourceTitle": "Ahrens, C. D., & Henson, R. (2018). Meteorology Today: An Introduction to Weather, Climate, and the Environment (12th ed.). Cengage Learning."
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 24,
+      "ayah": 43,
+      "relevance": {
+        "en": "Chronicles the sequential physics of storm cloud formation: gentle driving, coalescence, vertical stacking into a dense mass (rukam), hail originating from mountainous vertical cloud towers, and blinding lightning flash.",
+        "ur": "طوفانی بادلوں کی مرحلہ وار تشکیل بیان فرماتا ہے: بادلوں کا رواں ہونا، آپس میں جڑنا، تہہ بہ تہہ انبار (رکام) بننا، پہاڑ نما بادلوں سے اولے برسنا اور بصارت کو خیرہ کر دینے والی بجلی چمکنا۔"
+      }
+    }
+  ],
+  "hadith": [],
+  "scholarlyNote": {
+    "en": "Classical commentators such as Fakhr al-Din al-Razi, al-Qurtubi, and Ibn Kathir noted that 'min jibal' (from mountains) has two valid linguistic and interpretive meanings in Arabic: either that God sends down hail in vast quantities resembling mountain loads, or that the clouds themselves in the high atmosphere take on the literal, colossal shape and scale of white mountains towering into the sky. Modern aviation, satellite meteorology, and radar imaging demonstrate that both senses are physically true: cumulonimbus incus clouds are massive vertical atmospheric mountains reaching the stratosphere, and they are the sole source of destructive hail storms.",
+    "ur": "امام فخر الدین رازی اور علامہ قرطبی فرماتے ہیں کہ آیت میں 'مِن جِبَالٍ فِيهَا مِن بَرَدٍ' کے دو فصیح مفہوم ہیں: ایک یہ کہ اللہ تعالیٰ پہاڑوں جتنی کثیر مقدار میں اولے برساتا ہے، اور دوسرا یہ کہ خود وہ بادل آسمان کی وسعتوں میں بلند و بالا پہاڑوں کی شکل اختیار کر لیتے ہیں۔ جدید ہوابازی، سیٹلائٹ تصاویر اور راڈار نے ثابت کیا ہے کہ یہ دونوں باتیں حقیقت ہیں: کمولونمبس بادل درحقیقت فضا میں 15 کلومیٹر اونچے برفانی پہاڑ ہی ہوتے ہیں جن کی چوٹیوں پر اولے جنم لیتے ہیں۔"
+  },
+  "interpretationStrength": "indicative",
+  "scienceStatus": "established",
+  "objections": [
+    {
+      "question": {
+        "en": "Could any ancient observer looking at distant clouds have guessed that thunderclouds look like white mountains without modern meteorological instruments?",
+        "ur": "کیا قدیم دور کا کوئی بھی انسان دور افق پر نظر آنے والے بادلوں کو دیکھ کر یہ اندازہ نہیں لگا سکتا تھا کہ بادل پہاڑ جیسے دکھائی دیتے ہیں؟"
+      },
+      "response": {
+        "en": "While the visual silhouette of distant cumulus clouds can look billowy from the ground, verse 24:43 uniquely articulates the internal physics and exact microphysical causality: first wind convergence, then horizontal merging, then vertical stacking into dense strata (rukam), precipitation emerging from within the core, and specifically that hail generates from these mountain-like upper freezing altitudes. Ancient mythologies routinely attributed hail and thunder to clashing pagan deities or celestial chariots; the Quran uniquely describes it as an orderly, thermodynamic physical sequence.",
+        "ur": "اگرچہ دور سے بادلوں کا ابھار دیکھا جا سکتا ہے، لیکن سورۂ نور کی آیت 43 بادلوں کے صرف بیرونی منظر پر نہیں بلکہ ان کی اندرونی میکانیات کی درست ترتیب پر روشنی ڈالتی ہے: پہلے ہوا سے آگے بڑھنا، پھر باہم جڑنا، پھر عمودی رخ پر انبار (رکام) بن کر فضا میں چڑھنا، اور خاص طور پر ان پہاڑ نما بلندیوں سے ہی اولوں کا خارج ہونا۔ قدیم دنیا میں اولوں اور بجلی کو دیوتاؤں کے غضب یا جنگ سے تشبیہ دی جاتی تھی، جبکہ قرآن نے اسے ایک مکمل قدرتی، طبعی اور سائنسی مرحلہ وار عمل کے طور پر پیش کیا۔"
+      }
+    },
+    {
+      "question": {
+        "en": "Does lightning only occur when hail is present in a cloud?",
+        "ur": "کیا آسمانی بجلی صرف اسی وقت کوندتی ہے جب بادل میں اولے موجود ہوں؟"
+      },
+      "response": {
+        "en": "In physical meteorology, intense cloud-to-ground lightning requires non-inductive charge separation between colliding ice particles (graupel and ice crystals) within the mixed-phase zone of a cloud where supercooled liquid water is present. Warm clouds without frozen ice particles almost never generate lightning discharges. Thus, the direct textual pairing in verse 24:43 of hail-bearing cloud mountains and blinding lightning flashes aligns precisely with the modern scientific understanding that ice/graupel collisions are the fundamental engine of thunderstorm electrification.",
+        "ur": "موسمیاتی طبیعیات میں یہ ثابت شدہ اصول ہے کہ آسمانی بجلی بننے کے لیے بادل کے اندر برف اور اولوں (Graupel) کا باہمی ٹکراؤ اور منفی درجہ حرارت لازمی شرط ہے۔ جن گرم بادلوں میں برف کے ذرات نہیں ہوتے ان میں بجلی نہیں کڑکتی۔ لہٰذا آیت 43 میں اولے برسانے والے پہاڑ نما بادلوں کے فوراً بعد بجلی کی چمک کا ذکر جدید کلاؤڈ الیکٹریفکیشن کے اصولوں کے عین مطابق ہے۔"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "clouds-q1",
+      "question": {
+        "en": "Which meteorological cloud type is towering, vertically stacked like mountain ranges, and responsible for generating hail and intense lightning?",
+        "ur": "موسمیات میں بادلوں کی وہ کون سی قسم ہے جو پہاڑوں کی طرح فضا میں عمودی بلند ہوتی ہے اور اولے و بجلی پیدا کرنے کا سبب بنتی ہے؟"
+      },
+      "options": [
+        {
+          "en": "Cumulonimbus (کمولونمبس)",
+          "ur": "کمولونمبس (Cumulonimbus)"
+        },
+        {
+          "en": "Cirrus (پر دار بادل)",
+          "ur": "سرس بادل (Cirrus)"
+        },
+        {
+          "en": "Stratus (ہموار دھند نما بادل)",
+          "ur": "سٹریٹس بادل (Stratus)"
+        },
+        {
+          "en": "Altocumulus (درمیانی بادل)",
+          "ur": "الٹو کیومولس بادل"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Cumulonimbus clouds are massive convective thunderstorm clouds that can reach altitudes of 12-18 km, possessing the freezing temperatures necessary for hail and lightning electrification.",
+        "ur": "کمولونمبس طوفانی بادل 12 سے 18 کلومیٹر کی بلندی تک پہنچتے ہیں جہاں منفی درجہ حرارت کی وجہ سے اولے اور برقی چارج پیدا ہوتا ہے۔"
+      }
+    },
+    {
+      "id": "clouds-q2",
+      "question": {
+        "en": "What Arabic word in Surah An-Nur (24:43) precisely signifies the vertical stacking and layered accumulation of convective storm clouds?",
+        "ur": "سورۂ نور (24:43) میں بادلوں کے تہہ بہ تہہ جمنے اور انبار بن کر عمودی بلندی اختیار کرنے کے لیے کون سا قرآنی لفظ آیا ہے؟"
+      },
+      "options": [
+        {
+          "en": "Rukaman (رُكَامًا - piled up into a dense mass)",
+          "ur": "رُكَامًا (تہہ بہ تہہ انبار)"
+        },
+        {
+          "en": "Ghaythan (غَيْثًا)",
+          "ur": "غيثا"
+        },
+        {
+          "en": "Mataran (مَطَرًا)",
+          "ur": "مطرا"
+        },
+        {
+          "en": "Zulalan (ظُلَلًا)",
+          "ur": "ظللا"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The verse states: 'thumma yaj'aluhu rukaman' (then He makes them into a layered mass / stack), describing the convective upward accumulation.",
+        "ur": "قرآن نے فرمایا: 'ثُمَّ يَجْعَلُهُۥ رُكَامًۭا' یعنی پھر ان کو تہہ بہ تہہ انبار بنا دیتا ہے، جو بادلوں کی عمودی نشوونما کو ظاہر کرتا ہے۔"
+      }
+    },
+    {
+      "id": "clouds-q3",
+      "question": {
+        "en": "According to modern atmospheric physics, what particle collisions within cold cloud tops generate the electrical dipole required for lightning?",
+        "ur": "جدید موسمیاتی طبیعیات کے مطابق بادلوں میں آسمانی بجلی پیدا کرنے والے برقی چارج کی اصل وجہ کن ذرات کا باہمی ٹکراؤ ہے؟"
+      },
+      "options": [
+        {
+          "en": "Collisions between descending graupel/hail and ascending ice crystals in supercooled water",
+          "ur": "نیچے گرتے ہوئے اولوں اور اوپر اٹھتے ہوئے برف کے باریک ذرات کا باہمی تصادم"
+        },
+        {
+          "en": "Collisions between dust particles and solar rays",
+          "ur": "گرد و غبار کے ذرات اور سورج کی کرنوں کا ٹکراؤ"
+        },
+        {
+          "en": "Chemical reactions with ozone only",
+          "ur": "صرف اوزون گیس کا کیمیائی ردعمل"
+        },
+        {
+          "en": "Friction between warm ocean waves",
+          "ur": "سمندر کی گرم لہروں کی رگڑ"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Charge separation occurs during thermoelectric collisions between graupel (soft hail) and ice crystals, charging the hail negatively and the ice positively.",
+        "ur": "اولوں اور برف کے ذرات کے ٹکرانے سے اولوں پر منفی اور برف کے ذرات پر مثبت چارج آتا ہے، جس سے لاکھوں وولٹ کی بجلی کوندتی ہے۔"
+      }
+    }
+  ],
+  "tags": [
+    "earth-science",
+    "meteorology",
+    "clouds",
+    "cumulonimbus",
+    "hail",
+    "lightning",
+    "atmosphere"
+  ],
+  "relatedTopicIds": [
+    "water-cycle",
+    "protected-atmosphere-ceiling"
+  ],
+  "learningPathIds": [
+    "earth-oceans",
+    "nature-creation"
+  ]
+}
