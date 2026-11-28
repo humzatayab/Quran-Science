@@ -1,0 +1,59 @@
+[
+  {
+    "id": "akhirat-waqiah",
+    "type": "akhirat",
+    "surah": 56,
+    "ayahStart": 1,
+    "ayahEnd": 56,
+    "title": {
+      "en": "The Inevitable Event (Al-Waqiah)",
+      "ur": "واقع ہونے والی قیامت کے احوال",
+      "ar": "أهوال الواقعة وأصناف الخلق"
+    },
+    "summary": {
+      "en": "The shaking of the earth, crumbling of mountains, and sorting of mankind into the Foremost, Companions of the Right, and Companions of the Left.",
+      "ur": "زمین کا لرزنا، پہاڑوں کا ریزہ ریزہ ہونا اور انسانوں کا تین گروہوں (سابقون، اصحاب الیمین، اصحاب الشمال) میں تقسیم ہونا۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Surah Al-Waqiah 56:1-56.",
+    "verified": true
+  },
+  {
+    "id": "akhirat-takwir",
+    "type": "akhirat",
+    "surah": 81,
+    "ayahStart": 1,
+    "ayahEnd": 14,
+    "title": {
+      "en": "The Cosmic Overthrowing (At-Takwir)",
+      "ur": "سورج لپیٹے جانے اور ستاروں کے بکھرنے کا دن",
+      "ar": "إذا الشمس كورت"
+    },
+    "summary": {
+      "en": "When the sun is folded up, stars lose luster, mountains set in motion, and every soul knows what it has brought forth.",
+      "ur": "جب سورج لپیٹ دیا جائے گا، ستارے بے نور ہو جائیں گے اور ہر نفس اپنا عمل جان لے گا۔"
+    },
+    "sourceTitle": "Jami at-Tirmidhi 3333 (Hasan) & Tafsir Ibn Kathir",
+    "sourceNote": "The Prophet ﷺ recommended reciting At-Takwir to visualize the Last Day.",
+    "verified": true
+  },
+  {
+    "id": "akhirat-jannah-gardens",
+    "type": "akhirat",
+    "surah": 55,
+    "ayahStart": 46,
+    "ayahEnd": 78,
+    "title": {
+      "en": "The Two Sublime Gardens of Paradise (Ar-Rahman)",
+      "ur": "اہلِ تقویٰ کے لیے جنت کے دو دو باغات",
+      "ar": "جنات الرحمن للمتقين"
+    },
+    "summary": {
+      "en": "For whoever feared the standing before his Lord are two gardens with lush branches, flowing springs, reclining couches, and companions.",
+      "ur": "جو اپنے رب کے سامنے کھڑے ہونے سے ڈرا اس کے لیے دو جنتیں ہیں جن میں چشمے اور پھل ہیں۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Surah Ar-Rahman 55:46-78.",
+    "verified": true
+  }
+]

@@ -16,6 +16,9 @@ const hadithPath = path.join(rootDir, 'src', 'data', 'hadith', 'hadith-data.json
 const categoriesPath = path.join(rootDir, 'src', 'data', 'categories.json');
 const pathsIndexPath = path.join(rootDir, 'src', 'data', 'paths', 'index.json');
 const pathsDir = path.join(rootDir, 'src', 'data', 'paths');
+const annotationsDir = path.join(rootDir, 'src', 'data', 'annotations');
+const annotationsIndexPath = path.join(annotationsDir, 'index.json');
+const searchKeywordsPath = path.join(rootDir, 'src', 'data', 'search-keywords.json');
 
 let errors = [];
 let passedChecks = 0;
@@ -211,6 +214,66 @@ for (const slug of topicSlugs) {
   }
 }
 
+// 6. Verify Categorical Annotations
+console.log('\n6. Checking Categorical Annotations...');
+assert(fs.existsSync(annotationsIndexPath), 'annotations/index.json exists');
+const annotationsIndex = JSON.parse(fs.readFileSync(annotationsIndexPath, 'utf8'));
+assert(Array.isArray(annotationsIndex.files) && annotationsIndex.files.length >= 10, 'annotations/index.json has >= 10 files');
+
+const surahAyatMap = new Map(surahs.map((s) => [s.number, s.totalAyat]));
+let totalAnnotationsChecked = 0;
+const annotationCountsByType = {};
+
+for (const file of annotationsIndex.files) {
+  const filePath = path.join(annotationsDir, file);
+  assert(fs.existsSync(filePath), `Annotation file exists: ${file}`);
+  const items = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+  assert(Array.isArray(items), `${file} contains JSON array`);
+
+  const type = file.replace('.json', '');
+  annotationCountsByType[type] = items.length;
+
+  for (const item of items) {
+    totalAnnotationsChecked++;
+    assert(item.id && typeof item.id === 'string', `Annotation has id in ${file}`);
+    assert(item.type === type, `Annotation type matches file in ${file} (found '${item.type}')`);
+    assert(item.surah >= 1 && item.surah <= 114, `Annotation '${item.id}' has valid surah (1-114)`);
+
+    const maxAyat = surahAyatMap.get(item.surah);
+    assert(
+      item.ayahStart >= 1 && item.ayahStart <= maxAyat,
+      `Annotation '${item.id}' ayahStart (${item.ayahStart}) is within bounds of Surah ${item.surah} (1-${maxAyat})`
+    );
+
+    if (item.ayahEnd !== undefined) {
+      assert(
+        item.ayahEnd >= item.ayahStart && item.ayahEnd <= maxAyat,
+        `Annotation '${item.id}' ayahEnd (${item.ayahEnd}) is valid for Surah ${item.surah}`
+      );
+    }
+
+    assert(item.title?.en && item.title?.ur, `Annotation '${item.id}' has titles in EN and UR`);
+    assert(typeof item.sourceTitle === 'string' && item.sourceTitle.length > 0, `Annotation '${item.id}' has sourceTitle`);
+    assert(typeof item.verified === 'boolean', `Annotation '${item.id}' has boolean verified flag`);
+
+    if (item.hadithRef) {
+      assert(item.hadithRef.collection, `Annotation '${item.id}' hadithRef has collection`);
+      assert(item.hadithRef.number, `Annotation '${item.id}' hadithRef has number`);
+      assert(['Sahih', 'Hasan'].includes(item.hadithRef.grade), `Annotation '${item.id}' hadithRef has authentic grade`);
+    }
+  }
+}
+
+// 7. Verify Search Keywords
+console.log('\n7. Checking Popular Search Keywords...');
+assert(fs.existsSync(searchKeywordsPath), 'search-keywords.json exists');
+const searchKeywords = JSON.parse(fs.readFileSync(searchKeywordsPath, 'utf8'));
+assert(Array.isArray(searchKeywords) && searchKeywords.length >= 8, 'search-keywords.json has >= 8 keywords');
+for (const kw of searchKeywords) {
+  assert(kw.id && kw.query, `Search keyword has id and query`);
+  assert(kw.label?.en && kw.label?.ur && kw.label?.ar, `Keyword '${kw.id}' has labels in EN, UR, and AR`);
+}
+
 console.log('\n================================================================');
 console.log(`SUMMARY: ${passedChecks} checks passed. ${errors.length} errors found.`);
 console.log(`Verified ${topicSlugs.length} topics across ${validCategoryIds.size} scientific categories.`);
@@ -218,6 +281,11 @@ console.log(`Verified ${pathIds.length} curated learning paths.`);
 console.log(`Verified ${totalAyatChecked} Quranic ayat against Tanzil.net database.`);
 console.log(`Verified ${totalDiscoveriesChecked} scientific discoveries and peer citations.`);
 console.log(`Verified ${totalQuizQuestionsChecked} educational quiz questions.`);
+console.log(`Verified ${totalAnnotationsChecked} thematic annotations across ${Object.keys(annotationCountsByType).length} categories:`);
+for (const [t, c] of Object.entries(annotationCountsByType)) {
+  console.log(`   - ${t}: ${c} entries`);
+}
+console.log(`Verified ${searchKeywords.length} multilingual search keyword shortcuts.`);
 console.log('================================================================\n');
 
 if (errors.length > 0) {

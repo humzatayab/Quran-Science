@@ -1,0 +1,135 @@
+[
+  {
+    "id": "event-badr",
+    "type": "event",
+    "surah": 8,
+    "ayahStart": 1,
+    "ayahEnd": 19,
+    "title": {
+      "en": "Battle of Badr (غزوہ بدر)",
+      "ur": "غزوہ بدر الکبریٰ",
+      "ar": "غزوة بدر الكبرى"
+    },
+    "summary": {
+      "en": "The decisive Day of Criterion (Yawm al-Furqan) where angels descended to aid the believers in Ramadhan 2 AH.",
+      "ur": "یوم الفرقان جس میں مسلمانوں کو پہلی عظیم ترین فتح نصیب ہوئی اور فرشتوں سے نصرت کی گئی۔"
+    },
+    "sourceTitle": "Ar-Raheeq Al-Makhtum & Tafsir Ibn Kathir",
+    "sourceNote": "Surah Al-Anfal 8:1-19, historical documentation 2 AH.",
+    "verified": true
+  },
+  {
+    "id": "event-uhud",
+    "type": "event",
+    "surah": 3,
+    "ayahStart": 121,
+    "ayahEnd": 128,
+    "title": {
+      "en": "Battle of Uhud (غزوہ احد)",
+      "ur": "غزوہ احد",
+      "ar": "غزوة أحد"
+    },
+    "summary": {
+      "en": "The strategic encounter at Mount Uhud, lessons in obedience to the Prophet, and divine reassurance for grief.",
+      "ur": "غزوہ احد کے احوال اور رسول اللہ ﷺ کی اطاعت کے عظیم اسباق۔"
+    },
+    "sourceTitle": "Zad al-Maad & Tafsir Ibn Kathir",
+    "sourceNote": "Surah Ali Imran 3:121-128, 3 AH.",
+    "verified": true
+  },
+  {
+    "id": "event-khandaq",
+    "type": "event",
+    "surah": 33,
+    "ayahStart": 9,
+    "ayahEnd": 27,
+    "title": {
+      "en": "Battle of the Trench / Ahzab (غزوہ خندق)",
+      "ur": "غزوہ خندق و احزاب",
+      "ar": "غزوة الخندق والأحزاب"
+    },
+    "summary": {
+      "en": "The siege of Madinah by confederate clans in 5 AH, the ferocious cold wind sent by Allah, and divine victory.",
+      "ur": "قریش اور قبائل کا مدینہ پر محاصرہ اور تیز آندھی کے ذریعے اللہ کی نصرت۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir & Al-Bidayah wan-Nihayah",
+    "sourceNote": "Surah Al-Ahzab 33:9-27, 5 AH.",
+    "verified": true
+  },
+  {
+    "id": "event-hudaybiyah",
+    "type": "event",
+    "surah": 48,
+    "ayahStart": 1,
+    "ayahEnd": 18,
+    "title": {
+      "en": "Treaty of Hudaybiyah (صلح حدیبیہ)",
+      "ur": "صلح حدیبیہ اور بیعت رضوان",
+      "ar": "صلح الحديبية وبيعة الرضوان"
+    },
+    "summary": {
+      "en": "The manifest victory (Fath Mubin), pledge of Ridwan beneath the tree, and peace pact paving the way to universal peace.",
+      "ur": "فتح مبین، درخت کے نیچے بیعتِ رضوان اور دور رس امن معاہدہ۔"
+    },
+    "sourceTitle": "Sahih al-Bukhari 2731 & Tafsir Ibn Kathir",
+    "sourceNote": "Surah Al-Fath 48:1-18, 6 AH.",
+    "verified": true
+  },
+  {
+    "id": "event-tabuk",
+    "type": "event",
+    "surah": 9,
+    "ayahStart": 38,
+    "ayahEnd": 42,
+    "title": {
+      "en": "Expedition of Tabuk (غزوہ تبوک)",
+      "ur": "غزوہ تبوک (جیش العسرۃ)",
+      "ar": "غزوة تبوك"
+    },
+    "summary": {
+      "en": "The arduous campaign during scorching summer heat testing devotion and exposing hypocrites in 9 AH.",
+      "ur": "شدید گرمی میں لشکرِ عسرت کی مہم اور سچے اہل ایمان کا امتحان۔"
+    },
+    "sourceTitle": "Sahih al-Bukhari 4418 & Tafsir Ibn Kathir",
+    "sourceNote": "Surah At-Tawbah 9:38-42, 9 AH.",
+    "verified": true
+  },
+  {
+    "id": "event-isra-miraj",
+    "type": "event",
+    "surah": 17,
+    "ayahStart": 1,
+    "ayahEnd": 1,
+    "title": {
+      "en": "Night Journey & Ascension (اسراء و معراج)",
+      "ur": "واقعہ اسراء و معراج",
+      "ar": "حادثة الإسراء والمعراج"
+    },
+    "summary": {
+      "en": "The miraculous night journey from Masjid al-Haram to Masjid al-Aqsa and ascension through heavens.",
+      "ur": "مسجد حرام سے مسجد اقصی تک رات کا سفر اور آسمانوں کی طرف معراج۔"
+    },
+    "sourceTitle": "Sahih Muslim 162 & Tafsir Ibn Kathir",
+    "sourceNote": "Surah Al-Isra 17:1.",
+    "verified": true
+  },
+  {
+    "id": "event-elephant",
+    "type": "event",
+    "surah": 105,
+    "ayahStart": 1,
+    "ayahEnd": 5,
+    "title": {
+      "en": "Year of the Elephant (واقعہ فیل)",
+      "ur": "واقعہ اصحاب الفیل",
+      "ar": "أصحاب الفيل"
+    },
+    "summary": {
+      "en": "The destruction of Abraha army and war elephants marching to destroy the Kabah by flocks of birds.",
+      "ur": "خانہ کعبہ کو گرانے آنے والے ابرہہ کے ہاتھیوں والے لشکر پر ابابیلوں کا عذاب۔"
+    },
+    "sourceTitle": "Sirat Ibn Hisham & Tafsir Ibn Kathir",
+    "sourceNote": "Surah Al-Fil 105:1-5, circa 570 CE.",
+    "verified": true
+  }
+]

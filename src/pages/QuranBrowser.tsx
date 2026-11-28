@@ -1,5 +1,5 @@
-import React, { useState, useMemo } from 'react';
-import { Link } from 'react-router-dom';
+import React, { useState, useMemo, useEffect } from 'react';
+import { useParams, useNavigate, Link } from 'react-router-dom';
 import {
   Search,
   ChevronLeft,
@@ -8,36 +8,110 @@ import {
   Copy,
   Check,
   Bookmark,
+  Share2,
+  Info,
+  Filter,
 } from 'lucide-react';
-import { getSurahs, getSurah, getSurahAyat, getTopicsForSurah, getTopicsForAyah } from '../lib/dataLoader';
+import { getSurahs, getSurah, getSurahAyat, getTopicsForAyah, getTopicsForSurah } from '../lib/dataLoader';
 import { useSettings } from '../hooks/useSettings';
 import { useBookmarks } from '../hooks/useBookmarks';
 import { formatAyahWithEndMarker } from '../lib/arabicUtils';
+import { QuickJump } from '../components/QuickJump';
+import { BadgeGuideModal } from '../components/BadgeGuideModal';
+import { SurahBadgesPopover } from '../components/SurahBadgesPopover';
+import { ShareCardModal } from '../components/ShareCardModal';
+import { ShareCardAyah } from '../lib/shareCard';
+import { getSurahBadges, getAyahAnnotations, ANNOTATION_CONFIGS } from '../lib/linkIndex';
+import { AnnotationType } from '../types';
+import defaultKeywords from '../data/search-keywords.json';
+
+const FILTER_CATEGORIES: Array<{ id: string; label: { en: string; ur: string }; type?: AnnotationType }> = [
+  { id: 'all', label: { en: 'All Surahs', ur: 'تمام سورتیں' } },
+  { id: 'science', label: { en: 'Science', ur: 'سائنس' }, type: 'science' },
+  { id: 'prophet', label: { en: 'Prophets', ur: 'انبیاء' }, type: 'prophet' },
+  { id: 'event', label: { en: 'Events', ur: 'واقعات' }, type: 'event' },
+  { id: 'dua', label: { en: 'Duas', ur: 'دعائیں' }, type: 'dua' },
+  { id: 'sajdah', label: { en: 'Sajdah', ur: 'سجدہ' }, type: 'sajdah' },
+  { id: 'law', label: { en: 'Laws', ur: 'احکام' }, type: 'law' },
+  { id: 'virtue', label: { en: 'Virtues', ur: 'فضائل' }, type: 'virtue' },
+  { id: 'story', label: { en: 'Stories', ur: 'قصص' }, type: 'story' },
+];
 
 export const QuranBrowser: React.FC = () => {
-  const [selectedSurahNumber, setSelectedSurahNumber] = useState<number | null>(null);
-  const [searchQuery, setSearchQuery] = useState('');
+  const { surah: routeSurah, ayah: routeAyah } = useParams<{ surah?: string; ayah?: string }>();
+  const navigate = useNavigate();
+
+  const [selectedSurahNumber, setSelectedSurahNumber] = useState<number | null>(
+    routeSurah ? parseInt(routeSurah, 10) : null
+  );
+  const [filterQuery, setFilterQuery] = useState('');
+  const [activeFilterCategory, setActiveFilterCategory] = useState('all');
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
+
+  // Modals state
+  const [badgeGuideOpen, setBadgeGuideOpen] = useState(false);
+  const [popoverSurah, setPopoverSurah] = useState<{ number: number; name: string } | null>(null);
+  const [shareTarget, setShareTarget] = useState<ShareCardAyah | null>(null);
 
   const { arabicFontSize, translationFontSize, showTranslations, showUrdu, showEnglish } = useSettings();
   const { isAyahBookmarked, toggleAyahBookmark } = useBookmarks();
 
   const allSurahs = useMemo(() => getSurahs(), []);
 
+  // Sync with URL params
+  useEffect(() => {
+    if (routeSurah) {
+      const num = parseInt(routeSurah, 10);
+      if (!isNaN(num) && num >= 1 && num <= 114) {
+        setSelectedSurahNumber(num);
+      }
+    } else {
+      setSelectedSurahNumber(null);
+    }
+  }, [routeSurah]);
+
+  // Scroll to ayah if specified in URL
+  useEffect(() => {
+    if (selectedSurahNumber && routeAyah) {
+      const t = setTimeout(() => {
+        const el = document.getElementById(`ayah-${routeAyah}`);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          el.classList.add('ring-2', 'ring-brand-green');
+          setTimeout(() => el.classList.remove('ring-2', 'ring-brand-green'), 2500);
+        }
+      }, 300);
+      return () => clearTimeout(t);
+    }
+  }, [selectedSurahNumber, routeAyah]);
+
   // Filter surahs in catalog mode
   const filteredSurahs = useMemo(() => {
-    const q = searchQuery.toLowerCase().trim();
-    if (!q) return allSurahs;
-    return allSurahs.filter(
+    let list = allSurahs;
+
+    // Filter by category badge if not 'all'
+    if (activeFilterCategory !== 'all') {
+      const filterType = FILTER_CATEGORIES.find((c) => c.id === activeFilterCategory)?.type;
+      if (filterType) {
+        list = list.filter((s) => {
+          const badges = getSurahBadges(s.number);
+          return badges.some((b) => b.type === filterType);
+        });
+      }
+    }
+
+    const q = filterQuery.toLowerCase().trim();
+    if (!q) return list;
+
+    return list.filter(
       (s) =>
         s.number.toString() === q ||
         s.nameEnglish.toLowerCase().includes(q) ||
         s.nameTransliterated.toLowerCase().includes(q) ||
         s.nameArabic.includes(q)
     );
-  }, [allSurahs, searchQuery]);
+  }, [allSurahs, filterQuery, activeFilterCategory]);
 
-  // When a surah is selected, load its data
   const currentSurah = selectedSurahNumber ? getSurah(selectedSurahNumber) : null;
   const currentAyat = selectedSurahNumber ? getSurahAyat(selectedSurahNumber) : [];
   const linkedTopicsForCurrentSurah = selectedSurahNumber ? getTopicsForSurah(selectedSurahNumber) : [];
@@ -54,6 +128,16 @@ export const QuranBrowser: React.FC = () => {
     setTimeout(() => setCopiedKey(null), 2000);
   };
 
+  const handleSurahClick = (num: number) => {
+    setSelectedSurahNumber(num);
+    navigate(`/quran/${num}`);
+  };
+
+  const handleBackToCatalog = () => {
+    setSelectedSurahNumber(null);
+    navigate('/quran');
+  };
+
   return (
     <div className="space-y-6 sm:space-y-8 animate-in fade-in duration-200">
       {/* If viewing a single Surah */}
@@ -62,7 +146,7 @@ export const QuranBrowser: React.FC = () => {
           {/* Top navigation back & Surah jumper */}
           <div className="flex items-center justify-between gap-2 flex-wrap pb-4 border-b border-border-light dark:border-border-dark">
             <button
-              onClick={() => setSelectedSurahNumber(null)}
+              onClick={handleBackToCatalog}
               className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-text-mutedLight dark:text-text-mutedDark hover:text-brand-green dark:hover:text-emerald-400 transition-colors"
             >
               <ChevronLeft className="w-4 h-4" />
@@ -73,7 +157,7 @@ export const QuranBrowser: React.FC = () => {
             <div className="flex items-center gap-1.5">
               <button
                 disabled={currentSurah.number <= 1}
-                onClick={() => setSelectedSurahNumber(currentSurah.number - 1)}
+                onClick={() => handleSurahClick(currentSurah.number - 1)}
                 className="px-2.5 py-1.5 rounded-xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-xs font-semibold disabled:opacity-30 disabled:pointer-events-none hover:text-brand-green transition-all"
               >
                 Previous
@@ -83,7 +167,7 @@ export const QuranBrowser: React.FC = () => {
               </span>
               <button
                 disabled={currentSurah.number >= 114}
-                onClick={() => setSelectedSurahNumber(currentSurah.number + 1)}
+                onClick={() => handleSurahClick(currentSurah.number + 1)}
                 className="px-2.5 py-1.5 rounded-xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-xs font-semibold disabled:opacity-30 disabled:pointer-events-none hover:text-brand-green transition-all"
               >
                 Next
@@ -91,9 +175,21 @@ export const QuranBrowser: React.FC = () => {
             </div>
           </div>
 
+          {/* Quick Jump Bar */}
+          <QuickJump
+            onJump={(s, a) => {
+              if (s === currentSurah.number) {
+                const el = document.getElementById(`ayah-${a}`);
+                el?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+              } else {
+                navigate(`/quran/${s}/${a}`);
+              }
+            }}
+          />
+
           {/* Surah Banner */}
           <div className="p-6 sm:p-8 rounded-3xl border border-brand-green/30 bg-gradient-to-br from-brand-greenLight/30 via-surface-light to-surface-light dark:from-brand-green/10 dark:via-surface-dark dark:to-surface-dark text-center space-y-3 shadow-sm">
-            <div className="flex items-center justify-center gap-2">
+            <div className="flex items-center justify-center gap-2 flex-wrap">
               <span className="w-8 h-8 rounded-xl bg-brand-green text-white font-mono font-bold text-xs flex items-center justify-center">
                 {currentSurah.number}
               </span>
@@ -140,6 +236,9 @@ export const QuranBrowser: React.FC = () => {
           <div className="space-y-4">
             {currentAyat.map((ayah) => {
               const linkedTopics = getTopicsForAyah(currentSurah.number, ayah.ayah);
+              const annotations = getAyahAnnotations(currentSurah.number, ayah.ayah).filter(
+                (a) => a.type !== 'science' && a.type !== 'makki-madani'
+              );
               const isSaved = isAyahBookmarked(currentSurah.number, ayah.ayah);
               const key = `${currentSurah.number}:${ayah.ayah}`;
 
@@ -149,13 +248,52 @@ export const QuranBrowser: React.FC = () => {
                   id={`ayah-${ayah.ayah}`}
                   className="p-5 sm:p-6 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark space-y-4 shadow-sm hover:border-brand-green/40 transition-all"
                 >
-                  {/* Top Bar with Number and Actions */}
-                  <div className="flex items-center justify-between pb-2 border-b border-border-light dark:border-border-dark">
-                    <span className="w-7 h-7 rounded-lg bg-black/5 dark:bg-white/10 text-text-light dark:text-text-dark font-mono text-xs font-bold flex items-center justify-center">
-                      {ayah.ayah}
-                    </span>
+                  {/* Top Bar with Number, Annotations chips and Actions */}
+                  <div className="flex items-center justify-between pb-2 border-b border-border-light dark:border-border-dark flex-wrap gap-2">
+                    <div className="flex items-center gap-2 flex-wrap">
+                      <span className="w-7 h-7 rounded-lg bg-black/5 dark:bg-white/10 text-text-light dark:text-text-dark font-mono text-xs font-bold flex items-center justify-center">
+                        {ayah.ayah}
+                      </span>
+
+                      {/* Categorical Annotation Chips */}
+                      {annotations.map((ann) => {
+                        const cfg = ANNOTATION_CONFIGS[ann.type];
+                        return (
+                          <span
+                            key={ann.id}
+                            className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[10px] font-bold border ${
+                              cfg?.badgeClass || 'bg-black/5'
+                            }`}
+                            title={ann.title.en}
+                          >
+                            <span>{ann.title.en}</span>
+                          </span>
+                        );
+                      })}
+                    </div>
 
                     <div className="flex items-center gap-1.5">
+                      {/* Share Card Button */}
+                      <button
+                        onClick={() =>
+                          setShareTarget({
+                            surah: currentSurah.number,
+                            ayah: ayah.ayah,
+                            arabic: ayah.arabic,
+                            translationEn: ayah.translationEn,
+                            translationUr: ayah.translationUr,
+                            surahNameEnglish: currentSurah.nameEnglish,
+                            surahNameArabic: currentSurah.nameArabic,
+                          })
+                        }
+                        className="p-1.5 rounded-lg border border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:text-brand-green text-xs flex items-center gap-1 transition-all"
+                        title="Share Ayah Image Card"
+                      >
+                        <Share2 className="w-3.5 h-3.5 text-brand-gold" />
+                        <span className="hidden sm:inline text-[11px]">Card</span>
+                      </button>
+
+                      {/* Copy Button */}
                       <button
                         onClick={() =>
                           handleCopyAyah(
@@ -173,9 +311,14 @@ export const QuranBrowser: React.FC = () => {
                         }`}
                         title="Copy Ayah"
                       >
-                        {copiedKey === key ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
+                        {copiedKey === key ? (
+                          <Check className="w-3.5 h-3.5" />
+                        ) : (
+                          <Copy className="w-3.5 h-3.5" />
+                        )}
                       </button>
 
+                      {/* Bookmark Button */}
                       <button
                         onClick={() =>
                           toggleAyahBookmark({
@@ -201,10 +344,10 @@ export const QuranBrowser: React.FC = () => {
                     </div>
                   </div>
 
-                  {/* Arabic Text in dedicated minimal box */}
+                  {/* Quranic Arabic Text Box with crystal clear font and end marker */}
                   <div className="p-4 sm:p-5 rounded-2xl bg-surfaceElevated-light/80 dark:bg-surfaceElevated-dark/80 border border-border-light dark:border-border-dark shadow-xs">
                     <div
-                      className="font-arabic text-text-light dark:text-text-dark text-center leading-loose px-2 select-text"
+                      className="font-arabic text-text-light dark:text-text-dark text-center leading-[2.6] px-2 select-text"
                       style={{ fontSize: `${arabicFontSize}px` }}
                       dir="rtl"
                     >
@@ -266,77 +409,207 @@ export const QuranBrowser: React.FC = () => {
       ) : (
         /* 114 Surahs Directory View */
         <div className="space-y-6">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-border-light dark:border-border-dark">
-            <div>
-              <h1 className="text-2xl sm:text-3xl font-extrabold text-text-light dark:text-text-dark tracking-tight">
-                Quranic Surah Explorer
-              </h1>
-              <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark mt-1">
-                Browse all 114 Surahs offline, with cross-references to scientific topics and verified translations.
-              </p>
+          {/* Top Banner and Quick Jump */}
+          <div className="space-y-4 pb-4 border-b border-border-light dark:border-border-dark">
+            <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+              <div>
+                <h1 className="text-2xl sm:text-3xl font-extrabold text-text-light dark:text-text-dark tracking-tight">
+                  Quranic Surah Explorer
+                </h1>
+                <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark mt-1">
+                  Browse all 114 Surahs offline, with categorized badges for Prophets, Events, Duas,
+                  Sajdah, Laws, and Scientific correlations.
+                </p>
+              </div>
+
+              <div className="flex items-center gap-2">
+                <button
+                  onClick={() => setBadgeGuideOpen(true)}
+                  className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-xs font-semibold text-text-light dark:text-text-dark hover:border-brand-green transition-all shadow-xs"
+                >
+                  <Info className="w-3.5 h-3.5 text-brand-gold" />
+                  <span>Badge Guide</span>
+                </button>
+
+                <Link
+                  to="/explore"
+                  className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-brand-green text-white text-xs font-semibold hover:bg-brand-greenHover transition-all shadow-xs"
+                >
+                  <Filter className="w-3.5 h-3.5" />
+                  <span>Explore Index</span>
+                </Link>
+              </div>
             </div>
 
-            {/* Quick Filter Search */}
-            <div className="relative w-full sm:w-72">
+            {/* Quick Jump Input */}
+            <QuickJump onJump={(s, a) => navigate(`/quran/${s}/${a}`)} />
+
+            {/* Full Quran Search Bar */}
+            <div className="relative">
               <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-text-mutedLight dark:text-text-mutedDark pointer-events-none" />
               <input
                 type="text"
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search surah by name or number..."
-                className="w-full pl-9 pr-3.5 py-2 rounded-xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-xs sm:text-sm text-text-light dark:text-text-dark focus:outline-none focus:ring-2 focus:ring-brand-green"
+                value={filterQuery}
+                onChange={(e) => setFilterQuery(e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' && filterQuery.trim()) {
+                    navigate(`/quran/search/${encodeURIComponent(filterQuery.trim())}`);
+                  }
+                }}
+                placeholder="Search across all 114 Surahs or press Enter to search full Quran text..."
+                className="w-full pl-10 pr-24 py-2.5 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-xs sm:text-sm text-text-light dark:text-text-dark focus:outline-none focus:ring-2 focus:ring-brand-green"
               />
+              {filterQuery.trim() && (
+                <button
+                  onClick={() => navigate(`/quran/search/${encodeURIComponent(filterQuery.trim())}`)}
+                  className="absolute right-2 top-1/2 -translate-y-1/2 px-3 py-1 rounded-xl bg-brand-green text-white text-xs font-semibold hover:bg-brand-greenHover transition-all"
+                >
+                  Search Text
+                </button>
+              )}
+            </div>
+
+            {/* Popular keyword suggestions */}
+            <div className="flex items-center gap-1.5 flex-wrap text-xs">
+              <span className="text-text-mutedLight dark:text-text-mutedDark text-[11px] font-semibold">
+                Keywords:
+              </span>
+              {defaultKeywords.map((kw) => (
+                <button
+                  key={kw.id}
+                  onClick={() => navigate(`/quran/search/${encodeURIComponent(kw.query)}`)}
+                  className="px-2 py-0.5 rounded-lg bg-surfaceElevated-light dark:bg-surfaceElevated-dark border border-border-light dark:border-border-dark text-[11px] text-text-mutedLight dark:text-text-mutedDark hover:text-brand-green hover:border-brand-green transition-all"
+                >
+                  {kw.label.en}
+                </button>
+              ))}
+            </div>
+
+            {/* Category Filter Chips */}
+            <div className="flex items-center gap-1.5 overflow-x-auto pb-1 pt-1 no-scrollbar">
+              {FILTER_CATEGORIES.map((cat) => (
+                <button
+                  key={cat.id}
+                  onClick={() => setActiveFilterCategory(cat.id)}
+                  className={`px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${
+                    activeFilterCategory === cat.id
+                      ? 'bg-brand-green text-white shadow-xs'
+                      : 'bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:border-brand-green'
+                  }`}
+                >
+                  <span>{cat.label.en}</span>
+                </button>
+              ))}
             </div>
           </div>
 
-          {/* Surahs Grid */}
+          {/* Surahs Grid with Multi-Badges */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-4">
             {filteredSurahs.map((surah) => {
-              const linkedTopics = getTopicsForSurah(surah.number);
-              const hasLinkedTopics = linkedTopics.length > 0;
+              const badgeGroups = getSurahBadges(surah.number);
+              const maxVisibleBadges = 3;
+              const visibleBadges = badgeGroups.slice(0, maxVisibleBadges);
+              const extraBadgesCount = badgeGroups.length - maxVisibleBadges;
 
               return (
                 <div
                   key={surah.number}
-                  onClick={() => setSelectedSurahNumber(surah.number)}
-                  className={`p-4 rounded-2xl border transition-all cursor-pointer flex items-center justify-between group ${
-                    hasLinkedTopics
-                      ? 'border-brand-green/40 bg-surface-light dark:bg-surface-dark hover:border-brand-green shadow-sm hover:shadow'
-                      : 'border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark hover:border-text-mutedLight/50'
-                  }`}
+                  className="p-4 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark hover:border-brand-green/60 shadow-xs hover:shadow-sm transition-all flex flex-col justify-between group"
                 >
-                  <div className="flex items-center gap-3">
-                    <span className="w-9 h-9 rounded-xl bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 font-mono font-bold text-xs flex items-center justify-center shrink-0 group-hover:bg-brand-green group-hover:text-white transition-colors">
-                      {surah.number}
-                    </span>
+                  <div
+                    onClick={() => handleSurahClick(surah.number)}
+                    className="cursor-pointer flex items-start justify-between gap-2"
+                  >
+                    <div className="flex items-center gap-3">
+                      <span className="w-9 h-9 rounded-xl bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 font-mono font-bold text-xs flex items-center justify-center shrink-0 group-hover:bg-brand-green group-hover:text-white transition-colors">
+                        {surah.number}
+                      </span>
 
-                    <div>
-                      <h3 className="text-sm font-bold text-text-light dark:text-text-dark group-hover:text-brand-green dark:group-hover:text-emerald-400 transition-colors">
-                        {surah.nameTransliterated}
-                      </h3>
-                      <p className="text-xs text-text-mutedLight dark:text-text-mutedDark">
-                        {surah.nameEnglish} • {surah.totalAyat} ayat
-                      </p>
+                      <div>
+                        <h3 className="text-sm font-bold text-text-light dark:text-text-dark group-hover:text-brand-green dark:group-hover:text-emerald-400 transition-colors">
+                          {surah.nameTransliterated}
+                        </h3>
+                        <p className="text-xs text-text-mutedLight dark:text-text-mutedDark">
+                          {surah.nameEnglish} • {surah.totalAyat} ayat
+                        </p>
+                      </div>
+                    </div>
+
+                    <div className="text-right flex flex-col items-end">
+                      <span className="font-arabic text-lg font-bold text-text-light dark:text-text-dark" dir="rtl">
+                        {surah.nameArabic}
+                      </span>
+                      <span className="text-[10px] text-text-mutedLight dark:text-text-mutedDark mt-0.5">
+                        {surah.revelationType}
+                      </span>
                     </div>
                   </div>
 
-                  <div className="text-right flex flex-col items-end">
-                    <span className="font-arabic text-lg font-bold text-text-light dark:text-text-dark" dir="rtl">
-                      {surah.nameArabic}
-                    </span>
+                  {/* Badges Bar (Categorical Annotations) */}
+                  {badgeGroups.length > 0 && (
+                    <div className="pt-3 mt-3 border-t border-border-light dark:border-border-dark flex items-center gap-1.5 flex-wrap">
+                      {visibleBadges.map(({ type, count }) => {
+                        const cfg = ANNOTATION_CONFIGS[type];
+                        if (!cfg) return null;
+                        return (
+                          <button
+                            key={type}
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              setPopoverSurah({ number: surah.number, name: surah.nameTransliterated });
+                            }}
+                            className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[10px] font-bold border transition-transform hover:scale-105 ${cfg.badgeClass}`}
+                          >
+                            <span>{cfg.label.en}</span>
+                            <span className="opacity-70 font-mono">({count})</span>
+                          </button>
+                        );
+                      })}
 
-                    {hasLinkedTopics && (
-                      <span className="text-[10px] font-bold text-brand-gold bg-brand-gold/15 px-2 py-0.5 rounded-full mt-1 flex items-center gap-1">
-                        <Sparkles className="w-2.5 h-2.5" />
-                        <span>{linkedTopics.length} {linkedTopics.length === 1 ? 'Study' : 'Studies'}</span>
-                      </span>
-                    )}
-                  </div>
+                      {extraBadgesCount > 0 && (
+                        <button
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            setPopoverSurah({ number: surah.number, name: surah.nameTransliterated });
+                          }}
+                          className="px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-black/5 dark:bg-white/10 text-text-mutedLight dark:text-text-mutedDark border border-border-light dark:border-border-dark hover:border-brand-green transition-all"
+                        >
+                          +{extraBadgesCount}
+                        </button>
+                      )}
+                    </div>
+                  )}
                 </div>
               );
             })}
           </div>
         </div>
+      )}
+
+      {/* Badge Guide Modal */}
+      <BadgeGuideModal isOpen={badgeGuideOpen} onClose={() => setBadgeGuideOpen(false)} />
+
+      {/* Popover Listing Surah Badges */}
+      {popoverSurah && (
+        <SurahBadgesPopover
+          isOpen={!!popoverSurah}
+          onClose={() => setPopoverSurah(null)}
+          surahNumber={popoverSurah.number}
+          surahName={popoverSurah.name}
+          badgeGroups={getSurahBadges(popoverSurah.number)}
+          onSelectAyah={(a) => {
+            navigate(`/quran/${popoverSurah.number}/${a}`);
+          }}
+        />
+      )}
+
+      {/* Share Image Card Modal */}
+      {shareTarget && (
+        <ShareCardModal
+          isOpen={!!shareTarget}
+          onClose={() => setShareTarget(null)}
+          ayah={shareTarget}
+        />
       )}
     </div>
   );

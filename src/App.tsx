@@ -8,6 +8,8 @@ import { Category } from './pages/Category';
 import { Search } from './pages/Search';
 import { Bookmarks } from './pages/Bookmarks';
 import { QuranBrowser } from './pages/QuranBrowser';
+import { QuranSearchResults } from './pages/QuranSearchResults';
+import { Explore } from './pages/Explore';
 import { Methodology } from './pages/Methodology';
 import { About } from './pages/About';
 import { Settings } from './pages/Settings';
@@ -50,6 +52,10 @@ export const App: React.FC = () => {
           <Route path="search" element={<Search />} />
           <Route path="bookmarks" element={<Bookmarks />} />
           <Route path="quran" element={<QuranBrowser />} />
+          <Route path="quran/:surah" element={<QuranBrowser />} />
+          <Route path="quran/:surah/:ayah" element={<QuranBrowser />} />
+          <Route path="quran/search/:query" element={<QuranSearchResults />} />
+          <Route path="explore" element={<Explore />} />
           <Route path="methodology" element={<Methodology />} />
           <Route path="about" element={<About />} />
           <Route path="settings" element={<Settings />} />

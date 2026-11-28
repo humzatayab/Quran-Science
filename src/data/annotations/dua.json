@@ -1,0 +1,173 @@
+[
+  {
+    "id": "dua-dunya-akhirah",
+    "type": "dua",
+    "surah": 2,
+    "ayahStart": 201,
+    "ayahEnd": 201,
+    "title": {
+      "en": "Dua for Good in This Life and Hereafter",
+      "ur": "دنیا و آخرت کی بھلائی کی دعا",
+      "ar": "دعاء ربنا آتنا في الدنيا حسنة"
+    },
+    "summary": {
+      "en": "\"Our Lord, give us in this world good and in the Hereafter good and protect us from the punishment of the Fire.\"",
+      "ur": "اے ہمارے رب! ہمیں دنیا میں بھی بھلائی دے اور آخرت میں بھی بھلائی عطا فرما اور ہمیں آگ کے عذاب سے بچا۔"
+    },
+    "sourceTitle": "Sahih al-Bukhari 6389",
+    "sourceNote": "Most frequently recited supplication of the Prophet ﷺ.",
+    "verified": true
+  },
+  {
+    "id": "dua-patience-steadfastness",
+    "type": "dua",
+    "surah": 2,
+    "ayahStart": 250,
+    "ayahEnd": 250,
+    "title": {
+      "en": "Dua for Patience and Steadfastness",
+      "ur": "صبر اور ثابت قدمی کی دعا",
+      "ar": "دعاء الصبر والثبات"
+    },
+    "summary": {
+      "en": "\"Our Lord, pour upon us patience and plant firmly our feet and give us victory over the disbelieving people.\"",
+      "ur": "اے ہمارے پروردگار! ہم پر صبر انڈیل دے، ہمارے قدم جمائے رکھ اور کافر قوم کے مقابلے میں ہماری مدد فرما۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Supplication of Talut and his devout soldiers facing Jalut.",
+    "verified": true
+  },
+  {
+    "id": "dua-forgiveness-burden",
+    "type": "dua",
+    "surah": 2,
+    "ayahStart": 286,
+    "ayahEnd": 286,
+    "title": {
+      "en": "Supplication of Surah Al-Baqarah Conclusion",
+      "ur": "سورۃ البقرہ کی اختتامی دعائیں",
+      "ar": "دعاء خواتيم سورة البقرة"
+    },
+    "summary": {
+      "en": "\"Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us.\"",
+      "ur": "اے ہمارے رب! اگر ہم سے بھول چوک ہو جائے تو ہماری پکڑ نہ فرما اور ہم پر وہ بوجھ نہ ڈال جو ہم سے پہلے لوگوں پر ڈالا تھا۔"
+    },
+    "sourceTitle": "Sahih Muslim 125",
+    "sourceNote": "Allah responds \"I have done so\" to this Quranic prayer.",
+    "verified": true
+  },
+  {
+    "id": "dua-steadfast-heart",
+    "type": "dua",
+    "surah": 3,
+    "ayahStart": 8,
+    "ayahEnd": 8,
+    "title": {
+      "en": "Dua for Heart Steadfastness upon Guidance",
+      "ur": "دل کے ثبات اور ہدایت کی دعا",
+      "ar": "دعاء الثبات على الهداية"
+    },
+    "summary": {
+      "en": "\"Our Lord, let not our hearts deviate after You have guided us and grant us from Yourself mercy. Indeed, You are the Bestower.\"",
+      "ur": "اے ہمارے رب! ہدایت دینے کے بعد ہمارے دلوں کو ٹیڑھا نہ کر اور ہمیں اپنے پاس سے رحمت عطا فرما۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Supplication of those firmly grounded in knowledge.",
+    "verified": true
+  },
+  {
+    "id": "dua-parents",
+    "type": "dua",
+    "surah": 17,
+    "ayahStart": 24,
+    "ayahEnd": 24,
+    "title": {
+      "en": "Dua for Parents (والدین کے لیے دعا)",
+      "ur": "والدین کے لیے دعا",
+      "ar": "دعاء الوالدين"
+    },
+    "summary": {
+      "en": "\"My Lord, have mercy upon them as they brought me up when I was small.\"",
+      "ur": "اے میرے رب! ان دونوں پر رحم فرما جیسا کہ انہوں نے بچپن میں مجھے پالا۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Surah Al-Isra 17:24.",
+    "verified": true
+  },
+  {
+    "id": "dua-knowledge",
+    "type": "dua",
+    "surah": 20,
+    "ayahStart": 114,
+    "ayahEnd": 114,
+    "title": {
+      "en": "Dua for Increase in Knowledge (علم میں اضافے کی دعا)",
+      "ur": "علم میں اضافے کی دعا",
+      "ar": "دعاء طلب زيادة العلم"
+    },
+    "summary": {
+      "en": "\"My Lord, increase me in knowledge.\"",
+      "ur": "اے میرے رب! میرے علم میں اضافہ فرما۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "The only worldly increase Allah commanded the Prophet ﷺ to ask for.",
+    "verified": true
+  },
+  {
+    "id": "dua-yunus-distress",
+    "type": "dua",
+    "surah": 21,
+    "ayahStart": 87,
+    "ayahEnd": 87,
+    "title": {
+      "en": "Dua of Prophet Yunus (Dua-e-Karb)",
+      "ur": "حضرت یونس علیہ السلام کی دعا (دعائے کرب)",
+      "ar": "دعاء ذي النون"
+    },
+    "summary": {
+      "en": "\"There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.\"",
+      "ur": "تیرے سوا کوئی معبود نہیں، تو پاک ہے، بے شک میں ہی ظالموں میں سے تھا۔"
+    },
+    "sourceTitle": "Jami at-Tirmidhi 3505 (Sahih)",
+    "sourceNote": "No Muslim supplicates with this in any distress except Allah answers him.",
+    "verified": true
+  },
+  {
+    "id": "dua-family-coolness",
+    "type": "dua",
+    "surah": 25,
+    "ayahStart": 74,
+    "ayahEnd": 74,
+    "title": {
+      "en": "Dua for Spouses and Offspring",
+      "ur": "اہل خانہ اور اولاد کے لیے دعا",
+      "ar": "دعاء الأزواج والذرية"
+    },
+    "summary": {
+      "en": "\"Our Lord, grant us from among our wives and offspring comfort to our eyes and make us an example for the righteous.\"",
+      "ur": "اے ہمارے پروردگار! ہمیں ہماری بیویوں اور اولاد سے آنکھوں کی ٹھنڈک عطا فرما اور ہمیں پرہیزگاروں کا پیشوا بنا۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Attribute of the Servants of the Most Merciful (Ibadur Rahman).",
+    "verified": true
+  },
+  {
+    "id": "dua-musa-ease",
+    "type": "dua",
+    "surah": 20,
+    "ayahStart": 25,
+    "ayahEnd": 28,
+    "title": {
+      "en": "Dua of Musa for Speech and Ease",
+      "ur": "حضرت موسیٰ علیہ السلام کی شرح صدر کی دعا",
+      "ar": "دعاء موسى لشرح الصدر"
+    },
+    "summary": {
+      "en": "\"My Lord, expand for me my breast and ease for me my task and untie the knot from my tongue that they may understand my speech.\"",
+      "ur": "اے میرے رب! میرے لیے میرا سینہ کھول دے، میرا کام آسان فرما اور میری زبان کی گرہ کھول دے تاکہ وہ میری بات سمجھ سکیں۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Surah Taha 20:25-28.",
+    "verified": true
+  }
+]

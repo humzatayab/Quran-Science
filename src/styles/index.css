@@ -46,10 +46,13 @@
   .font-arabic,
   .quran-arabic-text {
     font-family: 'UthmanicHafs', 'KFGQPC Uthmanic Script HAFS', 'Amiri', serif;
-    font-feature-settings: "cv01" on, "cv02" on;
-    line-height: 2.5;
+    font-feature-settings: "cv01" on, "cv02" on, "calt" on, "liga" on, "dlig" on;
+    line-height: 2.7;
     direction: rtl;
     text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-weight: 400;
   }
 
   /* Arabic Font Variant Overrides */

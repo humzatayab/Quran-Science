@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Home, Compass, BookOpen, Bookmark, Settings } from 'lucide-react';
+import { Home, Compass, BookOpen, Bookmark, Sparkles } from 'lucide-react';
 import { useSettings } from '../hooks/useSettings';
 
 export const BottomNav: React.FC = () => {
@@ -9,10 +9,10 @@ export const BottomNav: React.FC = () => {
 
   const items = [
     { to: '/', label: 'Home', labelUr: 'صفحۂ اول', labelAr: 'الرئيسية', icon: <Home className="w-5 h-5" /> },
-    { to: '/topics', label: 'Topics', labelUr: 'موضوعات', labelAr: 'المواضيع', icon: <Compass className="w-5 h-5" /> },
+    { to: '/topics', label: 'Topics', labelUr: 'موضوعات', labelAr: 'المواضيع', icon: <Sparkles className="w-5 h-5" /> },
     { to: '/quran', label: 'Quran', labelUr: 'قرآن', labelAr: 'القرآن', icon: <BookOpen className="w-5 h-5" /> },
+    { to: '/explore', label: 'Explore', labelUr: 'اشاریہ', labelAr: 'استكشاف', icon: <Compass className="w-5 h-5" /> },
     { to: '/bookmarks', label: 'Saved', labelUr: 'محفوظ', labelAr: 'المحفوظات', icon: <Bookmark className="w-5 h-5" /> },
-    { to: '/settings', label: 'Settings', labelUr: 'ترتیبات', labelAr: 'الإعدادات', icon: <Settings className="w-5 h-5" /> },
   ];
 
   const getLabel = (item: (typeof items)[0]) => {

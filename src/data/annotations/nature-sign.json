@@ -1,0 +1,59 @@
+[
+  {
+    "id": "nature-night-day-cosmic",
+    "type": "nature-sign",
+    "surah": 3,
+    "ayahStart": 190,
+    "ayahEnd": 191,
+    "title": {
+      "en": "Alternation of Night & Day and Heavenly Creation",
+      "ur": "آسمانوں اور زمین کی تخلیق اور رات دن کا اختلاف",
+      "ar": "آيات أولي الألباب في الخلق"
+    },
+    "summary": {
+      "en": "In the creation of heavens and earth, and alternation of night and day, are signs for people of deep understanding who contemplate creation.",
+      "ur": "آسمانوں اور زمین کی ساخت اور رات دن کے آنے جانے میں عقل والوں کے لیے نشانیاں ہیں۔"
+    },
+    "sourceTitle": "Sahih al-Bukhari 4569 & Tafsir Ibn Kathir",
+    "sourceNote": "Surah Ali Imran 3:190-191. The Prophet ﷺ recited these verses when waking for Tahajjud.",
+    "verified": true
+  },
+  {
+    "id": "nature-winds-clouds",
+    "type": "nature-sign",
+    "surah": 30,
+    "ayahStart": 46,
+    "ayahEnd": 48,
+    "title": {
+      "en": "Winds as Heralds of Rain and Life",
+      "ur": "ہواؤں کا بادلوں کو اٹھانا اور بارش کی بشارت",
+      "ar": "الرياح مبشرات"
+    },
+    "summary": {
+      "en": "Allah sends the winds to cause clouds to rise, spreading them in the sky as He wills and breaking them down to deliver life-giving rain.",
+      "ur": "اللہ ہی ہواؤں کو بھیجتا ہے جو بادلوں کو اٹھاتی ہیں اور بارش برستی ہے۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Surah Ar-Rum 30:46-48.",
+    "verified": true
+  },
+  {
+    "id": "nature-languages-colors",
+    "type": "nature-sign",
+    "surah": 30,
+    "ayahStart": 22,
+    "ayahEnd": 22,
+    "title": {
+      "en": "Diversity of Human Languages and Colors",
+      "ur": "انسانی زبانوں اور رنگوں کا تنوع",
+      "ar": "اختلاف الألسنة والألوان"
+    },
+    "summary": {
+      "en": "Among His signs is the creation of the heavens and the earth and the diversity of your languages and your colors.",
+      "ur": "اس کی نشانیوں میں سے آسمانوں اور زمین کی پیدائش اور تمہاری زبانوں اور رنگوں کا مختلف ہونا ہے۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Surah Ar-Rum 30:22.",
+    "verified": true
+  }
+]

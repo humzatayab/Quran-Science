@@ -1,0 +1,2168 @@
+[
+  {
+    "id": "revelation-1",
+    "type": "makki-madani",
+    "surah": 1,
+    "ayahStart": 1,
+    "ayahEnd": 7,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-2",
+    "type": "makki-madani",
+    "surah": 2,
+    "ayahStart": 1,
+    "ayahEnd": 286,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-3",
+    "type": "makki-madani",
+    "surah": 3,
+    "ayahStart": 1,
+    "ayahEnd": 200,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-4",
+    "type": "makki-madani",
+    "surah": 4,
+    "ayahStart": 1,
+    "ayahEnd": 176,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-5",
+    "type": "makki-madani",
+    "surah": 5,
+    "ayahStart": 1,
+    "ayahEnd": 120,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-6",
+    "type": "makki-madani",
+    "surah": 6,
+    "ayahStart": 1,
+    "ayahEnd": 165,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-7",
+    "type": "makki-madani",
+    "surah": 7,
+    "ayahStart": 1,
+    "ayahEnd": 206,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-8",
+    "type": "makki-madani",
+    "surah": 8,
+    "ayahStart": 1,
+    "ayahEnd": 75,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-9",
+    "type": "makki-madani",
+    "surah": 9,
+    "ayahStart": 1,
+    "ayahEnd": 129,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-10",
+    "type": "makki-madani",
+    "surah": 10,
+    "ayahStart": 1,
+    "ayahEnd": 109,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-11",
+    "type": "makki-madani",
+    "surah": 11,
+    "ayahStart": 1,
+    "ayahEnd": 123,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-12",
+    "type": "makki-madani",
+    "surah": 12,
+    "ayahStart": 1,
+    "ayahEnd": 111,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-13",
+    "type": "makki-madani",
+    "surah": 13,
+    "ayahStart": 1,
+    "ayahEnd": 43,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-14",
+    "type": "makki-madani",
+    "surah": 14,
+    "ayahStart": 1,
+    "ayahEnd": 52,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-15",
+    "type": "makki-madani",
+    "surah": 15,
+    "ayahStart": 1,
+    "ayahEnd": 99,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-16",
+    "type": "makki-madani",
+    "surah": 16,
+    "ayahStart": 1,
+    "ayahEnd": 128,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-17",
+    "type": "makki-madani",
+    "surah": 17,
+    "ayahStart": 1,
+    "ayahEnd": 111,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-18",
+    "type": "makki-madani",
+    "surah": 18,
+    "ayahStart": 1,
+    "ayahEnd": 110,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-19",
+    "type": "makki-madani",
+    "surah": 19,
+    "ayahStart": 1,
+    "ayahEnd": 98,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-20",
+    "type": "makki-madani",
+    "surah": 20,
+    "ayahStart": 1,
+    "ayahEnd": 135,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-21",
+    "type": "makki-madani",
+    "surah": 21,
+    "ayahStart": 1,
+    "ayahEnd": 112,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-22",
+    "type": "makki-madani",
+    "surah": 22,
+    "ayahStart": 1,
+    "ayahEnd": 78,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-23",
+    "type": "makki-madani",
+    "surah": 23,
+    "ayahStart": 1,
+    "ayahEnd": 118,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-24",
+    "type": "makki-madani",
+    "surah": 24,
+    "ayahStart": 1,
+    "ayahEnd": 64,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-25",
+    "type": "makki-madani",
+    "surah": 25,
+    "ayahStart": 1,
+    "ayahEnd": 77,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-26",
+    "type": "makki-madani",
+    "surah": 26,
+    "ayahStart": 1,
+    "ayahEnd": 227,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-27",
+    "type": "makki-madani",
+    "surah": 27,
+    "ayahStart": 1,
+    "ayahEnd": 93,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-28",
+    "type": "makki-madani",
+    "surah": 28,
+    "ayahStart": 1,
+    "ayahEnd": 88,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-29",
+    "type": "makki-madani",
+    "surah": 29,
+    "ayahStart": 1,
+    "ayahEnd": 69,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-30",
+    "type": "makki-madani",
+    "surah": 30,
+    "ayahStart": 1,
+    "ayahEnd": 60,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-31",
+    "type": "makki-madani",
+    "surah": 31,
+    "ayahStart": 1,
+    "ayahEnd": 34,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-32",
+    "type": "makki-madani",
+    "surah": 32,
+    "ayahStart": 1,
+    "ayahEnd": 30,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-33",
+    "type": "makki-madani",
+    "surah": 33,
+    "ayahStart": 1,
+    "ayahEnd": 73,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-34",
+    "type": "makki-madani",
+    "surah": 34,
+    "ayahStart": 1,
+    "ayahEnd": 54,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-35",
+    "type": "makki-madani",
+    "surah": 35,
+    "ayahStart": 1,
+    "ayahEnd": 45,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-36",
+    "type": "makki-madani",
+    "surah": 36,
+    "ayahStart": 1,
+    "ayahEnd": 83,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-37",
+    "type": "makki-madani",
+    "surah": 37,
+    "ayahStart": 1,
+    "ayahEnd": 182,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-38",
+    "type": "makki-madani",
+    "surah": 38,
+    "ayahStart": 1,
+    "ayahEnd": 88,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-39",
+    "type": "makki-madani",
+    "surah": 39,
+    "ayahStart": 1,
+    "ayahEnd": 75,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-40",
+    "type": "makki-madani",
+    "surah": 40,
+    "ayahStart": 1,
+    "ayahEnd": 85,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-41",
+    "type": "makki-madani",
+    "surah": 41,
+    "ayahStart": 1,
+    "ayahEnd": 54,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-42",
+    "type": "makki-madani",
+    "surah": 42,
+    "ayahStart": 1,
+    "ayahEnd": 53,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-43",
+    "type": "makki-madani",
+    "surah": 43,
+    "ayahStart": 1,
+    "ayahEnd": 89,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-44",
+    "type": "makki-madani",
+    "surah": 44,
+    "ayahStart": 1,
+    "ayahEnd": 59,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-45",
+    "type": "makki-madani",
+    "surah": 45,
+    "ayahStart": 1,
+    "ayahEnd": 37,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-46",
+    "type": "makki-madani",
+    "surah": 46,
+    "ayahStart": 1,
+    "ayahEnd": 35,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-47",
+    "type": "makki-madani",
+    "surah": 47,
+    "ayahStart": 1,
+    "ayahEnd": 38,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-48",
+    "type": "makki-madani",
+    "surah": 48,
+    "ayahStart": 1,
+    "ayahEnd": 29,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-49",
+    "type": "makki-madani",
+    "surah": 49,
+    "ayahStart": 1,
+    "ayahEnd": 18,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-50",
+    "type": "makki-madani",
+    "surah": 50,
+    "ayahStart": 1,
+    "ayahEnd": 45,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-51",
+    "type": "makki-madani",
+    "surah": 51,
+    "ayahStart": 1,
+    "ayahEnd": 60,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-52",
+    "type": "makki-madani",
+    "surah": 52,
+    "ayahStart": 1,
+    "ayahEnd": 49,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-53",
+    "type": "makki-madani",
+    "surah": 53,
+    "ayahStart": 1,
+    "ayahEnd": 62,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-54",
+    "type": "makki-madani",
+    "surah": 54,
+    "ayahStart": 1,
+    "ayahEnd": 55,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-55",
+    "type": "makki-madani",
+    "surah": 55,
+    "ayahStart": 1,
+    "ayahEnd": 78,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-56",
+    "type": "makki-madani",
+    "surah": 56,
+    "ayahStart": 1,
+    "ayahEnd": 96,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-57",
+    "type": "makki-madani",
+    "surah": 57,
+    "ayahStart": 1,
+    "ayahEnd": 29,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-58",
+    "type": "makki-madani",
+    "surah": 58,
+    "ayahStart": 1,
+    "ayahEnd": 22,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-59",
+    "type": "makki-madani",
+    "surah": 59,
+    "ayahStart": 1,
+    "ayahEnd": 24,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-60",
+    "type": "makki-madani",
+    "surah": 60,
+    "ayahStart": 1,
+    "ayahEnd": 13,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-61",
+    "type": "makki-madani",
+    "surah": 61,
+    "ayahStart": 1,
+    "ayahEnd": 14,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-62",
+    "type": "makki-madani",
+    "surah": 62,
+    "ayahStart": 1,
+    "ayahEnd": 11,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-63",
+    "type": "makki-madani",
+    "surah": 63,
+    "ayahStart": 1,
+    "ayahEnd": 11,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-64",
+    "type": "makki-madani",
+    "surah": 64,
+    "ayahStart": 1,
+    "ayahEnd": 18,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-65",
+    "type": "makki-madani",
+    "surah": 65,
+    "ayahStart": 1,
+    "ayahEnd": 12,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-66",
+    "type": "makki-madani",
+    "surah": 66,
+    "ayahStart": 1,
+    "ayahEnd": 12,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-67",
+    "type": "makki-madani",
+    "surah": 67,
+    "ayahStart": 1,
+    "ayahEnd": 30,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-68",
+    "type": "makki-madani",
+    "surah": 68,
+    "ayahStart": 1,
+    "ayahEnd": 52,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-69",
+    "type": "makki-madani",
+    "surah": 69,
+    "ayahStart": 1,
+    "ayahEnd": 52,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-70",
+    "type": "makki-madani",
+    "surah": 70,
+    "ayahStart": 1,
+    "ayahEnd": 44,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-71",
+    "type": "makki-madani",
+    "surah": 71,
+    "ayahStart": 1,
+    "ayahEnd": 28,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-72",
+    "type": "makki-madani",
+    "surah": 72,
+    "ayahStart": 1,
+    "ayahEnd": 28,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-73",
+    "type": "makki-madani",
+    "surah": 73,
+    "ayahStart": 1,
+    "ayahEnd": 20,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-74",
+    "type": "makki-madani",
+    "surah": 74,
+    "ayahStart": 1,
+    "ayahEnd": 56,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-75",
+    "type": "makki-madani",
+    "surah": 75,
+    "ayahStart": 1,
+    "ayahEnd": 40,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-76",
+    "type": "makki-madani",
+    "surah": 76,
+    "ayahStart": 1,
+    "ayahEnd": 31,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-77",
+    "type": "makki-madani",
+    "surah": 77,
+    "ayahStart": 1,
+    "ayahEnd": 50,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-78",
+    "type": "makki-madani",
+    "surah": 78,
+    "ayahStart": 1,
+    "ayahEnd": 40,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-79",
+    "type": "makki-madani",
+    "surah": 79,
+    "ayahStart": 1,
+    "ayahEnd": 46,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-80",
+    "type": "makki-madani",
+    "surah": 80,
+    "ayahStart": 1,
+    "ayahEnd": 42,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-81",
+    "type": "makki-madani",
+    "surah": 81,
+    "ayahStart": 1,
+    "ayahEnd": 29,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-82",
+    "type": "makki-madani",
+    "surah": 82,
+    "ayahStart": 1,
+    "ayahEnd": 19,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-83",
+    "type": "makki-madani",
+    "surah": 83,
+    "ayahStart": 1,
+    "ayahEnd": 36,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-84",
+    "type": "makki-madani",
+    "surah": 84,
+    "ayahStart": 1,
+    "ayahEnd": 25,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-85",
+    "type": "makki-madani",
+    "surah": 85,
+    "ayahStart": 1,
+    "ayahEnd": 22,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-86",
+    "type": "makki-madani",
+    "surah": 86,
+    "ayahStart": 1,
+    "ayahEnd": 17,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-87",
+    "type": "makki-madani",
+    "surah": 87,
+    "ayahStart": 1,
+    "ayahEnd": 19,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-88",
+    "type": "makki-madani",
+    "surah": 88,
+    "ayahStart": 1,
+    "ayahEnd": 26,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-89",
+    "type": "makki-madani",
+    "surah": 89,
+    "ayahStart": 1,
+    "ayahEnd": 30,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-90",
+    "type": "makki-madani",
+    "surah": 90,
+    "ayahStart": 1,
+    "ayahEnd": 20,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-91",
+    "type": "makki-madani",
+    "surah": 91,
+    "ayahStart": 1,
+    "ayahEnd": 15,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-92",
+    "type": "makki-madani",
+    "surah": 92,
+    "ayahStart": 1,
+    "ayahEnd": 21,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-93",
+    "type": "makki-madani",
+    "surah": 93,
+    "ayahStart": 1,
+    "ayahEnd": 11,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-94",
+    "type": "makki-madani",
+    "surah": 94,
+    "ayahStart": 1,
+    "ayahEnd": 8,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-95",
+    "type": "makki-madani",
+    "surah": 95,
+    "ayahStart": 1,
+    "ayahEnd": 8,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-96",
+    "type": "makki-madani",
+    "surah": 96,
+    "ayahStart": 1,
+    "ayahEnd": 19,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-97",
+    "type": "makki-madani",
+    "surah": 97,
+    "ayahStart": 1,
+    "ayahEnd": 5,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-98",
+    "type": "makki-madani",
+    "surah": 98,
+    "ayahStart": 1,
+    "ayahEnd": 8,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-99",
+    "type": "makki-madani",
+    "surah": 99,
+    "ayahStart": 1,
+    "ayahEnd": 8,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-100",
+    "type": "makki-madani",
+    "surah": 100,
+    "ayahStart": 1,
+    "ayahEnd": 11,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-101",
+    "type": "makki-madani",
+    "surah": 101,
+    "ayahStart": 1,
+    "ayahEnd": 11,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-102",
+    "type": "makki-madani",
+    "surah": 102,
+    "ayahStart": 1,
+    "ayahEnd": 8,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-103",
+    "type": "makki-madani",
+    "surah": 103,
+    "ayahStart": 1,
+    "ayahEnd": 3,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-104",
+    "type": "makki-madani",
+    "surah": 104,
+    "ayahStart": 1,
+    "ayahEnd": 9,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-105",
+    "type": "makki-madani",
+    "surah": 105,
+    "ayahStart": 1,
+    "ayahEnd": 5,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-106",
+    "type": "makki-madani",
+    "surah": 106,
+    "ayahStart": 1,
+    "ayahEnd": 4,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-107",
+    "type": "makki-madani",
+    "surah": 107,
+    "ayahStart": 1,
+    "ayahEnd": 7,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-108",
+    "type": "makki-madani",
+    "surah": 108,
+    "ayahStart": 1,
+    "ayahEnd": 3,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-109",
+    "type": "makki-madani",
+    "surah": 109,
+    "ayahStart": 1,
+    "ayahEnd": 6,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-110",
+    "type": "makki-madani",
+    "surah": 110,
+    "ayahStart": 1,
+    "ayahEnd": 3,
+    "title": {
+      "en": "Medinan Revelation",
+      "ur": "مدنی سورۃ",
+      "ar": "سورة مدنية"
+    },
+    "summary": {
+      "en": "Revealed in the Medinan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ کے بعد مدینہ منورہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-111",
+    "type": "makki-madani",
+    "surah": 111,
+    "ayahStart": 1,
+    "ayahEnd": 5,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-112",
+    "type": "makki-madani",
+    "surah": 112,
+    "ayahStart": 1,
+    "ayahEnd": 4,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-113",
+    "type": "makki-madani",
+    "surah": 113,
+    "ayahStart": 1,
+    "ayahEnd": 5,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  },
+  {
+    "id": "revelation-114",
+    "type": "makki-madani",
+    "surah": 114,
+    "ayahStart": 1,
+    "ayahEnd": 6,
+    "title": {
+      "en": "Meccan Revelation",
+      "ur": "مکی سورۃ",
+      "ar": "سورة مكية"
+    },
+    "summary": {
+      "en": "Revealed in the Meccan period prior to or following the Hijrah to Madinah.",
+      "ur": "ہجرت مدینہ سے قبل مکہ مکرمہ میں نازل ہوئی۔"
+    },
+    "sourceTitle": "Tanzil Quran Metadata Project",
+    "sourceNote": "Surah chronology and classification verified against established Quranic sciences.",
+    "verified": true
+  }
+]

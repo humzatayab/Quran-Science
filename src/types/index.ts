@@ -185,6 +185,38 @@ export type ThemeMode = 'light' | 'dark' | 'sepia';
 export type AppLanguage = 'en' | 'ur' | 'ar';
 export type ArabicFontFamily = 'uthmanic' | 'indopak' | 'amiri';
 
+export type AnnotationType =
+  | 'makki-madani'
+  | 'story'
+  | 'prophet'
+  | 'event'
+  | 'dua'
+  | 'sajdah'
+  | 'law'
+  | 'parable'
+  | 'virtue'
+  | 'akhirat'
+  | 'nature-sign'
+  | 'science';
+
+export interface Annotation {
+  id: string;
+  type: AnnotationType;
+  surah: number;
+  ayahStart: number;
+  ayahEnd: number;
+  title: LocalizedString;
+  summary?: LocalizedString;
+  sourceTitle: string;
+  sourceNote?: string;
+  verified: boolean;
+  hadithRef?: {
+    collection: string;
+    number: number | string;
+    grade: string;
+  };
+}
+
 export interface AppSettings {
   theme: ThemeMode;
   language: AppLanguage;

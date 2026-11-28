@@ -12,8 +12,8 @@ export const toArabicNumerals = (num: number | string): string => {
 };
 
 /**
- * Formats Quranic ayah text with the traditional ornate end-of-ayah marker ﴿...﴾
- * matching the exact presentation of King Fahd Complex Mushafs and Quran.com.
+ * Formats Quranic ayah text with the traditional ornate end-of-ayah marker ۝
+ * matching the exact presentation of Quran.com and King Fahd Complex Mushafs.
  */
 export const formatAyahWithEndMarker = (arabicText: string, ayahNumber?: number): string => {
   if (!arabicText) return '';
@@ -28,6 +28,7 @@ export const formatAyahWithEndMarker = (arabicText: string, ayahNumber?: number)
     return clean;
   }
 
-  // Standard Quranic ornate brackets ﴿...﴾ with Eastern Arabic digits
-  return `${clean} ﴿${toArabicNumerals(ayahNumber)}﴾`;
+  // Canonical Quranic End of Ayah marker (U+06DD) followed by Arabic-Indic digits
+  // Automatically combines into the circled verse number emblem in Uthmanic Hafs
+  return `${clean} \u06DD${toArabicNumerals(ayahNumber)}`;
 };

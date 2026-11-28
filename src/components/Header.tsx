@@ -29,6 +29,7 @@ export const Header: React.FC = () => {
     { to: '/topics', label: 'Topics', labelUr: 'موضوعات', labelAr: 'المواضيع', icon: <Compass className="w-4 h-4" /> },
     { to: '/paths', label: 'Paths', labelUr: 'سفرِ علم', labelAr: 'المسارات', icon: <Map className="w-4 h-4" /> },
     { to: '/quran', label: 'Quran', labelUr: 'قرآن کریم', labelAr: 'القرآن الكريم', icon: <BookOpen className="w-4 h-4" /> },
+    { to: '/explore', label: 'Explore', labelUr: 'اشاریہ', labelAr: 'استكشاف', icon: <Compass className="w-4 h-4" /> },
     { to: '/bookmarks', label: 'Bookmarks', labelUr: 'محفوظات', labelAr: 'الإشارات المرجعية', icon: <Bookmark className="w-4 h-4" /> },
     { to: '/methodology', label: 'Methodology', labelUr: 'طریقۂ کار', labelAr: 'المنهجية', icon: <HelpCircle className="w-4 h-4" /> },
   ];
