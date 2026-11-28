@@ -41,11 +41,11 @@ export const Topics: React.FC = () => {
           </span>
         </div>
 
-        {/* Scrollable Category Chips */}
-        <div className="flex items-center gap-2 overflow-x-auto pb-2 scrollbar-none -mx-1 px-1">
+        {/* Category Chips with Clean Multiline Wrapping (No Horizontal Scrollbar) */}
+        <div className="flex flex-wrap items-center gap-2 pt-1">
           <button
             onClick={() => setSelectedCategory('all')}
-            className={`px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap shrink-0 transition-all ${
+            className={`px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${
               selectedCategory === 'all'
                 ? 'bg-brand-green text-white shadow-sm font-bold'
                 : 'bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:text-text-light'
@@ -61,7 +61,7 @@ export const Topics: React.FC = () => {
               <button
                 key={c.id}
                 onClick={() => setSelectedCategory(c.id)}
-                className={`px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap shrink-0 transition-all ${
+                className={`px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${
                   active
                     ? 'bg-brand-green text-white shadow-sm font-bold'
                     : 'bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:text-text-light'
@@ -74,7 +74,7 @@ export const Topics: React.FC = () => {
         </div>
 
         {/* Strength Filter Pills */}
-        <div className="flex items-center gap-2 pt-1 overflow-x-auto pb-1 scrollbar-none">
+        <div className="flex flex-wrap items-center gap-2 pt-1">
           <span className="text-[11px] font-semibold text-text-mutedLight dark:text-text-mutedDark shrink-0">
             Correlation:
           </span>
@@ -82,7 +82,7 @@ export const Topics: React.FC = () => {
             <button
               key={str}
               onClick={() => setFilterStrength(str)}
-              className={`px-2.5 py-1 rounded-lg text-[11px] font-medium capitalize shrink-0 transition-all ${
+              className={`px-2.5 py-1 rounded-lg text-[11px] font-medium capitalize transition-all ${
                 filterStrength === str
                   ? 'bg-black/10 dark:bg-white/15 text-text-light dark:text-text-dark font-bold'
                   : 'text-text-mutedLight dark:text-text-mutedDark hover:text-text-light'

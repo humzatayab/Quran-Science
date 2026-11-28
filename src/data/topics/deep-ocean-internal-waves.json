@@ -1,0 +1,171 @@
+{
+  "id": "deep-ocean-internal-waves",
+  "slug": "deep-ocean-internal-waves",
+  "category": "oceanography",
+  "title": {
+    "en": "Deep Ocean Internal Waves & Photic Layers",
+    "ur": "گہرے سمندر کی اندرونی لہریں اور روشنی کی تہیں",
+    "ar": "أمواج البحر اللجي وظلمات الأعماق"
+  },
+  "summary": {
+    "en": "Physical oceanography demonstrates the existence of internal submarine waves on pycnoclines beneath surface swells, accompanied by profound aphotic darkness below 1000 meters.",
+    "ur": "جدید بحری طبیعیات نے سطح کے نیچے کثافتی تہوں پر چلنے والی اندرونی لہروں اور گہرائی میں مکمل تاریکی کو دریافت کیا ہے۔"
+  },
+  "scienceExplanation": {
+    "en": "In physical oceanography, the deep ocean exhibits stratification where water layers of differing density, temperature, and salinity meet. Oceanographic sonar and satellite sensors show that internal waves undulate along the density interface (pycnocline) at depths ranging from tens to hundreds of meters beneath visible surface waves. Furthermore, sunlight absorption in oceanic water columns is complete by 1,000 meters (the aphotic bathypelagic zone), leaving deep oceanic trenches in total, pitch darkness where human vision cannot perceive light without artificial illumination.",
+    "ur": "بحری سائنسی تحقیق نے ثابت کیا ہے کہ سمندر کی گہرائیوں میں کثافت اور نمکیات کے فرق کی وجہ سے پانی کی تہوں کے درمیان اندرونی لہریں (Internal Waves) جنم لیتی ہیں جو سطح پر نظر نہیں آتیں۔ اس کے علاوہ سمندر میں 200 میٹر سے نیچے روشنی تیزی سے مدہم ہوتی ہے اور 1000 میٹر کے بعد مکمل اندھیرا (Aphotic Zone) چھا جاتا ہے جہاں انسانی آنکھ اپنے ہی ہاتھ کو دیکھنے سے قاصر ہوتی ہے۔"
+  },
+  "discovery": [
+    {
+      "scientist": "Vagn Walfrid Ekman",
+      "year": 1904,
+      "institution": "International Council for the Exploration of the Sea",
+      "description": {
+        "en": "Demonstrated the physical phenomenon of 'dead water' caused by internal density waves moving beneath the visible surface.",
+        "ur": "سمندر کی زیرِ سطح کثافتی لہروں کے وجود کو سائنسی اور ریاضیاتی طور پر ثابت کیا۔"
+      },
+      "sourceTitle": "On Dead-Water: The Norwegian North Polar Expedition",
+      "sourceUrl": "https://archive.org/details/ondeadwaternorw00ekmarich"
+    },
+    {
+      "scientist": "Woods Hole Oceanographic Institution",
+      "year": 1964,
+      "institution": "WHOI / Deep Submergence Laboratory",
+      "description": {
+        "en": "Documented deep-sea darkness and submarine internal wave dynamics during Alvin bathyscaphe explorations.",
+        "ur": "ایلوین آبدوز کے ذریعے گہرے سمندر کی مکمل تاریکی اور اندرونی لہروں کے نظام کی دستاویزی تصدیق کی۔"
+      },
+      "sourceTitle": "Deep-Sea Research and Oceanographic Abstracts",
+      "sourceUrl": "https://www.whoi.edu/what-we-do/explore/ships/submersible-alvin/"
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 24,
+      "ayah": 40,
+      "relevance": {
+        "en": "Describes darkness in a vast deep ocean engulfed by a wave, topped by another wave, topped by dark clouds—representing internal waves beneath surface waves and deep aphotic darkness.",
+        "ur": "فرمایا: یا اس کی مثال گہرے سمندر کے اندھیروں جیسی ہے جسے ایک لہر نے ڈھانپ رکھا ہو، اس کے اوپر ایک اور لہر ہو اور اس کے اوپر بادل، اندھیرے پر اندھیرا چھایا ہوا ہے۔"
+      },
+      "tafsirNote": {
+        "en": "Classical commentators like Ibn Kathir and Al-Qurtubi noted the distinct layerings: a wave covering a wave, reflecting physical stratifications that only modern oceanographic instruments revealed as internal pycnocline waves.",
+        "ur": "امام ابن کثیر اور قرطبی نے اس آیت میں لہر کے اوپر دوسری لہر کے بیان پر غور فرمایا، جسے جدید بحری آلات نے اندرونی اور بیرونی لہروں کے نظام کے طور پر سائنسی طور پر دریافت کیا۔"
+      }
+    }
+  ],
+  "hadith": [
+    {
+      "collection": "Sahih Muslim",
+      "hadithNumber": 2813,
+      "grade": "Sahih",
+      "relevance": {
+        "en": "Mentions the vastness, depth, and mysteries contained within the deep oceans created by Divine wisdom.",
+        "ur": "سمندر کی وسعتوں اور گہرائیوں میں موجود اللہ تعالیٰ کی صناعی اور قدرت پر دلالت کرتی ہے۔"
+      }
+    }
+  ],
+  "scholarlyNote": {
+    "en": "Marine scientists like Professor Rao and oceanographers note that 7th-century Arab sailors sailed in shallow wooden dhows and had no diving equipment or submarines to experience pitch darkness at 1,000 meters or detect underwater internal waves.",
+    "ur": "قدیم عربوں کے پاس غوطہ خوری یا آبدوزوں کی ٹیکنالوجی نہیں تھی کہ وہ سمندر کی ایک ہزار میٹر کی گہرائی میں گھپ اندھیرے یا اندرونی لہروں کا مشاہدہ کر سکتے۔"
+  },
+  "interpretationStrength": "indicative",
+  "scienceStatus": "established",
+  "tags": [
+    "oceanography",
+    "internal-waves",
+    "deep-sea",
+    "aphotic-zone",
+    "marine-physics"
+  ],
+  "relatedTopicIds": [
+    "barrier-between-seas",
+    "water-cycle"
+  ],
+  "learningPathIds": [
+    "earth-oceans",
+    "nature-creation"
+  ],
+  "tafsirSnippets": [
+    {
+      "surah": 24,
+      "ayah": 40,
+      "scholar": "Ibn Kathir",
+      "text": {
+        "en": "This refers to the deep sea where darkness accumulates from depths, multiple waves, and heavy clouds.",
+        "ur": "اس سے مراد گہرا سمندر ہے جہاں گہرائی، تہہ در تہہ لہروں اور گہرے بادلوں کی وجہ سے تاریکی جمع ہو جاتی ہے۔"
+      },
+      "sourceTitle": "Tafsir al-Qur'an al-Azim"
+    }
+  ],
+  "objections": [
+    {
+      "question": {
+        "en": "Could the phrase 'a wave over which is another wave' simply mean rough sea foam?",
+        "ur": "کیا 'لہر کے اوپر لہر' سے مراد صرف طوفانی جھاگ یا تلاطم ہو سکتا ہے؟"
+      },
+      "response": {
+        "en": "While poetic language often depicts rough water, the physical description of darkness so total that 'if he puts out his hand he can hardly see it' coupled with stratified waves aligns uniquely with deep ocean stratification (internal waves) rather than surface foam.",
+        "ur": "اگرچہ زبان میں تلاطم مراد لیا جا سکتا ہے، لیکن ہاتھ نہ دکھنے کی انتہا درجے کی تاریکی اور واضح دوہری لہروں کا ذکر بحری کثافتی لہروں اور گہرائی کی تاریکی کے سائنسی حقائق سے نہایت خوبصورت مطابقت رکھتا ہے۔"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": {
+        "en": "At what ocean depth does sunlight completely disappear into the aphotic zone?",
+        "ur": "سمندر کی کس گہرائی میں سورج کی روشنی مکمل طور پر غائب ہو جاتی ہے؟"
+      },
+      "options": [
+        { "en": "Around 50 meters", "ur": "تقریباً 50 میٹر" },
+        { "en": "Around 200 meters", "ur": "تقریباً 200 میٹر" },
+        { "en": "Beneath 1,000 meters", "ur": "ایک ہزار میٹر سے نیچے" },
+        { "en": "Only at 10,000 meters", "ur": "صرف 10 ہزار میٹر پر" }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "By 1,000 meters depth, all photic radiation is absorbed, leaving the bathypelagic zone in complete pitch darkness.",
+        "ur": "1000 میٹر کی گہرائی تک پہنچتے ہی روشنی کے تمام اجزاء جذب ہو جاتے ہیں اور مکمل اندھیرا چھا جاتا ہے۔"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "en": "What are internal waves in physical oceanography?",
+        "ur": "بحری طبیعیات میں اندرونی لہروں (Internal Waves) سے کیا مراد ہے؟"
+      },
+      "options": [
+        { "en": "Underwater shockwaves from earthquakes", "ur": "زلزلوں سے پیدا ہونے والی زیرِ آب لہریں" },
+        { "en": "Waves undulating along density interfaces beneath the surface", "ur": "سطح کے نیچے پانی کی مختلف کثافتی تہوں کے درمیان چلنے والی لہریں" },
+        { "en": "Sound waves traveling through warm currents", "ur": "گرم لہروں میں سفر کرنے والی صوتی لہریں" }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Internal waves occur between water masses of differing densities deep beneath the surface.",
+        "ur": "اندرونی لہریں سطح کے نیچے مختلف کثافت والے پانی کے سنگم پر چلتی ہیں۔"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "en": "Which Surah and Ayah describes waves upon waves in a deep sea?",
+        "ur": "قرآن مجید کی کون سی سورت میں گہرے سمندر میں لہر پر لہر کا تذکرہ ہے؟"
+      },
+      "options": [
+        { "en": "Surah Al-Baqarah 2:164", "ur": "سورۃ البقرہ 2:164" },
+        { "en": "Surah An-Nur 24:40", "ur": "سورۃ النور 24:40" },
+        { "en": "Surah Ar-Rahman 55:19", "ur": "سورۃ الرحمن 55:19" }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Surah An-Nur 24:40 explicitly outlines the darkness in deep waters engulfed by layers of waves.",
+        "ur": "سورۃ النور کی آیت 40 میں گہرے سمندر کی تاریکی اور تہہ در تہہ لہروں کا تفصیلی نقشہ کھینچا گیا ہے۔"
+      }
+    }
+  ],
+  "urduExplainer": {
+    "romanUrdu": "Sada alfaaz me: Samundar ke 200 meter se neeche roshni khatam hona shuru hoti hai aur 1000 meter ke neeche mukammal tareeki (complete pitch darkness) hoti hai. Saath hi oceanographers ne daryaft kiya ke samundar ke andar bhi gehri lehein (internal waves) chalti hain jo oopar ki sath par nazar nahi aati.",
+    "easyUrdu": "سادہ فہم تشریح: گہرے سمندر کی اندرونی لہریں اور تاریکی۔ آسان الفاظ میں بحری تحقیق نے دریافت کیا کہ گہرے سمندر میں سطح کے علاوہ نیچے کی تہوں میں بھی طاقتور اندرونی لہریں چلتی ہیں، اور ایک ہزار میٹر نیچے اتنی گھپ تاریکی ہوتی ہے کہ اگر انسان اپنا ہاتھ بھی نکالے تو اسے نہیں دیکھ سکتا۔",
+    "english": "In plain terms: Ocean optics and deep-sea physical oceanography confirm complete aphotic darkness below 1,000 meters and the existence of internal pycnocline waves undulating deep underwater beneath the surface swells, matching Surah 24:40."
+  }
+}

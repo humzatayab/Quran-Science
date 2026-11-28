@@ -7,14 +7,16 @@
     "ar": "الكون والفيزياء الفلكية"
   },
   "description": {
-    "en": "Explore the origin of the universe, cosmic metric expansion, celestial orbits, and the invisible gravitational forces that hold stars in equilibrium.",
-    "ur": "کائنات کے آغاز، وسعت، ستاروں اور سیاروں کے مدار، اور کشش ثقل کے غیر مرئی ستونوں کے حقائق دریافت کریں۔"
+    "en": "Explore the origin of the universe, cosmic metric expansion, celestial orbits, subatomic pairing, and the protective atmospheric canopy.",
+    "ur": "کائنات کے آغاز، وسعت، ستاروں اور سیاروں کے مدار، کوانٹم جوڑوں اور کرۂ ارض کی حفاظتی چھت کے حقائق دریافت کریں۔"
   },
   "icon": "Orbit",
   "topicIds": [
     "expanding-universe",
     "big-bang-smoke-separation",
     "orbits-sun-moon",
-    "gravity-sky-without-pillars"
+    "gravity-sky-without-pillars",
+    "protected-atmosphere-ceiling",
+    "pairs-in-all-creation"
   ]
 }

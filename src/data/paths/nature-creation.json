@@ -7,14 +7,16 @@
     "ar": "الطبيعة والخلق"
   },
   "description": {
-    "en": "Marvel at the intricate mathematical waggle dance of honeybees, planetary atmospheric retention, and the cosmic forging of heavy elements.",
-    "ur": "شہد کی مکھیوں کی حیرت انگیز ریاضیاتی ساخت، کرۂ ارض کی حفاظتی فضا اور بھاری دھاتوں کی تخلیق کے مظاہر دیکھیں۔"
+    "en": "Marvel at cellular aquatic matrices, universal pairs and antimatter duality, honeybee navigation, and the protective atmospheric envelope.",
+    "ur": "پانی سے حیات کی بنیاد، کائنات میں جوڑوں کا نظام، شہد کی مکھی کی ساخت اور آسمانی چھت کے قدرتی شاہکار دیکھیں۔"
   },
   "icon": "Trees",
   "topicIds": [
+    "aquatic-origin-of-life",
+    "pairs-in-all-creation",
     "water-cycle",
     "honey-bee-and-healing",
     "gravity-sky-without-pillars",
-    "iron-sent-down"
+    "deep-ocean-internal-waves"
   ]
 }

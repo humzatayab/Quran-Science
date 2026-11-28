@@ -25,6 +25,7 @@ import { ScholarlyNote } from '../components/ScholarlyNote';
 import { StatusBadge } from '../components/StatusBadge';
 import { TafsirSnippets } from '../components/TafsirSnippets';
 import { ObjectionsAccordion } from '../components/ObjectionsAccordion';
+import { UrduExplanationDropdown } from '../components/UrduExplanationDropdown';
 import { useBookmarks } from '../hooks/useBookmarks';
 import { APP_CONFIG } from '../config';
 
@@ -216,7 +217,7 @@ export const TopicDetail: React.FC = () => {
 
         {/* Dedicated Urdu Explanation Box with generous line spacing & high legibility */}
         {topic.scienceExplanation.ur && (
-          <div className="pt-2">
+          <div className="pt-2 space-y-3">
             <div
               className="p-5 sm:p-7 rounded-2xl bg-surfaceElevated-light dark:bg-surfaceElevated-dark border border-border-light dark:border-border-dark space-y-3 shadow-xs"
               dir="rtl"
@@ -235,6 +236,12 @@ export const TopicDetail: React.FC = () => {
                 {topic.scienceExplanation.ur}
               </p>
             </div>
+
+            {/* Collapsed by default: Easy Explanation Dropdown with Roman Urdu, Easy Urdu & English tabs */}
+            <UrduExplanationDropdown
+              explainer={topic.urduExplainer}
+              topicSlug={topic.slug}
+            />
           </div>
         )}
       </section>

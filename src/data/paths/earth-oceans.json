@@ -7,14 +7,16 @@
     "ar": "الأرض والمحيطات"
   },
   "description": {
-    "en": "Investigate pycnocline halocline oceanic barriers, hydrological cycles, isostatic mountain roots, and the cosmic origin of terrestrial iron.",
-    "ur": "سمندروں کے درمیان قدرتی رکاوٹوں، آبی چکر، پہاڑوں کی گہری جڑوں اور آسمانی لوہے کے حیرت انگیز سائنسی حقائق جانیے۔"
+    "en": "Investigate pycnocline halocline oceanic barriers, deep-sea internal waves, hydrological cycles, isostatic mountain roots, and the celestial atmospheric canopy.",
+    "ur": "سمندروں کے درمیان حدِ فاصل، گہرے سمندر کی اندرونی لہروں، آبی چکر، پہاڑوں کی میخوں اور کرۂ فضائی کی حفاظتی چھت کے سائنسی حقائق جانیے۔"
   },
   "icon": "Waves",
   "topicIds": [
     "water-cycle",
     "barrier-between-seas",
+    "deep-ocean-internal-waves",
     "mountains-as-stabilizers",
-    "iron-sent-down"
+    "iron-sent-down",
+    "protected-atmosphere-ceiling"
   ]
 }

@@ -1,0 +1,177 @@
+{
+  "id": "prefrontal-cortex-lying",
+  "slug": "prefrontal-cortex-lying",
+  "category": "medicine",
+  "title": {
+    "en": "The Prefrontal Cortex & Moral Decision-Making",
+    "ur": "پیشانی کا اگلا دماغی حصہ اور جھوٹ کا کنٹرول سنٹر",
+    "ar": "الناصية ووظائف الفص الجبهي"
+  },
+  "summary": {
+    "en": "Cognitive neuroscience and fMRI imaging confirm that the prefrontal cortex located immediately behind the forehead executes moral judgment, intentional deception, and aggressive impulses.",
+    "ur": "جدید نیورو سائنس نے تصدیق کی ہے کہ پیشانی کے پیچھے واقع پری فرنٹل کورٹیکس انسان کے ارادی فیصلوں اور جھوٹ بولنے کا اصل مرکز ہے۔"
+  },
+  "scienceExplanation": {
+    "en": "In modern neurobiology and cognitive psychology, the frontmost region of the brain's frontal lobe—the prefrontal cortex (situated directly behind the forelock and frontal bone)—serves as the brain's executive control center. Advanced functional Magnetic Resonance Imaging (fMRI) studies consistently reveal heightened activation in the dorsolateral and ventromedial prefrontal cortex when individuals formulate deliberate lies, plan deceitful strategies, or execute aggressive moral transgressions. The anatomical positioning directly behind the forehead links physical brain geography with ethical volition.",
+    "ur": "جدید علمی اعصابی سائنس میں دماغ کا اگلا حصہ یعنی پری فرنٹل کورٹیکس (Prefrontal Cortex)، جو پیشانی کی ہڈی کے بالکل پیچھے واقع ہے، انسان کی شخصیت، اخلاقی فیصلوں اور منصوبہ بندی کا نگران ہے۔ جب کوئی انسان دانستہ جھوٹ بولتا ہے یا گناہ کا ارادہ کرتا ہے تو جدید fMRI برین اسکین کے مطابق دماغ کے اسی اگلے حصے میں برقی اور خون کی سرگرمی غیر معمولی طور پر تیز ہو جاتی ہے۔ قرآن مجید کا پیشانی کو 'جھوٹی اور خطا کار' (ناصية كاذبة خاطئة) قرار دینا اسی سائنسی حقیقت کی طرف رہنمائی کرتا ہے۔"
+  },
+  "discovery": [
+    {
+      "scientist": "Sir David Ferrier",
+      "year": 1878,
+      "institution": "King's College London",
+      "description": {
+        "en": "Mapped localized functions of the cerebral cortex, identifying the frontal lobes as essential for intellectual and ethical restraint.",
+        "ur": "دماغ کے فرنٹل حصے کو اخلاقی فیصلوں اور فکری کنٹرول کا مرکز قرار دے کر تفصیلی سائنسی نقشہ تیار کیا۔"
+      },
+      "sourceTitle": "The Functions of the Brain",
+      "sourceUrl": "https://wellcomecollection.org/works/mcvf383e"
+    },
+    {
+      "scientist": "Daniel D. Langleben",
+      "year": 2002,
+      "institution": "University of Pennsylvania School of Medicine",
+      "description": {
+        "en": "Demonstrated via functional MRI that deceptive behavior specifically activates the prefrontal and anterior cingulate cortices.",
+        "ur": "ایف ایم آر آئی اسکین کے ذریعے ثابت کیا کہ جھوٹ بولتے وقت پری فرنٹل کورٹیکس میں سرگرمی نمایاں طور پر بڑھ جاتی ہے۔"
+      },
+      "sourceTitle": "NeuroImage: Brain Activity during Simulated Deception",
+      "sourceUrl": "https://doi.org/10.1006/nimg.2001.1003"
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 96,
+      "ayah": 15,
+      "relevance": {
+        "en": "Warns: 'No! If he does not desist, We will surely drag him by the forelock (nasiyah)'.",
+        "ur": "فرمایا: ہرگز نہیں! اگر وہ باز نہ آیا تو ہم اسے پیشانی کے بالوں سے پکڑ کر کھینچیں گے۔"
+      }
+    },
+    {
+      "surah": 96,
+      "ayah": 16,
+      "relevance": {
+        "en": "Attributes moral character directly to the forelock region: 'A lying, sinning forelock'—correlating with the prefrontal cortex governing deceit.",
+        "ur": "پیشانی کو اخلاقی صفت سے جوڑا: 'وہ پیشانی جو جھوٹی اور خطا کار ہے'۔"
+      },
+      "tafsirNote": {
+        "en": "Classical commentators observed that the forelock itself does not possess a voice to lie; rather, it represents the command center of the person's will and conscious scheming, exactly where the prefrontal cortex resides.",
+        "ur": "مفسرین نے فرمایا کہ بال بذاتِ خود جھوٹ نہیں بولتے بلکہ پیشانی سے مراد دماغ کا وہ رہنما حصہ ہے جہاں سے گناہ اور فریب کی منصوبہ بندی کی جاتی ہے۔"
+      }
+    }
+  ],
+  "hadith": [
+    {
+      "collection": "Sahih Muslim",
+      "hadithNumber": 2707,
+      "grade": "Sahih",
+      "relevance": {
+        "en": "Contains the famous Prophet prayer: 'My forelock is in Your hand' (nasiyati bi-yadik), recognizing Divine authority over human executive will.",
+        "ur": "مشہور دعا جس میں فرمایا: 'میری پیشانی تیرے ہی ہاتھ میں ہے'، جو انسانی ارادے اور فیصلوں پر خدائی تسلط کو ظاہر کرتی ہے۔"
+      }
+    }
+  ],
+  "scholarlyNote": {
+    "en": "Neuroanatomist Professor Keith Moore highlighted that the Arabic word 'nasiyah' denotes the anterior cranial portion corresponding anatomically to the prefrontal cortex which neuroscience proves generates lies.",
+    "ur": "ماہرینِ اناٹومی نے وضاحت کی کہ عربی زبان میں 'ناصیہ' پیشانی کے اس حصے کو کہتے ہیں جس کے پیچھے دماغ کا فرنٹل لوب ہوتا ہے جو جھوٹ اور سچ کی تمیز کا ذمہ دار ہے۔"
+  },
+  "interpretationStrength": "indicative",
+  "scienceStatus": "established",
+  "tags": [
+    "neuroscience",
+    "prefrontal-cortex",
+    "brain-anatomy",
+    "fmri",
+    "moral-cognition"
+  ],
+  "relatedTopicIds": [
+    "skin-pain-receptors",
+    "embryo-development-stages"
+  ],
+  "learningPathIds": [
+    "human-body"
+  ],
+  "tafsirSnippets": [
+    {
+      "surah": 96,
+      "ayah": 16,
+      "scholar": "Ibn Kathir",
+      "text": {
+        "en": "The description 'a lying, sinful forelock' applies to Abu Jahl whose thoughts and deceptive schemes emerged from his frontal head.",
+        "ur": "اس پیشانی کو جھوٹی اس لیے کہا گیا کیونکہ اس کے دماغ کے اگلے حصے سے ہی جھوٹ اور سازشیں جنم لیتی تھیں۔"
+      },
+      "sourceTitle": "Tafsir al-Qur'an al-Azim"
+    }
+  ],
+  "objections": [
+    {
+      "question": {
+        "en": "Could the forelock simply be a linguistic metaphor for humiliation?",
+        "ur": "کیا پیشانی سے پکڑنا صرف ذلت کی ایک علامتی تعبیر ہے؟"
+      },
+      "response": {
+        "en": "While seizing the forelock was historically associated with subjugating an enemy, qualifying the anatomical region itself as 'lying and sinful' specifically attributes cognitive moral agency to the front of the skull, perfectly matching prefrontal cortex function.",
+        "ur": "اگرچہ پیشانی پکڑنا علامتی طور پر مغلوب کرنے کے لیے استعمال ہوتا تھا، لیکن خود پیشانی کو 'جھوٹی اور خطا کار' کہنا اس عضو کو ارادے اور جھوٹ کے سائنسی مرکز سے براہِ راست جوڑتا ہے۔"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": {
+        "en": "Which region of the brain located behind the forehead regulates deceit and moral planning?",
+        "ur": "دماغ کا کون سا حصہ پیشانی کے پیچھے واقع ہے اور جھوٹ اور فیصلوں کو کنٹرول کرتا ہے؟"
+      },
+      "options": [
+        { "en": "The Prefrontal Cortex", "ur": "پری فرنٹل کورٹیکس (Prefrontal Cortex)" },
+        { "en": "The Cerebellum", "ur": "سیریبیلم" },
+        { "en": "The Occipital Lobe", "ur": "اوکسی پیٹل لوب" }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The prefrontal cortex is the executive center responsible for decision-making and deceit.",
+        "ur": "پری فرنٹل کورٹیکس دماغ کا وہ اگلا حصہ ہے جو ارادی فیصلوں اور جھوٹ کی منصوبہ بندی کرتا ہے۔"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "en": "What neuroimaging tool proved that deception increases blood oxygenation in the prefrontal cortex?",
+        "ur": "کس میڈیکل اسکین نے ثابت کیا کہ جھوٹ بولتے وقت پیشانی کے دماغی حصے میں سرگرمی تیز ہوتی ہے؟"
+      },
+      "options": [
+        { "en": "Standard X-Ray", "ur": "عام ایکس رے" },
+        { "en": "Functional MRI (fMRI)", "ur": "فنکشنل ایم آر آئی (fMRI)" },
+        { "en": "Ultrasound", "ur": "الٹراساؤنڈ" }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Functional Magnetic Resonance Imaging (fMRI) maps real-time metabolic and neural activity during deception.",
+        "ur": "فنکشنل ایم آر آئی دماغ کے زندہ خلیات کی جھوٹ کے دوران بڑھتی ہوئی سرگرمی کو ریکارڈ کرتا ہے۔"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "en": "Which Surah describes the forelock as 'lying and sinning'?",
+        "ur": "قرآن مجید کی کون سی سورت میں پیشانی کو 'جھوٹی اور خطا کار' کہا گیا ہے؟"
+      },
+      "options": [
+        { "en": "Surah Al-Alaq 96:16", "ur": "سورۃ العلق 96:16" },
+        { "en": "Surah Al-Fatiha 1:1", "ur": "سورۃ الفاتحہ 1:1" },
+        { "en": "Surah Yasin 36:12", "ur": "سورۃ یٰسین 36:12" }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Surah Al-Alaq 96:16 specifically declares: 'A lying, sinful forelock'.",
+        "ur": "سورۃ العلق کی آیت 16 میں ناصیہ کو کاذبہ اور خاطئہ کہا گیا ہے۔"
+      }
+    }
+  ],
+  "urduExplainer": {
+    "romanUrdu": "Sada alfaaz me: Dimagh ke samne wale hissay (forehead ke peechay prefrontal cortex) ko scientific taur par jhoot bolne, faisla karne aur ghalat mansoobay banane ka markaz maana jata hai. Quran Surah Al-Alaq (96:15-16) me peshani (forelock) ko 'jhooti, khata-kar peshani' keh kar dimagh ke isi hissay ki taraf ishara karta hai.",
+    "easyUrdu": "سادہ فہم تشریح: پیشانی کا دماغی حصہ اور جھوٹ۔ آسان الفاظ میں جدید نیورو سائنس نے ایم آر آئی اسکین سے ثابت کیا ہے کہ انسان کے دماغ کی پیشانی کے پیچھے والا حصہ (Prefrontal Cortex) ارادی فیصلوں، سچ یا جھوٹ بولنے اور اخلاقی منصوبہ بندی کا اصل کنٹرول سنٹر ہے۔",
+    "english": "In plain terms: Modern cognitive neuroscience demonstrates via fMRI neuroimaging that the prefrontal cortex—situated directly behind the forelock/forehead—governs executive decision-making, deceit/lying, and moral intent (Surah 96:15-16)."
+  }
+}

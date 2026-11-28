@@ -109,6 +109,12 @@ export interface TopicHadithRef {
   };
 }
 
+export interface UrduExplainer {
+  easyUrdu: string;
+  romanUrdu: string;
+  english: string;
+}
+
 export interface Topic {
   id: string;
   slug: string;
@@ -142,6 +148,7 @@ export interface Topic {
   learningPathIds?: string[];
   tags: string[];
   relatedTopicIds: string[];
+  urduExplainer?: UrduExplainer;
 }
 
 export interface ResolvedTopic extends Omit<Topic, 'ayat'> {

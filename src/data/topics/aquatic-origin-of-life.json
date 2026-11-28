@@ -1,0 +1,178 @@
+{
+  "id": "aquatic-origin-of-life",
+  "slug": "aquatic-origin-of-life",
+  "category": "biology",
+  "title": {
+    "en": "Aquatic Origin of All Life & Cellular Water Matrix",
+    "ur": "پانی سے تمام جانداروں کی تخلیق اور خلیاتی پروٹوپلازم",
+    "ar": "وجعلنا من الماء كل شيء حي"
+  },
+  "summary": {
+    "en": "Cellular biology, biochemistry, and paleobiology establish that biological life fundamentally originated in aquatic matrices, and that living protoplasm and cytoplasm consist of 70%–85% water as an indispensable biochemical solvent.",
+    "ur": "جدید خلیاتی حیاتیات اور بائیو کیمسٹری نے ثابت کیا ہے کہ کائنات میں زندگی کا آغاز پانی سے ہوا اور زندہ خلیات کا 80 فیصد حصہ پانی پر مشتمل ہے۔"
+  },
+  "scienceExplanation": {
+    "en": "In modern cytology and molecular biochemistry, water (H2O) is the absolute, irreplaceable prerequisite for biological existence. The basic living substance of every animal and plant cell—the cytoplasm and protoplasm—consists of approximately 70% to 85% water. Without this aqueous medium, enzymatic catalysis, protein folding, adenosine triphosphate (ATP) metabolism, and DNA/RNA double-helix replication are chemically impossible. Furthermore, paleontological fossil evidence confirms that life on Earth originated in primordial marine environments hundreds of millions of years before terrestrial colonization occurred.",
+    "ur": "سالماتی حیاتیات اور سائٹولوجی کے مطابق پانی زندگی کا وہ لازمی جزو ہے جس کے بغیر کسی جاندار کا وجود ممکن ہی نہیں۔ ہر جاندار خلیے (Cell) کے بنیادی مادے یعنی پروٹوپلازم اور سائٹوپلازم کا 70 سے 85 فیصد حصہ خالص پانی پر مشتمل ہوتا ہے۔ اگر پانی نہ ہو تو ڈی این اے کی نقل، پروٹین کی تشکیل اور نظامِ استحالہ (Metabolism) فوری طور پر رک جاتے ہیں۔ اس کے علاوہ قدیم فوسلز کی سائنسی تحقیق بھی ثابت کرتی ہے کہ زمین پر زندگی کا اولین آغاز سمندروں کے پانی سے ہی ہوا تھا۔ قرآن مجید نے چودہ سو سال قبل اعلان فرمایا کہ 'ہم نے ہر زندہ شے کو پانی سے پیدا کیا'۔"
+  },
+  "discovery": [
+    {
+      "scientist": "Félix Dujardin",
+      "year": 1835,
+      "institution": "University of Toulouse / French Academy of Sciences",
+      "description": {
+        "en": "Discovered the living substance within micro-organisms which he named 'sarcode' (later termed protoplasm), recognizing it as an aqueous colloidal matrix of all living matter.",
+        "ur": "زندہ خلیات کے بنیادی مائع (پروٹوپلازم) کو دریافت کیا اور اس کے آبی قوام کو حیات کی اصل بنیاد قرار دیا۔"
+      },
+      "sourceTitle": "Recherches sur les organismes inférieurs",
+      "sourceUrl": "https://www.biodiversitylibrary.org/item/84478"
+    },
+    {
+      "scientist": "Lawrence Joseph Henderson",
+      "year": 1913,
+      "institution": "Harvard University",
+      "description": {
+        "en": "Published seminal biochemical evidence demonstrating that water's anomalous physical properties make it the unique, irreplaceable fitness environment for biological organisms.",
+        "ur": "ثابت کیا کہ پانی کے کیمیائی اور طبیعی خواص ہی زمین پر تمام جانداروں کی زندگی کی بقا کے ضامن ہیں۔"
+      },
+      "sourceTitle": "The Fitness of the Environment: An Inquiry into the Biological Significance of the Properties of Matter",
+      "sourceUrl": "https://archive.org/details/fitnessofenviron00henduoft"
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 21,
+      "ayah": 30,
+      "relevance": {
+        "en": "Explicitly states: 'And We made from water every living thing. Will they not then believe?'",
+        "ur": "فرمایا: اور ہم نے پانی سے ہر جاندار چیز کو پیدا کیا۔ کیا پھر بھی وہ ایمان نہیں لاتے؟"
+      },
+      "tafsirNote": {
+        "en": "Classical scholars like Ibn Kathir explained that water is the origin and foundational matter of all created life, matching modern cellular composition.",
+        "ur": "امام ابن کثیر نے فرمایا کہ پانی تمام زندہ مخلوقات کا بنیادی مادہ اور اصل ہے جس کے بغیر حیات کا تسلسل قائم نہیں رہ سکتا۔"
+      }
+    },
+    {
+      "surah": 24,
+      "ayah": 45,
+      "relevance": {
+        "en": "Reiterates: 'And Allah created every moving creature from water'—spanning creeping, walking on two legs, and walking on four.",
+        "ur": "فرمایا: اور اللہ نے ہر چلنے پھرنے والے جاندار کو پانی سے پیدا فرمایا۔"
+      }
+    }
+  ],
+  "hadith": [
+    {
+      "collection": "Sunan Abi Dawud",
+      "hadithNumber": 4700,
+      "grade": "Sahih",
+      "relevance": {
+        "en": "Mentions that God created water before terrestrial structures, laying the elemental foundation of life.",
+        "ur": "کائنات کی تخلیق میں پانی کے اوّلین اور بنیادی کردار پر دلالت کرتی ہے۔"
+      }
+    }
+  ],
+  "scholarlyNote": {
+    "en": "Biochemists observe that in an arid 7th-century Arabian desert, where life was often attributed to earth, dust, or breath, declaring that all living organisms are fundamentally composed of and originated from water was an astonishing empirical claim.",
+    "ur": "عرب کے ریگستان میں جہاں زندگی کو مٹی یا ہوا سے منسوب کیا جاتا تھا، یہ کہنا کہ ہر زندہ شے پانی سے بنی ہے ایک حیرت انگیز حقیقت ہے۔"
+  },
+  "interpretationStrength": "explicit",
+  "scienceStatus": "established",
+  "tags": [
+    "biology",
+    "biochemistry",
+    "protoplasm",
+    "cytology",
+    "water-of-life"
+  ],
+  "relatedTopicIds": [
+    "water-cycle",
+    "embryo-development-stages"
+  ],
+  "learningPathIds": [
+    "nature-creation",
+    "human-body"
+  ],
+  "tafsirSnippets": [
+    {
+      "surah": 21,
+      "ayah": 30,
+      "scholar": "Ibn Kathir",
+      "text": {
+        "en": "Meaning water is the origin of all living entities, plants, animals, and humans alike.",
+        "ur": "یعنی پانی تمام زندہ مخلوقات، نباتات، حیوانات اور انسانوں کا بنیادی سرچشمہ ہے۔"
+      },
+      "sourceTitle": "Tafsir al-Qur'an al-Azim"
+    }
+  ],
+  "objections": [
+    {
+      "question": {
+        "en": "Didn't ancient Greeks like Thales of Miletus also propose that water is the origin of all things?",
+        "ur": "کیا قدیم یونانی فلاسفر تھیلس نے بھی پانی کو کائنات کی بنیاد نہیں مانا تھا؟"
+      },
+      "response": {
+        "en": "Thales proposed an unscientific philosophical mythology claiming that the physical universe (rocks, sky, stars) is literally made of liquid water. In contrast, the Quran made the precise, biological distinction: water is the origin of 'every living thing' (kulla shay'in hayy), which matches modern cytology where non-living minerals are crystalline whereas living tissue is water-based cytoplasm.",
+        "ur": "تھیلس کا فلسفہ یہ تھا کہ پتھر، آگ اور ستارے بھی پانی ہیں جو کہ غلط تھا۔ قرآن نے غیر جانداروں کے بجائے خاص طور پر 'ہر زندہ شے' (کل شیء حی) کو پانی سے بنا کہا، جو خلیاتی پروٹوپلازم کی سائنسی حقیقت کے عین مطابق ہے۔"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": {
+        "en": "What percentage of living cellular protoplasm is composed of water?",
+        "ur": "زندہ خلیے کے پروٹوپلازم کا کتنا فیصد حصہ پانی پر مشتمل ہوتا ہے؟"
+      },
+      "options": [
+        { "en": "10% to 20%", "ur": "10 سے 20 فیصد" },
+        { "en": "30% to 40%", "ur": "30 سے 40 فیصد" },
+        { "en": "70% to 85%", "ur": "70 سے 85 فیصد" }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Living cytoplasm and protoplasm contain approximately 70% to 85% water by weight.",
+        "ur": "زندہ خلیاتی پروٹوپلازم کا 70 سے 85 فیصد حصہ پانی پر مشتمل ہوتا ہے۔"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "en": "Who identified the living fluid matrix of cells (protoplasm/sarcode) in 1835?",
+        "ur": "1835 میں خلیے کے اندر زندہ مائع (پروٹوپلازم) کو کس سائنسدان نے دریافت کیا؟"
+      },
+      "options": [
+        { "en": "Félix Dujardin", "ur": "فیلکس دوجاردن (Félix Dujardin)" },
+        { "en": "Robert Hooke", "ur": "رابرٹ ہک" },
+        { "en": "Gregor Mendel", "ur": "گریگور مینڈل" }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Félix Dujardin discovered and documented the aqueous intracellular substance in living organisms.",
+        "ur": "فیلکس دوجاردن نے جانداروں کے خلیات کے اندر آبی مادے کو پہلی بار تفصیل سے نوٹ کیا۔"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "en": "Which Ayah states: 'And We made from water every living thing'?",
+        "ur": "کون سی آیت فرماتی ہے کہ 'اور ہم نے پانی سے ہر زندہ چیز کو بنایا'؟"
+      },
+      "options": [
+        { "en": "Surah Al-Anbiya 21:30", "ur": "سورۃ الانبیاء 21:30" },
+        { "en": "Surah Al-Mulk 67:5", "ur": "سورۃ الملک 67:5" },
+        { "en": "Surah Ar-Rahman 55:10", "ur": "سورۃ الرحمن 55:10" }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Surah Al-Anbiya 21:30 contains the famous foundational phrase: 'wa ja'alna min al-ma'i kulla shay'in hayy'.",
+        "ur": "سورۃ الانبیاء کی آیت 30 میں یہ تاریخی اور بنیادی فرمان وارد ہوا ہے۔"
+      }
+    }
+  ],
+  "urduExplainer": {
+    "romanUrdu": "Sada alfaaz me: Cytology aur biochemistry ne saabit kiya ke har zinda cheez ka buniyaadi juzv (component) pani hai. Protoplasm aur cytoplasm me 70% se 85% tak pani hota hai. Kainaat me paani ke bina DNA replication, protein synthesis ya zindagi ka wujood mumkin hi nahi hai. Quran farmata hai: 'Hum ne har zinda cheez ko paani se banaya'.",
+    "easyUrdu": "سادہ فہم تشریح: تمام جانداروں کی پانی سے تخلیق۔ آسان الفاظ میں بائیو کیمسٹری نے ثابت کیا ہے کہ کائنات میں زندگی کا آغاز پانی سے ہوا اور ہر زندہ خلیے (Cell) کے مائع یعنی پروٹوپلازم کا 80 فیصد حصہ پانی پر مشتمل ہے۔ پانی کے بغیر کوئی بھی جاندار زندہ نہیں رہ سکتا۔",
+    "english": "In plain terms: Cellular biology and evolutionary biochemistry establish that life originated in primordial aquatic solutions and that 70%–85% of all living protoplasm and cytoplasm consists of water—the indispensable solvent for metabolic synthesis and nucleic acid replication."
+  }
+}
