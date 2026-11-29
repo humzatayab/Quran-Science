@@ -1,0 +1,179 @@
+{
+  "id": "pairs-in-all-creation",
+  "slug": "pairs-in-all-creation",
+  "category": "physics",
+  "title": {
+    "en": "Pairs in All Creation: Biological & Subatomic Duality",
+    "ur": "ہر شے میں جوڑوں کا نظام: نباتاتی و جوہری توازن",
+    "ar": "خلق الأزواج في كل شيء وثنائية المادة"
+  },
+  "summary": {
+    "en": "Modern biology and quantum physics reveal complementary duality across existence—from sexual dimorphism in botany to fundamental antimatter (positron-electron duality) in quantum mechanics.",
+    "ur": "جدید حیاتیات اور کوانٹم فزکس نے ثابت کیا ہے کہ نباتات سے لے کر ایٹم کے ذرات (میٹر اور اینٹی میٹر) تک کائنات کی ہر شے جوڑوں میں تخلیق کی گئی ہے۔"
+  },
+  "scienceExplanation": {
+    "en": "In biological sciences, sexual dimorphism and complementary pairing are universal: not only in humans and animals, but in botanical reproduction where flowering plants possess male (stamens) and female (carpels/pistils) organs for pollination. Even more strikingly, 20th-century quantum physics formulated by Paul Dirac revealed that fundamental matter possesses an exact complementary counterpart: antimatter. For every particle (such as the negatively charged electron), an identical antiparticle with opposite charge exists (the positively charged positron). Electrical polarity (positive/negative charges) and genetic complementary base-pairing (Adenine-Thymine, Cytosine-Guanine in DNA) prove pairing is woven into the very fabric of physical reality.",
+    "ur": "حیاتیاتی علوم میں نر اور مادہ کا جوڑا صرف انسانوں اور حیوانات میں ہی نہیں بلکہ نباتات اور پودوں میں بھی نر (Stamen) اور مادہ (Carpel) کے تولیدی اعضاء کے ساتھ موجود ہے۔ اس سے بھی بڑھ کر بیسویں صدی کی جدید کوانٹم فزکس نے ثابت کیا کہ کائنات میں ہر بنیادی ذرے کا ایک مخالف جوڑا یعنی اینٹی میٹر (Antimatter) موجود ہے، جیسا کہ الیکٹران کا جوڑا پوزیٹران ہے۔ ڈی این اے کی جینیاتی ساخت سے لے کر مثبت اور منفی برقی چارجز تک کائنات کا ہر ذرہ جوڑوں کی بنیاد پر توازن میں ہے۔"
+  },
+  "discovery": [
+    {
+      "scientist": "Paul Adrien Maurice Dirac",
+      "year": 1928,
+      "institution": "University of Cambridge / St John's College",
+      "description": {
+        "en": "Formulated the relativistic Dirac equation predicting the existence of antimatter—proving that every particle has a complementary antiparticle pair.",
+        "ur": "ڈیراک مساوات کے ذریعے پیشین گوئی کی کہ ہر مادی ذرے کا ایک اینٹی میٹر جوڑا ہوتا ہے، جس پر نوبل انعام سے نوازا گیا۔"
+      },
+      "sourceTitle": "Proceedings of the Royal Society of London: The Quantum Theory of the Electron",
+      "sourceUrl": "https://doi.org/10.1098/rspa.1928.0023"
+    },
+    {
+      "scientist": "Carl David Anderson",
+      "year": 1932,
+      "institution": "California Institute of Technology (Caltech)",
+      "description": {
+        "en": "Experimentally discovered the positron (antielectron) in cosmic ray cloud chamber tracks, confirming Dirac's particle-antiparticle duality.",
+        "ur": "کلاؤڈ چیمبر میں پوزیٹران کو تجرباتی طور پر دریافت کر کے مادی ذرات کے جوڑوں کی حقیقت کو ثابت کیا۔"
+      },
+      "sourceTitle": "Physical Review: The Positive Electron",
+      "sourceUrl": "https://doi.org/10.1103/PhysRev.43.491"
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 36,
+      "ayah": 36,
+      "relevance": {
+        "en": "Glory be to Him who created all pairs—from what the earth grows, from themselves, and from that which they do not know.",
+        "ur": "فرمایا: پاک ہے وہ ذات جس نے سب چیزوں کے جوڑے پیدا کیے، خواہ وہ زمین کی اگائی ہوئی چیزیں ہوں یا خود ان کی اپنی جنس یا وہ چیزیں جنہیں وہ جانتے تک نہیں۔"
+      },
+      "tafsirNote": {
+        "en": "Classical commentators like Ibn Kathir marvelled at 'and from that which they do not know', which modern physicists point to as including subatomic antiparticles and unseen electrical polarities discovered centuries later.",
+        "ur": "مفسرین نے 'ومما لا يعلمون' (جنہیں وہ جانتے تک نہیں) کے الفاظ پر غور فرمایا، جو صدیوں بعد ایٹم کے کوانٹم ذرات اور غیر مرئی چارجز پر منطبق ہوتے ہیں۔"
+      }
+    },
+    {
+      "surah": 51,
+      "ayah": 49,
+      "relevance": {
+        "en": "States: 'And of all things We created two mates (pairs), so that you may remember.'",
+        "ur": "فرمایا: اور ہم نے ہر چیز کے دو جوڑے پیدا کیے تاکہ تم نصیحت حاصل کرو۔"
+      }
+    }
+  ],
+  "hadith": [
+    {
+      "collection": "Sahih Muslim",
+      "hadithNumber": 2643,
+      "grade": "Sahih",
+      "relevance": {
+        "en": "Reflects on the harmonious order of creation where complementary halves fulfill designated functions under Divine decree.",
+        "ur": "کائنات کے مربوط نظام اور جوڑوں کے باہمی توازن و تقاضوں پر دلالت کرتی ہے۔"
+      }
+    }
+  ],
+  "scholarlyNote": {
+    "en": "In the 7th century, humans knew of male and female animals, but did not know that plants reproduce through sexual pairing, nor that atoms consist of positive and negative polarities and matter/antimatter pairs.",
+    "ur": "ساتویں صدی میں انسان صرف جانوروں کے جوڑوں سے واقف تھا، لیکن پودوں کے نر و مادہ اعضاء اور ذرات کے میٹر و اینٹی میٹر جوڑوں کا علم بالکل موجود نہیں تھا۔"
+  },
+  "interpretationStrength": "indicative",
+  "scienceStatus": "established",
+  "tags": [
+    "physics",
+    "biology",
+    "antimatter",
+    "quantum-mechanics",
+    "dirac",
+    "botany"
+  ],
+  "relatedTopicIds": [
+    "gravity-sky-without-pillars",
+    "honey-bee-and-healing"
+  ],
+  "learningPathIds": [
+    "nature-creation",
+    "cosmos"
+  ],
+  "tafsirSnippets": [
+    {
+      "surah": 36,
+      "ayah": 36,
+      "scholar": "Ibn Kathir",
+      "text": {
+        "en": "God created pairs of all classes: plants, living beings, and hidden creations in the heavens and earth unknown to man at the time.",
+        "ur": "اللہ نے تمام مخلوقات کے جوڑے بنائے خواہ وہ نباتات ہوں یا جاندار یا وہ کائناتی راز جن سے اس وقت کا انسان ناواقف تھا۔"
+      },
+      "sourceTitle": "Tafsir al-Qur'an al-Azim"
+    }
+  ],
+  "objections": [
+    {
+      "question": {
+        "en": "Do asexual organisms like bacteria that divide by binary fission contradict 'pairs in all creation'?",
+        "ur": "کیا یک خلیاتی جراثیم جو خود تقسیم ہوتے ہیں (Asexual) جوڑوں کے نظام کی نفی کرتے ہیں؟"
+      },
+      "response": {
+        "en": "No; reproduction is only one dimension of pairing. Even in bacteria, the genetic code relies on complementary paired DNA strands (Adenine-Thymine, Cytosine-Guanine), their metabolic reactions require paired electron exchange (redox pairs), and their matter is composed of paired subatomic particles.",
+        "ur": "نہیں، تولید صرف ایک پہلو ہے۔ خود بیکٹیریا کے اندر ڈی این اے کا ڈبل ہیلکس جوڑوں کی صورت میں جڑا ہوتا ہے اور ان کی بافتیں مثبت اور منفی چارجز کے کوانٹم جوڑوں پر ہی قائم ہیں۔"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": {
+        "en": "Which physicist predicted the existence of antimatter pairs in 1928?",
+        "ur": "کس ماہرِ طبیعیات نے 1928 میں اینٹی میٹر کے جوڑے کی پیشین گوئی کی تھی؟"
+      },
+      "options": [
+        { "en": "Paul Dirac", "ur": "پال ڈیراک (Paul Dirac)" },
+        { "en": "Isaac Newton", "ur": "اسحاق نیوٹن" },
+        { "en": "Galileo Galilei", "ur": "گلیلیو گلیلی" }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Paul Dirac formulated the relativistic equation that mathematically demonstrated every particle has an antimatter twin.",
+        "ur": "پال ڈیراک نے ریاضیاتی مساوات کے ذریعے اینٹی میٹر کی دریافت کی بنیاد رکھی۔"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "en": "What is the antiparticle pair of the electron called?",
+        "ur": "الیکٹران کے متضاد اینٹی میٹر جوڑے کا کیا نام ہے؟"
+      },
+      "options": [
+        { "en": "Neutron", "ur": "نیوٹران" },
+        { "en": "Positron", "ur": "پوزیٹران (Positron)" },
+        { "en": "Photon", "ur": "فوٹون" }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "The positron possesses identical mass to the electron but carries an opposite positive electric charge.",
+        "ur": "پوزیٹران کا وزن الیکٹران جتنا ہی ہوتا ہے مگر اس پر مثبت چارج ہوتا ہے۔"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "en": "Which verse highlights that pairs exist in plants, humans, and things 'which they do not know'?",
+        "ur": "کون سی آیت میں نباتات، انسانوں اور 'ایسی چیزوں جنہیں وہ نہیں جانتے' کے جوڑوں کا ذکر ہے؟"
+      },
+      "options": [
+        { "en": "Surah Yasin 36:36", "ur": "سورۃ یٰسین 36:36" },
+        { "en": "Surah Al-Ikhlas 112:1", "ur": "سورۃ الاخلاص 112:1" },
+        { "en": "Surah Al-Kawthar 108:1", "ur": "سورۃ الکوثر 108:1" }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Surah Yasin 36:36 explicitly mentions creation of pairs from earth's vegetation, ourselves, and unseen realities.",
+        "ur": "سورۃ یٰسین کی آیت 36 میں زمین کی پیداوار، خود انسان اور نا معلوم کائناتی اشیاء میں جوڑوں کی تخلیق بیان ہوئی ہے۔"
+      }
+    }
+  ],
+  "urduExplainer": {
+    "romanUrdu": "Sada alfaaz me: Science ne daryaft kiya ke har cheez jodon (pairs / duality) ki soorat me banayi gayi hai: drakhto me male aur female aaza, animals me nar aur maada, aur atomic level par positive (proton) aur negative (electron) charges, aur physics me matter aur antimatter (jaisa Paul Dirac ne daryaft kiya).",
+    "easyUrdu": "سادہ فہم تشریح: ہر شے میں جوڑوں کا نظام۔ آسان الفاظ میں سائنس نے ثابت کیا کہ صرف انسان اور جانور ہی نہیں بلکہ پودے، برقی چارجز (مثبت و منفی) اور ایٹم کے بنیادی ذرات (میٹر اور اینٹی میٹر) بھی جوڑوں کی شکل میں ایک دوسرے کے ساتھ توازن قائم رکھتے ہیں۔",
+    "english": "In plain terms: Modern biology and quantum electrodynamics reveal universal complementarity and pairing: from botanical sexual dimorphism to positive-negative electrical polarity and the fundamental matter-antimatter symmetry discovered by Paul Dirac."
+  }
+}

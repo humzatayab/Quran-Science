@@ -1,0 +1,228 @@
+{
+  "id": "orbits-sun-moon",
+  "slug": "orbits-sun-moon",
+  "category": "astronomy",
+  "title": {
+    "en": "Orbital Motions of the Sun and Moon",
+    "ur": "سورج اور چاند کی فلکیاتی گردش اور تیرنا",
+    "ar": "جريان الشمس وفلك القمر والسباحة الكونية"
+  },
+  "summary": {
+    "en": "Independent celestial orbits where the sun, moon, and planetary bodies 'swim' along mathematically designated curved trajectories through space.",
+    "ur": "سورج اور چاند کی اپنے اپنے فلکی مدار میں مستقل گردش اور سورج کا کہکشاں کے مرکز کے گرد حرکت کرنا۔"
+  },
+  "scienceExplanation": {
+    "en": "Ancient geocentrism posited that the sun circled a fixed earth, while early heliocentrism mistakenly treated the Sun as an absolutely stationary center of the cosmos. Modern astrophysics proves that neither is stationary: the Moon orbits the Earth every 27.3 days, and our Sun travels in its own massive galactic orbit around the supermassive black hole at the center of the Milky Way at a velocity of roughly 220 km/s (828,000 km/h), heading toward a point in space known as the Solar Apex (near the constellation Hercules). Both bodies continuously 'swim' through the spatial vacuum in stable orbits.",
+    "ur": "قدیم دور میں انسان سورج کو ساکن زمین کے گرد گھومتا سمجھتا تھا، جبکہ بعد کے ابتدائی نظریات میں سورج کو کائنات کا ساکن مرکز مان لیا گیا۔ جدید فلکیات نے ثابت کیا کہ سورج ہرگز ساکن نہیں ہے؛ بلکہ چاند زمین کے گرد مدار میں تیرتا ہے اور ہمارا سورج اپنے پورے نظامِ شمسی کے ہمراہ تقریباً 220 کلومیٹر فی سیکنڈ کی رفتار سے ملکی وے کہکشاں کے مرکز کے گرد اپنے مقررہ مدار پر تیر رہا ہے۔"
+  },
+  "discovery": [
+    {
+      "scientist": "Sir William Herschel",
+      "year": 1783,
+      "institution": "Royal Society of London",
+      "description": {
+        "en": "Discovered the intrinsic motion of the Sun through space towards the Solar Apex by measuring the proper motions of stars.",
+        "ur": "ستاروں کی حرکت کی پیمائش کر کے دریافت کیا کہ ہمارا سورج خلا میں ایک مقررہ سمت (Solar Apex) کی طرف تیزی سے حرکت کر رہا ہے۔"
+      },
+      "sourceTitle": "Philosophical Transactions of the Royal Society",
+      "sourceUrl": "https://doi.org/10.1098/rstl.1783.0017"
+    },
+    {
+      "scientist": "Johannes Kepler",
+      "year": 1609,
+      "institution": "Imperial Mathematician to Rudolf II (Prague)",
+      "description": {
+        "en": "Published his laws of planetary motion, proving that celestial bodies move along curved elliptical orbits ('falak') at varying speeds.",
+        "ur": "سیاروں اور اجرامِ فلکی کی بیضوی مداروں میں گردش کے قوانین وضع کیے۔"
+      },
+      "sourceTitle": "Astronomia Nova",
+      "sourceUrl": "https://www.e-rara.ch/zut/content/titleinfo/162513"
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 21,
+      "ayah": 33,
+      "relevance": {
+        "en": "Affirms that Allah created the night, day, sun, and moon: 'All [kullun] in an orbit [falak] are swimming [yasbahun]'.",
+        "ur": "ارشاد باری تعالیٰ ہے کہ رات، دن، سورج اور چاند سب کے سب اپنے اپنے مدار (فلک) میں تیر رہے ہیں (یسبحون)۔"
+      },
+      "tafsirNote": {
+        "en": "Ibn Abbas explained 'yasbahun' as spinning or gliding gracefully like a swimmer gliding across water, while 'falak' refers to a rounded celestial trajectory like a spindle whorl.",
+        "ur": "حضرت ابن عباس نے 'یسبحون' کی تشریح کرتے ہوئے فرمایا کہ جس طرح پانی میں تیرنے والا تیرتا ہے اسی طرح یہ اجرام خلا میں رواں دواں ہیں، اور 'فلک' چرخے کے گول دائرے کی مانند مدار ہے۔"
+      }
+    },
+    {
+      "surah": 36,
+      "ayah": 38,
+      "relevance": {
+        "en": "Declares that the sun runs ('tajri') toward an appointed resting-destination of its own ('li-mustaqarrin laha'), matching its galactic revolution.",
+        "ur": "سورج کے بارے میں فرمایا کہ وہ اپنی مقررہ منزل کی طرف جاری و ساری ہے (تجری لمستقر لها)۔"
+      }
+    },
+    {
+      "surah": 36,
+      "ayah": 40,
+      "relevance": {
+        "en": "States the orbital mechanics: it is not permitted for the sun to overtake the moon, nor the night to outstrip the day, each swimming in its own separate plane.",
+        "ur": "سورج اور چاند کے ایک دوسرے کے مدار میں ٹکرائے بغیر اپنے اپنے متعین راستے پر تیرنے کی سائنسی حقیقت۔"
+      }
+    }
+  ],
+  "hadith": [
+    {
+      "collection": "Sahih al-Bukhari",
+      "bookNumber": 59,
+      "hadithNumber": 3199,
+      "grade": "Sahih",
+      "relevance": {
+        "en": "Mentions the course of the sun journeying to its destination beneath the Throne of the Creator.",
+        "ur": "سورج کے اپنے مقررہ راستے پر چلتے رہنے کی حدیث۔"
+      }
+    }
+  ],
+  "scholarlyNote": {
+    "en": "Remarkably, the Quran never uses the static model of Greek astronomy; it explicitly states that the sun is in motion ('tajri') and that both sun and moon 'swim' (yasbahun). In Arabic, 'yasbah' implies voluntary, fluid motion from the object's own momentum, perfectly reflecting orbital dynamics in the vacuum of space.",
+    "ur": "قرآن کریم نے کبھی بطلیموس کے اس نظریے کی توثیق نہیں کی کہ سورج ساکن ہے یا زمین ساکن ہے۔ قرآن نے سورج کے لیے 'تجری' (چلتا ہے) اور 'یسبحون' (تیرتے ہیں) کے الفاظ استعمال کیے، جو کششِ ثقل کے تحت خلا میں آزادانہ تیرنے کی دقیق ترین عکاسی کرتے ہیں۔"
+  },
+  "interpretationStrength": "explicit",
+  "tags": [
+    "astronomy",
+    "orbits",
+    "sun",
+    "moon",
+    "solar-apex",
+    "kepler",
+    "milky-way"
+  ],
+  "relatedTopicIds": [
+    "gravity-sky-without-pillars",
+    "expanding-universe"
+  ],
+  "scienceStatus": "established",
+  "learningPathIds": [
+    "cosmos"
+  ],
+  "tafsirSnippets": [
+    {
+      "surah": 21,
+      "ayah": 33,
+      "scholar": "Ibn Kathir",
+      "sourceTitle": "Tafsir al-Qur'an al-Azim",
+      "text": {
+        "en": "Ibn Kathir on 'kullun fi falakin yasbahun': 'Each revolves in its designated celestial sphere, like a spinning wheel or a swimmer gliding through water.'",
+        "ur": "ابن کثیر آیت 'كُلٌّ فِي فَلَكٍ يَسْبَحُونَ' کے تحت لکھتے ہیں: ہر ایک اپنے مخصوص دائرے میں گھومتا اور تیرتا ہے جیسے چرخہ گھومتا ہے یا تیرنے والا پانی میں حرکت کرتا ہے۔"
+      }
+    }
+  ],
+  "objections": [
+    {
+      "question": {
+        "en": "Does modern astronomy confirm that the Sun itself has an orbit?",
+        "ur": "کیا جدید فلکیات اس بات کی تصدیق کرتی ہے کہ سورج کا بھی اپنا ایک باقاعدہ مدار ہے؟"
+      },
+      "response": {
+        "en": "Yes. While ancient models assumed either an unmoving Earth or a static central Sun, modern astrophysics proves the Sun is not stationary: it orbits the supermassive black hole at the center of the Milky Way at ~828,000 km/h, taking ~230 million years to complete one galactic cosmic year, perfectly conforming to the Quranic statement that the Sun moves in its own designated orbit (falak).",
+        "ur": "جی ہاں، پرانی فلکیات میں سورج کو ساکن سمجھا جاتا تھا، لیکن جدید سائنس نے ثابت کیا ہے کہ سورج کہکشاں کے مرکز کے گرد تقریباً 828,000 کلومیٹر فی گھنٹہ کی رفتار سے اپنے مدار میں محوِ گردش ہے۔"
+      },
+      "sources": [
+        {
+          "title": "NASA Solar System Dynamics - Solar Galactic Orbit",
+          "url": "https://solarsystem.nasa.gov/solar-system/our-solar-system/in-depth/"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "orb-q1",
+      "question": {
+        "en": "What Arabic root word is used in Quran 21:33 to describe the smooth orbital motion of celestial bodies?",
+        "ur": "سورۃ الانبیاء (21:33) میں ستاروں اور سیاروں کے ہموار تیرنے جیسی حرکت کے لیے کون سا لفظ آیا ہے؟"
+      },
+      "options": [
+        {
+          "en": "Yasbahun (يَسْبَحُونَ - gliding/swimming)",
+          "ur": "يَسْبَحُونَ (تیرنا / ہموار حرکت)"
+        },
+        {
+          "en": "Yanzilun (يَنْزِلُونَ - descending)",
+          "ur": "يَنْزِلُونَ (اترنا)"
+        },
+        {
+          "en": "Yarkudun (يَرْكُضُونَ - running)",
+          "ur": "يَرْكُضُونَ (دوڑنا)"
+        },
+        {
+          "en": "Yathbutun (يَثْبُتُونَ - stationary)",
+          "ur": "يَثْبُتُونَ (ٹھہرنا)"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "'Yasbahun' is derived from swimming or gliding smoothly through a medium, accurately portraying orbital motion through spacetime.",
+        "ur": "لفظ 'یسبحون' سباحت (تیرنے) سے ماخوذ ہے، جو خلا میں ہموار اور بے تکلف تیرنے والی حرکت کو بیان کرتا ہے۔"
+      }
+    },
+    {
+      "id": "orb-q2",
+      "question": {
+        "en": "Around what center does our Sun orbit at approximately 828,000 km/h?",
+        "ur": "ہمارا سورج تقریباً 828,000 کلومیٹر فی گھنٹہ کی رفتار سے کس کے گرد چکر لگاتا ہے؟"
+      },
+      "options": [
+        {
+          "en": "The Earth",
+          "ur": "زمین کے گرد"
+        },
+        {
+          "en": "The center of the Milky Way Galaxy",
+          "ur": "ملکی وے کہکشاں کے مرکز کے گرد"
+        },
+        {
+          "en": "The Moon",
+          "ur": "چاند کے گرد"
+        },
+        {
+          "en": "The North Star (Polaris)",
+          "ur": "قطبی ستارے کے گرد"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Our solar system orbits the galactic center of the Milky Way, completing one galactic orbit every ~230 million years.",
+        "ur": "ہمارا پورا نظامِ شمسی ملکی وے کہکشاں کے مرکز کے گرد گھومتا ہے اور تقریباً 23 کروڑ سال میں ایک چکر مکمل کرتا ہے۔"
+      }
+    },
+    {
+      "id": "orb-q3",
+      "question": {
+        "en": "What mathematical shape are planetary and lunar orbits, discovered by Kepler in 1609?",
+        "ur": "1609ء میں کیپلر نے دریافت کیا کہ سیاروں اور چاند کے مدار کس ہندسی شکل کے ہیں؟"
+      },
+      "options": [
+        {
+          "en": "Perfect geometric circles",
+          "ur": "بالکل گول دائرے"
+        },
+        {
+          "en": "Ellipses with the focal point at the central mass",
+          "ur": "بیضوی (Elliptical) شکل کے مدار"
+        },
+        {
+          "en": "Straight square spirals",
+          "ur": "چوکور لکیریں"
+        },
+        {
+          "en": "Hexagonal grids",
+          "ur": "مسدس خانے"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Kepler's First Law established that celestial orbits are ellipses rather than perfect concentric circles.",
+        "ur": "کیپلر کے پہلے قانون کے مطابق اجرامِ فلکی کے مدار دائرے کے بجائے بیضوی (Elliptical) شکل کے ہوتے ہیں۔"
+      }
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "patience",
+    "query": "patience",
+    "label": {
+      "en": "Patience (Sabr)",
+      "ur": "صبر و استقامت",
+      "ar": "الصبر"
+    }
+  },
+  {
+    "id": "mercy",
+    "query": "mercy",
+    "label": {
+      "en": "Mercy (Rahmah)",
+      "ur": "رحمتِ الٰہی",
+      "ar": "الرحمة"
+    }
+  },
+  {
+    "id": "forgiveness",
+    "query": "forgiveness",
+    "label": {
+      "en": "Forgiveness (Maghfirah)",
+      "ur": "مغفرت و توبہ",
+      "ar": "المغفرة"
+    }
+  },
+  {
+    "id": "dua",
+    "query": "supplication",
+    "label": {
+      "en": "Dua & Prayer",
+      "ur": "قرآنی دعائیں",
+      "ar": "الدعاء"
+    }
+  },
+  {
+    "id": "parents",
+    "query": "parents",
+    "label": {
+      "en": "Parents",
+      "ur": "والدین کے حقوق",
+      "ar": "الوالدين"
+    }
+  },
+  {
+    "id": "heavens",
+    "query": "heavens",
+    "label": {
+      "en": "Creation of Heavens",
+      "ur": "آسمانوں کی پیدائش",
+      "ar": "خلق السموات"
+    }
+  },
+  {
+    "id": "water",
+    "query": "water",
+    "label": {
+      "en": "Water & Rain",
+      "ur": "پانی اور بارش",
+      "ar": "الماء والمطر"
+    }
+  },
+  {
+    "id": "mountains",
+    "query": "mountains",
+    "label": {
+      "en": "Mountains (Pegs)",
+      "ur": "پہاڑ اور میخیں",
+      "ar": "الجبال"
+    }
+  },
+  {
+    "id": "heart",
+    "query": "heart",
+    "label": {
+      "en": "Peace of Heart",
+      "ur": "دل کا اطمینان",
+      "ar": "اطمئنان القلوب"
+    }
+  },
+  {
+    "id": "judgment",
+    "query": "resurrection",
+    "label": {
+      "en": "Day of Judgment",
+      "ur": "قیامت کا دن",
+      "ar": "يوم القيامة"
+    }
+  }
+]

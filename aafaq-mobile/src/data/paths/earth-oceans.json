@@ -1,0 +1,23 @@
+{
+  "id": "earth-oceans",
+  "slug": "earth-oceans",
+  "title": {
+    "en": "Earth & Oceans",
+    "ur": "زمین اور سمندر",
+    "ar": "الأرض والمحيطات"
+  },
+  "description": {
+    "en": "Investigate pycnocline halocline oceanic barriers, deep-sea internal waves, hydrological cycles, isostatic mountain roots, and the celestial atmospheric canopy.",
+    "ur": "سمندروں کے درمیان حدِ فاصل، گہرے سمندر کی اندرونی لہروں، آبی چکر، پہاڑوں کی میخوں اور کرۂ فضائی کی حفاظتی چھت کے سائنسی حقائق جانیے۔"
+  },
+  "icon": "Waves",
+  "topicIds": [
+    "water-cycle",
+    "barrier-between-seas",
+    "deep-ocean-internal-waves",
+    "mountains-as-stabilizers",
+    "iron-sent-down",
+    "protected-atmosphere-ceiling",
+    "cumulonimbus-layers-clouds"
+  ]
+}

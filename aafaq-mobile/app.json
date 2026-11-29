@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "Aafaq",
+    "slug": "aafaq",
+    "scheme": "aafaq",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1F5C4D"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.aafaq.mobile"
+    },
+    "android": {
+      "package": "app.aafaq.mobile",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundColor": "#1F5C4D",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": []
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-font",
+        {
+          "fonts": [
+            "./assets/fonts/uthmanic-hafs.ttf",
+            "./assets/fonts/noto-sans-arabic.ttf",
+            "./assets/fonts/noto-nastaliq-urdu.ttf",
+            "./assets/fonts/jameel-noori-nastaleeq.ttf",
+            "./assets/fonts/amiri-regular.ttf",
+            "./assets/fonts/amiri-bold.ttf",
+            "./assets/fonts/indopak-quran.ttf",
+            "./assets/fonts/inter-regular.ttf",
+            "./assets/fonts/inter-semibold.ttf"
+          ]
+        }
+      ]
+    ]
+  }
+}

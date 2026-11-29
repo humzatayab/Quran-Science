@@ -1,0 +1,78 @@
+[
+  {
+    "id": "parable-spider-web",
+    "type": "parable",
+    "surah": 29,
+    "ayahStart": 41,
+    "ayahEnd": 41,
+    "title": {
+      "en": "Parable of the Spider's Fragile House",
+      "ur": "مکڑی کے کمزور گھر کی تمثیل",
+      "ar": "مثل بيت العنكبوت"
+    },
+    "summary": {
+      "en": "The likeness of those who take protectors other than Allah is that of the spider who builds a house, yet the flimsiest of all houses is the house of the spider.",
+      "ur": "اللہ کے سوا دوسروں کو کارساز بنانے والوں کی مثال مکڑی کی ہے جس نے گھر بنایا، اور سب سے کمزور گھر مکڑی کا ہی ہے۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Surah Al-Ankabut 29:41.",
+    "verified": true
+  },
+  {
+    "id": "parable-two-gardens",
+    "type": "parable",
+    "surah": 18,
+    "ayahStart": 32,
+    "ayahEnd": 44,
+    "title": {
+      "en": "Parable of the Two Men and Their Gardens",
+      "ur": "دو باغوں والے شخص کی تمثیل",
+      "ar": "مثل صاحب الجنتين"
+    },
+    "summary": {
+      "en": "The wealthy garden owner boastful of worldly assets contrasted with his humble believer companion, followed by destruction of the fruit.",
+      "ur": "اپنے باغات پر فخر کرنے والے امیر شخص اور توکل رکھنے والے مومن کا موازنہ۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Surah Al-Kahf 18:32-44.",
+    "verified": true
+  },
+  {
+    "id": "parable-fly",
+    "type": "parable",
+    "surah": 22,
+    "ayahStart": 73,
+    "ayahEnd": 73,
+    "title": {
+      "en": "Parable of the Helplessness to Create a Fly",
+      "ur": "ایک مکھی تخلیق نہ کر سکنے کی تمثیل",
+      "ar": "مثل الذباب"
+    },
+    "summary": {
+      "en": "Those invoked besides Allah cannot create even a single fly even if they gathered together for it.",
+      "ur": "جنہیں تم اللہ کے سوا پکارتے ہو وہ ایک مکھی بھی پیدا نہیں کر سکتے اگرچہ وہ سب اس پر اکٹھے ہو جائیں۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Surah Al-Hajj 22:73.",
+    "verified": true
+  },
+  {
+    "id": "parable-light",
+    "type": "parable",
+    "surah": 24,
+    "ayahStart": 35,
+    "ayahEnd": 35,
+    "title": {
+      "en": "Parable of Divine Light (Ayat an-Nur)",
+      "ur": "نورِ الٰہی کی تمثیل (آیت النور)",
+      "ar": "مثل النور"
+    },
+    "summary": {
+      "en": "Allah is the Light of the heavens and the earth; the example of His light is like a niche within which is a lamp inside pearly glass.",
+      "ur": "اللہ آسمانوں اور زمین کا نور ہے، اس کے نور کی مثال ایک طاق جیسی ہے جس میں چراغ ہے۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Surah An-Nur 24:35.",
+    "verified": true
+  }
+]

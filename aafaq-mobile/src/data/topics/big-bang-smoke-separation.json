@@ -1,0 +1,218 @@
+{
+  "id": "big-bang-smoke-separation",
+  "slug": "big-bang-smoke-separation",
+  "category": "astronomy",
+  "title": {
+    "en": "The Primordial Universe (Big Bang & Separation)",
+    "ur": "بگ بینگ، ابتدائی دھواں اور آسمان و زمین کی جدائی",
+    "ar": "الرتق والفتق والدخان الكوني"
+  },
+  "summary": {
+    "en": "Cosmological origins from an integrated singularity that expanded and cooled through an early opaque gaseous/plasma epoch (smoke).",
+    "ur": "کائنات کی پیدائش کا آغاز ایک جڑے ہوئے نقطے سے ہوا جو الگ ہوا اور اپنے ابتدائی دور میں گرم گیسی دھوئیں پر مشتمل تھا۔"
+  },
+  "scienceExplanation": {
+    "en": "The standard Lambda-CDM cosmological model describes an initial singularity approximately 13.8 billion years ago where all matter, energy, space, and time were compressed into a single integrated state. This expanded rapidly in the Big Bang. In the early epoch (prior to recombination around 380,000 years post-bang), the entire universe consisted of a hot, dense, opaque ionized gaseous plasma—accurately characterized as cosmic smoke—before cooling allowed stars, planets, and galaxies to coalesce.",
+    "ur": "جدید فلکیات کے مطابق تقریباً 13.8 ارب سال قبل کائنات ایک انتہائی کثیف نقطے پر سمٹی ہوئی تھی جسے 'بگ بینگ' کے ذریعے کھولا اور الگ کیا گیا۔ ابتدائی دور میں کائنات ایک شدید گرم گیسی پلازما پر مشتمل تھی جسے سائنسی اصطلاح میں کائناتی دھواں (Cosmic Smoke/Gas) کہا جاتا ہے، جس کے بعد ستارے اور زمین جیسے اجرامِ فلکی وجود میں آئے۔"
+  },
+  "discovery": [
+    {
+      "scientist": "Georges Lemaître",
+      "year": 1931,
+      "institution": "Catholic University of Louvain",
+      "description": {
+        "en": "Proposed the 'Primeval Atom' hypothesis, the foundational framework of the modern Big Bang theory.",
+        "ur": "ابتدائی ایٹم کا نظریہ پیش کیا جو بعد میں بگ بینگ تھیوری کی بنیاد بنا۔"
+      },
+      "sourceTitle": "Nature",
+      "sourceUrl": "https://doi.org/10.1038/127706b0"
+    },
+    {
+      "scientist": "Arno Penzias & Robert Wilson",
+      "year": 1965,
+      "institution": "Bell Laboratories",
+      "description": {
+        "en": "Discovered the Cosmic Microwave Background (CMB) radiation, confirming the hot primordial origin of the cosmos (Nobel Prize in Physics 1978).",
+        "ur": "کائناتی مائیکرو ویو تابکاری دریافت کر کے بگ بینگ کے بعد ابتدائی کائناتی حالت کا غیر متنازع ثبوت فراہم کیا۔"
+      },
+      "sourceTitle": "The Astrophysical Journal",
+      "sourceUrl": "https://doi.org/10.1086/148307"
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 21,
+      "ayah": 30,
+      "relevance": {
+        "en": "States that the heavens and earth were once a joined entity (ratqan) and then cleaved apart (fataqnahuma), alongside water being the foundation of all life.",
+        "ur": "بیان فرمایا کہ آسمان اور زمین آپس میں جڑے ہوئے تھے (رتقاً) پھر ہم نے ان کو پھاڑ کر الگ کیا (ففتقناهما) اور ہر جاندار کو پانی سے پیدا کیا۔"
+      },
+      "tafsirNote": {
+        "en": "Classical scholars like Ibn Abbas described 'ratq' as being coalesced together as one mass before being separated into distinct celestial and terrestrial domains.",
+        "ur": "حضرت ابن عباس نے فرمایا کہ آسمان اور زمین سب ایک ساتھ جڑے ہوئے تھے، پھر اللہ نے انہیں الگ الگ فرمایا۔"
+      }
+    },
+    {
+      "surah": 41,
+      "ayah": 11,
+      "relevance": {
+        "en": "Describes the early cosmic heaven as 'smoke' (dukhan) prior to the organization of celestial structures, matching the primordial opaque ionized plasma era.",
+        "ur": "آسمان کے ابتدائی مرحلے کو 'دخان' (دھواں/گیس) قرار دیا جب وہ ابھی ٹھوس اجرام کی شکل میں تشکیل نہیں پایا تھا۔"
+      }
+    }
+  ],
+  "hadith": [
+    {
+      "collection": "Sahih al-Bukhari",
+      "bookNumber": 59,
+      "hadithNumber": 3191,
+      "grade": "Sahih",
+      "relevance": {
+        "en": "Relates the ontological sequence of the creation of heavens and earth by divine will.",
+        "ur": "کائنات اور آسمانوں کی بتدریج تخلیق کے مرحلے کی توثیق۔"
+      }
+    }
+  ],
+  "scholarlyNote": {
+    "en": "Tafsir scholars note that 'ratq' signifies joined/fused and 'fatq' signifies separation. While 7th-century readers understood this visually as the sky separating from the ground so rain could fall, modern cosmological science reveals that matter and energy literally expanded outwards from an indivisible singularity.",
+    "ur": "لغتِ عرب میں 'رتق' کا معنی بند اور پیوستہ ہونا ہے اور 'فتق' کا معنی شگاف کر کے الگ کرنا ہے۔ یہ الفاظ قدیم و جدید دونوں ادوار کے فہم کے مطابق انتہائی موزوں اور حکمت سے بھرپور ہیں۔"
+  },
+  "interpretationStrength": "explicit",
+  "tags": [
+    "astronomy",
+    "big-bang",
+    "cosmology",
+    "dukhan",
+    "primordial-universe"
+  ],
+  "relatedTopicIds": [
+    "expanding-universe",
+    "gravity-sky-without-pillars"
+  ],
+  "scienceStatus": "accepted-theory",
+  "learningPathIds": [
+    "cosmos"
+  ],
+  "tafsirSnippets": [
+    {
+      "surah": 21,
+      "ayah": 30,
+      "scholar": "Ibn Kathir",
+      "sourceTitle": "Tafsir al-Qur'an al-Azim",
+      "text": {
+        "en": "Commenting on 'the heavens and earth were joined together (ratqan)': 'They were originally one integrated mass, touching each other, then He separated them and made between them space.'",
+        "ur": "ابن کثیر آیت 'رتقاً' کے تحت فرماتے ہیں: آسمان اور زمین آپس میں جڑے ہوئے ایک متصل وجود تھے، پھر اللہ تعالیٰ نے ان کو الگ الگ کر کے ان کے درمیان فضا قائم فرمائی۔"
+      }
+    }
+  ],
+  "objections": [
+    {
+      "question": {
+        "en": "Does the Quranic term 'dukhan' (smoke) literally mean the early ionized plasma of the universe?",
+        "ur": "کیا قرآنی لفظ 'دخان' (دھواں) جدید فلکیات کے گیسی پلازما پر ہو بہو صادق آتا ہے؟"
+      },
+      "response": {
+        "en": "Classical Arabic 'dukhan' describes a hot, opaque, gaseous dispersion carrying particulate matter. Modern astrophysics describes the primordial universe prior to 380,000 years as an opaque, hot, ionized hydrogen/helium gas and photon plasma. The term 'dukhan' is the most accurate pre-modern observational analogue to describe an opaque, hot, gaseous cosmic fluid.",
+        "ur": "عربی لغت میں دخان گرم، دھندلی اور گیسی حالت کو کہتے ہیں۔ کائنات کے ابتدائی 380,000 سالوں میں تمام مادہ ایک کثیف اور غیر شفاف گرم گیسی پلازما پر مشتمل تھا، جس کے لیے انسانی زبان میں دخان سب سے بہترین تشبیہ ہے۔"
+      },
+      "sources": [
+        {
+          "title": "Weinberg, S. 'The First Three Minutes: A Modern View of the Origin of the Universe'",
+          "url": "https://doi.org/10.1063/1.3037684"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "bb-q1",
+      "question": {
+        "en": "What Arabic term in Quran 21:30 describes the initial joined, cohesive singularity?",
+        "ur": "سورۃ الانبیاء (21:30) میں کائنات کی ابتدائی متصل اور جڑی ہوئی حالت کے لیے کون سا لفظ استعمال ہوا؟"
+      },
+      "options": [
+        {
+          "en": "Ratqan (رَتْقًا)",
+          "ur": "رَتْقًا (بندھا / جڑا ہوا)"
+        },
+        {
+          "en": "Fatqan (فَتْقًا)",
+          "ur": "فَتْقًا (پھاڑا ہوا)"
+        },
+        {
+          "en": "Dukhan (دُخَانٍ)",
+          "ur": "دُخَانٍ (دھواں)"
+        },
+        {
+          "en": "Falak (فَلَكٍ)",
+          "ur": "فَلَكٍ (مدار)"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "'Ratq' in Arabic signifies two things stitched or fused into an unbroken single mass, which God then separated ('fataq').",
+        "ur": "عربی زبان میں 'رتق' آپس میں پیوست یا سلے ہوئے وجود کو کہتے ہیں جسے بعد میں کھولا (فتق) گیا۔"
+      }
+    },
+    {
+      "id": "bb-q2",
+      "question": {
+        "en": "Who first proposed the Big Bang model under the name 'Primeval Atom'?",
+        "ur": "بگ بینگ کا ماڈل سب سے پہلے 'ابتدائی ایٹم' کے نام سے کس نے پیش کیا؟"
+      },
+      "options": [
+        {
+          "en": "Albert Einstein",
+          "ur": "البرٹ آئن سٹائن"
+        },
+        {
+          "en": "Georges Lemaître",
+          "ur": "جارج لیماتر"
+        },
+        {
+          "en": "Stephen Hawking",
+          "ur": "سٹیفن ہاکنگ"
+        },
+        {
+          "en": "Carl Sagan",
+          "ur": "کارل ساگان"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Belgian physicist and priest Georges Lemaître proposed in 1931 that the universe expanded from an ultra-dense initial state.",
+        "ur": "بیلجیم کے ماہرِ طبیعیات جارج لیماتر نے 1931ء میں ابتدائی ایٹم کا نظریہ پیش کیا تھا۔"
+      }
+    },
+    {
+      "id": "bb-q3",
+      "question": {
+        "en": "What was the state of the universe prior to cosmic recombination at 380,000 years?",
+        "ur": "بگ بینگ کے ابتدائی 380,000 سال تک کائنات کس حالت میں تھی؟"
+      },
+      "options": [
+        {
+          "en": "Solid cold rocks and iron",
+          "ur": "ٹھوس ٹھنڈی چٹانیں اور لوہا"
+        },
+        {
+          "en": "Hot, opaque ionized gas/plasma",
+          "ur": "گرم، دھندلا اور غیر شفاف آئنائزڈ گیسی پلازما"
+        },
+        {
+          "en": "Empty vacuum with no energy",
+          "ur": "خالی خلا جس میں کوئی توانائی نہ تھی"
+        },
+        {
+          "en": "Fully formed galaxies and oceans",
+          "ur": "مکمل تیار کہکشائیں اور سمندر"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "The early universe was an opaque fog of ionized gas (cosmic smoke) that light could not penetrate until atoms formed at recombination.",
+        "ur": "ابتدائی دور میں کائنات گرم گیسی پلازما (دخان) پر مشتمل تھی جس سے روشنی آزادانہ سفر نہیں کر سکتی تھی۔"
+      }
+    }
+  ]
+}

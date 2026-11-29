@@ -1,0 +1,116 @@
+[
+  {
+    "id": "law-fasting",
+    "type": "law",
+    "surah": 2,
+    "ayahStart": 183,
+    "ayahEnd": 187,
+    "title": {
+      "en": "Fasting in Ramadhan (صوم رمضان)",
+      "ur": "ماہ رمضان کے روزوں کے احکام",
+      "ar": "أحكام الصيام في رمضان"
+    },
+    "summary": {
+      "en": "Prescription of fasting during Ramadhan, exemptions for illness or travel, and boundaries of night and day.",
+      "ur": "رمضان کے روزوں کی فرضیت، بیمار اور مسافر کی رخصت اور روزے کے بنیادی آداب و احکام۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir & Fiqh as-Sunnah",
+    "sourceNote": "Surah Al-Baqarah 2:183-187.",
+    "verified": true
+  },
+  {
+    "id": "law-riba",
+    "type": "law",
+    "surah": 2,
+    "ayahStart": 275,
+    "ayahEnd": 279,
+    "title": {
+      "en": "Absolute Prohibition of Riba / Usury",
+      "ur": "حرمتِ سود کے احکام",
+      "ar": "تحريم الربا"
+    },
+    "summary": {
+      "en": "Allah permits trade and forbids usury (Riba); declaration of war from Allah and His Messenger on unrepentant usury.",
+      "ur": "تجارت کی حلت اور سود کی قطعی حرمت اور سود نہ چھوڑنے والوں کے خلاف اعلانِ جنگ۔"
+    },
+    "sourceTitle": "Tafsir Al-Tabari & Tafsir Ibn Kathir",
+    "sourceNote": "Surah Al-Baqarah 2:275-279.",
+    "verified": true
+  },
+  {
+    "id": "law-contracts-debt",
+    "type": "law",
+    "surah": 2,
+    "ayahStart": 282,
+    "ayahEnd": 282,
+    "title": {
+      "en": "Documentation of Debt and Contracts (Ayat ad-Dayn)",
+      "ur": "قرض اور معاہدات کی دستاویز (آیت مدائنت)",
+      "ar": "آية الدين"
+    },
+    "summary": {
+      "en": "The longest verse of the Quran regulating commercial contracts, written agreements, witness requirements, and integrity.",
+      "ur": "قرآن مجید کی طویل ترین آیت جس میں قرض کی تحریر، گواہوں کے ضوابط اور تجارتی امانت داری بیان ہوئی ہے۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Surah Al-Baqarah 2:282.",
+    "verified": true
+  },
+  {
+    "id": "law-inheritance",
+    "type": "law",
+    "surah": 4,
+    "ayahStart": 11,
+    "ayahEnd": 12,
+    "title": {
+      "en": "Laws of Estate Inheritance (علم الفرائض)",
+      "ur": "تقسیمِ وراثت کے شرعی احکام",
+      "ar": "أحكام المواريث والفرائض"
+    },
+    "summary": {
+      "en": "Divine shares mandated for children, parents, spouses, and siblings after debts and bequests.",
+      "ur": "اولاد، والدین اور زوجین کے درمیان شرعی وراثت کے معین حصے اور احکام۔"
+    },
+    "sourceTitle": "Tafsir Al-Qurtubi",
+    "sourceNote": "Surah An-Nisa 4:11-12.",
+    "verified": true
+  },
+  {
+    "id": "law-dietary",
+    "type": "law",
+    "surah": 5,
+    "ayahStart": 3,
+    "ayahEnd": 4,
+    "title": {
+      "en": "Prohibited Meats and Halal Nutrition",
+      "ur": "حلال و حرام کھانے کے احکام",
+      "ar": "المحرمات من الأطعمة والحل"
+    },
+    "summary": {
+      "en": "Prohibition of carrion, blood, pork, and animals dedicated to other than Allah, and permissibility of clean wholesome food.",
+      "ur": "مردار، بہتا ہوا خون، سور کا گوشت اور غیر اللہ کے نام پر ذبح جانوروں کی ممانعت۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Surah Al-Maidah 5:3-4.",
+    "verified": true
+  },
+  {
+    "id": "law-zakat",
+    "type": "law",
+    "surah": 9,
+    "ayahStart": 60,
+    "ayahEnd": 60,
+    "title": {
+      "en": "Eight Categories of Zakat Recipients (مصارف زکوۃ)",
+      "ur": "مصارفِ زکوٰۃ کی آٹھ اقسام",
+      "ar": "مصارف الزكاة الثمانية"
+    },
+    "summary": {
+      "en": "The eight categories entitled to Zakat: the poor, the needy, collectors, hearts to be reconciled, freeing captives, debtors, in the cause of Allah, and travelers.",
+      "ur": "زکوٰۃ کے حقدار آٹھ مصارف جنہیں اللہ نے خود معین فرمایا ہے۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir & Sahih Muslim",
+    "sourceNote": "Surah At-Tawbah 9:60.",
+    "verified": true
+  }
+]

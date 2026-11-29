@@ -1,0 +1,227 @@
+{
+  "id": "mountains-as-stabilizers",
+  "slug": "mountains-as-stabilizers",
+  "category": "earth-science",
+  "title": {
+    "en": "Mountains as Stabilizers (Isostasy & Deep Roots)",
+    "ur": "پہاڑوں کی گہری جڑیں اور زمین کا توازن (آئسوسٹیسی)",
+    "ar": "الجبال أوتاداً ورواسي للأرض"
+  },
+  "summary": {
+    "en": "Deep crustal roots extending into the denser mantle like pegs (awtad), maintaining gravitational equilibrium and tectonic isostatic balance.",
+    "ur": "پہاڑوں کی گہری جڑیں زمین کی تہوں میں میخوں کی طرح دھنسی ہوئی ہیں جو براعظمی تہوں کو متوازن رکھتی ہیں۔"
+  },
+  "scienceExplanation": {
+    "en": "In geophysics and plate tectonics, high mountains are not merely piles of rock on the surface; they possess deep subterranean crustal roots (known as mountain roots or Airy isostatic roots) extending up to 5 to 8 times their visible surface height into the denser asthenospheric mantle. Under the principle of isostasy (formulated by Sir George Biddell Airy in 1855), these deep roots act like wooden pegs or iceberg keels, anchoring the continental lithosphere and preventing vertical and rotational wobbling.",
+    "ur": "ارضیات اور پلیٹ ٹیکٹونکس کے مطابق پہاڑ صرف سطحِ زمین پر موجود چٹانیں نہیں ہیں، بلکہ ان کی گہری جڑیں زمین کی نرم تہوں میں 5 سے 8 گنا گہرائی تک دھنسی ہوئی ہیں۔ آئسوسٹیسی کے سائنسی اصول کے تحت یہ جڑیں میخوں کی طرح کام کرتی ہیں اور زمین کے قشر (Crust) کو تیرتے ہوئے توازن اور استحکام فراہم کرتی ہیں۔"
+  },
+  "discovery": [
+    {
+      "scientist": "Sir George Biddell Airy",
+      "year": 1855,
+      "institution": "Royal Society of London",
+      "description": {
+        "en": "Proposed that mountain ranges have deep buoyant crustal roots penetrating down into the denser mantle layer beneath.",
+        "ur": "نظریہ پیش کیا کہ پہاڑوں کے نیچے گہری جڑیں ہوتی ہیں جو زمین کے قشر کو متوازن رکھتی ہیں۔"
+      },
+      "sourceTitle": "Philosophical Transactions of the Royal Society of London",
+      "sourceUrl": "https://doi.org/10.1098/rstl.1855.0003"
+    },
+    {
+      "scientist": "Clarence Dutton",
+      "year": 1889,
+      "institution": "Philosophical Society of Washington",
+      "description": {
+        "en": "Coined and formalized the geodynamic term 'isostasy' to describe gravitational equilibrium between earth's crust and mantle.",
+        "ur": "'آئسوسٹیسی' کی سائنسی اصطلاح وضع کی جو قشرِ ارض کے توازن اور پہاڑوں کی جڑوں کے باہمی تعلق کی وضاحت کرتی ہے۔"
+      },
+      "sourceTitle": "Bulletin of the Philosophical Society of Washington",
+      "sourceUrl": "https://archive.org/details/bulletinphiloso01socigoog"
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 78,
+      "ayah": 6,
+      "relevance": {
+        "en": "Introduces the earth as an expansive bed, leading directly into the physical role of mountains.",
+        "ur": "زمین کو ایک ہموار بچھونا بنانے کی تمہید۔"
+      }
+    },
+    {
+      "surah": 78,
+      "ayah": 7,
+      "relevance": {
+        "en": "Describes mountains as 'pegs' or 'stakes' (awtadan). Tent pegs have a smaller visible part above ground with the majority driven deep into the soil for stabilization.",
+        "ur": "پہاڑوں کو 'میخیں' (اوتاداً) قرار دیا، جس طرح خیمے کی میخ کا بڑا حصہ زمین میں دھنسا ہوتا ہے بالکل اسی طرح پہاڑوں کی جڑیں زمین میں پھیلی ہوتی ہیں۔"
+      },
+      "tafsirNote": {
+        "en": "Exegetes note that 'watad' in classical Arabic is specifically a wooden stake hammered deeply into the soil to anchor and secure tents against wind.",
+        "ur": "مفسرین نے واضح کیا کہ 'وتد' عربی میں اس میخ کو کہتے ہیں جس کا بیشتر حصہ زمین میں دبا کر استحکام حاصل کیا جائے۔"
+      }
+    },
+    {
+      "surah": 21,
+      "ayah": 31,
+      "relevance": {
+        "en": "Mentions placing firm mountains (rawasiya) on the earth 'lest it shake with them' (an tamida bihim), aligning with crustal tectonic stabilization.",
+        "ur": "زمین میں بھاری پہاڑ جمانے کا ذکر تاکہ وہ انسانوں کو لے کر ڈگمگانے اور لرزنے سے محفوظ رہے۔"
+      }
+    }
+  ],
+  "hadith": [
+    {
+      "collection": "Sahih Muslim",
+      "bookNumber": 39,
+      "hadithNumber": 2789,
+      "grade": "Sahih",
+      "relevance": {
+        "en": "Affirms the sequential stabilization and placing of mountains in geological earth history.",
+        "ur": "زمین پر پہاڑوں کے قیام اور ان کے تعمیری کردار پر دلالت۔"
+      }
+    }
+  ],
+  "scholarlyNote": {
+    "en": "Geologists caution against claiming mountains stop all earthquakes (since fault boundaries in mountain zones produce tectonic quakes). Rather, the Quranic description 'an tamida bihim' refers to the macro-stability of continental plates preventing catastrophic rotational crustal rolling and wobbling (isostatic stability), perfectly captured by the peg metaphor.",
+    "ur": "یہ دعویٰ کرنا درست نہیں کہ پہاڑوں والے علاقوں میں زلزلے نہیں آتے، بلکہ قرآنی لفظ 'تمید' زمین کے عمومی توازن، ڈگمگاہٹ اور براعظمی پلیٹوں کے بہاؤ کو روکنے (آئسوسٹیٹک توازن) کی طرف اشارہ کرتا ہے۔"
+  },
+  "interpretationStrength": "indicative",
+  "tags": [
+    "earth-science",
+    "geology",
+    "mountains",
+    "isostasy",
+    "pegs",
+    "tectonics"
+  ],
+  "relatedTopicIds": [
+    "water-cycle",
+    "iron-sent-down"
+  ],
+  "scienceStatus": "established",
+  "learningPathIds": [
+    "earth-oceans"
+  ],
+  "tafsirSnippets": [
+    {
+      "surah": 78,
+      "ayah": 6,
+      "scholar": "Al-Qurtubi",
+      "sourceTitle": "Al-Jami' li-Ahkam al-Qur'an",
+      "text": {
+        "en": "On 'wal-jibala awtada': 'He made the mountains as pegs (awtad) for the Earth, fastening the crust so that it does not shake or sway with its inhabitants.'",
+        "ur": "علامہ قرطبی فرماتے ہیں: اللہ نے پہاڑوں کو زمین کے لیے میخیں بنایا تاکہ زمین اپنی سطح پر بسنے والوں کو لے کر ڈولنے اور ہلنے سے محفوظ رہے۔"
+      }
+    }
+  ],
+  "objections": [
+    {
+      "question": {
+        "en": "If mountains stabilize the crust, why do earthquakes frequently happen in mountainous regions?",
+        "ur": "اگر پہاڑ زمین کو استحکام دیتے ہیں تو پہاڑی علاقوں میں زلزلے زیادہ کیوں آتے ہیں؟"
+      },
+      "response": {
+        "en": "Mountains are formed by tectonic plate collisions. Their deep crustal roots (up to 70 km into the mantle) provide isostatic buoyancy and lock continental plates together, preventing runaway global crustal shaking ('an tamida bikum'). Earthquakes release localized frictional stress precisely where plates are pinned together, while the mountain roots prevent continental disintegration.",
+        "ur": "پہاڑ ٹیکٹونک پلیٹوں کے ٹکراؤ سے بنتے ہیں۔ ان کی گہری جڑیں (70 کلومیٹر تک) پلیٹوں کو آپس میں جوڑتی ہیں تاکہ زمین مستقل بے قابو ڈولنے سے محفوظ رہے، جبکہ زلزلے ان جوڑوں پر جمع ہونے والے دباؤ کا وقتی اخراج ہیں۔"
+      },
+      "sources": [
+        {
+          "title": "Tarbuck & Lutgens, 'Earth: An Introduction to Physical Geology'",
+          "url": "https://www.pearson.com/en-us/subject-catalog/p/earth-an-introduction-to-physical-geology/P200000003254"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "mnt-q1",
+      "question": {
+        "en": "What geological concept explains that mountains have deep roots extending deep into the Earth's mantle?",
+        "ur": "کون سا ارضیاتی نظریہ بتاتا ہے کہ پہاڑوں کی جڑیں زمین کے مینٹل میں کئی گنا گہری دھنسی ہوتی ہیں؟"
+      },
+      "options": [
+        {
+          "en": "Isostasy and crustal roots (Airy-Heiskanen model)",
+          "ur": "آئسوسٹیسی اور کرسٹل روٹس (Airy کا ماڈل)"
+        },
+        {
+          "en": "Sedimentary stratigraphy",
+          "ur": "تہہ دار چٹانوں کا مطالعہ"
+        },
+        {
+          "en": "Carbon dating",
+          "ur": "کاربن ڈیٹنگ"
+        },
+        {
+          "en": "Geothermal convection",
+          "ur": "ارضی حرارتی روئیں"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Isostasy describes how mountain topography is balanced by deep crustal roots penetrating the denser mantle below, resembling pegs driven into the ground.",
+        "ur": "آئسوسٹیسی کا قانون واضح کرتا ہے کہ پہاڑوں کی اوپر نظر آنے والی بلندی کے نیچے زمین میں میخوں کی طرح گہری جڑیں ہوتی ہیں۔"
+      }
+    },
+    {
+      "id": "mnt-q2",
+      "question": {
+        "en": "What metaphor does Quran 78:6-7 use to describe the structural anatomy of mountains?",
+        "ur": "سورۃ النبأ (78:6-7) میں پہاڑوں کی ساخت کے لیے کیا تشبیہ دی گئی ہے؟"
+      },
+      "options": [
+        {
+          "en": "Awtada (أَوْتَادًا - tent pegs/stakes)",
+          "ur": "أَوْتَادًا (میخیں)"
+        },
+        {
+          "en": "Ashjara (أَشْجَارًا - trees)",
+          "ur": "أَشْجَارًا (درخت)"
+        },
+        {
+          "en": "Qusur (قُصُورًا - palaces)",
+          "ur": "قُصُورًا (محلات)"
+        },
+        {
+          "en": "Buyut (بُيُوتًا - houses)",
+          "ur": "بُيُوتًا (گھر)"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "A peg ('watad') has the majority of its body buried underground with a smaller part visible on the surface, matching the geophysical root-to-height ratio of mountains.",
+        "ur": "میخ کا زیادہ تر حصہ زمین کے اندر ہوتا ہے اور تھوڑا حصہ باہر، جو پہاڑوں کی جڑوں کے سائنسی تناسب سے کامل مطابقت رکھتا ہے۔"
+      }
+    },
+    {
+      "id": "mnt-q3",
+      "question": {
+        "en": "Who first formulated the geophysical concept of isostatic roots in 1855?",
+        "ur": "1855ء میں پہاڑوں کی گہری جڑوں کا ارضیاتی نظریہ سب سے پہلے کس ماہر نے پیش کیا؟"
+      },
+      "options": [
+        {
+          "en": "Sir George Airy",
+          "ur": "سر جارج ایری"
+        },
+        {
+          "en": "Charles Darwin",
+          "ur": "چارلس ڈارون"
+        },
+        {
+          "en": "Alfred Wegener",
+          "ur": "الفرڈ ویگنر"
+        },
+        {
+          "en": "James Hutton",
+          "ur": "جیمز ہٹن"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Astronomer Royal Sir George Airy proposed in 1855 that the Himalayas must have deep crustal roots floating in the denser mantle.",
+        "ur": "سر جارج ایری نے 1855ء میں ثابت کیا کہ ہمالیہ جیسے پہاڑوں کی جڑیں نیچے کثیف مینٹل میں تیرتی ہیں۔"
+      }
+    }
+  ]
+}

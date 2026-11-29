@@ -1,0 +1,195 @@
+{
+  "id": "auditory-before-visual-development",
+  "slug": "auditory-before-visual-development",
+  "category": "medicine",
+  "evidenceType": "scientific",
+  "title": {
+    "en": "Sensory Maturation: Auditory Precedence & Vision",
+    "ur": "حسی نشوونما: سماعت کی تقدیم اور بصارت کا ارتقاء",
+    "ar": "تطور الحواس: أسبقية السمع على البصر"
+  },
+  "summary": {
+    "en": "The recurrent Quranic ordering of hearing (as-sam') before sight (al-absar) and its correlation with intrauterine auditory development and postnatal visual maturation.",
+    "ur": "قرآن مجید میں سماعت (سننے کی حس) کو مسلسل بصارت (دیکھنے کی حس) پر مقدم ذکر کرنے کی علمی و بلاغتی حکمت اور جنینیاتی نشوونما میں کانوں کے پردوں کی قبل از پیدائش فعالیت۔"
+  },
+  "scienceExplanation": {
+    "en": "In human developmental embryology and sensory physiology, the auditory system establishes functional neural pathways well before the visual system reaches maturity. The inner ear's otic vesicle appears around the 4th gestational week, with the cochlea attaining adult anatomical dimensions by week 20. Electrophysiological and behavioral studies confirm that human fetuses demonstrate consistent auditory brainstem responses and habituation to external acoustic stimuli by weeks 24 to 26 of gestation. In contrast, fetal eyelids remain fused until approximately the 26th week, and functional visual processing remains rudimentary at birth, requiring several months of postnatal light exposure and synaptic pruning in the visual cortex to achieve adult visual acuity.",
+    "ur": "انسانی جنینیات (ایمبریولوجی) میں کان اور سننے کا حسّی نظام دیکھنے کے نظام سے پہلے فعال ہوتا ہے۔ حمل کے چوتھے ہفتے میں اندرونی کان کی تشکیل شروع ہو جاتی ہے اور 20 سے 24 ہفتوں کے درمیان جنین رحم کے اندر آوازیں سننے اور ان پر ردعمل ظاہر کرنے کے قابل ہو جاتا ہے۔ اس کے برعکس بچے کے پپوٹے 26 ویں ہفتے تک بند رہتے ہیں اور پیدائش کے وقت بھی دیکھنے کی حس نہایت دھندلی ہوتی ہے جو پیدائش کے کئی ماہ بعد روشنی کے اثر سے مکمل ہوتی ہے۔"
+  },
+  "confidenceNotes": {
+    "en": "Fetal development research demonstrates that auditory pathways become electrophysiologically responsive in utero (around week 24) prior to functional visual perception, which matures substantially postnatally. However, linguistic sequence in classical Arabic frequently reflects rhetorical prominence, cognitive immediacy, or spiritual primacy rather than a strict chronological embryological blueprint. It is best understood as a profound harmonious correlation rather than an exclusive chronological assertion.",
+    "ur": "طبی تحقیقات سے ثابت ہے کہ رحمِ مادر میں سننے کی حس 24 ویں ہفتے تک آواز کا ادراک کرنے لگتی ہے جبکہ بصارت کی پختگی پیدائش کے بعد ہوتی ہے۔ تاہم عربی زبان و بلاغت میں سماعت کا پہلے ذکر ہونا بلاغتی ترجیح، ہمہ جہتی افادیت اور وحی کی تفہیم کی بنیاد پر بھی ہے، اس لیے اسے ایک خوبصورت علمی ہم آہنگی سمجھنا چاہیے، نہ کہ قطعی سائنسی دعویٰ۔"
+  },
+  "discovery": [
+    {
+      "scientist": "Peter G. Hepper & S. Shahidullah (Developmental Psychobiologists)",
+      "year": 1994,
+      "institution": "Fetal Behaviour Research Centre, Queen's University Belfast",
+      "description": {
+        "en": "Demonstrated through systematic ultrasound and acoustic stimulus testing that human fetuses respond to pure auditory tones as early as 24 weeks gestational age.",
+        "ur": "الٹراساؤنڈ اور آڈیو سگنلز کے ذریعے سائنسی طور پر ثابت کیا کہ انسانی جنین 24 ہفتوں کے اندر رحمِ مادر میں باہر کی آوازوں کو سن کر ردِ عمل ظاہر کرتا ہے۔"
+      },
+      "sourceTitle": "Hepper, P. G., & Shahidullah, S. (1994). Development of fetal hearing. Archives of Disease in Childhood, 71(2), F81-F87"
+    },
+    {
+      "scientist": "Keith L. Moore & T.V.N. Persaud (Embryologists)",
+      "year": 1982,
+      "institution": "University of Toronto Faculty of Medicine",
+      "description": {
+        "en": "Documented the morphological chronology of human organogenesis, verifying that the internal ear develops into functional state before the visual cortex achieves postnatal functional maturation.",
+        "ur": "انسانی اعضاء کی تشکیل کی زمانی ترتیب کو دستاویزی شکل دی، جس سے ثابت ہوا کہ کان کی اندرونی ساخت آنکھ کے بصری پردے سے پہلے مکمل ہوتی ہے۔"
+      },
+      "sourceTitle": "Moore, K. L., & Persaud, T. V. N. (2008). The Developing Human: Clinically Oriented Embryology (8th ed.). Saunders/Elsevier"
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 32,
+      "ayah": 9,
+      "relevance": {
+        "en": "Recounts the divine fashioning of the human being in the womb, placing 'as-sam'' (hearing) prior to 'al-absar' (sight) and 'al-af'idah' (hearts/intellect).",
+        "ur": "رحمِ مادر میں انسانی تخلیق کا تذکرہ کرتے ہوئے سماعت کو بصارت اور عقل و دل پر ترتیب میں پہلے ذکر فرماتا ہے۔"
+      }
+    },
+    {
+      "surah": 16,
+      "ayah": 78,
+      "relevance": {
+        "en": "Reminds that when brought forth from the mothers' wombs knowing nothing, Allah endowed humankind sequentially with hearing, vision, and intellect.",
+        "ur": "پیدائش کے وقت انسانی لا علمی کے بعد شعور کی بیداری میں کانوں، آنکھوں اور دلوں کی عطا کا تسلسل سے بیان۔"
+      }
+    },
+    {
+      "surah": 76,
+      "ayah": 2,
+      "relevance": {
+        "en": "States the creation of man from a mixed fluid drop ('nutfatin amshaj') and declares 'We made him hearing and seeing' ('sami'an basiran').",
+        "ur": "مخلوط نطفے سے تخلیق کے بعد انسان کو 'سَمِيعًا بَصِيرًا' (سننے والا، پھر دیکھنے والا) بنانے کا ارشادِ ربانی۔"
+      }
+    }
+  ],
+  "hadith": [],
+  "scholarlyNote": {
+    "en": "Classical exegetes, including Imam Fakhr al-Din al-Razi in Mafatih al-Ghayb and al-Qurtubi, explored why hearing precedes sight in Quranic syntax: 1) Hearing functions omnidirectionally in all directions (360 degrees) and in total darkness, whereas vision requires light and line of sight. 2) Revelation from prophets is received primarily through hearing. 3) The ear is the primary instrument of comprehension from infancy. Modern embryological observations of auditory precedence harmoniously enrich these classical insights.",
+    "ur": "امام فخر الدین رازی نے تفسیر کبیر اور امام قرطبی نے لکھا ہے کہ سماعت کو بصارت پر مقدم کرنے کی بلاغتی وجوہات میں یہ شامل ہے کہ: کان اندھیرے اور اجالے دونوں میں ہر سمت (360 ڈگری) سے آواز پکڑتا ہے جبکہ آنکھ صرف سامنے اور روشنی میں دیکھتی ہے، اور انبیاء کی دعوت انسان کے کانوں ہی کے ذریعے دل میں اترتی ہے۔ جدید جنینیاتی شواہد ان کلاسیکی نکات کے ساتھ خوبصورت مطابقت رکھتے ہیں۔"
+  },
+  "interpretationStrength": "indicative",
+  "scienceStatus": "established",
+  "objections": [
+    {
+      "question": {
+        "en": "Does grammatical order of mention in Arabic always imply biological chronological sequence?",
+        "ur": "کیا عربی زبان میں کسی چیز کا پہلے ذکر ہونا ہمیشہ زمانی اور حیاتیاتی ترتیب کو ظاہر کرتا ہے؟"
+      },
+      "response": {
+        "en": "Not necessarily; in Arabic rhetoric (balaghah), sequence can denote nobility (sharaf), cognitive priority, or stylistic harmony. While hearing does develop functionally before sight in the fetus, claiming the Quran is strictly giving an embryological schedule would be an academic overstatement. It is honestly framed as an indicative correlation.",
+        "ur": "لازمی نہیں؛ عربی بلاغت میں تقدیم و تاخیر شرف و فضیلت یا اہمیت کو بھی ظاہر کرتی ہے۔ چونکہ جنین میں واقعی سماعت پہلے متحرک ہوتی ہے، اس لیے ہم اسے ایک پرحکمت اشارہ تو مانتے ہیں لیکن اسے زبردستی میڈیکل شیڈول قرار دینے کے غلو سے پرہیز کرتے ہیں۔"
+      }
+    },
+    {
+      "question": {
+        "en": "Do the anatomical precursors of the eye not appear at the same time as the ear?",
+        "ur": "کیا آنکھ کی بنیادی ابتدائی بافتیں (آپٹک ویزیکل) بھی حمل کے چوتھے ہفتے کے قریب ہی ظاہر نہیں ہو جاتیں؟"
+      },
+      "response": {
+        "en": "Yes; both the optic vesicle and otic placode initiate early in embryogenesis. However, 'hearing' and 'sight' in the ayat refer to sensory perception rather than mere cellular tissue. Functional hearing operates months before functional seeing occurs, making the functional correlation scientifically accurate.",
+        "ur": "جی ہاں، ابتدائی خلیاتی ابھار دونوں کے جلد بنتے ہیں۔ لیکن قرآن میں 'سماعت اور بصارت' سے مراد حسی فعالیت ہے نہ کہ محض گوشت کا لوتھڑا۔ کام کرنے کی صلاحیت (Functionality) کے لحاظ سے کان واقعی آنکھ سے مہینوں پہلے متحرک ہوتا ہے۔"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "as-q1",
+      "question": {
+        "en": "By approximately which gestational week can a human fetus reliably hear and respond to acoustic sounds in the womb?",
+        "ur": "طبی تحقیق کے مطابق انسانی جنین رحمِ مادر میں تقریباً کس ہفتے میں بیرونی آوازوں پر ردعمل ظاہر کرنے لگتا ہے؟"
+      },
+      "options": [
+        {
+          "en": "Around weeks 22 to 24 of gestation",
+          "ur": "تقریباً 22 سے 24 ویں ہفتے میں"
+        },
+        {
+          "en": "Only after the third month following birth",
+          "ur": "پیدائش کے تین ماہ بعد"
+        },
+        {
+          "en": "During the first 3 days after conception",
+          "ur": "حمل کے پہلے تین دنوں میں"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Scientific studies confirm that cochlear maturation and brainstem acoustic responses occur around 22-24 weeks in utero.",
+        "ur": "تحقیقات بتاتی ہیں کہ 22 سے 24 ہفتوں کے درمیان جنین کے کان کے پردے آوازیں محسوس کرنے لگتے ہیں۔"
+      }
+    },
+    {
+      "id": "as-q2",
+      "question": {
+        "en": "Why do classical exegetes like Imam al-Razi state hearing is frequently prioritized before sight in the Quran?",
+        "ur": "امام رازی جیسے مفسرین کے مطابق قرآن میں سماعت کو اکثر بصارت پر مقدم کرنے کی کیا بلاغتی حکمت ہے؟"
+      },
+      "options": [
+        {
+          "en": "Hearing functions in darkness and light in all directions, and is the medium of receiving divine revelation",
+          "ur": "کان اندھیرے اور روشنی ہر حال میں سنتا ہے اور یہ وحی و پیغامِ الٰہی سمجھنے کا بنیادی ذریعہ ہے"
+        },
+        {
+          "en": "Because eyes are not important in Islam",
+          "ur": "کیونکہ اسلام میں آنکھوں کی اہمیت نہیں"
+        },
+        {
+          "en": "Because ears are larger than eyes",
+          "ur": "کیونکہ کان آنکھوں سے بڑے ہوتے ہیں"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Al-Razi highlighted that hearing operates omnidirectionally in pitch darkness and receives verbal revelation without spatial obstruction.",
+        "ur": "امام رازی نے واضح کیا کہ کان اندھیرے میں بھی ہر طرف کی آواز سن سکتا ہے اور انبیاء کی دعوت کو قبول کرنے کا اہم ترین ذریعہ ہے۔"
+      }
+    },
+    {
+      "id": "as-q3",
+      "question": {
+        "en": "Does Aafaq classify this sensory correlation as 'explicit' or 'indicative'?",
+        "ur": "آفاق اس حسی مشاہدے کو 'صریح' (قطعی) قرار دیتا ہے یا 'اشاری' (ظنی ہم آہنگی)؟"
+      },
+      "options": [
+        {
+          "en": "Indicative, because linguistic order can reflect rhetorical emphasis as well as biological timing",
+          "ur": "اشاری (Indicative)، کیونکہ زبان کی ترتیب بلاغت و فصاحت کے لیے بھی ہو سکتی ہے"
+        },
+        {
+          "en": "Explicit, claiming the Quran is a medical textbook",
+          "ur": "صریح، یہ دعویٰ کرتے ہوئے کہ قرآن میڈیکل کی کتاب ہے"
+        },
+        {
+          "en": "Pseudoscience without any correlation",
+          "ur": "بغیر کسی ثبوت کے فرضی بات"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Aafaq adheres to strict academic honesty: sequence in Arabic may be rhetorical or developmental, warranting an indicative rating.",
+        "ur": "آفاق علمی دیانت پر قائم رہتا ہے: عربی کلام میں ترتیب بلاغتی بھی ہو سکتی ہے، لہٰذا اسے اشاری درجے میں رکھا گیا ہے۔"
+      }
+    }
+  ],
+  "tags": [
+    "medicine",
+    "embryology",
+    "hearing",
+    "vision",
+    "sensory-development",
+    "fetus"
+  ],
+  "learningPathIds": [
+    "human-body"
+  ],
+  "relatedTopicIds": [
+    "embryo-development-stages",
+    "skin-pain-receptors"
+  ]
+}

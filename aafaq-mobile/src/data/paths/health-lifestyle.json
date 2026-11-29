@@ -1,0 +1,19 @@
+{
+  "id": "health-lifestyle",
+  "slug": "health-lifestyle",
+  "title": {
+    "en": "Health & Lifestyle (Hadith)",
+    "ur": "صحت اور طرزِ زندگی (سنتِ نبوی)",
+    "ar": "الصحة ونمط الحياة"
+  },
+  "description": {
+    "en": "Discover authentic Prophetic principles of hygiene, preventative medicine, containment protocols, and physical wellness.",
+    "ur": "حفظانِ صحت، وبائی ضوابط، مسواک اور قدرتی علاج پر مبنی مستند نبوی ﷺ ہدایات اور جدید طب کا جائزہ لیں۔"
+  },
+  "icon": "HeartPulse",
+  "topicIds": [
+    "plague-quarantine",
+    "miswak-oral-hygiene",
+    "honey-bee-and-healing"
+  ]
+}

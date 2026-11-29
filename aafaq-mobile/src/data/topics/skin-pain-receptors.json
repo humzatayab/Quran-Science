@@ -1,0 +1,169 @@
+{
+  "id": "skin-pain-receptors",
+  "slug": "skin-pain-receptors",
+  "category": "medicine",
+  "title": {
+    "en": "Cutaneous Pain Receptors in Human Skin",
+    "ur": "انسانی جلد میں درد کے حساس خلیات اور اعصابی نظام",
+    "ar": "مستقبلات الألم في جلد الإنسان"
+  },
+  "summary": {
+    "en": "Neurophysiology and dermatology establish that nociceptors (pain-sensing nerve endings) reside primarily in the dermis and epidermis, explaining the loss of pain perception in full-thickness third-degree burns.",
+    "ur": "جدید نیورو فزیالوجی نے ثابت کیا ہے کہ درد کو محسوس کرنے والے حساس خلیات بنیادی طور پر جلد کی تہوں میں موجود ہوتے ہیں۔"
+  },
+  "scienceExplanation": {
+    "en": "In human neuroanatomy, sensory nerve endings specialized for pain detection (nociceptors) are heavily concentrated within the dermal and epidermal layers of the skin. When an individual suffers superficial or second-degree burns, intense pain is experienced because the nerve terminals are irritated. However, in severe, full-thickness third-degree burns, the cutaneous nerve endings are completely incinerated and destroyed, leading to profound local numbness and inability to perceive thermal pain in that region unless intact skin tissue is present.",
+    "ur": "انسانی اعصابی نظام میں درد کا احساس دلانے والے خصوصی خلیات یعنی نوسی سیپٹرز (Nociceptors) جلد کی تہوں میں بکثرت پائے جاتے ہیں۔ اگر آگ سے جلد کی اوپری تہہ جھلسے تو شدید درد ہوتا ہے، لیکن اگر آگ اتنی گہری ہو کہ تیسرے درجے کا جلنا (Third-degree burn) واقع ہو جائے، تو جلد کے ساتھ درد محسوس کرنے والے اعصاب بھی مکمل تباہ ہو جاتے ہیں اور درد کا احساس ختم ہو جاتا ہے۔ قرآن مجید میں کھال کے جھلسنے کے بعد بار بار نئی جلد بدلنے کا بیان اسی اعصابی حقیقت کی ترجمانی کرتا ہے۔"
+  },
+  "discovery": [
+    {
+      "scientist": "Sir Charles Scott Sherrington",
+      "year": 1906,
+      "institution": "University of Liverpool / Royal Society",
+      "description": {
+        "en": "Discovered and coined 'nociception', demonstrating that specialized cutaneous receptor endings detect tissue-damaging stimuli.",
+        "ur": "جلد میں درد محسوس کرنے والے مخصوص اعصابی خلیات (Nociceptors) کو دریافت کیا اور نوبل انعام حاصل کیا۔"
+      },
+      "sourceTitle": "The Integrative Action of the Nervous System",
+      "sourceUrl": "https://www.nobelprize.org/prizes/medicine/1932/sherrington/biographical/"
+    },
+    {
+      "scientist": "American Burn Association",
+      "year": 1990,
+      "institution": "ABA Practice Guidelines Committee",
+      "description": {
+        "en": "Codified burn depth pathophysiology, establishing that third-degree burns destroy dermal nerve endings resulting in complete cutaneous anesthesia.",
+        "ur": "طبی طور پر تصدیق کی کہ جلد کے تیسرے درجے کے جلنے سے اعصابی خلیات راکھ ہو جاتے ہیں جس سے درد کا احساس ختم ہو جاتا ہے۔"
+      },
+      "sourceTitle": "Guidelines for the Management of Burn Injury",
+      "sourceUrl": "https://ameriburn.org/quality-care/practice-guidelines/"
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 4,
+      "ayah": 56,
+      "relevance": {
+        "en": "States that whenever their skins are thoroughly burnt, they will be replaced with fresh skins so that they may continue to taste the punishment—reflecting the anatomical reality that pain perception requires intact cutaneous nerve endings.",
+        "ur": "فرمایا: جب ان کی کھالیں جل کر پک جائیں گی تو ہم ان کے بدلے دوسری کھالیں پیدا کر دیں گے تاکہ وہ عذاب کا مزہ چکھتے رہیں۔"
+      },
+      "tafsirNote": {
+        "en": "Classical mufassirun noted that the sensation of pain was directly connected to the renewal of the skins (julud), which modern medicine explains by the concentration of pain receptors in the dermal layers.",
+        "ur": "مفسرین نے نوٹ فرمایا کہ عذاب کے احساس کے تسلسل کا تعلق نئی کھال کے ملنے سے جوڑا گیا ہے، کیونکہ درد کا احساس برقرار رکھنے کے لیے جلد کے اعصاب کی ضرورت ہوتی ہے۔"
+      }
+    }
+  ],
+  "hadith": [
+    {
+      "collection": "Sahih al-Bukhari",
+      "hadithNumber": 6533,
+      "grade": "Sahih",
+      "relevance": {
+        "en": "Outlines the immense intensity of fire and the physiological impact on human senses and biological endurance.",
+        "ur": "آگ کی شدید تپش اور انسانی حواس پر اس کے اثرات سے متعلق نبوی ارشادات کی تصدیق کرتی ہے۔"
+      }
+    }
+  ],
+  "scholarlyNote": {
+    "en": "Professor Tejatat Tejasen, former Chairman of the Department of Anatomy at Chiang Mai University in Thailand, extensively studied this verse and noted that ancient Greek and medieval medicine did not understand the localized concentration of pain receptors in the dermis.",
+    "ur": "تھائی لینڈ کی چیانگ مائی یونیورسٹی کے شعبہ اناٹومی کے سابق سربراہ پروفیسر تیجاتت تیجاسن نے اس آیت پر گہرا سائنسی مطالعہ کیا اور تسلیم کیا کہ قدیم طب میں جلد کے اندر درد کے مخصوص اعصاب کا کوئی تصور نہیں تھا۔"
+  },
+  "interpretationStrength": "explicit",
+  "scienceStatus": "established",
+  "tags": [
+    "medicine",
+    "dermatology",
+    "neuroscience",
+    "nociceptors",
+    "skin-anatomy"
+  ],
+  "relatedTopicIds": [
+    "embryo-development-stages",
+    "prefrontal-cortex-lying"
+  ],
+  "learningPathIds": [
+    "human-body"
+  ],
+  "tafsirSnippets": [
+    {
+      "surah": 4,
+      "ayah": 56,
+      "scholar": "Ibn Kathir",
+      "text": {
+        "en": "The verse states that when their skins are consumed and burned away, new skins will replace them so pain is renewed continuously.",
+        "ur": "آیت میں فرمایا گیا کہ جب ان کی کھالیں جل کر راکھ ہو جائیں گی تو نئی کھالیں لائی جائیں گی تاکہ درد کا تسلسل جاری رہے۔"
+      },
+      "sourceTitle": "Tafsir al-Qur'an al-Azim"
+    }
+  ],
+  "objections": [
+    {
+      "question": {
+        "en": "Don't internal organs also feel pain?",
+        "ur": "کیا اندرونی اعضاء درد محسوس نہیں کرتے؟"
+      },
+      "response": {
+        "en": "Visceral pain does exist, but it is dull, diffuse, and poorly localized compared to the sharp, thermal, and tissue-damage nociception uniquely detected by cutaneous dermal receptors. Thermal pain from external burning is mediated exclusively through the skin.",
+        "ur": "اندرونی اعضاء میں درد کا احساس مختلف ہوتا ہے، جبکہ آگ سے جلنے کا شدید اور فوری درد صرف اور صرف جلد میں موجود اعصابی ریشوں کی مرہونِ منت ہوتا ہے۔"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": {
+        "en": "What are the specialized sensory nerve endings in the skin that perceive pain called?",
+        "ur": "جلد میں درد محسوس کرنے والے مخصوص اعصابی خلیات کو کیا کہا جاتا ہے؟"
+      },
+      "options": [
+        { "en": "Nociceptors", "ur": "نوسی سیپٹرز (Nociceptors)" },
+        { "en": "Photoreceptors", "ur": "فوٹو ریسیپٹرز" },
+        { "en": "Chemoreceptors", "ur": "کیمو ریسیپٹرز" }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Nociceptors are specialized sensory neurons that detect noxious, tissue-damaging thermal and mechanical stimuli.",
+        "ur": "نوسی سیپٹرز وہ اعصابی خلیات ہیں جو بافتوں کے جلنے اور شدید درد کے سگنل دماغ تک پہنچاتے ہیں۔"
+      }
+    },
+    {
+      "id": "q2",
+      "question": {
+        "en": "Why does a full-thickness third-degree burn cause local numbness instead of excruciating pain?",
+        "ur": "جلد کا تیسرے درجے کا جلنا شدید درد کے بجائے بے حسی کیوں پیدا کرتا ہے؟"
+      },
+      "options": [
+        { "en": "The body immediately produces excessive adrenaline", "ur": "جسم میں اچانک ایڈرینالین بڑھ جاتا ہے" },
+        { "en": "Cutaneous nerve endings in the dermis are destroyed", "ur": "جلد میں موجود درد کے اعصاب مکمل تباہ ہو جاتے ہیں" },
+        { "en": "Blood circulation completely ceases in the whole body", "ur": "پورے جسم میں خون کی گردش رک جاتی ہے" }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Third-degree burns incinerate dermal tissue and destroy the nociceptive nerve endings that convey pain signals.",
+        "ur": "تیسرے درجے کے جلنے سے جلد کے اندر موجود نوسی سیپٹرز اعصاب راکھ ہو جاتے ہیں جس سے سگنل دماغ تک نہیں جاتا۔"
+      }
+    },
+    {
+      "id": "q3",
+      "question": {
+        "en": "Which Ayah links the continuous sensation of pain to the renewal of burnt skins?",
+        "ur": "قرآن مجید کی کون سی آیت میں درد کے تسلسل کو کھال کے بار بار بدلنے سے جوڑا گیا ہے؟"
+      },
+      "options": [
+        { "en": "Surah An-Nisa 4:56", "ur": "سورۃ النساء 4:56" },
+        { "en": "Surah Al-Baqarah 2:10", "ur": "سورۃ البقرہ 2:10" },
+        { "en": "Surah Al-Mulk 67:2", "ur": "سورۃ الملک 67:2" }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Surah An-Nisa 4:56 explicitly describes the replacement of burned skin so that punishment may continue to be tasted.",
+        "ur": "سورۃ النساء کی آیت 56 میں واضح الفاظ میں جلی ہوئی جلد کے متبادل نئی جلد لانے کا بیان ہے۔"
+      }
+    }
+  ],
+  "urduExplainer": {
+    "romanUrdu": "Sada alfaaz me: Doctoron ne daryaft kiya ke insaan ke jism me dard mehsos karne wale aalaat (nociceptors / pain nerve endings) jild (skin) ke andar hote hain. Agar teesre darjay ka shadeed jalna (deep burn) ho jaye to nerve endings jal jati hain aur dard ka ehsas khatam ho jata hai. Quran Surah An-Nisa (4:56) me farmata hai ke jild ke jalne par nayi jild badal di jayegi taake dard ka maza chakhte rahein.",
+    "easyUrdu": "سادہ فہم تشریح: جلد میں درد کے حساس خلیات۔ آسان الفاظ میں میڈیکل سائنس نے ثابت کیا ہے کہ درد کو محسوس کرنے والی باریک اعصابی نسیں جلد کی اوپری اور درمیانی تہوں میں ہوتی ہیں۔ اگر جلد پوری طرح جل جائے تو درد کا احساس ختم ہو جاتا ہے، اسی لیے قرآن نے جلد کی تبدیلی کا تذکرہ فرمایا ہے۔",
+    "english": "In plain terms: Neurophysiology demonstrates that pain is registered by cutaneous nociceptors located in the skin. Full-thickness third-degree burns incinerate these nerve endings causing analgesia until new dermal layers are present, matching the physiological mechanism in Surah 4:56."
+  }
+}

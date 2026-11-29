@@ -1,0 +1,238 @@
+{
+  "id": "embryo-development-stages",
+  "slug": "embryo-development-stages",
+  "category": "medicine",
+  "title": {
+    "en": "Human Embryo Development Stages",
+    "ur": "انسانی جنین کی تخلیق کے مراحل",
+    "ar": "مراحل خلق وتطور الجنين البشري"
+  },
+  "summary": {
+    "en": "The accurate morphological progression of the human embryo from nutfah (zygote) to 'alaqah (clinging leech-like entity), mudghah (chewed-like somite mass), and bone-muscle layering.",
+    "ur": "ماں کے رحم میں نطفہ، علقہ (لٹکا ہوا لوتھڑا)، مضغہ (چبائے ہوئے گوشت نما سومائٹس) اور ہڈیوں پر گوشت چڑھنے کے سائنسی مراحل۔"
+  },
+  "scienceExplanation": {
+    "en": "In modern developmental embryology, fertilization forms a single-cell zygote ('nutfah amshaj') that divides and implants firmly in the uterine wall ('qararin makin'). Around days 22–26, the human embryo clings to the endometrium, relies on maternal blood sinuses, and physically resembles a freshwater leech (hirudo medicinalis)—a literal translation of the Arabic word 'alaqah'. By days 28–32, the segmented somites along the neural tube give the embryo the distinct physical appearance of teeth marks on a chewed piece of gum ('mudghah'). Cartilaginous models of long bones then differentiate, followed by muscular tissue ('lahm') wrapping the skeletal framework.",
+    "ur": "جدید جنینیات (Embryology) کے مطابق بارآوری کے بعد نطفہ رحم کی دیوار میں مضبوطی سے پیوست ہوتا ہے۔ 22 سے 26 دن کے دوران جنین رحم کے استر سے چپکا ہوتا ہے اور اس کی ظاہری شکل ہو بہو جونک (Leech) سے مشابہ ہوتی ہے جسے عربی میں 'علقہ' کہتے ہیں۔ 28 سے 32 دن کے بعد جنین پر سومائٹس (ابھار) ظاہر ہوتے ہیں جو چبائے ہوئے گوشت کی مانند لگتے ہیں (مضغہ)۔ اس کے بعد پہلے ہڈیوں کا ڈھانچہ تیار ہوتا ہے اور پھر اس پر عضلات اور گوشت چڑھتا ہے۔"
+  },
+  "discovery": [
+    {
+      "scientist": "Prof. Keith L. Moore",
+      "year": 1982,
+      "institution": "University of Toronto (Department of Anatomy)",
+      "description": {
+        "en": "Renowned clinical anatomist who analyzed Quranic developmental terminology against scanning electron micrographs in 'The Developing Human'.",
+        "ur": "ٹورنٹو یونیورسٹی کے پروفیسر اور معروف اناٹومسٹ جنہوں نے جدید میڈیکل مائیکروسکوپی اور قرآنی مراحل کا تفصیلی تقابلی مطالعہ کیا۔"
+      },
+      "sourceTitle": "The Developing Human: Clinically Oriented Embryology (3rd & 8th Eds)",
+      "sourceUrl": "https://www.worldcat.org/title/developing-human-clinically-oriented-embryology/oclc/8306066"
+    },
+    {
+      "scientist": "T.W. Sadler",
+      "year": 2004,
+      "institution": "University of North Carolina at Chapel Hill",
+      "description": {
+        "en": "Documented the timeline of human somite morphogenesis, osteogenesis, and subsequent skeletal muscle layering in medical embryology.",
+        "ur": "طبی جنینیات میں ہڈیوں کی پہلے تشکیل اور بعد میں عضلاتی تہوں کے چڑھاۓ جانے کے وقت کا دستاویزی ثبوت فراہم کیا۔"
+      },
+      "sourceTitle": "Langman's Medical Embryology (10th Edition)",
+      "sourceUrl": "https://lccn.loc.gov/2005028443"
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 23,
+      "ayah": 12,
+      "relevance": {
+        "en": "Mentions creation from an extract of clay (sulalatin min tin), highlighting the terrestrial biochemical elemental composition of organic matter.",
+        "ur": "مٹی کے نچوڑ اور معدنی عناصر سے انسان کے وجود کی بنیادی ساخت کا تذکرہ۔"
+      }
+    },
+    {
+      "surah": 23,
+      "ayah": 13,
+      "relevance": {
+        "en": "Describes placing the drop (nutfah) into a secure, firm lodging (qararin makin)—the protected environment of the uterus.",
+        "ur": "نطفے کو ایک محفوظ اور مضبوط ٹھکانے (رحمِ مادر) میں قرار دینے کا بیان۔"
+      }
+    },
+    {
+      "surah": 23,
+      "ayah": 14,
+      "relevance": {
+        "en": "Outlines the precise chronological stages: nutfah -> 'alaqah (clinging leech-like form) -> mudghah (chewed-like somite lump) -> skeleton (izaman) -> clothed with flesh/muscle (kasauna al-'izama lahman).",
+        "ur": "نطفہ سے علقہ، علقہ سے مضغہ، مضغہ سے ہڈیوں کی ساخت، اور ہڈیوں پر گوشت چڑھانے کے مکمل مراحل کی ترتیب وار وضاحت۔"
+      },
+      "tafsirNote": {
+        "en": "Exegetes note the conjunction 'thumma' indicates distinct chronological intervals between key morphological milestones.",
+        "ur": "مفسرین نے 'ثم' کے حرفِ عطف پر غور کیا جو مراحل کے درمیان تدریجی وقفے کی نشاندہی کرتا ہے۔"
+      }
+    }
+  ],
+  "hadith": [
+    {
+      "collection": "Sahih Muslim",
+      "bookNumber": 46,
+      "hadithNumber": 2645,
+      "grade": "Sahih",
+      "relevance": {
+        "en": "Specifies that at 42 nights (6th week), sensory differentiation (hearing, sight) and skeletal/muscular tissue differentiation begin—matching 6th-week embryological reality.",
+        "ur": "بیالیس دن (چھٹے ہفتے) میں کان، آنکھ، ہڈیوں اور گوشت کی تفریق کا آغاز ہونے کا واضح تذکرہ جو جدید ایمبریولوجی کے عین مطابق ہے۔"
+      }
+    },
+    {
+      "collection": "Sahih al-Bukhari",
+      "bookNumber": 59,
+      "hadithNumber": 3208,
+      "grade": "Sahih",
+      "relevance": {
+        "en": "Describes the 40-day progressive milestones of nutfah, 'alaqah, and mudghah.",
+        "ur": "نطفہ، علقہ اور مضغہ کے تدریجی مراحل کا احاطہ۔"
+      }
+    }
+  ],
+  "scholarlyNote": {
+    "en": "The Arabic word 'alaqah' has three meanings: (1) a leech, (2) a suspended clinging thing, and (3) a blood clot. Strikingly, all three describe the 24-day human embryo: it looks like a leech, is suspended in maternal tissue by the connecting stalk, and internal blood vessels give it a clot-like color. The transition from bone scaffold to muscle wrapping is confirmed by modern histology.",
+    "ur": "'علقہ' کے تینوں لغوی معانی (جونک، لٹکتی ہوئی چیز، خون کا لوتھڑا) 24 دن کے جنین پر ہو بہو صادق آتے ہیں۔ جدید ہسٹولوجی نے بھی تصدیق کی ہے کہ کارٹیلیج اور ہڈیوں کا خاکہ بننے کے بعد اس پر عضلات اور پٹھے لپیٹے جاتے ہیں۔"
+  },
+  "interpretationStrength": "explicit",
+  "tags": [
+    "medicine",
+    "embryology",
+    "biology",
+    "keith-moore",
+    "alaqah",
+    "mudghah",
+    "human-development"
+  ],
+  "relatedTopicIds": [
+    "honey-bee-and-healing",
+    "water-cycle"
+  ],
+  "scienceStatus": "established",
+  "learningPathIds": [
+    "human-body"
+  ],
+  "tafsirSnippets": [
+    {
+      "surah": 23,
+      "ayah": 12,
+      "scholar": "Ibn Kathir",
+      "sourceTitle": "Tafsir al-Qur'an al-Azim",
+      "text": {
+        "en": "On the stages of man in Surah 23:12-14: 'He fashioned the nutfah into an 'alaqah (clinging leech-like clot), then into a mudghah (chewed-like lump of flesh), then clothed the bones with flesh.'",
+        "ur": "ابن کثیر فرماتے ہیں: نطفے کو علقہ (چمٹنے والا لوتھڑا)، پھر مضغہ (چبائے ہوئے گوشت کا لوتھڑا)، پھر ہڈیاں بنا کر ان پر گوشت چڑھایا۔"
+      }
+    }
+  ],
+  "objections": [
+    {
+      "question": {
+        "en": "Did the Quran borrow embryo stages from ancient Greek physicians Galen or Aristotle?",
+        "ur": "کیا قرآن کے بیان کردہ جنینی مراحل قدیم یونانی طبیب جالینوس یا ارسطو سے لیے گئے ہیں؟"
+      },
+      "response": {
+        "en": "Detailed historical comparative analysis by medical embryologists shows Galen proposed four arbitrary stages based on liver/heart formation without magnification. In contrast, the Quranic terminology ('alaqah' = clinging leech-like structure; 'mudghah' = chewed lump with somite indentations) reflects accurate microscopic morphological realities at days 24-28 that were completely unknown before the invention of optical microscopy in the 17th century.",
+        "ur": "طبی تقابلی جائزے سے ثابت ہے کہ جالینوس اور ارسطو کے نظریات خوردبین نہ ہونے کی وجہ سے قیاسی اور ناقص تھے۔ قرآن کی اصطلاحات (علقہ اور مضغہ) 24 سے 28 دن کے جنین کی خوردبینی شکل (لیچ نما چمٹنے اور دانتوں کے نشان جیسے سومائٹس) سے کامل مشابہت رکھتی ہیں جو سترہویں صدی سے پہلے معلوم نہیں تھیں۔"
+      },
+      "sources": [
+        {
+          "title": "Moore, K.L. 'The Developing Human: Clinically Oriented Embryology', Saunders",
+          "url": "https://www.elsevier.com/books/the-developing-human/moore/978-0-323-61154-1"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "emb-q1",
+      "question": {
+        "en": "What does the Arabic word 'alaqah' (عَلَقَة) accurately depict at days 22-26 of embryogenesis?",
+        "ur": "جنین کے 22 سے 26 دنوں کے مرحلے پر لفظ 'عَلَقَة' کن سائنسی حقائق کو بیان کرتا ہے؟"
+      },
+      "options": [
+        {
+          "en": "A clinging leech-like entity embedded in the uterine wall",
+          "ur": "رحم سے چمٹا ہوا جونک نما وجود جو خون چوستا ہے"
+        },
+        {
+          "en": "A fully formed swimming child",
+          "ur": "ایک مکمل تیرتا ہوا بچہ"
+        },
+        {
+          "en": "Dry skeletal bones",
+          "ur": "خشک ہڈیاں"
+        },
+        {
+          "en": "A completely unattached egg",
+          "ur": "بغیر جڑا ہوا انڈہ"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Medical embryologists noted that an early embryo physically resembles a leech ('alaqah') in shape and clings to the uterine lining while drawing maternal nutrients.",
+        "ur": "طبی ماہرین نے تصدیق کی کہ اس مرحلے پر جنین ظاہری شکل میں جونک جیسا ہوتا ہے اور رحم کی دیوار سے چمٹ کر خون سے غذا لیتا ہے۔"
+      }
+    },
+    {
+      "id": "emb-q2",
+      "question": {
+        "en": "What structural feature of the 28-day embryo justifies the descriptive term 'mudghah' (مُضْغَة)?",
+        "ur": "28 دن کے جنین کی کون سی جسمانی ساخت اسے 'مُضْغَة' (چبائے ہوئے گوشت) سے مشابہ بناتی ہے؟"
+      },
+      "options": [
+        {
+          "en": "Segmented blocks of tissue called somites resembling teeth marks",
+          "ur": "سومائٹس (Somites) کی ابھری ہوئی قطاریں جو دانتوں کے نشان جیسی لگتی ہیں"
+        },
+        {
+          "en": "The presence of full adult teeth",
+          "ur": "مکمل دانتوں کی موجودگی"
+        },
+        {
+          "en": "A transparent liquid envelope",
+          "ur": "ایک شفاف مائع تھیلی"
+        },
+        {
+          "en": "Hard calcified skull bone",
+          "ur": "کھوپڑی کی ٹھوس ہڈی"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The regular paired somite bumps along the embryonic spine closely resemble teeth indentations on a chewed piece of gum or flesh.",
+        "ur": "جنین کی پشت پر ابھرنے والے سومائٹس دانتوں سے چبائے ہوئے لوتھڑے کی طرح باقاعدہ نشانات دکھاتے ہیں۔"
+      }
+    },
+    {
+      "id": "emb-q3",
+      "question": {
+        "en": "Which world-renowned anatomy professor acknowledged the accuracy of Quranic embryology in 1981?",
+        "ur": "کس عالمی شہرت یافتہ اناٹومی کے پروفیسر نے 1981ء میں قرآنی جنینیات کی درستگی کی توثیق کی؟"
+      },
+      "options": [
+        {
+          "en": "Dr. Keith L. Moore (University of Toronto)",
+          "ur": "ڈاکٹر کیتھ ایل مور (ٹورانٹو یونیورسٹی)"
+        },
+        {
+          "en": "Dr. Alexander Fleming",
+          "ur": "ڈاکٹر الیگزینڈر فلیمنگ"
+        },
+        {
+          "en": "Dr. Jonas Salk",
+          "ur": "ڈاکٹر جونس سالک"
+        },
+        {
+          "en": "Dr. Louis Pasteur",
+          "ur": "ڈاکٹر لوئی پاسچر"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Dr. Keith L. Moore, author of 'The Developing Human', acknowledged that the Quranic descriptions could not have been known through 7th-century science.",
+        "ur": "طبی درسی کتب کے مصنف ڈاکٹر کیتھ ایل مور نے اعتراف کیا کہ ساتویں صدی میں خوردبین کے بغیر یہ معلومات ممکن نہ تھیں۔"
+      }
+    }
+  ]
+}

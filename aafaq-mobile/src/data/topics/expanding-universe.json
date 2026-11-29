@@ -1,0 +1,210 @@
+{
+  "id": "expanding-universe",
+  "slug": "expanding-universe",
+  "category": "astronomy",
+  "title": {
+    "en": "The Expanding Universe",
+    "ur": "کائنات کا مسلسل پھیلاؤ",
+    "ar": "اتساع الكون وتمدده"
+  },
+  "summary": {
+    "en": "Astrophysical cosmology demonstrates that the universe is not static but continuously expanding in metric dimensions.",
+    "ur": "جدید فلکیاتی مشاہدات نے ثابت کیا ہے کہ کائنات جامد نہیں بلکہ خلا کے تمام حصوں میں مسلسل پھیل رہی ہے۔"
+  },
+  "scienceExplanation": {
+    "en": "Prior to the 20th century, physics presumed a static, unmoving cosmos. In the late 1920s, astronomer Edwin Hubble and theoretical physicist Georges Lemaître established that distant galaxies are receding from our vantage point with radial velocities proportional to their distance. This demonstrated that spacetime itself is stretching outwards. In 1998, measurements of distant Type Ia supernovae proved that this cosmological expansion is currently accelerating due to dark energy.",
+    "ur": "بیسویں صدی کے اوائل تک سائنسدان کائنات کو ساکن سمجھتے تھے۔ 1929ء میں ایڈون ہبل اور جارج لیماتر نے ثابت کیا کہ دور دراز کہکشائیں ہم سے تیزی سے دور جا رہی ہیں اور کائنات مسلسل وسیع ہو رہی ہے۔ 1998ء میں سپر نووا کے مشاہدات نے ثابت کیا کہ یہ پھیلاؤ تاریک توانائی (Dark Energy) کی وجہ سے تیز تر ہو رہا ہے۔"
+  },
+  "discovery": [
+    {
+      "scientist": "Edwin Hubble & Georges Lemaître",
+      "year": 1929,
+      "institution": "Mount Wilson Observatory / Carnegie Institution",
+      "description": {
+        "en": "Formulated Hubble's Law by observing Doppler redshift across distant extragalactic nebulae.",
+        "ur": "کہکشاؤں کی روشنی میں ریڈ شفٹ کا مشاہدہ کر کے کائنات کے پھیلاؤ کا قانون دریافت کیا۔"
+      },
+      "sourceTitle": "Proceedings of the National Academy of Sciences (PNAS)",
+      "sourceUrl": "https://doi.org/10.1073/pnas.15.3.168"
+    },
+    {
+      "scientist": "Saul Perlmutter, Brian Schmidt & Adam Riess",
+      "year": 1998,
+      "institution": "Supernova Cosmology Project & High-Z Supernova Search Team",
+      "description": {
+        "en": "Discovered the accelerating expansion of the universe using distant Type Ia supernovae (Nobel Prize in Physics 2011).",
+        "ur": "سپر نووا مشاہدات کے ذریعے کائنات کے پھیلاؤ میں اسراع (Acceleration) دریافت کیا جس پر 2011ء کا نوبل انعام ملا۔"
+      },
+      "sourceTitle": "The Astronomical Journal",
+      "sourceUrl": "https://doi.org/10.1086/300499"
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 51,
+      "ayah": 47,
+      "relevance": {
+        "en": "Uses the active participle 'lamosi'un' (لَمُوسِعُونَ) from the root w-s-', signifying continuous dynamic expansion and vast enlargement of the heaven.",
+        "ur": "لفظ 'لموسعون' اسم فاعل ہے جو عربی قواعد میں مسلسل وسعت اور پھیلانے کے عمل کو بیان کرتا ہے۔"
+      },
+      "tafsirNote": {
+        "en": "Classical commentators like Ibn Kathir and Al-Tabari interpreted this as God having immense vastness and creative capacity. Modern Arabic linguists and exegetes note that the active participle specifically conveys continuous progressive expansion.",
+        "ur": "کلاسیکی مفسرین نے اس سے اللہ کی بے پایاں وسعت اور قدرت مراد لی، جبکہ جدید مفسرین عربی زبان کے نحوی اسلوب کے مطابق اسے کائنات کے مسلسل پھیلاؤ پر دلالت قرار دیتے ہیں۔"
+      }
+    }
+  ],
+  "hadith": [
+    {
+      "collection": "Sahih al-Bukhari",
+      "bookNumber": 59,
+      "hadithNumber": 3191,
+      "grade": "Sahih",
+      "relevance": {
+        "en": "Affirms the cosmological beginning and creation of the universe from a singular divine beginning.",
+        "ur": "کائنات کی ابتدائی تخلیق اور وقت کے آغاز کی طرف اشارہ ہے۔"
+      }
+    }
+  ],
+  "scholarlyNote": {
+    "en": "While the primary message of Surah 51:47 emphasizes divine majesty and unlimited capability, the morphological derivation of 'mūsi'ūn' perfectly corresponds to the cosmic stretching discovered by modern astronomy without violating traditional tafsir principles.",
+    "ur": "اس آیت کا بنیادی پیغام قدرتِ باری تعالیٰ کی وسعت ہے، تاہم لغوی اعتبار سے 'موسعون' کا صیغہ جدید سائنسی مشاہدے کے ساتھ مکمل ہم آہنگ ہے بغیر اس کے کہ کلام میں کوئی غیر فطری تاویل کی جائے۔"
+  },
+  "interpretationStrength": "explicit",
+  "tags": [
+    "astronomy",
+    "cosmology",
+    "hubble",
+    "dark-energy",
+    "expanding-universe"
+  ],
+  "relatedTopicIds": [
+    "big-bang-smoke-separation",
+    "gravity-sky-without-pillars"
+  ],
+  "scienceStatus": "accepted-theory",
+  "learningPathIds": [
+    "cosmos"
+  ],
+  "tafsirSnippets": [
+    {
+      "surah": 51,
+      "ayah": 47,
+      "scholar": "Ibn Kathir",
+      "sourceTitle": "Tafsir al-Qur'an al-Azim",
+      "text": {
+        "en": "Ibn Kathir states regarding 'wa-inna la-musi'un': 'We have made its boundaries vast, and raised it high without pillars, and We are capable of further extending and expanding it.'",
+        "ur": "ابن کثیر فرماتے ہیں: ہم نے اس کے کناروں کو وسیع کیا اور بغیر ستونوں کے بلند کیا اور ہم اس کی وسعت اور کشادگی پر قادر ہیں۔"
+      }
+    }
+  ],
+  "objections": [
+    {
+      "question": {
+        "en": "Did classical Arab commentators understand 51:47 as cosmic expansion or just divine abundance?",
+        "ur": "کیا قدیم مفسرین نے 51:47 سے کائناتی پھیلاؤ سمجھا تھا یا صرف اللہ کے رزق اور قدرت کی وسعت؟"
+      },
+      "response": {
+        "en": "Classical scholars like Al-Tabari and Ibn Kathir noted both linguistic meanings: 'possessors of vast power/wealth' (dhu sa'ah) and 'making spacious/expanding' (awsa'a). Modern Arabic lexicographers confirm that 'musi'un' as an active participle morphologically implies continuous dynamic expansion, aligning naturally with empirical astronomy without distorting classical grammar.",
+        "ur": "طبری اور ابن کثیر جیسے کلاسیکی علماء نے دونوں لغوی مفاہیم نقل کیے: وسعت اور قدرت والے، اور وسیع کرنے والے۔ عربی لغت کے مطابق اسمِ فاعل کا یہ صیغہ کائنات کے مسلسل پھیلاؤ کے ساتھ لغوی طور پر بالکل مطابقت رکھتا ہے۔"
+      },
+      "sources": [
+        {
+          "title": "Lisan al-Arab (Root: w-s-')",
+          "url": "https://tafsir.app/tabari/51/47"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "exp-q1",
+      "question": {
+        "en": "Which astronomical phenomenon first proved that distant galaxies are moving away from Earth?",
+        "ur": "کس فلکیاتی مشاہدے سے پہلی بار ثابت ہوا کہ دور دراز کہکشائیں ہم سے دور جا رہی ہیں؟"
+      },
+      "options": [
+        {
+          "en": "Cosmic microwave background",
+          "ur": "کائناتی مائیکرو ویو پس منظر"
+        },
+        {
+          "en": "Doppler redshift of galaxy light",
+          "ur": "کہکشاؤں کی روشنی کا ریڈ شفٹ"
+        },
+        {
+          "en": "Solar eclipses",
+          "ur": "سورج گرہن"
+        },
+        {
+          "en": "Gravitational lensing",
+          "ur": "کششِ ثقل کا عدسی اثر"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "Edwin Hubble observed that spectral lines from distant galaxies were shifted toward the red end of the spectrum (Doppler redshift), indicating cosmic recession.",
+        "ur": "ایڈون ہبل نے مشاہدہ کیا کہ دور دراز کہکشاؤں کی روشنی سرخ سرے کی طرف جھک رہی ہے، جو ان کے ہم سے دور جانے کا ثبوت ہے۔"
+      }
+    },
+    {
+      "id": "exp-q2",
+      "question": {
+        "en": "Which Arabic grammatical form in Surah 51:47 indicates ongoing expansion?",
+        "ur": "سورۃ الذاریات (51:47) کا کون سا لفظ مسلسل وسعت دینے کے عمل پر دلالت کرتا ہے؟"
+      },
+      "options": [
+        {
+          "en": "Banafnaha (past tense)",
+          "ur": "بَنَيْنَاهَا (ماضی)"
+        },
+        {
+          "en": "Lamosi'un (active participle)",
+          "ur": "لَمُوسِعُونَ (اسمِ فاعل)"
+        },
+        {
+          "en": "Bi-aydin (prepositional phrase)",
+          "ur": "بِأَيْدٍ (حرفِ جار)"
+        },
+        {
+          "en": "Al-sama'a (noun)",
+          "ur": "السَّمَاءَ (اسم)"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "en": "'Lamosi'un' is an active participle (ism al-fa'il) which in Arabic morphology conveys persistent, ongoing continuation of the verb.",
+        "ur": "لفظ 'لموسعون' عربی میں اسمِ فاعل ہے جو مسلسل اور جاری رہنے والے عمل کو ظاہر کرتا ہے۔"
+      }
+    },
+    {
+      "id": "exp-q3",
+      "question": {
+        "en": "What unexpected cosmological discovery won the 2011 Nobel Prize in Physics?",
+        "ur": "2011ء میں فزکس کا نوبل انعام کس غیر متوقع دریافت پر دیا گیا؟"
+      },
+      "options": [
+        {
+          "en": "Expansion is slowing down due to gravity",
+          "ur": "کششِ ثقل کی وجہ سے کائنات کا پھیلاؤ سست ہو رہا ہے"
+        },
+        {
+          "en": "The universe stopped expanding",
+          "ur": "کائنات نے پھیلنا بند کر دیا ہے"
+        },
+        {
+          "en": "The universe's expansion is accelerating",
+          "ur": "کائنات کا پھیلاؤ وقت کے ساتھ تیز تر ہو رہا ہے"
+        },
+        {
+          "en": "Galaxies are collapsing into a black hole",
+          "ur": "کہکشائیں بلیک ہول میں گر رہی ہیں"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "en": "Type Ia supernovae observations by Perlmutter, Schmidt, and Riess revealed that the universe's expansion rate is accelerating due to dark energy.",
+        "ur": "سپر نووا مشاہدات نے انکشاف کیا کہ تاریک توانائی کی وجہ سے کائنات کا پھیلاؤ تیز تر ہو رہا ہے۔"
+      }
+    }
+  ]
+}

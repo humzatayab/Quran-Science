@@ -1,0 +1,190 @@
+{
+  "id": "roman-byzantine-victory",
+  "slug": "roman-byzantine-victory",
+  "category": "history",
+  "evidenceType": "historical",
+  "title": {
+    "en": "Byzantine-Sasanian Conflict & Prophetic Foretelling",
+    "ur": "رومی ساسانی جنگ اور قرآنی تاریخی پیشین گوئی",
+    "ar": "الحرب البيزنطية الساسانية والنبوءة القرآنية"
+  },
+  "summary": {
+    "en": "The historical fulfillment of the Quranic prediction in Surah ar-Rum regarding the resurgence of the defeated Eastern Roman (Byzantine) Empire over the Sasanian Persian Empire within several years.",
+    "ur": "سورۂ روم میں بیان کردہ تاریخی پیشین گوئی: ساسانیوں کے ہاتھوں رومیوں کی شدید شکست کے بعد چند ہی سالوں (بضع سنین) کے اندر رومیوں کے دوبارہ غالب آنے کی تاریخی توثیق۔"
+  },
+  "scienceExplanation": {
+    "en": "The Byzantine-Sasanian War of 602–628 CE was the final and most devastating conflict between the Roman and Persian empires. Between 613 and 619 CE, the Sasanian armies under Khosrow II overran Byzantine Syria, captured Jerusalem in 614 CE, and occupied Egypt by 619 CE, bringing the Byzantine state to the brink of complete annihilation. During this nadir of Roman fortunes, Surah ar-Rum announced that the Byzantines would overcome their conquerors within 'bid' sinin' (several years, lexicographically 3 to 9 years). In 622 CE, Emperor Heraclius launched an unprecedented counter-offensive deep into Persian territory, culminating in the decisive Battle of Nineveh in December 627 CE and the total collapse of Sasanian military power in 628 CE, fulfilling the predicted geopolitical reversal within the exact timeframe.",
+    "ur": "602ء سے 628ء کے درمیان لڑی جانے والی رومی ساسانی جنگ تاریخ کی سب سے تباہ کن جنگ تھی۔ 613ء سے 619ء کے دوران ساسانی فوجوں نے شام فتح کیا، 614ء میں یروشلم پر قبضہ کیا اور 619ء میں مصر تک رومی سلطنت کو نیست و نابود کر دیا۔ عین اس مایوس کن دور میں قرآن مجید نے اعلان کیا کہ رومی چند سالوں (3 سے 9 سال) کے اندر دوبارہ غالب آئیں گے۔ 622ء میں ہرقل نے حیرت انگیز جوابی حملہ شروع کیا جس کے بعد دسمبر 627ء میں معرکۂ نینویٰ میں ساسانیوں کو حتمی شکست ہوئی اور 628ء میں صلح کے تحت تمام مقبوضات واپس مل گئے۔"
+  },
+  "discovery": [
+    {
+      "scientist": "Walter E. Kaegi (Late Antiquity & Byzantine Historiography)",
+      "year": 2003,
+      "institution": "University of Chicago",
+      "description": {
+        "en": "Documented the military chronology of the Byzantine-Sasanian War of 602-628, confirming the near-total collapse of Byzantium in 614-619 and Heraclius's rapid reversal between 622 and 628 CE.",
+        "ur": "602ء سے 628ء کے دوران رومی سلطنت کے زوال اور 622ء تا 628ء کے دوران ہرقل کی تاریخی فتح کے مکمل عسکری و وقتی شواہد کی تحقیق۔"
+      },
+      "sourceTitle": "Kaegi, W. E. (2003). Heraclius, Emperor of Byzantium. Cambridge University Press"
+    },
+    {
+      "scientist": "Peter Brown (Cultural & Religious History of Late Antiquity)",
+      "year": 1971,
+      "institution": "Princeton University",
+      "description": {
+        "en": "Analyzed the profound geopolitical impact of the 7th-century Near Eastern clash between the Christian Byzantine and Zoroastrian Sasanian superpowers as witnessed in contemporary Arabian chronicles.",
+        "ur": "ساتویں صدی عیسوی میں رومی اور ساسانی سپر پاورز کے ٹکراؤ اور جزیرۃ العرب میں اس کے تاریخی و مذہبی اثرات کا تفصیلی علمی جائزہ۔"
+      },
+      "sourceTitle": "Brown, P. (1971). The World of Late Antiquity: AD 150-750. Thames and Hudson"
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 30,
+      "ayah": 2,
+      "relevance": {
+        "en": "States the historical fact of the catastrophic defeat suffered by the Eastern Roman (Byzantine) forces at the hands of the Persians.",
+        "ur": "رومی سلطنت کے مغلوب ہونے کے مسلمہ تاریخی واقعے کا قطعی بیان۔"
+      }
+    },
+    {
+      "surah": 30,
+      "ayah": 3,
+      "relevance": {
+        "en": "Mentions that the defeat occurred in 'adna al-ard' (the nearest land, the borderlands of Syria/Palestine) and promises that they will overcome after their defeat.",
+        "ur": "شکست کے مقام کو 'ادنی الارض' (عرب کے قریبی ملک شام و فلسطین) قرار دینا اور یہ پیشین گوئی کہ وہ شکست کے بعد جلد غالب آئیں گے۔"
+      }
+    },
+    {
+      "surah": 30,
+      "ayah": 4,
+      "relevance": {
+        "en": "Specifies the timeframe 'fi bid'i sinin' (within three to nine years) and notes that on that day the believers will rejoice.",
+        "ur": "فتح کے وقت کا قطعی تعین 'فی بضع سنین' (چند سالوں، یعنی تین سے نو سال کے اندر) اور اس دن اہل ایمان کی خوشی کا تذکرہ۔"
+      }
+    }
+  ],
+  "hadith": [],
+  "scholarlyNote": {
+    "en": "Exegetical analysis centers on two key phrases: 1) 'Adna al-ard' (أدنى الأرض) was interpreted by classical commentators (al-Tabari, al-Qurtubi, Ibn Kathir) as 'the nearest land' to the Arabian Peninsula (the southern Levant and Dead Sea borderlands where the clashes occurred). While some modern authors note that 'adna' can also mean 'lowest' (referring to the Dead Sea basin), classical Arabic lexicons prioritize 'nearest'. 2) 'Bid' sinin' (بضع سنين): In classical Arabic grammar, 'bid'' denotes an integer between 3 and 9. Historical chronologies confirm Heraclius's major military victories occurred between 624 (Battle of Issus/Armenia) and 627 CE (Nineveh), aligning with the linguistic span.",
+    "ur": "تفسیری اعتبار سے دو اصطلاحات بنیادی ہیں: اول 'أدنى الأرض'، مفسرین جیسے امام طبری اور ابن کثیر کے نزدیک اس کا بنیادی مطلب عرب سے 'قریب ترین سرزمین' (شام و اردن کی سرحد) ہے، اگرچہ بعض جدید مصنفین ادنیٰ کا معنی سب سے گہرا مقام (بحیرہ مردار) بھی کرتے ہیں، لیکن کلاسیکی ترجیح 'قریب ترین' ہی ہے۔ دوم 'بضع سنین'، عربی لغت میں بضع کا اطلاق 3 سے 9 سال کے عرصے پر ہوتا ہے، اور تاریخی طور پر ہرقل کی فتوحات 624ء اور 627ء کے درمیان واقع ہوئیں جو اس لسانی دائرے کے عین مطابق ہیں۔"
+  },
+  "interpretationStrength": "indicative",
+  "scienceStatus": "established",
+  "objections": [
+    {
+      "question": {
+        "en": "Could a political observer in 7th-century Mecca have guessed that Byzantium would eventually recover?",
+        "ur": "کیا ساتویں صدی کے مکہ میں کوئی بھی سیاسی مبصر یہ اندازہ لگا سکتا تھا کہ رومی دوبارہ جیت جائیں گے؟"
+      },
+      "response": {
+        "en": "Historians emphasize that between 614 and 619 CE, the fall of Jerusalem, loss of the True Cross, and Persian occupation of Egypt led contemporary Mediterranean observers to view the Byzantine Empire as irrevocably doomed. Gambling on an exact 3-to-9-year recovery timeframe was politically unimaginable and risked delegitimizing the Prophetic message had it failed.",
+        "ur": "مورخین تصدیق کرتے ہیں کہ 614ء تا 619ء کے دوران یروشلم کی بربادی اور مصر کے چھن جانے کے بعد رومی سلطنت کا احیاء ایک ناممکن امر سمجھا جاتا تھا۔ چند سالوں کا قطعی وقت متعین کرنا عام انسانی قیاس سے ناممکن تھا کیونکہ غلط ہونے کی صورت میں دعوائے رسالت پر حرف آ سکتا تھا۔"
+      }
+    },
+    {
+      "question": {
+        "en": "Is the connection between 'adna al-ard' and the Dead Sea being the lowest land surface scientifically settled?",
+        "ur": "کیا 'ادنی الارض' کو بحیرہ مردار کی سب سے نچلی سطح قرار دینا ایک حتمی سائنسی حقیقت ہے؟"
+      },
+      "response": {
+        "en": "No; classical scholarship strongly favors 'adna' as 'nearest' (geographical proximity to Arabia). While the Dead Sea basin is indeed the lowest exposed land on Earth (-430m) and lies within the Levantine theater of war, Aafaq honestly maintains that 'nearest land' is the primary exegetical meaning, avoiding forced linguistic claims.",
+        "ur": "نہیں؛ علمی دیانت کا تقاضا ہے کہ واضح کیا جائے کہ کلاسیکی عربی میں ادنیٰ کا بنیادی مفہوم 'قریب ترین' ہے۔ اگرچہ بحیرہ مردار دنیا کا سب سے نچلا زمینی مقام ہے اور وہیں معرکہ ہوا، مگر آفاق کسی تاویل کو زبردستی مسلط کرنے کے بجائے مفسرین کے بنیادی مفہوم کو ہی مقدم رکھتا ہے۔"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "rv-q1",
+      "question": {
+        "en": "What is the numerical range designated by the Arabic word 'bid'' (بضع) in classical lexicography?",
+        "ur": "کلاسیکی عربی لغت میں لفظ 'بضع' کا اطلاق عام طور پر کن اعداد پر ہوتا ہے؟"
+      },
+      "options": [
+        {
+          "en": "Between 3 and 9 (or 10) years",
+          "ur": "3 سے 9 (یا 10) سال کا عرصہ"
+        },
+        {
+          "en": "Exactly 50 to 100 years",
+          "ur": "پچاس سے سو سال"
+        },
+        {
+          "en": "Less than 24 hours",
+          "ur": "چوبیس گھنٹے سے کم"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "In classical Arabic grammar and dictionaries (such as Lisan al-Arab), 'bid'' designates a quantity between three and nine.",
+        "ur": "لسان العرب اور عربی گرائمر کے مطابق بضع کا لفظ تین سے نو کے درمیانی عدد کے لیے استعمال ہوتا ہے۔"
+      }
+    },
+    {
+      "id": "rv-q2",
+      "question": {
+        "en": "Which Byzantine Emperor led the military campaign that reversed the Persian occupation in the 620s CE?",
+        "ur": "620ء کی دہائی میں ساسانی قبضے کو ختم کرنے والے بازنطینی شہنشاہ کا نام کیا تھا؟"
+      },
+      "options": [
+        {
+          "en": "Emperor Heraclius",
+          "ur": "قیصر ہرقل (Heraclius)"
+        },
+        {
+          "en": "Julius Caesar",
+          "ur": "جولیس سیزر"
+        },
+        {
+          "en": "Alexander the Great",
+          "ur": "سکندرِ اعظم"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Emperor Heraclius launched his counter-campaign in 622 CE and achieved victory by 627-628 CE.",
+        "ur": "قیصرِ روم ہرقل نے 622ء میں جوابی مہم کا آغاز کیا اور بالآخر فتح یاب ہوا۔"
+      }
+    },
+    {
+      "id": "rv-q3",
+      "question": {
+        "en": "What was the primary exegetical meaning of 'adna al-ard' according to classical scholars like al-Tabari?",
+        "ur": "امام طبری جیسے کلاسیکی مفسرین کے نزدیک 'أدنى الأرض' کا بنیادی مفہوم کیا تھا؟"
+      },
+      "options": [
+        {
+          "en": "The nearest land to Arabia (the southern Levant / Syria)",
+          "ur": "سرزمینِ عرب سے قریب ترین خطہ (شام و فلسطین کا علاقہ)"
+        },
+        {
+          "en": "The South Pole",
+          "ur": "قطبِ جنوبی"
+        },
+        {
+          "en": "The center of the Earth's core",
+          "ur": "زمین کے اندرونی مرکز کا مقام"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Classical commentators unanimously recognized 'adna' as signifying geographical proximity to the Hijaz.",
+        "ur": "کلاسیکی مفسرین نے متفقہ طور پر ادنیٰ سے مراد حجاز سے قریب ترین علاقہ لیا۔"
+      }
+    }
+  ],
+  "tags": [
+    "history",
+    "byzantium",
+    "sasanian",
+    "heraclius",
+    "prophecy",
+    "late-antiquity"
+  ],
+  "learningPathIds": [
+    "history-archaeology"
+  ],
+  "relatedTopicIds": [
+    "maarib-dam-saba"
+  ]
+}

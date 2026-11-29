@@ -1,0 +1,20 @@
+{
+  "id": "math-time-balance",
+  "slug": "math-time-balance",
+  "title": {
+    "en": "Time, Math & Balance",
+    "ur": "وقت، ریاضی اور کائناتی توازن",
+    "ar": "الوقت والرياضيات والميزان"
+  },
+  "description": {
+    "en": "Examine celestial time reckoning, synodic lunar cycles, structural mathematical distributions, and ecological balance (Mizan).",
+    "ur": "قمری تقویم، کائناتی وقت کا حساب، قرآنی ریاضیاتی تقسیم اور ماحولیاتی توازن (میزان) کے علمی حقائق کا مطالعہ کریں۔"
+  },
+  "icon": "Scale",
+  "topicIds": [
+    "orbits-sun-moon",
+    "lunar-calendar-twelve-months",
+    "inheritance-mathematical-fractions",
+    "ecological-balance-mizan"
+  ]
+}

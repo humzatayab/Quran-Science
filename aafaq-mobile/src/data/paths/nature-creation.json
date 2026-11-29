@@ -1,0 +1,24 @@
+{
+  "id": "nature-creation",
+  "slug": "nature-creation",
+  "title": {
+    "en": "Nature & Creation",
+    "ur": "فطرت اور تخلیق",
+    "ar": "الطبيعة والخلق"
+  },
+  "description": {
+    "en": "Marvel at cellular aquatic matrices, universal pairs and antimatter duality, honeybee navigation, and the protective atmospheric envelope.",
+    "ur": "پانی سے حیات کی بنیاد، کائنات میں جوڑوں کا نظام، شہد کی مکھی کی ساخت اور آسمانی چھت کے قدرتی شاہکار دیکھیں۔"
+  },
+  "icon": "Trees",
+  "topicIds": [
+    "aquatic-origin-of-life",
+    "pairs-in-all-creation",
+    "water-cycle",
+    "honey-bee-and-healing",
+    "gravity-sky-without-pillars",
+    "deep-ocean-internal-waves",
+    "plants-seeds-germination",
+    "ecological-balance-mizan"
+  ]
+}

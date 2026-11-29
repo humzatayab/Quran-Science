@@ -1,0 +1,97 @@
+[
+  {
+    "id": "story-ashab-kahf",
+    "type": "story",
+    "surah": 18,
+    "ayahStart": 9,
+    "ayahEnd": 26,
+    "title": {
+      "en": "People of the Cave (اصحاب کہف)",
+      "ur": "اصحابِ کہف کا واقعہ",
+      "ar": "قصة أصحاب الكهف"
+    },
+    "summary": {
+      "en": "The young believing youths who took refuge in a mountain cave to preserve their faith and slept for over 300 years.",
+      "ur": "اپنے ایمان کو بچانے کے لیے غار میں پناہ لینے والے چند باوفا نوجوانوں کا معجزاتی قصہ۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Surah Al-Kahf 18:9-26.",
+    "verified": true
+  },
+  {
+    "id": "story-musa-khidr",
+    "type": "story",
+    "surah": 18,
+    "ayahStart": 60,
+    "ayahEnd": 82,
+    "title": {
+      "en": "Musa and Al-Khidr (موسیٰ اور خضر علیہما السلام)",
+      "ur": "حضرت موسیٰ اور حضرت خضر کا سفر",
+      "ar": "قصة موسى والخضر"
+    },
+    "summary": {
+      "en": "The journey of Prophet Musa with Al-Khidr teaching the unseen wisdom and divine decree behind distressing outward events.",
+      "ur": "حضرت موسیٰ اور حضرت خضر علیہما السلام کا سفر اور تکوینی حکمت کے گہرے اسباق۔"
+    },
+    "sourceTitle": "Sahih al-Bukhari 74 & Tafsir Ibn Kathir",
+    "sourceNote": "Surah Al-Kahf 18:60-82.",
+    "verified": true
+  },
+  {
+    "id": "story-dhul-qarnayn",
+    "type": "story",
+    "surah": 18,
+    "ayahStart": 83,
+    "ayahEnd": 98,
+    "title": {
+      "en": "Dhul-Qarnayn and the Barrier (ذوالقرنین)",
+      "ur": "ذوالقرنین اور یاجوج ماجوج کی دیوار",
+      "ar": "قصة ذي القرنين"
+    },
+    "summary": {
+      "en": "The righteous righteous ruler granted immense authority who traveled east, west, and built the iron rampart against Gog and Magog.",
+      "ur": "عادل فرمانروا ذوالقرنین کی مہمات اور لوہے کی مضبوط دیوار کی تعمیر۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Surah Al-Kahf 18:83-98.",
+    "verified": true
+  },
+  {
+    "id": "story-qarun",
+    "type": "story",
+    "surah": 28,
+    "ayahStart": 76,
+    "ayahEnd": 82,
+    "title": {
+      "en": "The Arrogance and Demise of Qarun (Korah)",
+      "ur": "قارون کا انجام اور عبرت",
+      "ar": "قصة قارون"
+    },
+    "summary": {
+      "en": "The immense wealth of Qarun, his arrogant refusal to share, and his swallowing by the earth as a warning to posterity.",
+      "ur": "قارون کے بے پناہ خزانوں کا گھمنڈ اور زمین میں دھنسائے جانے کی عبرت۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Surah Al-Qasas 28:76-82.",
+    "verified": true
+  },
+  {
+    "id": "story-luqman",
+    "type": "story",
+    "surah": 31,
+    "ayahStart": 12,
+    "ayahEnd": 19,
+    "title": {
+      "en": "Wise Advice of Luqman to His Son",
+      "ur": "حضرت لقمان کی بیٹے کو نصیحتیں",
+      "ar": "وصايا لقمان الحكيم"
+    },
+    "summary": {
+      "en": "Timeless guidance: gratitude to Allah, shunning shirk, establishing prayer, enjoining good, and humility in walking and speech.",
+      "ur": "توحید، والدین کے ساتھ حسن سلوک، نماز، صبر اور عاجزی کی ابدی نصیحتیں۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Surah Luqman 31:12-19.",
+    "verified": true
+  }
+]

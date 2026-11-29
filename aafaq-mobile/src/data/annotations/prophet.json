@@ -1,0 +1,173 @@
+[
+  {
+    "id": "prophet-adam",
+    "type": "prophet",
+    "surah": 2,
+    "ayahStart": 30,
+    "ayahEnd": 39,
+    "title": {
+      "en": "Adam (آدم)",
+      "ur": "حضرت آدم علیہ السلام",
+      "ar": "آدم عليه السلام"
+    },
+    "summary": {
+      "en": "Creation of Adam, the honor bestowed by Allah, the prostration of angels, and descent to Earth.",
+      "ur": "حضرت آدم علیہ السلام کی تخلیق، فرشتوں کا سجدہ اور خلافت ارض کا تذکرہ۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Surah Al-Baqarah 2:30-39",
+    "verified": true
+  },
+  {
+    "id": "prophet-nuh",
+    "type": "prophet",
+    "surah": 71,
+    "ayahStart": 1,
+    "ayahEnd": 28,
+    "title": {
+      "en": "Nuh (Noah / نوح)",
+      "ur": "حضرت نوح علیہ السلام",
+      "ar": "نوح عليه السلام"
+    },
+    "summary": {
+      "en": "Dawah of Prophet Nuh, steadfast patience through 950 years, and invocation to Allah.",
+      "ur": "حضرت نوح علیہ السلام کی طویل دعوت اور قوم کے لیے استغفار۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Surah Nuh 71:1-28",
+    "verified": true
+  },
+  {
+    "id": "prophet-ibrahim",
+    "type": "prophet",
+    "surah": 14,
+    "ayahStart": 35,
+    "ayahEnd": 41,
+    "title": {
+      "en": "Ibrahim (Abraham / إبراهيم)",
+      "ur": "حضرت ابراہیم علیہ السلام",
+      "ar": "إبراهيم عليه السلام"
+    },
+    "summary": {
+      "en": "Prophet Ibrahim establishes his family in the uncultivated valley of Makkah and prays for safety and prayer.",
+      "ur": "حضرت ابراہیم علیہ السلام کی وادی مکہ میں دعا اور نماز کی اقامت۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Surah Ibrahim 14:35-41",
+    "verified": true
+  },
+  {
+    "id": "prophet-yusuf",
+    "type": "prophet",
+    "surah": 12,
+    "ayahStart": 4,
+    "ayahEnd": 101,
+    "title": {
+      "en": "Yusuf (Joseph / يوسف)",
+      "ur": "حضرت یوسف علیہ السلام",
+      "ar": "يوسف عليه السلام"
+    },
+    "summary": {
+      "en": "The complete narrative of Prophet Yusuf: trials, steadfast patience, dream interpretation, and triumph.",
+      "ur": "حضرت یوسف علیہ السلام کا مکمل اور احسن القصص قرآنی بیان۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Surah Yusuf 12:4-101",
+    "verified": true
+  },
+  {
+    "id": "prophet-musa",
+    "type": "prophet",
+    "surah": 28,
+    "ayahStart": 3,
+    "ayahEnd": 44,
+    "title": {
+      "en": "Musa (Moses / موسى)",
+      "ur": "حضرت موسیٰ علیہ السلام",
+      "ar": "موسى عليه السلام"
+    },
+    "summary": {
+      "en": "Birth of Musa, upbringing in Pharaoh palace, migration to Madyan, calling at Mount Tur, and confrontation with Pharaoh.",
+      "ur": "حضرت موسیٰ علیہ السلام کی پیدائش، پرورش، ہجرتِ مدین اور دعوتِ حق۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Surah Al-Qasas 28:3-44",
+    "verified": true
+  },
+  {
+    "id": "prophet-isa",
+    "type": "prophet",
+    "surah": 19,
+    "ayahStart": 16,
+    "ayahEnd": 36,
+    "title": {
+      "en": "Isa (Jesus / عيسى)",
+      "ur": "حضرت عیسیٰ علیہ السلام",
+      "ar": "عيسى عليه السلام"
+    },
+    "summary": {
+      "en": "The miraculous birth of Isa to Maryam and his speaking from the cradle in defense of his mother.",
+      "ur": "حضرت عیسیٰ علیہ السلام کی معجزانہ پیدائش اور گہوارے میں تکلم۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Surah Maryam 19:16-36",
+    "verified": true
+  },
+  {
+    "id": "prophet-muhammad",
+    "type": "prophet",
+    "surah": 33,
+    "ayahStart": 40,
+    "ayahEnd": 48,
+    "title": {
+      "en": "Muhammad (محمد ﷺ)",
+      "ur": "سیدنا محمد مصطفیٰ ﷺ",
+      "ar": "محمد ﷺ"
+    },
+    "summary": {
+      "en": "The Seal of the Prophets (Khatam an-Nabiyyin) sent as a witness, bearer of glad tidings, warner, and illuminating lamp.",
+      "ur": "خاتم النبیین اور سراجاً منیراً بنا کر بھیجے جانے کی بشارت۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Surah Al-Ahzab 33:40-48",
+    "verified": true
+  },
+  {
+    "id": "prophet-dawud-sulayman",
+    "type": "prophet",
+    "surah": 21,
+    "ayahStart": 78,
+    "ayahEnd": 82,
+    "title": {
+      "en": "Dawud & Sulayman (داود وسليمان)",
+      "ur": "حضرت داؤد و سلیمان علیہما السلام",
+      "ar": "داود وسليمان عليهما السلام"
+    },
+    "summary": {
+      "en": "Wisdom in judgment, subjugation of the mountains and birds to Dawud, and wind and jinn to Sulayman.",
+      "ur": "حضرت داؤد اور حضرت سلیمان علیہما السلام کی حکمت، عدل اور خصوصی معجزات۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Surah Al-Anbiya 21:78-82",
+    "verified": true
+  },
+  {
+    "id": "prophet-yunus",
+    "type": "prophet",
+    "surah": 21,
+    "ayahStart": 87,
+    "ayahEnd": 88,
+    "title": {
+      "en": "Yunus (Jonah / يونس)",
+      "ur": "حضرت یونس علیہ السلام",
+      "ar": "يونس عليه السلام"
+    },
+    "summary": {
+      "en": "Prophet Yunus inside the whale darkness and his sincere repentance that saved him and believers.",
+      "ur": "حضرت یونس علیہ السلام کی مچھلی کے پیٹ میں دعا اور نجات۔"
+    },
+    "sourceTitle": "Tafsir Ibn Kathir",
+    "sourceNote": "Surah Al-Anbiya 21:87-88",
+    "verified": true
+  }
+]

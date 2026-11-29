@@ -1,0 +1,122 @@
+[
+  {
+    "id": "virtue-ayatul-kursi",
+    "type": "virtue",
+    "surah": 2,
+    "ayahStart": 255,
+    "ayahEnd": 255,
+    "title": {
+      "en": "Ayat al-Kursi (آیۃ الکرسی)",
+      "ur": "آیۃ الکرسی کی عظمت و فضیلت",
+      "ar": "فضل آية الكرسي"
+    },
+    "summary": {
+      "en": "The greatest single ayah in the Quran describing Allah living sovereignty, power, and preservation of the heavens and earth.",
+      "ur": "قرآن مجید کی عظیم ترین آیت جو اللہ کی حیات، قیومیت اور وسعتِ کرسی بیان کرتی ہے۔"
+    },
+    "sourceTitle": "Sahih Muslim 810",
+    "sourceNote": "Narrated by Ubayy ibn Ka'b that the Prophet ﷺ confirmed this as the greatest verse in the Book of Allah.",
+    "verified": true,
+    "hadithRef": {
+      "collection": "Sahih Muslim",
+      "number": 810,
+      "grade": "Sahih"
+    }
+  },
+  {
+    "id": "virtue-baqarah-end",
+    "type": "virtue",
+    "surah": 2,
+    "ayahStart": 285,
+    "ayahEnd": 286,
+    "title": {
+      "en": "Last Two Verses of Surah Al-Baqarah",
+      "ur": "سورۃ البقرہ کی آخری دو آیات کی فضیلت",
+      "ar": "فضل خواتيم سورة البقرة"
+    },
+    "summary": {
+      "en": "Whoever recites the last two verses of Surah Al-Baqarah at night, they will suffice him against all harm.",
+      "ur": "جو شخص رات کو سورۃ البقرہ کی آخری دو آیات پڑھ لے وہ اس کے لیے ہر شر سے کافی ہو جاتی ہیں۔"
+    },
+    "sourceTitle": "Sahih al-Bukhari 5009",
+    "sourceNote": "Narrated Abu Mas'ud al-Badri (Sahih al-Bukhari 5009, Sahih Muslim 807).",
+    "verified": true,
+    "hadithRef": {
+      "collection": "Sahih al-Bukhari",
+      "number": 5009,
+      "grade": "Sahih"
+    }
+  },
+  {
+    "id": "virtue-kahf-protection",
+    "type": "virtue",
+    "surah": 18,
+    "ayahStart": 1,
+    "ayahEnd": 10,
+    "title": {
+      "en": "First Ten Verses of Surah Al-Kahf",
+      "ur": "سورۃ الکہف کی ابتدائی دس آیات",
+      "ar": "فضل أوائل سورة الكهف"
+    },
+    "summary": {
+      "en": "Whoever memorizes ten verses from the beginning of Surah Al-Kahf will be protected from the trial of the Dajjal.",
+      "ur": "جس نے سورۃ الکہف کی ابتدائی دس آیات یاد کیں وہ فتنہ دجال سے محفوظ رہے گا۔"
+    },
+    "sourceTitle": "Sahih Muslim 809",
+    "sourceNote": "Narrated Abu al-Darda (Sahih Muslim 809).",
+    "verified": true,
+    "hadithRef": {
+      "collection": "Sahih Muslim",
+      "number": 809,
+      "grade": "Sahih"
+    }
+  },
+  {
+    "id": "virtue-mulk-intercession",
+    "type": "virtue",
+    "surah": 67,
+    "ayahStart": 1,
+    "ayahEnd": 30,
+    "title": {
+      "en": "Surah Al-Mulk: Intercession in Grave",
+      "ur": "سورۃ الملک کی مغفرت و شفاعت",
+      "ar": "فضل سورة الملك"
+    },
+    "summary": {
+      "en": "A surah of thirty verses interceded for a man until he was forgiven: Blessed is He in whose hand is dominion.",
+      "ur": "قرآن مجید کی تیس آیات والی سورت جس نے اپنے پڑھنے والے کی شفاعت کی حتی کہ اسے بخش دیا گیا۔"
+    },
+    "sourceTitle": "Jami at-Tirmidhi 2891",
+    "sourceNote": "Graded Hasan/Sahih by Imam at-Tirmidhi.",
+    "verified": true,
+    "hadithRef": {
+      "collection": "Jami at-Tirmidhi",
+      "number": 2891,
+      "grade": "Hasan"
+    }
+  },
+  {
+    "id": "virtue-ikhlas-onethird",
+    "type": "virtue",
+    "surah": 112,
+    "ayahStart": 1,
+    "ayahEnd": 4,
+    "title": {
+      "en": "Surah Al-Ikhlas: Equal to One-Third of Quran",
+      "ur": "سورۃ الاخلاص کی ثلثِ قرآن کے برابر فضیلت",
+      "ar": "فضل سورة الإخلاص"
+    },
+    "summary": {
+      "en": "The Prophet ﷺ stated that Surah Al-Ikhlas is equivalent in value and theological weight to one-third of the Quran.",
+      "ur": "رسول اللہ ﷺ نے فرمایا کہ سورۃ الاخلاص ثلثِ قرآن (ایک تہائی قرآن) کے برابر ہے۔"
+    },
+    "sourceTitle": "Sahih al-Bukhari 5013",
+    "sourceNote": "Narrated Abu Sa'id al-Khudri (Sahih al-Bukhari 5013).",
+    "verified": true,
+    "hadithRef": {
+      "collection": "Sahih al-Bukhari",
+      "number": 5013,
+      "grade": "Sahih"
+    }
+  }
+]

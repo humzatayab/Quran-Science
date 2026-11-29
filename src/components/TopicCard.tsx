@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ChevronRight, BookOpen, Calendar } from 'lucide-react';
+import { ChevronRight, BookOpen, Calendar, Headphones } from 'lucide-react';
 import { ResolvedTopic } from '../types';
 import { StatusBadge } from './StatusBadge';
 import { useSettings } from '../hooks/useSettings';
@@ -96,6 +96,10 @@ export const TopicCard: React.FC<TopicCardProps> = ({ topic }) => {
               <span>{primaryDiscovery.year}</span>
             </span>
           )}
+          <span className="inline-flex items-center gap-1 text-[10px] font-semibold text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 px-1.5 py-0.5 rounded-md">
+            <Headphones className="w-3 h-3" />
+            <span className="hidden sm:inline">Audio</span>
+          </span>
         </div>
 
         <span className="font-semibold text-brand-green dark:text-emerald-400 flex items-center gap-1 shrink-0 text-xs">

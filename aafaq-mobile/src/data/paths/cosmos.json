@@ -1,0 +1,24 @@
+{
+  "id": "cosmos",
+  "slug": "cosmos",
+  "title": {
+    "en": "Cosmos & Astrophysics",
+    "ur": "کائنات اور فلکی طبیعیات",
+    "ar": "الكون والفيزياء الفلكية"
+  },
+  "description": {
+    "en": "Explore the origin of the universe, cosmic metric expansion, celestial orbits, subatomic pairing, and the protective atmospheric canopy.",
+    "ur": "کائنات کے آغاز، وسعت، ستاروں اور سیاروں کے مدار، کوانٹم جوڑوں اور کرۂ ارض کی حفاظتی چھت کے حقائق دریافت کریں۔"
+  },
+  "icon": "Orbit",
+  "topicIds": [
+    "expanding-universe",
+    "big-bang-smoke-separation",
+    "orbits-sun-moon",
+    "gravity-sky-without-pillars",
+    "protected-atmosphere-ceiling",
+    "pairs-in-all-creation",
+    "stars-celestial-navigation",
+    "lunar-calendar-twelve-months"
+  ]
+}

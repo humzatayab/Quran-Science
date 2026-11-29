@@ -1,0 +1,255 @@
+export type CategoryId =
+  | 'physics'
+  | 'astronomy'
+  | 'biology'
+  | 'earth-science'
+  | 'medicine'
+  | 'oceanography'
+  | 'history'
+  | 'environment'
+  | 'health-lifestyle'
+  | 'math-time'
+  | 'technology';
+
+export type EvidenceType =
+  | 'scientific'
+  | 'historical'
+  | 'archaeological'
+  | 'mathematical'
+  | 'public-health';
+
+export type InterpretationStrength = 'explicit' | 'indicative' | 'debated';
+
+export type ScienceStatus = 'established' | 'accepted-theory' | 'active-research';
+
+export type HadithGrade = 'Sahih' | 'Hasan' | 'Daif';
+
+export type UrduFontFamily = 'jameel' | 'noto-nastaliq' | 'clean';
+
+export interface LocalizedString {
+  en: string;
+  ur: string;
+  ar?: string;
+  [lang: string]: string | undefined;
+}
+
+export interface ObjectionItem {
+  question: LocalizedString;
+  response: LocalizedString;
+  sources?: Array<{
+    title: string;
+    url?: string;
+  }>;
+}
+
+export interface TafsirSnippet {
+  surah: number;
+  ayah: number;
+  scholar: string;
+  text: LocalizedString;
+  sourceTitle: string;
+}
+
+export interface ReviewerInfo {
+  name: string;
+  credential: string;
+  date: string;
+}
+
+export interface QuizQuestion {
+  id: string;
+  question: LocalizedString;
+  options: LocalizedString[];
+  correctIndex: number;
+  explanation: LocalizedString;
+}
+
+export interface LearningPath {
+  id: string;
+  slug: string;
+  title: LocalizedString;
+  description: LocalizedString;
+  icon: string;
+  topicIds: string[];
+}
+
+export interface DiscoveryItem {
+  scientist: string;
+  year: number | string;
+  institution?: string;
+  description: {
+    en: string;
+    ur: string;
+  };
+  sourceTitle: string;
+  sourceUrl?: string;
+}
+
+export interface TopicAyahRef {
+  surah: number;
+  ayah: number;
+  relevance: {
+    en: string;
+    ur: string;
+  };
+  tafsirNote?: {
+    en: string;
+    ur: string;
+  };
+}
+
+export interface ResolvedAyah extends TopicAyahRef {
+  arabic: string;
+  translationEn: string;
+  translationUr: string;
+  surahNameArabic: string;
+  surahNameEnglish: string;
+}
+
+export interface TopicHadithRef {
+  collection: string; // e.g. "Sahih al-Bukhari", "Sahih Muslim"
+  bookNumber?: number | string;
+  hadithNumber: number | string;
+  grade: HadithGrade;
+  arabicText?: string;
+  englishText?: string;
+  urduText?: string;
+  relevance: {
+    en: string;
+    ur: string;
+  };
+}
+
+export interface UrduExplainer {
+  easyUrdu: string;
+  romanUrdu: string;
+  english: string;
+}
+
+export interface Topic {
+  id: string;
+  slug: string;
+  category: CategoryId;
+  title: {
+    en: string;
+    ur: string;
+    ar: string;
+  };
+  summary: {
+    en: string;
+    ur: string;
+  };
+  scienceExplanation: {
+    en: string;
+    ur: string;
+  };
+  discovery: DiscoveryItem[];
+  ayat: TopicAyahRef[];
+  hadith: TopicHadithRef[];
+  scholarlyNote?: {
+    en: string;
+    ur: string;
+  };
+  interpretationStrength: InterpretationStrength;
+  scienceStatus: ScienceStatus;
+  objections: ObjectionItem[];
+  tafsirSnippets?: TafsirSnippet[];
+  reviewedBy?: ReviewerInfo;
+  quiz: QuizQuestion[];
+  learningPathIds?: string[];
+  tags: string[];
+  relatedTopicIds: string[];
+  urduExplainer?: UrduExplainer;
+  medicalDisclaimer?: boolean;
+  evidenceType?: EvidenceType;
+  confidenceNotes?: {
+    en: string;
+    ur: string;
+  };
+  draft?: boolean;
+}
+
+export interface ResolvedTopic extends Omit<Topic, 'ayat'> {
+  ayat: ResolvedAyah[];
+}
+
+export interface CategoryMeta {
+  id: CategoryId;
+  slug: string;
+  title: {
+    en: string;
+    ur: string;
+    ar: string;
+  };
+  description: {
+    en: string;
+    ur: string;
+  };
+  iconName: string;
+  color: string;
+}
+
+export interface AyahData {
+  surah: number;
+  ayah: number;
+  arabic: string;
+  translationEn: string;
+  translationUr: string;
+}
+
+export interface SurahMeta {
+  number: number;
+  nameArabic: string;
+  nameTransliterated: string;
+  nameEnglish: string;
+  totalAyat: number;
+  revelationType: string;
+}
+
+export type ThemeMode = 'light' | 'dark' | 'sepia';
+export type AppLanguage = 'en' | 'ur' | 'ar';
+export type ArabicFontFamily = 'uthmanic' | 'indopak' | 'amiri';
+
+export type AnnotationType =
+  | 'makki-madani'
+  | 'story'
+  | 'prophet'
+  | 'event'
+  | 'dua'
+  | 'sajdah'
+  | 'law'
+  | 'parable'
+  | 'virtue'
+  | 'akhirat'
+  | 'nature-sign'
+  | 'science';
+
+export interface Annotation {
+  id: string;
+  type: AnnotationType;
+  surah: number;
+  ayahStart: number;
+  ayahEnd: number;
+  title: LocalizedString;
+  summary?: LocalizedString;
+  sourceTitle: string;
+  sourceNote?: string;
+  verified: boolean;
+  hadithRef?: {
+    collection: string;
+    number: number | string;
+    grade: string;
+  };
+}
+
+export interface AppSettings {
+  theme: ThemeMode;
+  language: AppLanguage;
+  arabicFontSize: number;      // e.g. 24 to 44 px
+  translationFontSize: number; // e.g. 14 to 24 px
+  urduFont: UrduFontFamily;    // 'clean' | 'noto-nastaliq' | 'jameel'
+  arabicFont: ArabicFontFamily; // 'uthmanic' (quran.com) | 'indopak' | 'amiri'
+  showTranslations: boolean;
+  showUrdu: boolean;
+  showEnglish: boolean;
+}

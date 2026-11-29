@@ -1,0 +1,29 @@
+{
+  "types": [
+    "makki-madani",
+    "sajdah",
+    "prophet",
+    "event",
+    "dua",
+    "law",
+    "virtue",
+    "story",
+    "parable",
+    "akhirat",
+    "nature-sign"
+  ],
+  "totalEntries": 180,
+  "files": [
+    "makki-madani.json",
+    "sajdah.json",
+    "prophet.json",
+    "event.json",
+    "dua.json",
+    "law.json",
+    "virtue.json",
+    "story.json",
+    "parable.json",
+    "akhirat.json",
+    "nature-sign.json"
+  ]
+}

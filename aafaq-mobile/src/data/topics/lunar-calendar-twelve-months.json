@@ -1,0 +1,204 @@
+{
+  "id": "lunar-calendar-twelve-months",
+  "slug": "lunar-calendar-twelve-months",
+  "category": "math-time",
+  "evidenceType": "mathematical",
+  "title": {
+    "en": "The Lunar Calendar & Twelve Celestial Months",
+    "ur": "قمری تقویم اور بارہ فلکی مہینے",
+    "ar": "التقويم القمري واثنا عشر شهراً فلكياً"
+  },
+  "summary": {
+    "en": "The Quranic definition of time reckoning through lunar phases and the fixed twelve-month celestial year, establishing a natural astronomical clock free from arbitrary seasonal intercalation.",
+    "ur": "چاند کے منازل اور بارہ مستقل قمری مہینوں کے ذریعے وقت اور برسوں کا فلکیاتی حساب، جو کسی مصنوعی پیوند کاری (نسیء) سے پاک فطری کائناتی گھڑی قائم کرتا ہے۔"
+  },
+  "scienceExplanation": {
+    "en": "In observational astronomy and celestial mechanics, the synodic month—the period between successive conjunctions of the Moon with the Sun (from new moon to new moon)—averages approximately 29.53059 solar days (ranging between 29.27 and 29.83 days due to the eccentricities of lunar and terrestrial orbits). A pure lunar year comprising twelve synodic lunations totals approximately 354.367 days. This creates an approximately 10.87-day annual difference compared to the solar tropical year (365.242 days). Ancient civilizations frequently manipulated calendars by intercalating leap months (the practice of 'nasi'') to forcibly anchor lunar months to seasonal solstices. The Quran (9:36–37, 10:5, 2:189) abolished intercalation and established a strictly empirical, observational lunar calendar governed directly by visible celestial mechanics. This non-intercalated lunar clock produces an equitable cycle: every Islamic month rotates through all four terrestrial seasons approximately every 32.5 to 33 solar years, ensuring global fairness for fasting and pilgrimage across both the Northern and Southern hemispheres.",
+    "ur": "فلکیات اور سیاروی میکانیات میں 'قمری اقترانی مہینہ' (Synodic Month)—یعنی نئے چاند سے اگلے نئے چاند تک کا درمیانی عرصہ—اوسطاً 29.53059 دن (تقریباً ساڑھے 29 دن) پر مشتمل ہوتا ہے۔ چونکہ چاند اور زمین دونوں کے مدار بیضوی ہیں، اس لیے یہ دورانیہ 29.27 سے 29.83 دن کے درمیان گردش کرتا ہے۔ بارہ قمری مہینوں کا مکمل سال اوسطاً 354.367 دنوں کا ہوتا ہے، جو کہ شمسی سال (365.242 دن) سے تقریباً 10.87 دن کم ہے۔ قبل از اسلام اور قدیم تہذیبوں میں شمسی اور قمری حساب کو زبردستی ملانے کے لیے سال میں تیرہواں مہینہ جوڑ دیا جاتا تھا جسے 'نسیء' (Intercalation) کہتے تھے۔ قرآن کریم (سورۂ توبہ 9:36-37، یونس 10:5 اور البقرہ 2:189) نے نسیء کو ختم فرما کر کائنات کے فطری اور ناقابلِ تحریف فلکی نظام پر مبنی خالص قمری سال مقرر کیا۔ اس کا عظیم کائناتی فائدہ یہ ہے کہ تقریباً 33 سال کے چکر میں ہر اسلامی مہینہ سال کے تمام موسموں میں گھومتا ہے، جس سے دنیا کے شمالی اور جنوبی دونوں نصف کروں کے انسانوں کے لیے عبادات کے اوقات میں کامل عدل قائم رہتا ہے۔"
+  },
+  "discovery": [
+    {
+      "scientist": "David A. King",
+      "year": 1993,
+      "institution": "Johann Wolfgang Goethe University Frankfurt",
+      "description": {
+        "en": "Conducted exhaustive mathematical and historical analysis of medieval Islamic lunar crescent visibility algorithms, spherical trigonometry, and institutional timekeeping (Ilm al-Miqat).",
+        "ur": "قرون وسطیٰ کے اسلامی فلکیاتی حسابات، رویت ہلال کے ریاضیاتی الگورتھم اور علم المیقات (فلکیاتی اوقات کاری) کا جامع اور مستند تجزیہ پیش کیا۔"
+      },
+      "sourceTitle": "King, D. A. (1993). Astronomy in the Service of Islam. Variorum / Ashgate Publishing."
+    },
+    {
+      "scientist": "Fred Espenak & Jean Meeus",
+      "year": 2009,
+      "institution": "NASA Goddard Space Flight Center",
+      "description": {
+        "en": "Published empirical high-precision celestial mechanics ephemeris calculating 6,000 years of lunar phases, confirming synodic lunation lengths (29.53 days) and orbital fluctuations.",
+        "ur": "ناسا کے ماہرین فلکیات نے چھ ہزار سالہ قمری منازل کے درستی کے ساتھ حسابی جدول شائع کیے، جس نے چاند کے اقترانی دورانیے (29.53 دن) اور مداری اتار چڑھاؤ کی تصدیق کی۔"
+      },
+      "sourceTitle": "Espenak, F., & Meeus, J. (2009). Six Millennium Catalog of Phases of the Moon: -1999 to +4000 (NASA/TP-2009-214174). NASA GSFC."
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 9,
+      "ayah": 36,
+      "relevance": {
+        "en": "Explicitly codifies that the count of months ordained in divine natural law is exactly twelve from the creation of the heavens and the earth.",
+        "ur": "واضح طور پر اعلان فرماتا ہے کہ اللہ کے نزدیک آسمانوں اور زمین کی پیدائش سے ہی کائناتی کتاب میں مہینوں کی مقررہ تعداد بارہ ہے۔"
+      }
+    },
+    {
+      "surah": 2,
+      "ayah": 189,
+      "relevance": {
+        "en": "Defines the phases of the crescent moon (al-ahillah) as natural, observable milestones for measuring time and determining human seasons and pilgrimages.",
+        "ur": "نئے چاند کے منازل کو تمام انسانوں کے لیے اوقات کی پیمائش اور حج وغیرہ کے تعین کا فطری ذریعہ قرار دیتا ہے۔"
+      }
+    },
+    {
+      "surah": 10,
+      "ayah": 5,
+      "relevance": {
+        "en": "Affirms that God ordained precise celestial phases and orbital mansions for the moon so that mankind may scientifically calculate years and time reckoning.",
+        "ur": "بیان فرماتا ہے کہ اللہ نے چاند کے لیے فلکی منزلیں مقرر فرمائیں تاکہ تم سالوں کی گنتی اور وقت کا درست حساب معلوم کر سکو۔"
+      }
+    }
+  ],
+  "hadith": [],
+  "scholarlyNote": {
+    "en": "Classical commentators such as Ibn Kathir and Fakhr al-Din al-Razi noted that 9:36 permanently fixed the sacred division of time from the very inception of creation. The prohibition of 'nasi'' (intercalary leap months) in 9:37 prevented political and merchant manipulation of religious calendars, returning humanity to an unadulterated cosmological chronometer observable by any human without state bureaucracy.",
+    "ur": "حافظ ابن کثیر اور امام فخر الدین رازی فرماتے ہیں کہ سورۂ توبہ کی آیت 36 نے وقت کی فطری تقسیم کو کائنات کی پیدائش کے ساتھ جوڑ کر مستقل بنیاد عطا فرمائی۔ آیت 37 میں نسیء (مہینوں کو آگے پیچھے کرنے یا لوند کے مہینے جوڑنے) کی مذمت نے سرداروں اور حکمرانوں کے سیاسی مفادات کو ختم کر کے عام انسان کو کائنات کی آزاد فلکی گھڑی (چاند کے منازل) سے براہِ راست جوڑ دیا۔"
+  },
+  "interpretationStrength": "explicit",
+  "scienceStatus": "established",
+  "objections": [
+    {
+      "question": {
+        "en": "Does the 11-day annual regression of the lunar calendar cause difficulties in agricultural and economic planning?",
+        "ur": "کیا شمسی سال کے مقابلے میں قمری سال کے 11 دن پیچھے ہٹنے سے زراعت اور معاشی منصوبہ بندی میں دقت نہیں ہوتی؟"
+      },
+      "response": {
+        "en": "Historically, Muslim societies explicitly recognized the distinct roles of astronomical systems: solar and seasonal cycles (such as the Syrian and Coptic agricultural calendars) were utilized for agricultural tax and harvesting, while the un-intercalated Hijri lunar calendar governed moral and devotional life. This detachment ensures that religious observances like Ramadan never permanently burden one hemisphere with extreme summer fasts while giving the other perpetual winter fasts.",
+        "ur": "تاریخی طور پر مسلم معاشروں نے فلکیاتی نظاموں کے مختلف کرداروں کو تسلیم کیا: فصلوں اور خراج کے لیے شمسی زرعی تقویم کا استعمال کیا گیا، جبکہ عبادات کے لیے خالص قمری تقویم مقرر رہی۔ اس کا سب سے بڑا فائدہ یہ ہے کہ روزے اور حج جیسے فرائض دنیا کے کسی ایک خطے کے لیے مستقل شدید گرمیوں اور دوسرے کے لیے مستقل سردیوں کا بوجھ نہیں بنتے، بلکہ ہر 33 سال میں تمام موسم یکساں گھومتے ہیں۔"
+      }
+    },
+    {
+      "question": {
+        "en": "Why does a lunar month alternate between 29 and 30 days instead of having a fixed length?",
+        "ur": "قمری مہینہ کسی مقررہ تعداد کے بجائے کبھی 29 اور کبھی 30 دن کا کیوں ہوتا ہے؟"
+      },
+      "response": {
+        "en": "Because the exact astronomical synodic period is not an integer (it is approximately 29.53059 days), individual calendar months must consist of whole days (either 29 or 30 days) to keep pace with the true celestial new moon. This variation is a reflection of real celestial mechanics, not human error or approximation.",
+        "ur": "کیونکہ چاند کا حقیقی فلکی دورانیہ کوئی مکمل عدد نہیں بلکہ 29.53059 دن ہے۔ چونکہ دن کو تقویم میں ادھورا شمار نہیں کیا جا سکتا، اس لیے مہینہ 29 یا 30 مکمل دنوں پر مشتمل ہوتا ہے تاکہ وہ چاند کی حقیقی گردش سے مطابقت رکھے۔ یہ فلکی حقیقت کا حصہ ہے، کوئی نقص نہیں۔"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "lunar-q1",
+      "question": {
+        "en": "What is the average duration of an astronomical synodic lunar month (from new moon to new moon)?",
+        "ur": "فلکیات میں نئے چاند سے اگلے نئے چاند تک کا اوسط اقترانی دورانیہ (Synodic Month) کتنا ہوتا ہے؟"
+      },
+      "options": [
+        {
+          "en": "Approximately 29.53 days",
+          "ur": "تقریباً 29.53 دن (ساڑھے 29 دن)"
+        },
+        {
+          "en": "Exactly 31.00 days",
+          "ur": "مکمل 31 دن"
+        },
+        {
+          "en": "Exactly 27.32 days",
+          "ur": "مکمل 27.32 دن"
+        },
+        {
+          "en": "Exactly 30.50 days",
+          "ur": "مکمل 30.50 دن"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The synodic month averages ~29.53059 solar days. Consequently, lunar calendar months alternate naturally between 29 and 30 days.",
+        "ur": "اقترانی قمری مہینے کا اوسط دورانیہ تقریباً 29.53 دن ہوتا ہے، جس کی وجہ سے قمری مہینے قدرتی طور پر 29 یا 30 دن کے ہوتے ہیں۔"
+      }
+    },
+    {
+      "id": "lunar-q2",
+      "question": {
+        "en": "How many days shorter is a standard twelve-month lunar year compared to a solar tropical year?",
+        "ur": "ایک بارہ مہینوں کا قمری سال شمسی سال کے مقابلے میں تقریباً کتنے دن چھوٹا ہوتا ہے؟"
+      },
+      "options": [
+        {
+          "en": "Approximately 11 days (10.87 days)",
+          "ur": "تقریباً 11 دن (10.87 دن)"
+        },
+        {
+          "en": "Approximately 25 days",
+          "ur": "تقریباً 25 دن"
+        },
+        {
+          "en": "Zero days (they are identical)",
+          "ur": "صفر دن (دونوں بالکل برابر ہیں)"
+        },
+        {
+          "en": "Approximately 45 days",
+          "ur": "تقریباً 45 دن"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "A 12-month lunar year is ~354.37 days, which is approximately 10.87 to 11 days shorter than the ~365.24-day solar year.",
+        "ur": "بارہ قمری مہینوں کا سال 354.37 دن کا ہوتا ہے، جو کہ 365.24 دن کے شمسی سال سے تقریباً 11 دن کم ہوتا ہے۔"
+      }
+    },
+    {
+      "id": "lunar-q3",
+      "question": {
+        "en": "What pre-Islamic calendar manipulation practice was explicitly abolished in Surah At-Tawbah (9:37)?",
+        "ur": "قبل از اسلام تقویم میں کون سی مصنوعی تبدیلی کی جاتی تھی جس کی سورۂ توبہ (9:37) میں سختی سے ممانعت کی گئی؟"
+      },
+      "options": [
+        {
+          "en": "Nasi' (intercalating arbitrary leap months to shift sacred times)",
+          "ur": "نسیء (مہینوں کو آگے پیچھے کرنا یا مصنوعی لوند کا مہینہ جوڑنا)"
+        },
+        {
+          "en": "Observing the sunrise",
+          "ur": "طلوعِ آفتاب کا مشاہدہ کرنا"
+        },
+        {
+          "en": "Measuring star positions",
+          "ur": "ستاروں کی بلندی ناپنا"
+        },
+        {
+          "en": "Counting seven-day weeks",
+          "ur": "سات دن کے ہفتے کی گنتی"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Nasi' was the practice of inserting intercalary months to postpone forbidden months or align lunar rituals with solar seasons, which compromised cosmological neutrality.",
+        "ur": "نسیء کے تحت مشرکین اپنی مرضی سے سال میں تیرہواں مہینہ جوڑ کر حرمت والے مہینوں کو آگے پیچھے کر دیتے تھے، جسے قرآن نے ممنوع قرار دیا۔"
+      }
+    }
+  ],
+  "tags": [
+    "calendar",
+    "astronomy",
+    "lunar-phases",
+    "mathematics",
+    "time-reckoning",
+    "synodic-month"
+  ],
+  "relatedTopicIds": [
+    "orbits-sun-moon",
+    "stars-celestial-navigation"
+  ],
+  "learningPathIds": [
+    "math-time-balance",
+    "cosmos"
+  ]
+}

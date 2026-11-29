@@ -1,0 +1,185 @@
+{
+  "id": "miswak-oral-hygiene",
+  "slug": "miswak-oral-hygiene",
+  "category": "health-lifestyle",
+  "evidenceType": "scientific",
+  "medicalDisclaimer": true,
+  "title": {
+    "en": "Miswak (Salvadora persica) & Oral Health Science",
+    "ur": "مسواک (پیلو کا درخت) اور دانتوں کے حفظانِ صحت کی سائنس",
+    "ar": "السواك (أراك) وصحة الفم والأسنان"
+  },
+  "summary": {
+    "en": "The emphatic Prophetic encouragement of the miswak (chewing stick) before every prayer, evaluated alongside modern dental literature on the antimicrobial and plaque-inhibiting properties of Salvadora persica.",
+    "ur": "ہر نماز سے پہلے مسواک کے استعمال پر رسول اللہ ﷺ کی زبردست ترغیب، اور پیلو کی مسواک میں موجود قدرتی فلورائیڈ، سلیکا اور جراثیم کش اجزاء پر جدید ڈینٹل سائنس کی تحقیقات۔"
+  },
+  "scienceExplanation": {
+    "en": "In dental medicine and oral microbiology, dental caries and periodontal disease are driven by pathogenic biofilm accumulation, predominantly Streptococcus mutans and Porphyromonas gingivalis. The traditional miswak stick, harvested primarily from the Salvadora persica (Arak) tree, possesses a unique combination of mechanical and biochemical plaque-inhibiting properties. Chemical analysis reveals that its fibrous bristles naturally release abrasive silica crystals (which physically scrub plaque), natural sodium bicarbonate and fluoride (which remineralize enamel), tannins (which strengthen gingival tissues), and volatile benzyl isothiocyanate (a potent natural bactericidal compound that inhibits oral pathogen proliferation). Systematic reviews by the World Health Organization (WHO) recognize the miswak as an effective, accessible oral hygiene tool, while stressing that proper technique and comprehensive oral care remain essential.",
+    "ur": "دانتوں کی طب (ڈینٹسٹری) اور مائیکرو بائیولوجی میں مسوڑھوں کی سوزش اور دانتوں کے کیڑے کی بنیادی وجہ بیکٹیریا کا جمنے والا پلاک ہے۔ پیلو (Salvadora persica) کی لکڑی سے حاصل کردہ مسواک دانتوں کی صفائی کے لیے میکانیکی اور کیمیائی دونوں فوائد رکھتی ہے۔ لیبارٹری تجزیوں سے معلوم ہوا ہے کہ اس کے ریشوں میں قدرتی سلیکا (جو دانتوں سے میل کچیل کھرچتا ہے)، قدرتی فلورائیڈ (جو اینامل کو مضبوط بناتا ہے)، ٹینن (جو مسوڑھوں کو مضبوط کرتا ہے) اور بینزائل آئسوتھیوسائنیٹ (جو بیکٹیریا کا خاتمہ کرتا ہے) وافر مقدار میں پائے جاتے ہیں۔ عالمی ادارہ صحت (WHO) مسواک کو حفظانِ صحت کا ایک مؤثر اور سستا قدرتی ذریعہ تسلیم کرتا ہے۔"
+  },
+  "confidenceNotes": {
+    "en": "Clinical trials and chemical analyses confirm that Salvadora persica contains natural fluoride, silica, and antimicrobial isothiocyanates effective against dental plaque. However, research emphasizes that manual technique is paramount, and the miswak does not replace modern interdental flossing or comprehensive dental checkups. It is an exemplary natural oral hygiene practice, not a miraculous substitute for complete dental care.",
+    "ur": "طبی و کیمیائی تجزیوں سے ثابت ہے کہ پیلو کی لکڑی (مسواک) میں قدرتی فلورائیڈ، سلیکا اور جراثیم کش اجزاء پائے جاتے ہیں جو دانتوں کے پلاک کو کم کرتے ہیں۔ تاہم سائنسی تحقیق واضح کرتی ہے کہ اس کا صحیح طریقہ استعمال ضروری ہے اور یہ جدید ڈینٹل فلاسنگ یا باقاعدہ ڈینٹسٹ کے معائنے کا متبادل نہیں ہو سکتی۔ اسے حفظانِ صحت کی ایک خوبصورت اور مؤثر سنت سمجھنا چاہیے، جادوئی متبادل نہیں۔"
+  },
+  "discovery": [
+    {
+      "scientist": "M. Al-Otaibi & K. Yucel-Lindberg (Periodontologists)",
+      "year": 2003,
+      "institution": "Karolinska Institutet, Department of Periodontology, Sweden",
+      "description": {
+        "en": "Demonstrated through clinical trials that miswak significantly reduced subgingival plaque and periodontal pathogens (including Aggregatibacter actinomycetemcomitans) compared to standard toothbrushing alone.",
+        "ur": "سوئیڈن کے کیرولنسکا انسٹی ٹیوٹ کے کلینیکل ٹرائلز میں ثابت کیا کہ مسواک دانتوں کے نقصان دہ جراثیم اور مسوڑھوں کی سوزش کو روکنے میں انتہائی مؤثر ہے۔"
+      },
+      "sourceTitle": "Al-Otaibi, M., et al. (2003). The effect of dual frequency ultrasonic scaling and miswak on subgingival plaque. Journal of Clinical Periodontology, 30(3), 271-282"
+    },
+    {
+      "scientist": "World Health Organization (WHO) Expert Committee",
+      "year": 1987,
+      "institution": "World Health Organization",
+      "description": {
+        "en": "Formally recognized chewing sticks (miswak/siwak) as an effective natural tool for oral hygiene and recommended international clinical studies on its health benefits.",
+        "ur": "عالمی ادارہ صحت (WHO) نے مسواک کو منہ کے حفظانِ صحت کے لیے ایک مؤثر قدرتی ذریعہ تسلیم کر کے اس کے استعمال کی توثیق کی۔"
+      },
+      "sourceTitle": "World Health Organization. (1987). Prevention of oral diseases. WHO Offset Publication No. 103, Geneva"
+    }
+  ],
+  "ayat": [],
+  "hadith": [
+    {
+      "collection": "Sahih al-Bukhari",
+      "bookNumber": 11,
+      "hadithNumber": 887,
+      "grade": "Sahih",
+      "arabicText": "لَوْلاَ أَنْ أَشُقَّ عَلَى أُمَّتِي أَوْ عَلَى النَّاسِ لأَمَرْتُهُمْ بِالسِّوَاكِ مَعَ كُلِّ صَلاَةٍ",
+      "englishText": "Were it not that it would be too difficult for my Ummah (or for the people), I would have commanded them to use the tooth-stick (miswak) before every prayer.",
+      "urduText": "اگر مجھے اپنی امت پر (یا لوگوں پر) مشقت کا خوف نہ ہوتا تو میں انہیں ہر نماز کے وقت مسواک کرنے کا قطعی حکم دیتا۔",
+      "relevance": {
+        "en": "Establishes frequent, systematic oral hygiene (up to five times daily before prayer) as an exceptional religious priority in 7th-century Arabia.",
+        "ur": "دن میں پانچ مرتبہ نماز کے اوقات میں باقاعدگی سے دانتوں کی صفائی کو ایک بے مثال دینی و اخلاقی ترجیح قرار دیتا ہے۔"
+      }
+    }
+  ],
+  "scholarlyNote": {
+    "en": "Ibn Qayyim al-Jawziyya in Zad al-Ma'ad detailed the comprehensive hygiene benefits of the miswak, observing that it sweetens breath, sharpens speech, firms the gums, cleanses teeth, and pleases the Lord. Muslim jurists unanimous considered it a Sunnah mu'akkadah (strongly confirmed tradition), emphasizing clean breath during congregational prayer.",
+    "ur": "علامہ ابن قیم نے زاد المعاد میں مسواک کے فوائد پر مفصل بحث کرتے ہوئے لکھا کہ یہ منہ کو خوشبودار کرتی ہے، مسوڑھوں کو مضبوط کرتی ہے، دانتوں کو چمکاتی ہے اور رب کی رضا کا ذریعہ ہے۔ فقہاء نے اسے سنتِ مؤکدہ قرار دیا ہے تاکہ باجماعت نماز میں بدبو سے دیگر نمازیوں کو تکلیف نہ ہو۔"
+  },
+  "interpretationStrength": "indicative",
+  "scienceStatus": "established",
+  "objections": [
+    {
+      "question": {
+        "en": "Can using a miswak completely replace a modern nylon toothbrush and dental floss?",
+        "ur": "کیا مسواک کا استعمال جدید نائیلون برش، فلاس اور ٹوتھ پیسٹ کا مکمل متبادل بن سکتا ہے؟"
+      },
+      "response": {
+        "en": "No; dental specialists clarify that while Salvadora persica has proven antimicrobial benefits and cleans buccal and lingual tooth surfaces well, its straight stick shape cannot easily access tight interproximal gaps between rear molars without dedicated interdental floss. Combining miswak with modern dental care yields optimal oral health.",
+        "ur": "جی نہیں؛ ماہرینِ دندان واضح کرتے ہیں کہ مسواک سامنے اور اطراف کے دانتوں کی صفائی کے لیے بہترین ہے، مگر داڑھوں کے تنگ درمیانی خلاء میں لکڑی کا ریشہ نہیں پہنچ پاتا جہاں ڈینٹل فلاس کی ضرورت ہوتی ہے۔ مسواک کو سنت سمجھ کر جدید ڈینٹل نگہداشت کے ساتھ اپنایا جائے۔"
+      }
+    },
+    {
+      "question": {
+        "en": "Can improper use of miswak damage gums?",
+        "ur": "کیا مسواک کے غلط طریقے سے استعمال سے مسوڑھوں کو نقصان پہنچ سکتا ہے؟"
+      },
+      "response": {
+        "en": "Yes; if an excessively hard wood is used or if the stick is scrubbed with excessive horizontal force, it can induce gingival recession and enamel abrasion, just as an over-aggressive hard toothbrush would. The bristles must be softened in water and applied gently in vertical strokes.",
+        "ur": "ہاں؛ اگر مسواک کو خشک حالت میں سخت افقی طاقت سے رگڑا جائے تو مسوڑھے چھل سکتے ہیں اور اینامل گھس سکتا ہے۔ اس لیے سنت یہ ہے کہ مسواک کے ریشوں کو پہلے پانی میں نرم کیا جائے اور مسوڑھوں پر نرمی سے اوپر نیچے پھیرا جائے۔"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "mo-q1",
+      "question": {
+        "en": "From which botanical tree species is the traditional Arabic miswak primarily harvested?",
+        "ur": "روایتی عربی مسواک بنیادی طور پر کس درخت کی جڑوں اور شاخوں سے حاصل کی جاتی ہے؟"
+      },
+      "options": [
+        {
+          "en": "Salvadora persica (the Arak tree / پیلو کا درخت)",
+          "ur": "پیلو کا درخت (Salvadora persica / الأراك)"
+        },
+        {
+          "en": "Pinus sylvestris (Scots pine)",
+          "ur": "صنوبر کا درخت"
+        },
+        {
+          "en": "Eucalyptus",
+          "ur": "سفیدے کا درخت"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The traditional miswak is harvested from the roots and branches of Salvadora persica, known in Arabic as al-Arak.",
+        "ur": "روایتی مسواک پیلو (Salvadora persica) کی جڑوں اور نرم شاخوں سے تیار کی جاتی ہے۔"
+      }
+    },
+    {
+      "id": "mo-q2",
+      "question": {
+        "en": "Which natural chemical compound in Salvadora persica acts as an effective bactericidal agent against oral pathogens?",
+        "ur": "پیلو کی مسواک میں کون سا قدرتی کیمیائی جز پایا جاتا ہے جو دانتوں کے نقصان دہ جراثیم کا خاتمہ کرتا ہے؟"
+      },
+      "options": [
+        {
+          "en": "Benzyl isothiocyanate and natural fluorides",
+          "ur": "بینزائل آئسوتھیوسائنیٹ اور قدرتی فلورائیڈ"
+        },
+        {
+          "en": "Sulfuric acid",
+          "ur": "گندھک کا تیزاب"
+        },
+        {
+          "en": "Refined sugar",
+          "ur": "سفید چینی"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Chemical screening identifies benzyl isothiocyanate, fluoride, and silica as active constituents inhibiting Streptococcus mutans.",
+        "ur": "مسواک میں موجود آئسوتھیوسائنیٹ، فلورائیڈ اور سلیکا دانتوں کے کیڑے پیدا کرنے والے جراثیم کو روکتے ہیں۔"
+      }
+    },
+    {
+      "id": "mo-q3",
+      "question": {
+        "en": "According to the authentic hadith in Sahih al-Bukhari, when did the Prophet recommend using the miswak?",
+        "ur": "صحیح بخاری کی متفق علیہ حدیث کے مطابق نبی کریم ﷺ نے کس موقع پر مسواک کرنے کی شدید ترغیب دی؟"
+      },
+      "options": [
+        {
+          "en": "Before every prayer (مع كل صلاة)",
+          "ur": "ہر نماز کے وقت (مع كل صلاة)"
+        },
+        {
+          "en": "Only once a year",
+          "ur": "سال میں صرف ایک بار"
+        },
+        {
+          "en": "Only after running a marathon",
+          "ur": "صرف دوڑ لگانے کے بعد"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The Prophet stated: 'Were it not that it would be too difficult for my Ummah, I would have commanded them to use the miswak before every prayer.'",
+        "ur": "نبی کریم ﷺ نے فرمایا: 'اگر مجھے اپنی امت پر مشقت کا خوف نہ ہوتا تو میں انہیں ہر نماز کے وقت مسواک کا حکم دیتا۔'"
+      }
+    }
+  ],
+  "tags": [
+    "health-lifestyle",
+    "miswak",
+    "dental-health",
+    "oral-hygiene",
+    "hadith",
+    "salvadora-persica"
+  ],
+  "learningPathIds": [
+    "health-lifestyle"
+  ],
+  "relatedTopicIds": [
+    "plague-quarantine",
+    "honey-bee-and-healing"
+  ]
+}

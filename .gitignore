@@ -1,8 +1,19 @@
 # Dependencies
 node_modules/
+aafaq-mobile/node_modules/
 
-# Production output
+# Production output & builds
 dist/
+build/
+*.apk
+*.aab
+
+# Mobile build caches & SDKs
+aafaq-mobile/.gradle/
+aafaq-mobile/android-sdk/
+aafaq-mobile/.expo/
+aafaq-mobile/android/
+aafaq-mobile/.claude/
 
 # Vercel Deployment
 .vercel/
@@ -25,3 +36,6 @@ Thumbs.db
 
 # Test coverage
 coverage/
+
+# Typescript build info
+*.tsbuildinfo

@@ -1,0 +1,65 @@
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native builds & APK/AAB binaries
+android/
+ios/
+build/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Android Gradle & SDK
+.gradle/
+android-sdk/
+local.properties
+.kotlin/
+.cxx/
+.externalNativeBuild/
+
+# Keystores & keys
+keystore/
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# AI assistants & IDEs
+.claude/
+.idea/
+.vscode/
+
+# Metro & Bundler
+.metro-health-check*
+
+# Debug & Logs
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+pnpm-debug.*
+
+# OS
+.DS_Store
+Thumbs.db
+*.pem
+
+# Local env files
+.env
+.env*.local
+.env.*
+!.env.example
+
+# Typescript
+*.tsbuildinfo

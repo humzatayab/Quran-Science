@@ -27,6 +27,7 @@ import { TafsirSnippets } from '../components/TafsirSnippets';
 import { ObjectionsAccordion } from '../components/ObjectionsAccordion';
 import { UrduExplanationDropdown } from '../components/UrduExplanationDropdown';
 import { HealthDisclaimer } from '../components/HealthDisclaimer';
+import { TopicAudioPlayer } from '../components/TopicAudioPlayer';
 import { useBookmarks } from '../hooks/useBookmarks';
 import { APP_CONFIG } from '../config';
 
@@ -211,6 +212,13 @@ export const TopicDetail: React.FC = () => {
           {topic.summary.en}
         </p>
       </header>
+
+      {/* Interactive Story Audio Player */}
+      <TopicAudioPlayer
+        topicId={topic.id}
+        topicTitleEn={topic.title.en}
+        topicTitleUr={topic.title.ur}
+      />
 
       {/* Scientific Explanation Section */}
       <section className="p-5 sm:p-7 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark space-y-5 shadow-sm">

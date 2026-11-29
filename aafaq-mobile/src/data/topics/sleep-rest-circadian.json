@@ -1,0 +1,195 @@
+{
+  "id": "sleep-rest-circadian",
+  "slug": "sleep-rest-circadian",
+  "category": "medicine",
+  "evidenceType": "scientific",
+  "medicalDisclaimer": true,
+  "title": {
+    "en": "Physiology of Sleep: Rest, Renewal & Circadian Restoration",
+    "ur": "نیند کی فزیالوجی: سکون، دماغی صفائی اور سرکاڈین بحالی",
+    "ar": "فسيولوجيا النوم: الراحة والترميم الحيوي"
+  },
+  "summary": {
+    "en": "Quranic contemplation of sleep as 'Subat' (restoration, cessation of motor exertion, and bodily rest) and its profound alignment with modern neurobiological sleep cycles and glymphatic brain clearance.",
+    "ur": "قرآن مجید کا نیند کو 'سُبَاتاً' (تھکاوٹ دور کرنے اور قوتیں بحال کرنے کا ذریعہ) قرار دینا اور جدید نیورو سائنس میں گہری نیند کے دوران دماغ کی زہریلے مادوں سے صفائی اور جسمانی بحالی کے سائنسی حقائق۔"
+  },
+  "scienceExplanation": {
+    "en": "In neurobiology and sleep physiology, sleep is not a passive absence of wakefulness, but an active, highly regulated metabolic state essential for mammalian survival. In classical Arabic, the word 'Subat' (سُبَات) signifies both the cessation of voluntary physical motion and the restoration of bodily vitality. During non-rapid eye movement (NREM) slow-wave sleep, the brain activates the glymphatic system—a macroscopic waste clearance network that increases interstitial space by 60%, allowing cerebrospinal fluid to flush out accumulated neurotoxic metabolic byproducts such as beta-amyloid and tau proteins. Simultaneously, systemic blood pressure drops, cellular protein synthesis accelerates, and the endocrine system secretes human growth hormone for tissue repair, confirming sleep as an indispensable biological restoration mechanism.",
+    "ur": "اعصابی سائنس اور فزیالوجی میں نیند کوئی غیر فعال بے ہوشی نہیں بلکہ ایک منظم حیاتیاتی عمل ہے۔ عربی زبان میں لفظ 'سُبَات' کا مطلب تھکاوٹ دور کرنے، حرکات کو روکنے اور کھوئی ہوئی توانائی کو بحال کرنے کے ہیں۔ گہری نیند کے دوران انسانی دماغ میں 'گلمفیٹک سسٹم' متحرک ہو جاتا ہے جو دماغ کے خلیات کے درمیان موجود زہریلے کیمیائی کچرے (بیٹا امائلائیڈ وغیرہ) کو دھو کر باہر نکالتا ہے۔ اس کے ساتھ بلڈ پریشر معتدل ہوتا ہے، پٹھے خود کو بحال کرتے ہیں اور گروتھ ہارمونز کے اخراج سے جسمانی شکست و ریخت کی مرمت ہوتی ہے۔"
+  },
+  "confidenceNotes": {
+    "en": "The Quran describes sleep phenomenologically as an experiential blessing of rest, physiological disengagement, and a profound sign of mortality and revival. It does not provide medical electroencephalogram (EEG) waveforms or biochemical equations, but its identification of sleep as restorative 'Subat' harmonizes completely with modern sleep medicine.",
+    "ur": "قرآن مجید نیند کو ایک الٰہی نعمت، تھکن سے نجات اور موت و حیات کے ادراک کی نشانی کے طور پر پیش کرتا ہے۔ اس سے لیبارٹری کی ای ای جی (EEG) ویوز یا کیمیائی مساواتیں اخذ کرنے کے بجائے اس کے اصل مقصد یعنی نیند کو جسم و روح کی 'بحالی کا ضامن' سمجھنا چاہیے۔"
+  },
+  "discovery": [
+    {
+      "scientist": "Maiken Nedergaard & Lulu Xie (Neuroscientists)",
+      "year": 2013,
+      "institution": "University of Rochester Medical Center",
+      "description": {
+        "en": "Discovered that the glymphatic waste-clearance system in the brain functions primarily during sleep, clearing neurotoxic metabolites that accumulate during waking hours.",
+        "ur": "دریافت کیا کہ گہری نیند کے دوران دماغ کا صفائی کا خودکار نظام جاگ اٹھتا ہے اور بیداری کے دوران جمع ہونے والے زہریلے پروٹینز کو صاف کرتا ہے۔"
+      },
+      "sourceTitle": "Xie, L., et al., & Nedergaard, M. (2013). Sleep Drives Metabolite Clearance from the Adult Brain. Science, 342(6156), 373-377"
+    },
+    {
+      "scientist": "Nathaniel Kleitman & Eugene Aserinsky (Pioneers of Sleep Research)",
+      "year": 1953,
+      "institution": "University of Chicago",
+      "description": {
+        "en": "Discovered Rapid Eye Movement (REM) sleep and cyclical sleep architecture, proving that sleep involves active biological and restorative phases.",
+        "ur": "نیند کے دوران آنکھوں کی تیز حرکت (REM) اور نیند کے مختلف چکروں کو دریافت کر کے ثابت کیا کہ نیند ایک فعال بحالیاتی عمل ہے۔"
+      },
+      "sourceTitle": "Aserinsky, E., & Kleitman, N. (1953). Regularly Occurring Periods of Eye Motility, and Concomitant Phenomena, During Sleep. Science, 118(3062), 273-274"
+    }
+  ],
+  "ayat": [
+    {
+      "surah": 78,
+      "ayah": 9,
+      "relevance": {
+        "en": "Directly defines sleep as 'Subat' (a means of bodily rest, cessation of toil, and physiological rejuvenation).",
+        "ur": "نیند کو براہِ راست 'سُبَاتًا' قرار دیتا ہے، یعنی تھکن توڑنے، اعضاء کو سکون دینے اور جسمانی قوتیں بحال کرنے کا ذریعہ۔"
+      }
+    },
+    {
+      "surah": 30,
+      "ayah": 23,
+      "relevance": {
+        "en": "Highlights sleep by night and day alongside daytime economic pursuits as one of the great divine cosmic signs.",
+        "ur": "رات اور دن میں نیند کو اللہ تعالیٰ کی عظیم کائناتی نشانیوں اور انسانی ضرورتوں میں شمار فرماتا ہے۔"
+      }
+    },
+    {
+      "surah": 39,
+      "ayah": 42,
+      "relevance": {
+        "en": "Describes the suspension of conscious bodily awareness during sleep as an analogy for death and waking as resurrection.",
+        "ur": "نیند کے دوران حواس و شعور کے وقتی انقطاع کو موت اور پھر صبح بیداری کو قیامت کے دن دوبارہ جی اٹھنے کی دلیل بناتا ہے۔"
+      }
+    }
+  ],
+  "hadith": [],
+  "scholarlyNote": {
+    "en": "Linguistically, classical lexicographer Ibn Manzur in Lisan al-Arab notes that 'as-sabt' means cutting off or cessation (al-qat'). When applied to sleep, 'subat' means the cessation of motor exertion and fatigue so that the soul and body regain strength. Imam al-Raghib al-Isfahani explains that it is a condition wherein voluntary motion is arrested while vegetative life continues.",
+    "ur": "لسان العرب میں ابن منظور لکھتے ہیں کہ 'السبت' کا معنی کسی چیز کو روکنا یا منقطع کرنا ہے۔ نیند کو 'سُبَات' اس لیے کہا گیا کیونکہ یہ تھکن اور نقل و حرکت کو روک کر جسم کو آرام پہنچاتی ہے۔ امام راغب اصفہانی کے مطابق یہ وہ حالت ہے جس میں ارادی حرکات رک جاتی ہیں لیکن غیر ارادی حیات جاری رہتی ہے۔"
+  },
+  "interpretationStrength": "indicative",
+  "scienceStatus": "established",
+  "objections": [
+    {
+      "question": {
+        "en": "Is sleep not just an evolutionary accident of animals needing to hide in the dark?",
+        "ur": "کیا نیند محض جانوروں کے رات کے اندھیرے میں چھپنے کی ایک ارتقائی مجبوری نہیں؟"
+      },
+      "response": {
+        "en": "Neurobiologists agree sleep carries immense evolutionary vulnerability (prey animals can be attacked while asleep). The fact that sleep has been preserved across all animal life proves it serves an irreplaceable, vital physiological restoration function (memory consolidation, cellular repair, metabolic detox).",
+        "ur": "سائنسدان واضح کرتے ہیں کہ نیند میں جانوروں پر شکاریوں کے حملے کا شدید خطرہ ہوتا ہے۔ اس خطرے کے باوجود اگر تمام جانوروں میں نیند کی ضرورت باقی ہے تو یہ اس بات کا ثبوت ہے کہ نیند کے بغیر دماغ اور اعصاب کا زندہ رہنا حیاتیاتی طور پر ناممکن ہے۔"
+      }
+    },
+    {
+      "question": {
+        "en": "Does modern artificial lighting contradict the Quranic mention of night for sleep?",
+        "ur": "کیا موجودہ دور کی مصنوعی روشنی رات کو سونے کی قرآنی ترغیب کے برعکس انسان پر اثر انداز نہیں ہوتی؟"
+      },
+      "response": {
+        "en": "On the contrary; modern circadian science demonstrates that excessive blue light at night suppresses melatonin secretion, disrupting sleep architecture and increasing risks of metabolic and cognitive disorders, validating the wisdom of aligning sleep with natural darkness.",
+        "ur": "اس کے برعکس جدید سائنس تصدیق کرتی ہے کہ رات کو نیلی اور مصنوعی روشنی سے میلاٹونن ہارمون رک جاتا ہے جس سے بے خوابی، ڈیپریشن اور دل کے امراض پیدا ہوتے ہیں، جو اس بات کا ثبوت ہے کہ رات کے اندھیرے میں سونا ہی انسانی فطرت کے موافق ہے۔"
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "sl-q1",
+      "question": {
+        "en": "What does the Arabic word 'Subat' (سُبَاتًا) in Surah an-Naba (78:9) linguistically signify?",
+        "ur": "سورۃ النبأ (78:9) میں لفظ 'سُبَاتاً' کا لغوی اور تفسیری مفہوم کیا ہے؟"
+      },
+      "options": [
+        {
+          "en": "Cessation of bodily motion and toil for restorative physical rest",
+          "ur": "تھکن دور کرنے، حرکات کو روکنے اور جسمانی بحالی کے لیے آرام"
+        },
+        {
+          "en": "Eternal destruction",
+          "ur": "ہمیشہ کی بربادی"
+        },
+        {
+          "en": "Continuous vigorous running",
+          "ur": "مسلسل تیز دوڑنا"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "'Subat' means cutting off conscious fatigue and physical exertion so that body and mind can regenerate.",
+        "ur": "سُبات سے مراد تھکاوٹ کو کاٹنا اور اعصاب و جسم کو نئی طاقت فراہم کرنا ہے۔"
+      }
+    },
+    {
+      "id": "sl-q2",
+      "question": {
+        "en": "Which brain waste-clearance network operates primarily during slow-wave sleep to flush out toxic proteins like beta-amyloid?",
+        "ur": "گہری نیند کے دوران دماغ میں زہریلے پروٹینز کو صاف کرنے والے کس نظام کی سرگرمی میں 60 فیصد اضافہ ہو جاتا ہے؟"
+      },
+      "options": [
+        {
+          "en": "The Glymphatic System (گلمفیٹک سسٹم)",
+          "ur": "گلمفیٹک سسٹم (Glymphatic System)"
+        },
+        {
+          "en": "The Digestive Stomach Acid",
+          "ur": "معدے کا تیزاب"
+        },
+        {
+          "en": "Bone marrow calcification",
+          "ur": "ہڈیوں کا گودا"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "Discovered by Nedergaard et al. in 2013, the glymphatic system clears metabolic toxins from the brain primarily during sleep.",
+        "ur": "سائنسدانوں نے دریافت کیا کہ گلمفیٹک نظام نیند کے دوران دماغ کے خلیات کے زہریلے کیمیکلز کو صاف کرتا ہے۔"
+      }
+    },
+    {
+      "id": "sl-q3",
+      "question": {
+        "en": "In Surah az-Zumar (39:42), what spiritual and cognitive analogy is drawn from the state of sleep?",
+        "ur": "سورۃ الزمر (39:42) میں نیند کی حالت سے کون سی روحانی و عقلی دلیل دی گئی ہے؟"
+      },
+      "options": [
+        {
+          "en": "An analogy for death and resurrection (the soul's temporary withdrawal and restoration)",
+          "ur": "موت اور قیامت کے دن دوبارہ جی اٹھنے کی دلیل (روح کا عارضی انقطاع اور واپسی)"
+        },
+        {
+          "en": "That humans never wake up",
+          "ur": "یہ کہ انسان کبھی دوبارہ نہیں جاگتے"
+        },
+        {
+          "en": "That dreams predict the lottery",
+          "ur": "یہ کہ خواب لاٹری کا نمبر بتاتے ہیں"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "en": "The ayah uses the nightly withdrawal and morning return of conscious awareness as an undeniable analogy for resurrection.",
+        "ur": "قرآن مجید روزانہ سونے اور جاگنے کو موت کے بعد زندہ ہونے کی روشن مثال کے طور پر پیش کرتا ہے۔"
+      }
+    }
+  ],
+  "tags": [
+    "medicine",
+    "neuroscience",
+    "sleep",
+    "circadian-rhythm",
+    "glymphatic-system",
+    "rest"
+  ],
+  "learningPathIds": [
+    "human-body"
+  ],
+  "relatedTopicIds": [
+    "auditory-before-visual-development"
+  ]
+}

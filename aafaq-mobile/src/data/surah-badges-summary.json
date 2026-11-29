@@ -1,0 +1,833 @@
+[
+  {
+    "surah": 1,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 2,
+    "badgeTypes": [
+      "prophet",
+      "dua",
+      "law",
+      "virtue",
+      "science"
+    ],
+    "prophetNames": [
+      "Adam (آدم)"
+    ],
+    "totalBadges": 10
+  },
+  {
+    "surah": 3,
+    "badgeTypes": [
+      "event",
+      "dua",
+      "nature-sign"
+    ],
+    "prophetNames": [],
+    "totalBadges": 3
+  },
+  {
+    "surah": 4,
+    "badgeTypes": [
+      "law",
+      "science"
+    ],
+    "prophetNames": [],
+    "totalBadges": 4
+  },
+  {
+    "surah": 5,
+    "badgeTypes": [
+      "law"
+    ],
+    "prophetNames": [],
+    "totalBadges": 1
+  },
+  {
+    "surah": 6,
+    "badgeTypes": [
+      "science"
+    ],
+    "prophetNames": [],
+    "totalBadges": 3
+  },
+  {
+    "surah": 7,
+    "badgeTypes": [
+      "sajdah"
+    ],
+    "prophetNames": [],
+    "totalBadges": 1
+  },
+  {
+    "surah": 8,
+    "badgeTypes": [
+      "event"
+    ],
+    "prophetNames": [],
+    "totalBadges": 1
+  },
+  {
+    "surah": 9,
+    "badgeTypes": [
+      "event",
+      "law",
+      "science"
+    ],
+    "prophetNames": [],
+    "totalBadges": 3
+  },
+  {
+    "surah": 10,
+    "badgeTypes": [
+      "science"
+    ],
+    "prophetNames": [],
+    "totalBadges": 1
+  },
+  {
+    "surah": 11,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 12,
+    "badgeTypes": [
+      "prophet"
+    ],
+    "prophetNames": [
+      "Yusuf (Joseph / يوسف)"
+    ],
+    "totalBadges": 1
+  },
+  {
+    "surah": 13,
+    "badgeTypes": [
+      "sajdah",
+      "science"
+    ],
+    "prophetNames": [],
+    "totalBadges": 2
+  },
+  {
+    "surah": 14,
+    "badgeTypes": [
+      "prophet"
+    ],
+    "prophetNames": [
+      "Ibrahim (Abraham / إبراهيم)"
+    ],
+    "totalBadges": 1
+  },
+  {
+    "surah": 15,
+    "badgeTypes": [
+      "science"
+    ],
+    "prophetNames": [],
+    "totalBadges": 1
+  },
+  {
+    "surah": 16,
+    "badgeTypes": [
+      "sajdah",
+      "science"
+    ],
+    "prophetNames": [],
+    "totalBadges": 5
+  },
+  {
+    "surah": 17,
+    "badgeTypes": [
+      "sajdah",
+      "event",
+      "dua"
+    ],
+    "prophetNames": [],
+    "totalBadges": 3
+  },
+  {
+    "surah": 18,
+    "badgeTypes": [
+      "virtue",
+      "story",
+      "parable"
+    ],
+    "prophetNames": [],
+    "totalBadges": 5
+  },
+  {
+    "surah": 19,
+    "badgeTypes": [
+      "sajdah",
+      "prophet"
+    ],
+    "prophetNames": [
+      "Isa (Jesus / عيسى)"
+    ],
+    "totalBadges": 2
+  },
+  {
+    "surah": 20,
+    "badgeTypes": [
+      "dua"
+    ],
+    "prophetNames": [],
+    "totalBadges": 2
+  },
+  {
+    "surah": 21,
+    "badgeTypes": [
+      "prophet",
+      "dua",
+      "science"
+    ],
+    "prophetNames": [
+      "Dawud & Sulayman (داود وسليمان)",
+      "Yunus (Jonah / يونس)"
+    ],
+    "totalBadges": 8
+  },
+  {
+    "surah": 22,
+    "badgeTypes": [
+      "sajdah",
+      "parable",
+      "science"
+    ],
+    "prophetNames": [],
+    "totalBadges": 4
+  },
+  {
+    "surah": 23,
+    "badgeTypes": [
+      "science"
+    ],
+    "prophetNames": [],
+    "totalBadges": 4
+  },
+  {
+    "surah": 24,
+    "badgeTypes": [
+      "parable",
+      "science"
+    ],
+    "prophetNames": [],
+    "totalBadges": 4
+  },
+  {
+    "surah": 25,
+    "badgeTypes": [
+      "sajdah",
+      "dua",
+      "science"
+    ],
+    "prophetNames": [],
+    "totalBadges": 3
+  },
+  {
+    "surah": 26,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 27,
+    "badgeTypes": [
+      "sajdah"
+    ],
+    "prophetNames": [],
+    "totalBadges": 1
+  },
+  {
+    "surah": 28,
+    "badgeTypes": [
+      "prophet",
+      "story"
+    ],
+    "prophetNames": [
+      "Musa (Moses / موسى)"
+    ],
+    "totalBadges": 2
+  },
+  {
+    "surah": 29,
+    "badgeTypes": [
+      "parable"
+    ],
+    "prophetNames": [],
+    "totalBadges": 1
+  },
+  {
+    "surah": 30,
+    "badgeTypes": [
+      "nature-sign",
+      "science"
+    ],
+    "prophetNames": [],
+    "totalBadges": 7
+  },
+  {
+    "surah": 31,
+    "badgeTypes": [
+      "story"
+    ],
+    "prophetNames": [],
+    "totalBadges": 1
+  },
+  {
+    "surah": 32,
+    "badgeTypes": [
+      "sajdah",
+      "science"
+    ],
+    "prophetNames": [],
+    "totalBadges": 2
+  },
+  {
+    "surah": 33,
+    "badgeTypes": [
+      "prophet",
+      "event"
+    ],
+    "prophetNames": [
+      "Muhammad (محمد ﷺ)"
+    ],
+    "totalBadges": 2
+  },
+  {
+    "surah": 34,
+    "badgeTypes": [
+      "science"
+    ],
+    "prophetNames": [],
+    "totalBadges": 2
+  },
+  {
+    "surah": 35,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 36,
+    "badgeTypes": [
+      "science"
+    ],
+    "prophetNames": [],
+    "totalBadges": 3
+  },
+  {
+    "surah": 37,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 38,
+    "badgeTypes": [
+      "sajdah"
+    ],
+    "prophetNames": [],
+    "totalBadges": 1
+  },
+  {
+    "surah": 39,
+    "badgeTypes": [
+      "science"
+    ],
+    "prophetNames": [],
+    "totalBadges": 2
+  },
+  {
+    "surah": 40,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 41,
+    "badgeTypes": [
+      "sajdah",
+      "science"
+    ],
+    "prophetNames": [],
+    "totalBadges": 2
+  },
+  {
+    "surah": 42,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 43,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 44,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 45,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 46,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 47,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 48,
+    "badgeTypes": [
+      "event"
+    ],
+    "prophetNames": [],
+    "totalBadges": 1
+  },
+  {
+    "surah": 49,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 50,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 51,
+    "badgeTypes": [
+      "science"
+    ],
+    "prophetNames": [],
+    "totalBadges": 2
+  },
+  {
+    "surah": 52,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 53,
+    "badgeTypes": [
+      "sajdah"
+    ],
+    "prophetNames": [],
+    "totalBadges": 1
+  },
+  {
+    "surah": 54,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 55,
+    "badgeTypes": [
+      "akhirat",
+      "science"
+    ],
+    "prophetNames": [],
+    "totalBadges": 6
+  },
+  {
+    "surah": 56,
+    "badgeTypes": [
+      "akhirat"
+    ],
+    "prophetNames": [],
+    "totalBadges": 1
+  },
+  {
+    "surah": 57,
+    "badgeTypes": [
+      "science"
+    ],
+    "prophetNames": [],
+    "totalBadges": 1
+  },
+  {
+    "surah": 58,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 59,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 60,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 61,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 62,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 63,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 64,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 65,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 66,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 67,
+    "badgeTypes": [
+      "virtue"
+    ],
+    "prophetNames": [],
+    "totalBadges": 1
+  },
+  {
+    "surah": 68,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 69,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 70,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 71,
+    "badgeTypes": [
+      "prophet"
+    ],
+    "prophetNames": [
+      "Nuh (Noah / نوح)"
+    ],
+    "totalBadges": 1
+  },
+  {
+    "surah": 72,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 73,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 74,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 75,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 76,
+    "badgeTypes": [
+      "science"
+    ],
+    "prophetNames": [],
+    "totalBadges": 1
+  },
+  {
+    "surah": 77,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 78,
+    "badgeTypes": [
+      "science"
+    ],
+    "prophetNames": [],
+    "totalBadges": 3
+  },
+  {
+    "surah": 79,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 80,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 81,
+    "badgeTypes": [
+      "akhirat"
+    ],
+    "prophetNames": [],
+    "totalBadges": 1
+  },
+  {
+    "surah": 82,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 83,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 84,
+    "badgeTypes": [
+      "sajdah"
+    ],
+    "prophetNames": [],
+    "totalBadges": 1
+  },
+  {
+    "surah": 85,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 86,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 87,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 88,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 89,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 90,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 91,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 92,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 93,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 94,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 95,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 96,
+    "badgeTypes": [
+      "sajdah",
+      "science"
+    ],
+    "prophetNames": [],
+    "totalBadges": 3
+  },
+  {
+    "surah": 97,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 98,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 99,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 100,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 101,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 102,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 103,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 104,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 105,
+    "badgeTypes": [
+      "event"
+    ],
+    "prophetNames": [],
+    "totalBadges": 1
+  },
+  {
+    "surah": 106,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 107,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 108,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 109,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 110,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 111,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 112,
+    "badgeTypes": [
+      "virtue"
+    ],
+    "prophetNames": [],
+    "totalBadges": 1
+  },
+  {
+    "surah": 113,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  },
+  {
+    "surah": 114,
+    "badgeTypes": [],
+    "prophetNames": [],
+    "totalBadges": 0
+  }
+]
