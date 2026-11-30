@@ -4,6 +4,7 @@ import quranUrData from '../data/quran/quran-ur.json';
 import surahsData from '../data/quran/surahs.json';
 import categoriesData from '../data/categories.json';
 import hadithData from '../data/hadith/hadith-data.json';
+import duasData from '../data/duas.json';
 
 import {
   Topic,
@@ -14,6 +15,7 @@ import {
   CategoryMeta,
   CategoryId,
   LearningPath,
+  DuaItem,
 } from '../types';
 
 // Data-driven dynamic imports via Vite for 100% offline access
@@ -199,3 +201,28 @@ export function getLearningPath(idOrSlug: string): LearningPath | undefined {
 export function getTopicLearningPaths(topicId: string): LearningPath[] {
   return learningPathsList.filter((p) => p.topicIds.includes(topicId));
 }
+
+const allDuasList = duasData as DuaItem[];
+
+/**
+ * Get all verified authentic Islamic Duas
+ */
+export function getAllDuas(): DuaItem[] {
+  return allDuasList;
+}
+
+/**
+ * Get a specific Dua by slug or ID
+ */
+export function getDuaBySlug(slugOrId: string): DuaItem | undefined {
+  return allDuasList.find((d) => d.slug === slugOrId || d.id === slugOrId);
+}
+
+/**
+ * Get Duas by category
+ */
+export function getDuasByCategory(category: string): DuaItem[] {
+  if (category === 'all') return allDuasList;
+  return allDuasList.filter((d) => d.category === category);
+}
+

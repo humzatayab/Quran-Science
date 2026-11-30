@@ -1,0 +1,1165 @@
+[
+  {
+    "id": "dua-travel",
+    "slug": "safar-ki-dua",
+    "category": "travel",
+    "title": {
+      "en": "Dua for Travel & Journey",
+      "ur": "سفر کی مسنون دعا",
+      "romanUr": "Safar aur Sawari ki Dua"
+    },
+    "arabic": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ ، وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ",
+    "transliteration": "Subhana-llazi sakh-khara lana haza wa ma kunna lahu muqrinin, wa inna ila Rabbina lamunqalibun",
+    "translation": {
+      "en": "Glory be to Him Who has subjected this to us, whereas we had not the strength to control it by ourselves, and indeed to our Lord we shall return.",
+      "ur": "پاک ہے وہ ذات جس نے اس (سواری) کو ہمارے تابع کر دیا حالانکہ ہم اسے قابو میں لانے والے نہ تھے، اور یقیناً ہم اپنے رب کی طرف ہی لوٹ کر جانے والے ہیں۔",
+      "romanUr": "Paak hai wo Zaat jis ne is sawari ko hamare tabe kar diya halankay hum isay qabu karne wale na thay, aur yaqeenan hum apnay Rab ki taraf hi lout kar janay walay hain."
+    },
+    "source": {
+      "type": "both",
+      "reference": "Surah Az-Zukhruf (43:13-14) & Sahih Muslim 1342",
+      "surah": 43,
+      "ayah": 13,
+      "collection": "Sahih Muslim",
+      "hadithNumber": "1342",
+      "grade": "Sahih",
+      "context": {
+        "en": "Narrated by Abdullah ibn Umar (RA): When the Messenger of Allah ﷺ mounted his camel for a journey, he would say 'Allahu Akbar' thrice, and then recite this supplication.",
+        "ur": "حضرت عبداللہ بن عمرؓ سے روایت ہے کہ رسول اللہ ﷺ جب سفر کے لیے اپنی اونٹنی پر سوار ہوتے تو تین مرتبہ 'اللہ اکبر' کہتے اور پھر یہ دعا پڑھتے۔",
+        "romanUr": "Hazrat Abdullah bin Umar (RA) se riwayat hai ke Rasool Allah ﷺ jab safar ke liye sawari par sawar hotay to teen dafa 'Allahu Akbar' kehtay aur phir ye dua parhtay."
+      }
+    },
+    "hikmat": {
+      "purpose": {
+        "en": "To instill deep humility and eradicate arrogance while traveling. A human realizes that high-speed vehicles and beasts are purely under Allah's subjugation, and every journey reminds a believer of the final journey back to Allah.",
+        "ur": "سفر کے آغاز میں تکبر کا خاتمہ اور عاجزی کا اعتراف۔ انسان کو احساس ہوتا ہے کہ تیز رفتار سواریاں اور جانور صرف اللہ کے فضل سے اس کے تابع ہیں، اور یہ سفر انسان کو موت اور آخرت کے آخری سفر کی یاد دلاتا ہے۔",
+        "romanUr": "Safar ke aaghaz me takabbur ka khatma aur aajzi ka aitraaf. Insaan ko ehsaas hota hai ke tez raftaar sawariyan aur gaariyan sirf Allah ke fazal se qabu me hain, aur har dunya ka safar aakhirat ke aakhri safar ki yaad dilata hai."
+      },
+      "benefits": [
+        {
+          "en": "Divine safety from road accidents, breakdowns, and unseen road hazards.",
+          "ur": "سڑک کے حادثات، سواری کی خرابی اور سفر کی ناگہانی آفات سے اللہ کی پناہ۔",
+          "romanUr": "Sadak ke haadsaat, sawari ki kharabi aur achanak aafat se hifazat-e-illahi."
+        },
+        {
+          "en": "Protection of belongings, wealth, and family left behind during the travel.",
+          "ur": "سفر کے دوران پیچھے رہ جانے والے اہل و عیال اور مال کی حفاظت۔",
+          "romanUr": "Safar ke dauran peeche reh jane walay ghar walon aur maal ki hifazat."
+        },
+        {
+          "en": "Peace of mind and barakah throughout the itinerary until safe return.",
+          "ur": "دل کا سکون اور واپسی تک سفر کے ہر مرحلے میں خیر و برکت۔",
+          "romanUr": "Dil ka sukoon aur wapsi tak safar ke har marhalay me barkat."
+        }
+      ],
+      "timing": {
+        "en": "Recited once upon sitting or mounting any vehicle (car, airplane, train, boat, or bike).",
+        "ur": "کسی بھی سواری (کار، ہوائی جہاز، ٹرین، موٹرسائیکل) پر بیٹھتے وقت ایک مرتبہ۔",
+        "romanUr": "Kisi bhi sawari (car, airplane, train, motorcycle) par baithte waqt aik martaba."
+      }
+    }
+  },
+  {
+    "id": "dua-before-eating",
+    "slug": "khane-se-pehle-ki-dua",
+    "category": "daily",
+    "title": {
+      "en": "Dua Before Eating Food",
+      "ur": "کھانا کھانے سے پہلے کی مسنون دعا",
+      "romanUr": "Khana Khane se Pehle ki Dua"
+    },
+    "arabic": "بِسْمِ اللَّهِ وَعَلَى بَرَكَةِ اللَّهِ",
+    "transliteration": "Bismillahi wa 'ala barakatillah",
+    "translation": {
+      "en": "In the name of Allah, and with the blessings of Allah.",
+      "ur": "اللہ کے نام سے شروع اور اللہ ہی کی برکت پر۔",
+      "romanUr": "Allah ke naam se shuru aur Allah hi ki barkat par."
+    },
+    "source": {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 5376 & Sunan Abi Dawud 3767",
+      "collection": "Sahih al-Bukhari",
+      "hadithNumber": "5376",
+      "grade": "Sahih",
+      "context": {
+        "en": "The Prophet ﷺ said to Umar ibn Abi Salama (RA): 'Say Bismillah, eat with your right hand, and eat from what is near you.'",
+        "ur": "رسول اللہ ﷺ نے حضرت عمر بن ابی سلمہؓ کو نصیحت فرمائی: 'اللہ کا نام لو، دائیں ہاتھ سے کھاؤ اور اپنے سامنے سے کھاؤ۔'",
+        "romanUr": "Rasool Allah ﷺ ne Hazrat Umar bin Abi Salama (RA) se farmaya: 'Allah ka naam lo, dayen haath se khao, aur apnay aagay se khao.'"
+      }
+    },
+    "hikmat": {
+      "purpose": {
+        "en": "To dedicate sustenance to the Creator and deny the devil access to the meal. Eating becomes an act of worship rather than mere biological consumption.",
+        "ur": "رزق کے وقت خالق کا شکر ادا کرنا اور شیطان کو کھانے میں حصہ دار بننے سے روکنا۔ اس طرح کھانا محض پیٹ بھرنے کی بجائے عبادت بن جاتا ہے۔",
+        "romanUr": "Rizq ke waqt Khaliq ka shukr ada karna aur shaitan ko khanay me shamil hone se rokna. Is tarah khana aam aadat ki bajaye ibadat ban jata hai."
+      },
+      "benefits": [
+        {
+          "en": "Prevents Shaytan from sharing or diminishing the nutrition of your food.",
+          "ur": "شیطان کھانے میں شریک نہیں ہو سکتا اور نوالے سے محروم رہتا ہے۔",
+          "romanUr": "Shaitan khanay me shareek nahi ho sakta aur rizq me barkat aati hai."
+        },
+        {
+          "en": "Infuses supernatural Barakah into small quantities of food.",
+          "ur": "تھوڑے کھانے میں بھی غیر معمولی برکت اور سیری پیدا ہوتی ہے۔",
+          "romanUr": "Thoday khanay me bhi khoob barkat aur pait bharta hai."
+        },
+        {
+          "en": "Digestive health and mindfulness over what enters the body.",
+          "ur": "جسمانی صحت، ہاضمے کی بہتری اور لقمۂ حلال کی قدردانی۔",
+          "romanUr": "Jismani sehat, hazmay ki behtari aur luqma-e-halal ki qadardani."
+        }
+      ],
+      "timing": {
+        "en": "Recited immediately before the first bite or sip of water.",
+        "ur": "کھانے کا پہلا نوالہ توڑنے یا پانی کا گھونٹ پینے سے فوراً قبل۔",
+        "romanUr": "Khanay ka pehla luqma lene ya paani peenay se pehle."
+      }
+    }
+  },
+  {
+    "id": "dua-after-eating",
+    "slug": "khane-ke-baad-ki-dua",
+    "category": "daily",
+    "title": {
+      "en": "Dua After Finishing a Meal",
+      "ur": "کھانا کھانے کے بعد کی دعا",
+      "romanUr": "Khana Khane ke Baad ki Dua"
+    },
+    "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا وَجَعَلَنَا مِنَ الْمُسْلِمِينَ",
+    "transliteration": "Alhamdu lillahillazi at'amana wa saqana wa ja'alana minal-muslimin",
+    "translation": {
+      "en": "All praise is due to Allah Who has given us food and drink and made us among the Muslims.",
+      "ur": "تمام تعریفیں اس اللہ کے لیے ہیں جس نے ہمیں کھلایا، پلایا اور ہمیں مسلمانوں میں سے بنایا۔",
+      "romanUr": "Tamam tareefain us Allah ke liye hain jis ne hamein khilaya, pilaya aur hamein musalmanon me se banaya."
+    },
+    "source": {
+      "type": "hadith",
+      "reference": "Sunan Abi Dawud 3850 & Jami at-Tirmidhi 3457",
+      "collection": "Sunan Abi Dawud",
+      "hadithNumber": "3850",
+      "grade": "Hasan",
+      "context": {
+        "en": "Abu Sa'id al-Khudri (RA) narrated that whenever the Prophet ﷺ finished a meal, he praised Allah with this supplication.",
+        "ur": "حضرت ابو سعید خدریؓ سے روایت ہے کہ نبی کریم ﷺ جب کھانے سے فارغ ہوتے تو اللہ کا شکر اس دعا کے ساتھ ادا فرماتے تھے۔",
+        "romanUr": "Hazrat Abu Sa'eed Khudri (RA) se riwayat hai ke Nabi Kareem ﷺ jab khanay se farigh hotay to Allah ka shukr is dua se ada farmatay thay."
+      }
+    },
+    "hikmat": {
+      "purpose": {
+        "en": "Gratitude connects physical satisfaction with spiritual identity. It acknowledges that countless beings starve, while Allah showered His sustenance and Islam upon us.",
+        "ur": "جسمانی سیری کو روحانی شکرگزاری سے جوڑنا۔ انسان اعتراف کرتا ہے کہ دنیا میں لاکھوں لوگ بھوکے ہیں جبکہ اللہ نے ہمیں رزق اور اسلام دونوں نعمتوں سے نوازا۔",
+        "romanUr": "Jismani pait bharnay ko roohani shukr se jorna. Insaan aitraaf karta hai ke dunya me hazaron log bhookay hain jabkay Allah ne hamein rizq aur islam dono se nawaza."
+      },
+      "benefits": [
+        {
+          "en": "Forgiveness of past minor sins as promised in authentic narrations for thanking Allah after meals.",
+          "ur": "کھانے کے بعد اللہ کی حمد بیان کرنے پر پچھلے صغیرہ گناہوں کی معافی۔",
+          "romanUr": "Khanay ke baad Allah ki tareef karne par pichlay saghira gunahon ki bakhshish."
+        },
+        {
+          "en": "Safeguards against ungratefulness and digestive gluttony.",
+          "ur": "ناشکری، اسراف اور بے صبری سے حفاظت۔",
+          "romanUr": "Nashukri, israaf aur be-sabri se hifazat."
+        },
+        {
+          "en": "Continuance and increase of halal provisions in life.",
+          "ur": "رزق میں دوام اور برکت کا مسلسل اضافہ۔",
+          "romanUr": "Rizq me barkat aur aagay ke liye mazeed aasanian."
+        }
+      ],
+      "timing": {
+        "en": "Recited as soon as hands are washed or meal is finished.",
+        "ur": "کھانے سے فارغ ہو کر ہاتھ دھوتے یا دسترخوان اٹھاتے وقت۔",
+        "romanUr": "Khanay se farigh ho kar dastarkhwan se uthte waqt."
+      }
+    }
+  },
+  {
+    "id": "dua-before-sleeping",
+    "slug": "sone-se-pehle-ki-dua",
+    "category": "daily",
+    "title": {
+      "en": "Dua Before Sleeping",
+      "ur": "سوتے وقت کی مسنون دعا",
+      "romanUr": "Sone se Pehle ki Dua"
+    },
+    "arabic": "اللَّهُمَّ بِاسْمِكَ أَمُوتُ وَأَحْيَا",
+    "transliteration": "Allahumma bismika amutu wa ahya",
+    "translation": {
+      "en": "O Allah, in Your name I die and I live.",
+      "ur": "اے اللہ! تیرے ہی نام کے ساتھ میں مرتا ہوں اور جیتا ہوں۔",
+      "romanUr": "Aye Allah! Teray hi naam ke sath main marta hoon aur jeeta hoon."
+    },
+    "source": {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 6324 & Sahih Muslim 2711",
+      "collection": "Sahih al-Bukhari",
+      "hadithNumber": "6324",
+      "grade": "Sahih",
+      "context": {
+        "en": "Hudhaifah (RA) narrated: When the Prophet ﷺ went to his bed at night, he placed his right hand under his cheek and recited this supplication.",
+        "ur": "حضرت حذیفہؓ فرماتے ہیں کہ نبی کریم ﷺ جب رات کو اپنے بستر پر تشریف لاتے تو اپنا دایاں ہاتھ رخسار کے نیچے رکھتے اور یہ دعا پڑھتے۔",
+        "romanUr": "Hazrat Huzaifah (RA) farmatay hain ke Nabi Kareem ﷺ jab raat ko bistar par tashreef latay to apna dayen haath rukhsaar ke neechay rakhtay aur ye dua parhtay."
+      }
+    },
+    "hikmat": {
+      "purpose": {
+        "en": "Sleep is the minor death (Al-Wafat As-Sughra). Reciting this surrenders your consciousness to Allah, ensuring that if your soul is taken during the night, it departs in a state of Tawheed.",
+        "ur": "نیند دراصل موتِ صغریٰ ہے۔ انسان سونے سے پہلے اپنا نفس اور روح اللہ کے سپرد کرتا ہے تاکہ اگر نیند ہی میں جان نکل جائے تو آخری کلام توحید ہو۔",
+        "romanUr": "Neend dar-asal choti maut (Maut-e-Sughra) hai. Insaan sonay se pehle apni rooh Allah ke hawale karta hai taakay agar neend me jaan nikle to aakhri kalma tauheed ho."
+      },
+      "benefits": [
+        {
+          "en": "Guaranteed spiritual protection from nightmares and demonic disturbance during sleep.",
+          "ur": "ڈراؤنے خوابوں، شیطانی وسوسوں اور رات کی گھبراہٹ سے پناہ۔",
+          "romanUr": "Daraunay khawabon, shaitani waswaso aur be-chaini se hifazat."
+        },
+        {
+          "en": "If death occurs during the night, one dies upon the natural fitrah of Islam.",
+          "ur": "اگر نیند میں موت واقع ہو جائے تو خاتمہ بالخیر اور فطرتِ اسلام پر ہوتا ہے۔",
+          "romanUr": "Agar neend me inteqal ho jaye to khatma bil-khair aur iman par hota hai."
+        },
+        {
+          "en": "Deep, restful sleep free of anxiety and subconscious distress.",
+          "ur": "پرسکون نیند اور ذہنی تناؤ سے نجات۔",
+          "romanUr": "Pur-sukoon neend aur zehni dabao se nijaat."
+        }
+      ],
+      "timing": {
+        "en": "Recited while lying down on the right side in bed.",
+        "ur": "بستر پر دائیں کروٹ لیٹتے وقت۔",
+        "romanUr": "Bistar par dayen karwat lait-tay waqt."
+      }
+    }
+  },
+  {
+    "id": "dua-waking-up",
+    "slug": "neend-se-bedar-hone-ki-dua",
+    "category": "daily",
+    "title": {
+      "en": "Dua Upon Waking Up",
+      "ur": "نیند سے بیدار ہونے کی دعا",
+      "romanUr": "Neend se Bedar Hone ki Dua"
+    },
+    "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+    "transliteration": "Alhamdu lillahillazi ahyana ba'da ma amatana wa ilayhin-nushoor",
+    "translation": {
+      "en": "All praise is for Allah Who gave us life after having taken it from us, and unto Him is the resurrection.",
+      "ur": "تمام تعریفیں اللہ کے لیے ہیں جس نے ہمیں مارنے (سلانے) کے بعد دوبارہ زندگی بخشی اور اسی کی طرف لوٹ کر جانا ہے۔",
+      "romanUr": "Tamam tareefain Allah ke liye hain jis ne hamein marne (sulane) ke baad dobara zindagi bakhshi aur usi ki taraf lout kar jana hai."
+    },
+    "source": {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 6312 & Sahih Muslim 2711",
+      "collection": "Sahih al-Bukhari",
+      "hadithNumber": "6312",
+      "grade": "Sahih",
+      "context": {
+        "en": "Abu Dharr (RA) narrated that whenever the Messenger of Allah ﷺ woke up in the morning, he immediately recited this supplication.",
+        "ur": "حضرت ابو ذرؓ سے مروی ہے کہ نبی کریم ﷺ جب صبح بیدار ہوتے تو سب سے پہلے زبانِ مبارک سے یہ کلمات ادا فرماتے تھے۔",
+        "romanUr": "Hazrat Abu Zarr (RA) se riwayat hai ke Nabi Kareem ﷺ jab subah bedar hotay to sab se pehle zuban-e-mubarak se ye dua parhtay thay."
+      }
+    },
+    "hikmat": {
+      "purpose": {
+        "en": "To inaugurate the new day with instant gratitude for the gift of life and consciousness, and to remind oneself immediately of the Day of Resurrection (Nushoor).",
+        "ur": "نئے دن کی پہلی سانس کے ساتھ خالقِ کائنات کا شکر ادا کرنا اور خود کو یاد دلانا کہ جس طرح آج نیند سے اٹھے ہیں، اسی طرح ایک دن قبر سے زندہ ہو کر اٹھنا ہے۔",
+        "romanUr": "Naye din ki pehli saans ke sath Khaliq ka shukr ada karna aur khud ko yaad dilana ke jis tarah aaj neend se uthay hain, usi tarah aik din qabar se zinda ho kar Allah ke samnay uthna hai."
+      },
+      "benefits": [
+        {
+          "en": "Unties the first knot of Shaytan placed on the neck during sleep.",
+          "ur": "رات کو شیطان کی لگائی ہوئی پہلی گرہ کھل جاتی ہے اور سستی دور ہوتی ہے۔",
+          "romanUr": "Raat ko shaitan ki lagai hui girah khul jati hai aur susti door hoti hai."
+        },
+        {
+          "en": "Charges the mind with spiritual vigor, alertness, and positive energy for the day.",
+          "ur": "دن کا آغاز شکرگزاری، چستی اور روحانی توانائی کے ساتھ ہوتا ہے۔",
+          "romanUr": "Din ka aaghaz chusti, shukr aur roohani tawanai ke sath hota hai."
+        },
+        {
+          "en": "Aligns the believer's daily focus towards the eternal afterlife.",
+          "ur": "روزمرہ کے معمولات کو آخرت کی تیاری کی سمت میں ہم آہنگ رکھنا۔",
+          "romanUr": "Dunya ke kaamon ke sath sath aakhirat ki tayyari ka hosh rehta hai."
+        }
+      ],
+      "timing": {
+        "en": "Recited the very moment eyes open in the morning.",
+        "ur": "صبح آنکھ کھلتے ہی بستر سے اٹھنے سے قبل۔",
+        "romanUr": "Subah aankh khulte hi bistar se uthne se pehle."
+      }
+    }
+  },
+  {
+    "id": "dua-leaving-house",
+    "slug": "ghar-se-nikalne-ki-dua",
+    "category": "protection",
+    "title": {
+      "en": "Dua When Leaving the House",
+      "ur": "گھر سے نکلتے وقت کی دعا",
+      "romanUr": "Ghar se Nikalne ki Dua"
+    },
+    "arabic": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ ، وَلاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ",
+    "transliteration": "Bismillahi tawakkaltu 'alallahi, wa la hawla wa la quwwata illa billah",
+    "translation": {
+      "en": "In the name of Allah, I trust in Allah; there is no power and no strength except with Allah.",
+      "ur": "اللہ کے نام کے ساتھ، میں نے اللہ پر بھروسہ کیا، اور گناہوں سے بچنے اور نیکی کرنے کی طاقت صرف اللہ ہی کی طرف سے ہے۔",
+      "romanUr": "Allah ke naam ke sath, maine Allah par bharosa kiya, aur burai se bachne aur neki karne ki taqat sirf Allah hi ki taraf se hai."
+    },
+    "source": {
+      "type": "hadith",
+      "reference": "Sunan Abi Dawud 5095 & Jami at-Tirmidhi 3426",
+      "collection": "Sunan Abi Dawud",
+      "hadithNumber": "5095",
+      "grade": "Sahih",
+      "context": {
+        "en": "Anas ibn Malik (RA) reported that the Prophet ﷺ said: 'Whoever says upon leaving his house: Bismillahi tawakkaltu 'alallah... it is said to him: You are guided, defended, and protected, and the devils turn away from him.'",
+        "ur": "حضرت انسؓ سے روایت ہے کہ نبی ﷺ نے فرمایا: جو شخص گھر سے نکلتے وقت یہ کہے تو فرشتے کہتے ہیں: تجھے ہدایت دی گئی، تیری کفایت کی گئی اور تجھے بچا لیا گیا، اور شیطان اس سے دور بھاگ جاتا ہے۔",
+        "romanUr": "Hazrat Anas (RA) se riwayat hai ke Nabi ﷺ ne farmaya: Jo shakhs ghar se nikalte waqt ye dua parhay to farishtay kehte hain: Tujhe hidayat di gayi, teri kifayat ki gayi aur tujhe bacha liya gaya, aur shaitan us se door ho jata hai."
+      }
+    },
+    "hikmat": {
+      "purpose": {
+        "en": "To place oneself completely under Allah's protective custody before stepping into the external world filled with moral traps, dangerous drivers, deceivers, and unexpected calamities.",
+        "ur": "بیرونی دنیا کے فتنوں، حادثات، جھوٹ اور مکر و فریب میں داخل ہونے سے پہلے خود کو اللہ کی مکمل پناہ میں دے دینا اور توکل کا اعلان کرنا۔",
+        "romanUr": "Bairooni dunya ke fitno, haadsaat aur makar-o-fareb me daakhil hone se pehle khud ko Allah ki hifazat me de dena aur mukammal tawakkul ka izhaar karna."
+      },
+      "benefits": [
+        {
+          "en": "Angelic proclamation: 'You are guided, taken care of, and shielded.'",
+          "ur": "فرشتوں کی حفاظت اور اللہ تعالیٰ کی طرف سے کفایت کی بشارت۔",
+          "romanUr": "Farishton ka pehra aur Allah ki taraf se kafalat ki zamaanat."
+        },
+        {
+          "en": "One devil says to another: 'How can you overpower a man who has been guided, defended and protected?'",
+          "ur": "شیطان مایوس ہو کر دوسرے شیطان سے کہتا ہے: اس شخص پر تمہارا کوئی بس نہیں چل سکتا۔",
+          "romanUr": "Shaitan mayoos ho jata hai aur kehta hai ke is shakhs ko gumrah nahi kiya ja sakta."
+        },
+        {
+          "en": "Shield from street violence, car crashes, and fraudulent transactions.",
+          "ur": "راستے کے حادثات، چوری، دھوکے بازی اور اچانک مصیبتوں سے بچاؤ۔",
+          "romanUr": "Rastay ke haadsaat, chori, dhokay aur achanak musibat se bachao."
+        }
+      ],
+      "timing": {
+        "en": "Recited right as you cross the threshold of your doorway.",
+        "ur": "گھر کا دروازہ پار کر کے باہر قدم رکھتے وقت۔",
+        "romanUr": "Ghar ki chokhat se bahar qadam nikalte waqt."
+      }
+    }
+  },
+  {
+    "id": "dua-entering-house",
+    "slug": "ghar-me-dakhil-hone-ki-dua",
+    "category": "protection",
+    "title": {
+      "en": "Dua When Entering the House",
+      "ur": "گھر میں داخل ہوتے وقت کی دعا",
+      "romanUr": "Ghar me Dakhil Hone ki Dua"
+    },
+    "arabic": "بِسْمِ اللَّهِ وَلَجْنَا ، وَبِسْمِ اللَّهِ خَرَجْنَا ، وَعَلَى اللَّهِ رَبِّنَا تَوَكَّلْنَا",
+    "transliteration": "Bismillahi walajna, wa bismillahi kharajna, wa 'alallahi Rabbina tawakkalna",
+    "translation": {
+      "en": "In the name of Allah we enter, in the name of Allah we leave, and upon Allah our Lord we place our trust.",
+      "ur": "اللہ کے نام کے ساتھ ہم داخل ہوئے اور اللہ ہی کے نام کے ساتھ ہم نکلے، اور اپنے پروردگار اللہ ہی پر ہم نے بھروسہ کیا۔",
+      "romanUr": "Allah ke naam ke sath hum dakhil huay aur Allah hi ke naam ke sath hum niklay, aur apnay parwardigaar Allah hi par hum ne bharosa kiya."
+    },
+    "source": {
+      "type": "hadith",
+      "reference": "Sunan Abi Dawud 5096 & Sahih Muslim 2018",
+      "collection": "Sunan Abi Dawud",
+      "hadithNumber": "5096",
+      "grade": "Sahih",
+      "context": {
+        "en": "Jabir (RA) reported that the Prophet ﷺ said: 'When a man enters his house and mentions Allah's name upon entering and when eating, the devil says to his companions: You have no place to spend the night and no evening meal.'",
+        "ur": "حضرت جابرؓ سے روایت ہے کہ رسول اللہ ﷺ نے فرمایا: جب کوئی شخص گھر میں داخل ہوتے وقت اور کھانا کھاتے وقت اللہ کا نام لیتا ہے تو شیطان کہتا ہے: یہاں نہ تمہارے سونے کی جگہ ہے اور نہ رات کا کھانا۔",
+        "romanUr": "Hazrat Jabir (RA) se riwayat hai ke Rasool Allah ﷺ ne farmaya: Jab koi shakhs ghar me dakhil hotay waqt aur khana khatay waqt Allah ka naam leta hai to shaitan kehta hai: Yahan na tumharay sonay ki jagah hai aur na khana."
+      }
+    },
+    "hikmat": {
+      "purpose": {
+        "en": "To sanctify the domestic atmosphere and bar entry to negative demonic forces. Homes remain serene, marital disputes are minimized, and family members enjoy tranquility.",
+        "ur": "گھریلو فضا کو شیطانی اثرات سے پاک رکھنا۔ اس سے گھر میں سکون رہتا ہے، لڑائی جھگڑے اور بے برکتی ختم ہوتی ہے اور اہل خانہ میں محبت بڑھتی ہے۔",
+        "romanUr": "Ghar ke mahol ko shaitani asraat se paak rakhna. Is se ghar me sukoon rehta hai, larai jhagray khatam hotay hain aur aapas me mohabbat barhti hai."
+      },
+      "benefits": [
+        {
+          "en": "The devil is completely expelled from dwelling in the house overnight.",
+          "ur": "شیطان اور اس کے لشکر کا رات کو گھر میں قیام مکمل طور پر بند ہو جاتا ہے۔",
+          "romanUr": "Shaitan aur us ke sathiyon ka raat ko ghar me theharna band ho jata hai."
+        },
+        {
+          "en": "Deep peace, love, and protection from domestic discord and tension.",
+          "ur": "گھریلو ناچاقی، غصے اور بے سکونی سے تحفظ۔",
+          "romanUr": "Gharelu larai, gusse aur be-sukooni se hifazat."
+        },
+        {
+          "en": "Greeting the family with Salam brings angels into the living space.",
+          "ur": "ساتھ سلام کرنے سے گھر میں فرشتوں کی آمد اور برکت کا نزول۔",
+          "romanUr": "Dua ke baad Salam kehne se ghar me barkat aur farishton ka aana."
+        }
+      ],
+      "timing": {
+        "en": "Recited as you step inside your home, followed by saying Salam.",
+        "ur": "گھر کا دروازہ کھول کر اندر داخل ہوتے وقت، اور داخل ہو کر سلام کہیں۔",
+        "romanUr": "Ghar ka darwaza khol kar andar daakhil hotay waqt."
+      }
+    }
+  },
+  {
+    "id": "dua-entering-masjid",
+    "slug": "masjid-me-dakhil-hone-ki-dua",
+    "category": "daily",
+    "title": {
+      "en": "Dua When Entering the Mosque",
+      "ur": "مسجد میں داخل ہونے کی دعا",
+      "romanUr": "Masjid me Dakhil Hone ki Dua"
+    },
+    "arabic": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+    "transliteration": "Allahummaf-tah li abwaba rahmatik",
+    "translation": {
+      "en": "O Allah, open for me the gates of Your mercy.",
+      "ur": "اے اللہ! میرے لیے اپنی رحمت کے دروازے کھول دے۔",
+      "romanUr": "Aye Allah! Meray liye apni rehmat ke darwazay khol de."
+    },
+    "source": {
+      "type": "hadith",
+      "reference": "Sahih Muslim 713",
+      "collection": "Sahih Muslim",
+      "hadithNumber": "713",
+      "grade": "Sahih",
+      "context": {
+        "en": "Abu Humaid (or Abu Usaid) reported that the Prophet ﷺ said: 'When one of you enters the mosque, let him send blessings upon the Prophet ﷺ and then say: Allahummaf-tah li abwaba rahmatik.'",
+        "ur": "حضرت ابو حمیدؓ سے مروی ہے کہ نبی کریم ﷺ نے فرمایا: جب تم میں سے کوئی مسجد میں داخل ہو تو نبی ﷺ پر درود بھیجے اور پھر کہے: اے اللہ میرے لیے اپنی رحمت کے دروازے کھول دے۔",
+        "romanUr": "Hazrat Abu Humaid (RA) se riwayat hai ke Nabi ﷺ ne farmaya: Jab tum me se koi masjid me dakhil ho to durood bhejay aur phir ye dua parhay."
+      }
+    },
+    "hikmat": {
+      "purpose": {
+        "en": "The mosque is the sanctuary of divine mercy on earth. Stepping in with the right foot and asking for Rahmah primes the worshipper's heart to receive forgiveness, guidance, and spiritual elevation during prayer.",
+        "ur": "مسجد زمین پر اللہ کی رحمت کا گھر ہے۔ دایاں پاؤں اندر رکھ کر رحمت طلب کرنا دل کو عبادت، خشوع اور گناہوں کی بخشش کے لیے تیار کرتا ہے۔",
+        "romanUr": "Masjid zameen par Allah ki rehmat ka ghar hai. Dayen paon andar rakh kar rehmat mangna dil ko ibadat, khushoo aur maghfirat ke liye tayyar karta hai."
+      },
+      "benefits": [
+        {
+          "en": "Immediate influx of spiritual tranquility and focus in Salah.",
+          "ur": "نماز میں یکسوئی، خشوع و خضوع اور قلبی سکون کا حصول۔",
+          "romanUr": "Namaz me khushoo, dil ka thehrao aur dunya ke khayalaat se aazadi."
+        },
+        {
+          "en": "All prayer and recitation within the masjid receives multiplied reward.",
+          "ur": "مسجد میں گزارا گیا ہر لمحہ عبادت اور گناہوں کا کفارہ بن جاتا ہے۔",
+          "romanUr": "Masjid me bitaya gaya har lamha ibadat aur gunahon ka kaffara banta hai."
+        },
+        {
+          "en": "Angels pray for the worshipper as long as they remain in the mosque.",
+          "ur": "جب تک بندہ مسجد میں رہتا ہے، فرشتے اس کے لیے دعائے مغفرت کرتے رہتے ہیں۔",
+          "romanUr": "Jab tak banda masjid me baitha rehta hai, farishtay us ke liye maghfirat mangtay hain."
+        }
+      ],
+      "timing": {
+        "en": "Recited with the right foot entering the mosque gate.",
+        "ur": "دایاں پاؤں مسجد کی حدود میں داخل کرتے وقت۔",
+        "romanUr": "Dayen paon masjid me rakhtay waqt."
+      }
+    }
+  },
+  {
+    "id": "dua-exiting-masjid",
+    "slug": "masjid-se-nikalne-ki-dua",
+    "category": "daily",
+    "title": {
+      "en": "Dua When Leaving the Mosque",
+      "ur": "مسجد سے نکلتے وقت کی دعا",
+      "romanUr": "Masjid se Nikalne ki Dua"
+    },
+    "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ",
+    "transliteration": "Allahumma inni as'aluka min fadlik",
+    "translation": {
+      "en": "O Allah, I ask You from Your bounty and favor.",
+      "ur": "اے اللہ! میں تجھ سے تیرے فضل (اور حلال رزق) کا سوال کرتا ہوں۔",
+      "romanUr": "Aye Allah! Main tujh se teray fazal (aur halal rizq) ka sawal karta hoon."
+    },
+    "source": {
+      "type": "hadith",
+      "reference": "Sahih Muslim 713",
+      "collection": "Sahih Muslim",
+      "hadithNumber": "713",
+      "grade": "Sahih",
+      "context": {
+        "en": "The Messenger of Allah ﷺ instructed believers to step out of the mosque with their left foot and utter this supplication.",
+        "ur": "رسول اللہ ﷺ نے ہدایت فرمائی کہ جب مسجد سے نکلو تو بایاں پاؤں پہلے نکالو اور یہ دعا پڑھو۔",
+        "romanUr": "Rasool Allah ﷺ ne hidayat farmayi ke jab masjid se niklo to bayan paon pehle nikalo aur ye dua parho."
+      }
+    },
+    "hikmat": {
+      "purpose": {
+        "en": "In the Quran, 'Fadl' refers to lawful earnings and worldly blessings (as in Surah Jumu'ah: 'disperse in the land and seek the bounty of Allah'). After gathering spiritual Rahmah inside, the believer steps into the marketplace asking for halal wealth and success.",
+        "ur": "قرآن میں لفظ 'فضل' حلال روزی اور کاروبار میں برکت کے لیے آتا ہے۔ مسجد سے روحانی رحمت سمیٹنے کے بعد باہر آ کر حلال رزق اور فضل مانگنا دین و دنیا کا حسین امتزاج ہے۔",
+        "romanUr": "Quran me lafz 'Fazal' halal rizq aur kaarobaar me barkat ke liye aata hai. Masjid me rehmat lene ke baad bahar aakar halal rizq mangna deen aur dunya ka haseen nizam hai."
+      },
+      "benefits": [
+        {
+          "en": "Divine barakah in business deals, job responsibilities, and earnings.",
+          "ur": "کاروبار، نوکری اور حلال کمائی میں غیبی برکت کا نزول۔",
+          "romanUr": "Kaarobar, naukri aur halal kamai me ghaibi barkat."
+        },
+        {
+          "en": "Shields the heart from falling into deception or dishonest commerce.",
+          "ur": "بازار کے فتنوں، دھوکے بازی اور جھوٹی قسموں سے حفاظت۔",
+          "romanUr": "Bazaar ke fitno, dhokay bazi aur haram rizq se bachao."
+        },
+        {
+          "en": "Maintains the spiritual state acquired inside the masjid into daily labor.",
+          "ur": "مسجد کے اندر حاصل ہونے والے روحانی نور کو روزمرہ کے کاموں میں قائم رکھنا۔",
+          "romanUr": "Namaz ke noor ko dukan aur office ke kaamon me baqi rakhna."
+        }
+      ],
+      "timing": {
+        "en": "Recited as you step out of the mosque with your left foot.",
+        "ur": "بایاں پاؤں مسجد کے دروازے سے باہر نکالتے وقت۔",
+        "romanUr": "Bayan paon masjid ke darwazay se bahar nikalte waqt."
+      }
+    }
+  },
+  {
+    "id": "dua-yunus-distress",
+    "slug": "museebat-gham-aur-pareshani-ki-dua",
+    "category": "healing",
+    "title": {
+      "en": "Dua in Distress & Grief (Ayat-e-Kareema)",
+      "ur": "مصیبت، پریشانی اور غم دور کرنے کی دعا (آیتِ کریمہ)",
+      "romanUr": "Museebat aur Gham Door Karne ki Dua (Dua-e-Yunus)"
+    },
+    "arabic": "لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
+    "transliteration": "La ilaha illa Anta subhanaka inni kuntu minaz-zalimin",
+    "translation": {
+      "en": "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.",
+      "ur": "تیرے سوا کوئی معبود نہیں، تو پاک ہے، بے شک میں ہی قصورواروں میں سے تھا۔",
+      "romanUr": "Teray siwa koi mabood nahi, Tu paak hai, beshak main hi qasoorwaron me se tha."
+    },
+    "source": {
+      "type": "both",
+      "reference": "Surah Al-Anbiya (21:87) & Jami at-Tirmidhi 3505",
+      "surah": 21,
+      "ayah": 87,
+      "collection": "Jami at-Tirmidhi",
+      "hadithNumber": "3505",
+      "grade": "Sahih",
+      "context": {
+        "en": "The Prophet ﷺ said: 'The supplication of Dhun-Nun (Prophet Yunus) when he called upon Allah from the belly of the whale... No Muslim ever calls upon Allah with it for anything, but Allah will answer his prayer.'",
+        "ur": "رسول اللہ ﷺ نے فرمایا: مچھلی والے (حضرت یونسؑ) کی دعا جب انہوں نے مچھلی کے پیٹ میں مانگی تھی... کوئی بھی مسلمان کسی بھی مصیبت میں اس دعا کے ذریعے دعا کرے تو اللہ اس کی دعا ضرور قبول فرماتا ہے۔",
+        "romanUr": "Rasool Allah ﷺ ne farmaya: Hazrat Yunus (AS) ki dua jab unhon ne machli ke pait se mangi thi... Koi bhi musalman kisi bhi pareshani me is dua se mangay to Allah us ki dua zaroor qabool farmata hai."
+      }
+    },
+    "hikmat": {
+      "purpose": {
+        "en": "Combines the three ultimate keys of du'a: Absolute Tawheed (La ilaha illa Ant), Glorification of Allah (Subhanaka), and Humble Admission of Human Fault (Inni kuntu minaz-zalimin). It eliminates the ego and draws swift divine intervention.",
+        "ur": "یہ دعا دعا کے تین اہم ترین ارکان پر مشتمل ہے: خالص توحید، اللہ کی پاکی اور اپنے عجز و گناہ کا اعتراف۔ جب بندہ خود کو مٹا کر اللہ کی کبریائی مانتا ہے تو بند دروازے کھل جاتے ہیں۔",
+        "romanUr": "Is dua me teen ahem tareen cheezain hain: Khalis tauheed, Allah ki paaki aur apnay gunah ka aitraaf. Jab insaan apni anaa khatam kar ke Allah ke aagay jhookta hai to foran madad aati hai."
+      },
+      "benefits": [
+        {
+          "en": "Immediate release from overwhelming psychological anxiety, panic, and dark depression.",
+          "ur": "شدید پریشانی، گھبراہٹ، ڈپریشن اور مایوسی سے فوری نجات۔",
+          "romanUr": "Shadeed gham, depression aur be-basi se foran chhutkara."
+        },
+        {
+          "en": "Guaranteed divine relief from seemingly impossible or dead-end predicaments.",
+          "ur": "نا ممکن نظر آنے والے مسائل اور بند راستوں کا حل۔",
+          "romanUr": "Band raston ka khulna aur aisi jagah se madad jahan se guman bhi na ho."
+        },
+        {
+          "en": "Wipes away the spiritual blockage that prevents other supplications from being accepted.",
+          "ur": "گناہوں کی وہ رکاوٹیں جو دعاؤں کی قبولیت روکتی ہیں، دور ہو جاتی ہیں۔",
+          "romanUr": "Duaon ki qabooliat me rukaawat banne walay gunahon ki bakhshish."
+        }
+      ],
+      "timing": {
+        "en": "Recited frequently throughout the day during difficulties, illness, grief, or after Fard prayers.",
+        "ur": "کسی بھی مصیبت، دکھ، بیماری یا قانونی/مالی مشکل کے وقت کثرت کے ساتھ۔",
+        "romanUr": "Kisi bhi pareshani, bimari ya mushkil ke waqt kasrat se parhein."
+      }
+    }
+  },
+  {
+    "id": "dua-dunya-akhirat",
+    "slug": "dunya-o-akhirat-ki-bhalai-ki-dua",
+    "category": "quranic",
+    "title": {
+      "en": "Comprehensive Dua for Dunya & Akhirah",
+      "ur": "دنیا اور آخرت کی تمام بھلائیوں کی جامع دعا",
+      "romanUr": "Dunya aur Akhirat ki Bhalai ki Dua (Rabbana Atina)"
+    },
+    "arabic": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+    "transliteration": "Rabbana atina fid-dunya hasanatan wa fil-akhirati hasanatan wa qina 'azaban-nar",
+    "translation": {
+      "en": "Our Lord, give us in this world that which is good and in the Hereafter that which is good, and protect us from the punishment of the Fire.",
+      "ur": "اے ہمارے پروردگار! ہمیں دنیا میں بھی بھلائی عطا فرما اور آخرت میں بھی بھلائی عطا فرما، اور ہمیں دوزخ کے عذاب سے بچا۔",
+      "romanUr": "Aye hamare Parwardigaar! Hamein dunya me bhi bhalai ata farma aur aakhirat me bhi bhalai ata farma, aur hamein aag ke azaab se bacha."
+    },
+    "source": {
+      "type": "both",
+      "reference": "Surah Al-Baqarah (2:201) & Sahih al-Bukhari 4522",
+      "surah": 2,
+      "ayah": 201,
+      "collection": "Sahih al-Bukhari",
+      "hadithNumber": "4522",
+      "grade": "Sahih",
+      "context": {
+        "en": "Anas (RA) reported: 'The supplication most frequently recited by the Prophet ﷺ was: Rabbana atina fid-dunya hasanah...'",
+        "ur": "حضرت انسؓ فرماتے ہیں کہ رسول اللہ ﷺ کثرت سے جو دعا مانگا کرتے تھے وہ یہی تھی: 'رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً...'",
+        "romanUr": "Hazrat Anas (RA) farmatay hain ke Rasool Allah ﷺ sab se zyada jo dua manga kartay thay wo yahi dua thi."
+      }
+    },
+    "hikmat": {
+      "purpose": {
+        "en": "The most balanced prayer in existence. Islam does not preach monkhood or total worldly detachment; it asks for good in both realms: righteous spouse, halal income, good health, peace of mind in this world, and Jannah and salvation from Hell in the next.",
+        "ur": "سب سے جامع اور متوازن دعا۔ اسلام رہبانیت نہیں سکھاتا بلکہ دنیا کی خوبصورتی (حلال رزق، نیک شریک حیات، صحت، عزت) اور آخرت کی نجات (جنت اور دوزخ سے امان) دونوں کو یکجا کرتا ہے۔",
+        "romanUr": "Yeh sab se jamia aur balanced dua hai. Islam dunya ko chorne ka nahi kehta balkay dunya ki bhalai (halal kamai, naik biwi/shohar, sehat) aur aakhirat ki kamyabi (Jannat aur azaab se nijaat) dono mangnay ki taleem deta hai."
+      },
+      "benefits": [
+        {
+          "en": "Encompasses every single positive worldly need without greed or haram.",
+          "ur": "دنیا کی تمام جائز ضروریات، صحت، رزق اور خاندانی سکون کا احاطہ۔",
+          "romanUr": "Dunya ki har achi cheez (sehat, rizq, izzat) is aik dua me shamil hai."
+        },
+        {
+          "en": "Protects against eternal punishment and secures entry into Jannah.",
+          "ur": "جہنم کے ہولناک عذاب سے دائمی امان اور جنت کا پروانہ۔",
+          "romanUr": "Jahannum ki aag se bachao aur aakhirat ki aasaani."
+        },
+        {
+          "en": "Sunnah of the Prophet ﷺ during Tawaf between Rukn Yamani and Hajr Aswad.",
+          "ur": "طوافِ کعبہ میں رکنِ یمانی اور حجرِ اسود کے درمیان پڑھی جانے والی خاص مسنون دعا۔",
+          "romanUr": "Tawaf-e-Kaaba me Rukn Yamani aur Hajr-e-Aswad ke darmiyan parhi jane wali dua."
+        }
+      ],
+      "timing": {
+        "en": "Recited in every Salah before Salam, during Tawaf, and at the conclusion of all personal supplications.",
+        "ur": "ہر نماز کے آخری قعدہ میں درود کے بعد، طواف میں اور ہر دعا کے اختتام پر۔",
+        "romanUr": "Har namaz ke baad, tawaf me aur har dua ke aakhir me."
+      }
+    }
+  },
+  {
+    "id": "dua-sayyidul-istighfar",
+    "slug": "sayyid-ul-istighfar",
+    "category": "forgiveness",
+    "title": {
+      "en": "Sayyid-ul-Istighfar (Chief of Forgiveness)",
+      "ur": "سید الاستغفار (بخشش کی سب سے بڑی اور فضیلت والی دعا)",
+      "romanUr": "Sayyid-ul-Istighfar (Chief of Forgiveness)"
+    },
+    "arabic": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ ، خَلَقْتَنِي وَأَنَا عَبْدُكَ ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ ، وَأَبُوءُ لَكَ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+    "transliteration": "Allahumma Anta Rabbi la ilaha illa Ant, khalaqtani wa ana 'abduk, wa ana 'ala 'ahdika wa wa'dika mastata't, a'udhu bika min sharri ma sana't, abu'u laka bini'matika 'alayya, wa abu'u laka bidhanbi faghfir li fa-innahu la yaghfirudh-dhunuba illa Ant",
+    "translation": {
+      "en": "O Allah, You are my Lord, there is no deity except You. You created me and I am Your servant, and I abide by Your covenant and promise as best I can. I seek refuge in You from the evil of what I have done. I acknowledge before You Your blessings upon me, and I confess my sins to You, so forgive me, for none forgives sins except You.",
+      "ur": "اے اللہ! تو ہی میرا رب ہے، تیرے سوا کوئی معبود نہیں، تو نے ہی مجھے پیدا کیا اور میں تیرا ہی بندہ ہوں، اور میں اپنی طاقت کے مطابق تیرے عہد اور وعدے پر قائم ہوں۔ میں اپنے کیے کے شر سے تیری پناہ مانگتا ہوں، اپنے اوپر تیری نعمتوں کا اقرار کرتا ہوں اور اپنے گناہوں کا اعتراف کرتا ہوں، پس مجھے بخش دے کیونکہ تیرے سوا کوئی گناہوں کو معاف نہیں کر سکتا۔",
+      "romanUr": "Aye Allah! Tu hi mera Rab hai, Teray siwa koi mabood nahi, Tu ne hi mujhe paida kiya aur main Tera hi banda hoon, aur main apni taqat ke mutabiq Teray ehad aur waday par qaim hoon. Main apnay kiye ke shar se Teri panah mangta hoon, apnay upar Teri nematon ka iqrar karta hoon aur apnay gunahon ka aitraaf karta hoon, bas mujhe bakhsh de kyu ke Teray siwa koi gunahon ko maaf nahi kar sakta."
+    },
+    "source": {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 6306",
+      "collection": "Sahih al-Bukhari",
+      "hadithNumber": "6306",
+      "grade": "Sahih",
+      "context": {
+        "en": "Shaddad ibn Aws (RA) reported that the Prophet ﷺ said: 'The chief of prayers for forgiveness is... Whoever recites it during the day with firm faith and dies before evening, will be from the people of Paradise; and whoever recites it at night with firm faith and dies before morning, will be from the people of Paradise.'",
+        "ur": "شداد بن اوسؓ سے روایت ہے کہ نبی کریم ﷺ نے فرمایا: استغفار کے تمام کلمات کا سردار یہ دعا ہے... جو شخص یقین کے ساتھ دن کو یہ پڑھے اور شام سے پہلے فوت ہو جائے تو وہ اہل جنت میں سے ہے، اور جو رات کو پڑھے اور صبح سے پہلے فوت ہو جائے تو وہ اہل جنت میں سے ہے۔",
+        "romanUr": "Shaddad bin Aws (RA) se riwayat hai ke Nabi ﷺ ne farmaya: Istighfar ka sardar ye dua hai... Jo shakhs yaqeen ke sath din me parhay aur shaam se pehle marr jaye to wo jannati hai, aur jo raat ko parhay aur subah se pehle marr jaye to wo jannati hai."
+      }
+    },
+    "hikmat": {
+      "purpose": {
+        "en": "Named 'The Master/Chief of Repentance' because it encompasses all levels of servanthood: acknowledging Rububiyyah, confessing human unworthiness, contrasting Allah's unearned gifts against our deliberate sins, and realizing that only Allah possesses the authority to forgive.",
+        "ur": "اسے 'سید الاستغفار' اس لیے کہا گیا کیونکہ اس میں بندگی کے تمام آداب جمع ہیں: اللہ کی ربوبیت کا اقرار، اس کی بے شمار نعمتوں کا اعتراف اور اپنے گناہوں کا سچا اقرار۔ یہ انسان کے دل سے غرور کا جڑ سے خاتمہ کر دیتی ہے۔",
+        "romanUr": "Isay Sayyid-ul-Istighfar is liye kehte hain kyu ke is me bandagi ke tamam aadaab shamil hain: Allah ki tauheed, us ki be-shumaar nematon ka iqraar aur apnay gunahon ka sacha aitraaf. Yeh dil se takabbur ko jarr se ukharr deti hai."
+      },
+      "benefits": [
+        {
+          "en": "Guaranteed Jannah for anyone who recites it sincerely and passes away that day or night.",
+          "ur": "یقین کے ساتھ پڑھنے والے کو اسی دن یا رات موت آنے پر سیدھی جنت کی ضمانت۔",
+          "romanUr": "Sachey dil se parhne walay ko agar usi din ya raat maut aa jaye to Jannat ki zamaanat."
+        },
+        {
+          "en": "Cleanses the heart from spiritual rust, guilt, and recurring sinfulness.",
+          "ur": "دل سے گناہوں کا زنگ، بوجھ اور مایوسی ختم ہو جاتی ہے۔",
+          "romanUr": "Dil se gunah ka bojh aur mayusi khatam hoti hai."
+        },
+        {
+          "en": "Multiplies blessings in life, health, and progeny due to sincere repentance.",
+          "ur": "سچے استغفار کی برکت سے رزق، صحت اور اولاد میں برکت کا نزول۔",
+          "romanUr": "Zindagi, sehat aur rizq me khuli barkat."
+        }
+      ],
+      "timing": {
+        "en": "Recited once every morning after Fajr and once every evening after Asr/Maghrib.",
+        "ur": "روزانہ صبح فجر کے بعد اور شام کو مغرب کے بعد ایک ایک مرتبہ۔",
+        "romanUr": "Rozana subah Fajr ke baad aur shaam Maghrib ke baad aik martaba."
+      }
+    }
+  },
+  {
+    "id": "dua-debt-anxiety",
+    "slug": "qarza-gham-aur-fikr-se-nijaat-ki-dua",
+    "category": "healing",
+    "title": {
+      "en": "Dua Against Worry, Debt & Overpowering Men",
+      "ur": "قرض، فکر، غم اور لوگوں کے دباؤ سے نجات کی دعا",
+      "romanUr": "Qarza, Gham aur Fikr se Nijaat ki Dua"
+    },
+    "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ ، وَالْعَجْزِ وَالْكَسَلِ ، وَالْبُخْلِ وَالْجُبْنِ ، وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ",
+    "transliteration": "Allahumma inni a'udhu bika minal-hammi wal-hazan, wal-'ajzi wal-kasal, wal-bukhli wal-jubn, wa dala'id-dayni wa ghalabatir-rijal",
+    "translation": {
+      "en": "O Allah, I seek refuge in You from anxiety and sorrow, from inability and laziness, from miserliness and cowardice, from the burden of debt and from being overpowered by men.",
+      "ur": "اے اللہ! میں تیری پناہ مانگتا ہوں فکر اور غم سے، عاجزی اور سستی سے، بخل اور بزدلی سے، قرض کے بوجھ سے اور ظالم لوگوں کے غلبے اور تسلط سے۔",
+      "romanUr": "Aye Allah! Main Teri panah mangta hoon fikr aur gham se, be-basi aur susti se, kanjoosi aur buzdili se, qarzay ke bojh se aur logon ke dabbao aur dab-dabay se."
+    },
+    "source": {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 2893 & 5425",
+      "collection": "Sahih al-Bukhari",
+      "hadithNumber": "2893",
+      "grade": "Sahih",
+      "context": {
+        "en": "Anas ibn Malik (RA) reported: 'I used to serve the Messenger of Allah ﷺ whenever he halted; I would hear him constantly say: Allahumma inni a'udhu bika minal-hammi wal-hazan...'",
+        "ur": "حضرت انسؓ فرماتے ہیں کہ میں اکثر رسول اللہ ﷺ کی خدمت میں رہتا تھا اور میں نے آپ ﷺ کو کثرت سے یہ دعا مانگتے ہوئے سنا۔",
+        "romanUr": "Hazrat Anas (RA) farmatay hain ke main aksar Nabi ﷺ ki khidmat me rehta tha aur maine Aap ﷺ ko kasrat se ye dua mangtay suna."
+      }
+    },
+    "hikmat": {
+      "purpose": {
+        "en": "Destroys the 8 psychological and financial poisons that paralyze human potential: future anxiety (hamm), past grief (hazan), physical incapacity ('ajz), psychological procrastination (kasal), greed (bukhl), fear of standing for truth (jubn), crushing loans (dayn), and toxic subjugation to tyrants or lenders (ghalabat ar-rijal).",
+        "ur": "یہ دعا انسان کو معذور کرنے والی 8 خطرناک بیماریوں کا مکمل علاج ہے: آنے والے کل کی فکر، ماضی کا غم، بے بسی، سستی، کنجوسی، بزدلی، قرض کا دباؤ اور ظالم و طاقتور لوگوں کی غلامی۔",
+        "romanUr": "Yeh dua insaan ko be-bas karne wali 8 beemariyon ka roohani ilaaj hai: aane walay kal ka khauf, maazi ka pachtawa, susti, kanjoosi, buzdili, qarzay ka dabbao aur logon ki ghulami."
+      },
+      "benefits": [
+        {
+          "en": "Miraculous settlement and relief from heavy debts from unexpected quarters.",
+          "ur": "بھاری قرضوں سے غیبی راستوں سے نجات اور ادائی کے اسباب کا بننا۔",
+          "romanUr": "Bhaari qarzay ada hone ke ghaibi asbaab bante hain."
+        },
+        {
+          "en": "Cures laziness, procrastination, and lack of motivation in life and worship.",
+          "ur": "سستی، کاہلی اور کاموں کو لٹکانے کی عادت سے نجات اور ہمت کا حصول۔",
+          "romanUr": "Susti aur kaam taal-nay ki aadat khatam hoti hai aur tawanai aati hai."
+        },
+        {
+          "en": "Freedom from social intimidation, blackmail, and bullying by superiors.",
+          "ur": "طاقتور، ظالم یا بلیک میل کرنے والے لوگوں کے دباؤ سے آزادی۔",
+          "romanUr": "Dabao daalne walay aur darrane walay logon ke khauf se azaadi."
+        }
+      ],
+      "timing": {
+        "en": "Recited daily morning and evening, especially during financial hardship or mental depression.",
+        "ur": "روزانہ صبح و شام، اور خاص طور پر قرض اور ذہنی دباؤ کے ایام میں۔",
+        "romanUr": "Rozana subah aur shaam 3 martaba, khaas tor par maali tangi ke waqt."
+      }
+    }
+  },
+  {
+    "id": "dua-healing-sick",
+    "slug": "bimaar-ki-shifa-ki-dua",
+    "category": "healing",
+    "title": {
+      "en": "Dua for Healing the Sick (Visiting a Patient)",
+      "ur": "بیمار کی عیادت اور شفا یابی کی مسنون دعا",
+      "romanUr": "Bimaar ki Shifa ki Dua"
+    },
+    "arabic": "أَسْأَلُ اللَّهَ الْعَظِيمَ ، رَبَّ الْعَرْشِ الْعَظِيمِ ، أَنْ يَشْفِيَكَ",
+    "transliteration": "As'alullahal-'Azim, Rabbal-'Arshil-'Azim, an yashfiyak",
+    "translation": {
+      "en": "I ask Allah the Almighty, Lord of the Magnificent Throne, to heal you.",
+      "ur": "میں عظمت والے اللہ سے، جو عرشِ عظیم کا مالک ہے، سوال کرتا ہوں کہ وہ تجھے شفا عطا فرمائے۔",
+      "romanUr": "Main azmat walay Allah se, jo arsh-e-azeem ka maalik hai, sawal karta hoon ke wo tujhe shifa ata farmaye."
+    },
+    "source": {
+      "type": "hadith",
+      "reference": "Sunan Abi Dawud 3106 & Jami at-Tirmidhi 2083",
+      "collection": "Sunan Abi Dawud",
+      "hadithNumber": "3106",
+      "grade": "Sahih",
+      "context": {
+        "en": "Ibn Abbas (RA) reported that the Prophet ﷺ said: 'Whoever visits a sick person whose time of death has not yet arrived and recites this seven times in his presence, Allah will cure him of that illness.'",
+        "ur": "حضرت ابن عباسؓ سے مروی ہے کہ نبی ﷺ نے فرمایا: جو شخص کسی ایسے بیمار کی عیادت کرے جس کی موت کا وقت نہ آیا ہو اور اس کے پاس سات مرتبہ یہ دعا پڑھے، تو اللہ اسے اس بیماری سے ضرور شفا عطا فرماتا ہے۔",
+        "romanUr": "Hazrat Ibn Abbas (RA) se riwayat hai ke Nabi ﷺ ne farmaya: Jo shakhs kisi aise bimaar ki ayadat kare jis ki maut ka waqt na aaya ho aur 7 martaba ye dua parhay, to Allah usay zaroor shifa deta hai."
+      }
+    },
+    "hikmat": {
+      "purpose": {
+        "en": "Appeals directly to Allah by His supreme attributes: Al-'Azim (The Almighty) and Rabbal-'Arshil-'Azim (Lord of the Throne). No disease, viral infection, or physiological malfunction is greater than the Lord of the Throne.",
+        "ur": "اللہ کے عظیم ناموں اور عرشِ عظیم کی ربوبیت کا واسطہ دے کر شفا مانگنا۔ کوئی بھی کینسر، انفیکشن یا بیماری اللہ کے عرش کی عظمت کے سامنے کچھ حیثیت نہیں رکھتی۔",
+        "romanUr": "Allah ke azmat walay naamon ka waseela de kar shifa mangna. Koi bhi bari se bari beemari Allah ke arsh ki taqat ke aagay kuch nahi."
+      },
+      "benefits": [
+        {
+          "en": "Guaranteed divine cure from severe illnesses unless the decreed hour of death has arrived.",
+          "ur": "شدید بیماریوں سے یقینی شفا، الا یہ کہ بندے کی موت کا وقت آ چکا ہو۔",
+          "romanUr": "Bimaari se shifa-e-kamila ka yaqeeni wada."
+        },
+        {
+          "en": "Infuses hope, mental resilience, and spiritual solace into the bedridden patient.",
+          "ur": "مریض کے دل میں امید، تسلی اور روحانی شفا کا احساس پیدا ہونا۔",
+          "romanUr": "Marez ke dil me umeed aur sukoon paida hota hai."
+        },
+        {
+          "en": "Reward of visiting the sick: 70,000 angels pray for the visitor until nightfall.",
+          "ur": "عیادت کرنے والے کے لیے ستر ہزار فرشتے دن بھر دعائے رحمت کرتے ہیں۔",
+          "romanUr": "Ayadat karne walay ke liye 70,000 farishton ki duaen."
+        }
+      ],
+      "timing": {
+        "en": "Recited 7 times while sitting beside the sick person or over one's own ailment.",
+        "ur": "مریض کے سرہانے بیٹھ کر یا خود اپنی بیماری کی جگہ پر ہاتھ رکھ کر 7 مرتبہ۔",
+        "romanUr": "Marez ke paas baith kar ya bimaari ki jagah par haath rakh kar 7 martaba."
+      }
+    }
+  },
+  {
+    "id": "dua-protection-evil",
+    "slug": "sharr-aur-nazar-e-bad-se-hifazat-ki-dua",
+    "category": "protection",
+    "title": {
+      "en": "Dua for Protection from Evil Eye, Magic & Poisonous Creatures",
+      "ur": "شرو ر، نظرِ بد اور زہریلے جانوروں سے حفاظت کی دعا",
+      "romanUr": "Nazar-e-Bad aur Har Shar se Hifazat ki Dua"
+    },
+    "arabic": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+    "transliteration": "A'udhu bikalimatillahit-tammati min sharri ma khalaq",
+    "translation": {
+      "en": "I seek refuge in the perfect words of Allah from the evil of what He has created.",
+      "ur": "میں اللہ کے مکمل کلمات کی پناہ مانگتا ہوں ہر اس چیز کے شر سے جو اس نے پیدا فرمائی۔",
+      "romanUr": "Main Allah ke mukammal kalimaat ki panah mangta hoon har us cheez ke shar se jo Us ne paida farmayi."
+    },
+    "source": {
+      "type": "hadith",
+      "reference": "Sahih Muslim 2708",
+      "collection": "Sahih Muslim",
+      "hadithNumber": "2708",
+      "grade": "Sahih",
+      "context": {
+        "en": "Khawlah bint Hakim (RA) reported that the Prophet ﷺ said: 'Whoever halts at a place and says: A'udhu bikalimatillahit-tammati min sharri ma khalaq, nothing will harm him until he departs from that place.'",
+        "ur": "حضرت خولہ بنت حکیمؓ سے روایت ہے کہ رسول اللہ ﷺ نے فرمایا: جو شخص کسی منزل پر اترے اور یہ دعا پڑھے تو جب تک وہ وہاں سے کوچ نہ کرے، کوئی چیز اسے نقصان نہیں پہنچا سکتی۔",
+        "romanUr": "Hazrat Khaulah bint Hakeem (RA) se riwayat hai ke Nabi ﷺ ne farmaya: Jo shakhs kisi jagah par thehre aur ye dua parhay, to jab tak wahan se rawana na ho, koi cheez usay nuqsan nahi pohancha sakti."
+      }
+    },
+    "hikmat": {
+      "purpose": {
+        "en": "The universe contains both visible threats (scorpions, snakes, bandits, microbes) and unseen threats (demons, black magic, envy, evil eye). Allah's words are eternal and uncreated; taking refuge in them forms an impenetrable energetic shield.",
+        "ur": "کائنات میں ظاہری خطرات (زہریلے کیڑے، حادثات) اور باطنی خطرات (نظرِ بد، حسد، جادو، شیاطین) موجود ہیں۔ اللہ کے کلام کی پناہ لینے سے انسان پر ایک نوری حفاظتی حصار قائم ہو جاتا ہے۔",
+        "romanUr": "Dunya me zahiri khatray (saanp, bichhoo, jurm) aur batini khatray (nazar-e-bad, hasad, jadu) dono hain. Allah ke kalimaat ki panah lene se aik noori hisaar ban jata hai."
+      },
+      "benefits": [
+        {
+          "en": "Absolute safety at hotel rooms, camping spots, new cities, and vacant lands.",
+          "ur": "کسی بھی نئے گھر، ہوٹل کے کمرے، پارک یا جنگل میں قیام کے وقت مکمل امان۔",
+          "romanUr": "Kisi bhi naye ghar, hotel, ya safar ke muqam par mukammal aman."
+        },
+        {
+          "en": "Immunity against poisonous stings and wild animal attacks.",
+          "ur": "زہریلے جانوروں کے کاٹنے اور ڈنک مارنے سے حفاظت۔",
+          "romanUr": "Zehreele keedon aur janwaron ke nuqsan se bachao."
+        },
+        {
+          "en": "Neutralizes toxic jealousy (Hasad) and negative energetic glances (Ayn).",
+          "ur": "حاسدوں کی جلن، نظرِ بد اور شیطانی وسوسوں کا فوراً توڑ۔",
+          "romanUr": "Hasad karne walon aur nazar-e-bad ka foran tor."
+        }
+      ],
+      "timing": {
+        "en": "Recited 3 times every evening, and whenever stopping at any new building, room, or land.",
+        "ur": "ہر شام تین مرتبہ، اور جب بھی کسی نئی جگہ، ہوٹل یا سفر کی منزل پر اتریں۔",
+        "romanUr": "Har shaam 3 martaba, aur jab bhi kisi naye muqam ya ghar me thehrein."
+      }
+    }
+  },
+  {
+    "id": "dua-universal-shield",
+    "slug": "har-nuqsan-aur-achanak-bala-se-hifazat",
+    "category": "protection",
+    "title": {
+      "en": "Ultimate Shield from Sudden Harm & Calamity",
+      "ur": "زمین و آسمان کے ہر نقصان اور اچانک بلا سے حفاظت کی دعا",
+      "romanUr": "Har Nuqsan se Hifazat ki Dua (Bismillahillazi)"
+    },
+    "arabic": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+    "transliteration": "Bismillahillazi la yadurru ma'asmihi shay'un fil-ardi wa la fis-sama'i wa Huwas-Sami'ul-'Alim",
+    "translation": {
+      "en": "In the name of Allah, with Whose name nothing can cause harm in the earth nor in the heavens, and He is the All-Hearing, the All-Knowing.",
+      "ur": "اللہ کے نام سے، جس کے نام کی برکت سے زمین اور آسمان کی کوئی چیز نقصان نہیں پہنچا سکتی، اور وہی سب کچھ سننے والا اور جاننے والا ہے۔",
+      "romanUr": "Allah ke naam ke sath, jis ke naam ki barkat se zameen aur aasman ki koi cheez nuqsan nahi pohancha sakti, aur wahi sab kuch sunnay wala aur jannay wala hai."
+    },
+    "source": {
+      "type": "hadith",
+      "reference": "Sunan Abi Dawud 5088 & Jami at-Tirmidhi 3388",
+      "collection": "Sunan Abi Dawud",
+      "hadithNumber": "5088",
+      "grade": "Hasan Sahih",
+      "context": {
+        "en": "Uthman ibn Affan (RA) reported that the Prophet ﷺ said: 'Any servant who says three times in the morning of every day and the evening of every night: Bismillahillazi la yadurru... nothing shall harm him.'",
+        "ur": "حضرت عثمان بن عفانؓ سے روایت ہے کہ رسول اللہ ﷺ نے فرمایا: جو بندہ ہر روز صبح اور ہر رات شام کو تین مرتبہ یہ دعا پڑھے، تو اسے کوئی بھی چیز نقصان نہیں پہنچا سکتی۔",
+        "romanUr": "Hazrat Usman bin Affan (RA) se riwayat hai ke Rasool Allah ﷺ ne farmaya: Jo banda har roz subah aur har shaam 3 martaba ye dua parhay, to usay koi cheez nuqsan nahi pohancha sakti."
+      }
+    },
+    "hikmat": {
+      "purpose": {
+        "en": "Declares the supremacy of Allah's Holy Name over every physical chemical, biological virus, toxic food, lightning, radiation, or terrestrial accident. When a human ties their safety to the Name of Allah, creation loses its ability to harm without His decree.",
+        "ur": "اللہ کے نام کی عظمت کا اعلان کہ کائنات کی کوئی طاقت، زہر، وائرس، آگ یا حادثہ اللہ کے اذن کے بغیر بندے کو چھو نہیں سکتا۔ یہ دعا انسان کے دن اور رات کے گرد فولادی قلعہ بنا دیتی ہے۔",
+        "romanUr": "Allah ke naam ki azmat ka ailaan ke dunya ka koi zehar, virus, aag ya haadsa Allah ke hukam ke baghair nuqsan nahi pohancha sakta. Yeh dua din aur raat ka fulaadi qila hai."
+      },
+      "benefits": [
+        {
+          "en": "Guaranteed protection against sudden strokes, fatal heart attacks, and paralysis.",
+          "ur": "اچانک فالج، ناگہانی موت اور حادثاتی ہلاکت سے حفاظت۔",
+          "romanUr": "Achanak haadsaat, faalij aur achanak maut se hifazat."
+        },
+        {
+          "en": "Protection from poison, food contamination, and airborne infectious diseases.",
+          "ur": "کھانے میں زہر، خراب خوراک اور وبائی امراض سے امان۔",
+          "romanUr": "Kharab khanay, infection aur wabaai beemariyon se hifazat."
+        },
+        {
+          "en": "Complete serenity and eradication of phobias, panic attacks, and fear of the dark.",
+          "ur": "خوف، گھبراہٹ اور وہم کا دل سے خاتمہ۔",
+          "romanUr": "Dil se dar, phobia aur achanak weham ka khatma."
+        }
+      ],
+      "timing": {
+        "en": "Recited exactly 3 times in the morning after Fajr and 3 times in the evening after Asr/Maghrib.",
+        "ur": "روزانہ صبح فجر کے بعد 3 مرتبہ اور شام مغرب کے بعد 3 مرتبہ۔",
+        "romanUr": "Rozana subah 3 martaba aur shaam 3 martaba."
+      }
+    }
+  },
+  {
+    "id": "dua-increase-knowledge",
+    "slug": "ilm-me-izafe-ki-dua",
+    "category": "quranic",
+    "title": {
+      "en": "Dua for Increase in Knowledge & Wisdom",
+      "ur": "علم اور فہم و حکمت میں اضافے کی قرآنی دعا",
+      "romanUr": "Ilm me Izafe ki Dua (Rabbi Zidni Ilma)"
+    },
+    "arabic": "رَبِّ زِدْنِي عِلْمًا",
+    "transliteration": "Rabbi zidni 'ilma",
+    "translation": {
+      "en": "My Lord, increase me in knowledge.",
+      "ur": "اے میرے پروردگار! میرے علم میں اضافہ فرما۔",
+      "romanUr": "Aye meray Parwardigaar! Meray ilm me izafa farma."
+    },
+    "source": {
+      "type": "quran",
+      "reference": "Surah Ta-Ha (20:114)",
+      "surah": 20,
+      "ayah": 114,
+      "context": {
+        "en": "Allah commanded His beloved Prophet Muhammad ﷺ: 'And say: My Lord, increase me in knowledge.' It is the only worldly asset that Allah commanded His Prophet to explicitly seek an increase in.",
+        "ur": "اللہ تعالیٰ نے خود اپنے حبیب حضرت محمد ﷺ کو حکم فرمایا: 'اور یوں دعا کیجیے: اے میرے رب! میرے علم میں اضافہ فرما۔' پوری کائنات میں علم وہ واحد دولت ہے جس میں اضافے کا حکم اللہ نے اپنے نبی کو دیا۔",
+        "romanUr": "Allah Ta'ala ne khud apnay Nabi ﷺ ko hukum farmaya: 'Aur kaho: Aye meray Rab! Meray ilm me izafa farma.' Ilm wo wahid dolat hai jis me izafay ki dua mangnay ka hukum mila."
+      }
+    },
+    "hikmat": {
+      "purpose": {
+        "en": "Knowledge is the supreme distinguishing attribute of humanity over angels. This supplication keeps a person intellectually humble, continuously hungry for divine and empirical truths, and guards against arrogance and mental stagnation.",
+        "ur": "علم وہ نور ہے جس کی بنیاد پر انسان کو فرشتوں پر فضیلت دی گئی۔ یہ مختصر دعا انسان کو غرور سے بچاتی ہے اور سچائی، بصیرت اور سائنسی و دینی حقائق کی پیاس کو ہمیشہ زندہ رکھتی ہے۔",
+        "romanUr": "Ilm wo noor hai jis se insaan ko farishton par fazeelat mili. Yeh mukhtasar dua insaan ko takabbur se bachati hai aur zehni samjh aur deeni-o-dunyawi ilm me barkat deti hai."
+      },
+      "benefits": [
+        {
+          "en": "Enhances memory retention, conceptual understanding, and cognitive brilliance.",
+          "ur": "حافظہ تیز ہوتا ہے، اسباق اور سائنسی و دینی باریکیاں آسانی سے یاد رہتی ہیں۔",
+          "romanUr": "Hafiza taiz hota hai aur mushkil concepts aasani se samajh aate hain."
+        },
+        {
+          "en": "Removes intellectual confusion, doubts, and ideological disorientation.",
+          "ur": "شکوک و شبہات، فکری الجھنوں اور گمراہی سے ذہنی حفاظت۔",
+          "romanUr": "Zehni uljhanon aur waswaso se aazadi."
+        },
+        {
+          "en": "Blessed guidance for students during studies, exams, and deep research.",
+          "ur": "طلباء، محققین اور اساتذہ کے لیے امتحانات اور تحقیق میں کامیابی کا ذریعہ۔",
+          "romanUr": "Imtehaan, research aur parhai me behtareen kamyabi."
+        }
+      ],
+      "timing": {
+        "en": "Recited before opening any book, starting study sessions, attending lectures, or before taking an exam.",
+        "ur": "مطالعہ شروع کرنے، کلاس میں بیٹھنے اور امتحان کا پرچہ حل کرنے سے پہلے۔",
+        "romanUr": "Kitaab kholne, parhai shuru karne ya exam se pehle."
+      }
+    }
+  },
+  {
+    "id": "dua-parents-mercy",
+    "slug": "walidain-ke-liye-rehmat-ki-dua",
+    "category": "quranic",
+    "title": {
+      "en": "Dua for Mercy & Forgiveness for Parents",
+      "ur": "والدین کے لیے رحمت اور مغفرت کی قرآنی دعا",
+      "romanUr": "Walidain ke liye Rehmat ki Dua (Rabbir Hamhuma)"
+    },
+    "arabic": "رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
+    "transliteration": "Rabbir-hamhuma kama rabbayani saghira",
+    "translation": {
+      "en": "My Lord, have mercy upon them as they brought me up when I was small.",
+      "ur": "اے میرے پروردگار! تو ان دونوں (والدین) پر رحم فرما جس طرح انہوں نے بچپن میں مجھے (محبت اور شفقت سے) پالا تھا۔",
+      "romanUr": "Aye meray Parwardigaar! Tu un dono (walidain) par reham farma jis tarah unhon ne bachpan me mujhe (shafqat se) pala tha."
+    },
+    "source": {
+      "type": "quran",
+      "reference": "Surah Al-Isra (17:24)",
+      "surah": 17,
+      "ayah": 24,
+      "context": {
+        "en": "Revealed in Surah Al-Isra immediately following the command to lower the wing of humility to parents out of mercy.",
+        "ur": "سورۂ بنی اسرائیل میں اللہ تعالیٰ نے والدین کے آگے عاجزی کا بازو جھکانے کے حکم کے فوراً بعد یہ دعا سکھائی۔",
+        "romanUr": "Surah Bani Israel me Allah ne walidain ke samnay aajzi se jhukne ke sath ye dua mangnay ka hukum diya."
+      }
+    },
+    "hikmat": {
+      "purpose": {
+        "en": "No human can ever repay the debt owed to their mother and father for their sleepless nights, sacrifices, and nurturing care. This prayer invokes Allah's infinite divine mercy to compensate for what human ability cannot repay.",
+        "ur": "کوئی بھی اولاد والدین کی راتوں کے جاگنے، قربانیوں اور پرورش کا حق اپنے زورِ بازو سے ادا نہیں کر سکتی۔ اس لیے اللہ نے انسان کو سکھایا کہ تم ان کے لیے میرا رحم مانگو جو ہر حق ادا کر دے۔",
+        "romanUr": "Koi aulaad apnay walidain ki qurbaniyon aur parwarish ka badla khud nahi chuka sakti. Is liye Allah ne sikhaya ke un ke liye Allah ki be-inteha rehmat mango."
+      },
+      "benefits": [
+        {
+          "en": "Continuous ongoing charity (Sadaqah Jariyah) for parents both during their life and in their graves.",
+          "ur": "والدین کی حیات میں ان کی صحت و عافیت اور بعد از وفات قبر میں درجات کی بلندی۔",
+          "romanUr": "Walidain ki zindagi me sukoon aur un ke inteqal ke baad qabar me darjaat ki bulandi."
+        },
+        {
+          "en": "Fulfills the supreme obligation of filial piety (Birr al-Walidayn).",
+          "ur": "والدین کے ساتھ حسنِ سلوک اور نیکی کا اعلیٰ ترین قرآنی طریقہ۔",
+          "romanUr": "Aulaad par walidain ke haqooq ki adaigi ka behtareen zariya."
+        },
+        {
+          "en": "Causes one's own children to be dutiful, affectionate, and respectful in old age.",
+          "ur": "اس دعا کی برکت سے انسان کی اپنی اولاد بھی بڑھاپے میں فرمانبردار اور خدمت گزار بنتی ہے۔",
+          "romanUr": "Apni aulaad bhi aage chal kar qadardaan aur farmabardaar banti hai."
+        }
+      ],
+      "timing": {
+        "en": "Recited after every Fard prayer, and in daily prayers for living and deceased parents.",
+        "ur": "ہر فرض نماز کے بعد، اور والدین کی زندگی اور وفات کے بعد روزانہ۔",
+        "romanUr": "Har namaz ke baad aur rozana walidain ke liye."
+      }
+    }
+  },
+  {
+    "id": "dua-righteous-family",
+    "slug": "nek-aulad-aur-sharik-e-hayat-ki-dua",
+    "category": "quranic",
+    "title": {
+      "en": "Dua for Righteous Family, Spouse & Children",
+      "ur": "نیک شریکِ حیات اور آنکھوں کی ٹھنڈک بننے والی اولاد کی دعا",
+      "romanUr": "Nek Aulad aur Sharik-e-Hayat ki Dua (Qurrata A'yun)"
+    },
+    "arabic": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+    "transliteration": "Rabbana hab lana min azwajina wa dhurriyyatina qurrata a'yunin waj'alna lil-muttaqina imama",
+    "translation": {
+      "en": "Our Lord, grant us from among our spouses and offspring comfort to our eyes and make us an example for the righteous.",
+      "ur": "اے ہمارے رب! ہمیں ہماری بیویوں (شوہروں) اور اولاد کی طرف سے آنکھوں کی ٹھنڈک عطا فرما اور ہمیں پرہیزگاروں کا پیشوا بنا۔",
+      "romanUr": "Aye hamare Rab! Hamein hamari biwiyon (shoharon) aur aulaad ki taraf se aankhon ki thandak ata farma aur hamein parhezgaron ka leader/peshwa bana."
+    },
+    "source": {
+      "type": "quran",
+      "reference": "Surah Al-Furqan (25:74)",
+      "surah": 25,
+      "ayah": 74,
+      "context": {
+        "en": "Described in Surah Al-Furqan as the defining supplication of 'Ibad ar-Rahman' (The Servants of the Most Merciful).",
+        "ur": "سورۃ الفرقان میں رحمن کے خاص اور چیدہ بندوں (عباد الرحمن) کی ممتاز دعا کے طور پر ذکر کی گئی ہے۔",
+        "romanUr": "Surah Al-Furqan me Allah ke khaas nek bandon (Ibad-ur-Rahman) ki khaslat ke tor par bayan hui."
+      }
+    },
+    "hikmat": {
+      "purpose": {
+        "en": "'Qurrata A'yun' (coolness of the eyes) is an ancient Arabic idiom meaning supreme inner peace and tears of unadulterated joy. A home where spouse and children follow modesty, truthfulness, and Salah becomes a living heaven on earth.",
+        "ur": "'آنکھوں کی ٹھنڈک' عربی زبان کا وہ محاورہ ہے جس کا مطلب خوشی اور سچے سکون کے آنسو ہیں۔ جب انسان اپنے شریک حیات اور بچوں کو نیکی، نماز اور اچھے اخلاق پر دیکھتا ہے تو روح خوش ہو جاتی ہے۔",
+        "romanUr": "'Aankhon ki thandak' ka matlab dil ka sacha sukoon aur khushi hai. Jab biwi/shohar aur bachay ba-haya aur ba-amal hon to ghar dunya hi me jannat ka namoona ban jata hai."
+      },
+      "benefits": [
+        {
+          "en": "Brings harmony, profound marital affection, and mutual respect between spouses.",
+          "ur": "میاں بیوی کے درمیان لازوال محبت، الفت اور باہمی عزت کا قیام۔",
+          "romanUr": "Mian biwi me mohabbat, ittehad aur aapas ka dosti bhara rishta."
+        },
+        {
+          "en": "Protects children from bad companionship, immorality, and rebellious behavior.",
+          "ur": "اولاد کو برے دوستوں، بے راہ روی اور نافرمانی سے تحفظ۔",
+          "romanUr": "Bachon ko buri sohbat aur nafarmani se bacha kar naik banata hai."
+        },
+        {
+          "en": "Elevates the entire lineage into visionary moral leaders of society (Imam al-Muttaqin).",
+          "ur": "خاندان کو سوسائٹی اور امت کا باوقار اور پرہیزگار رہنما بنانا۔",
+          "romanUr": "Gharane ko samaj me ba-izzat aur deen ka rehnuma banata hai."
+        }
+      ],
+      "timing": {
+        "en": "Recited regularly by married couples, prospective spouses, and parents during Tahajjud and daily prayers.",
+        "ur": "شادی شدہ جوڑے، نکاح کے خواہشمند اور والدین روزانہ خشوع سے مانگیں۔",
+        "romanUr": "Shadi shuda afrad aur walidain rozana apni duaon me mangte rahein."
+      }
+    }
+  },
+  {
+    "id": "dua-steadfastness-heart",
+    "slug": "qalb-ki-sabat-qadami-ki-dua",
+    "category": "spiritual",
+    "title": {
+      "en": "Dua for Steadfastness of the Heart upon Faith",
+      "ur": "دل کی ثابت قدمی اور ایمان پر قائم رہنے کی دعا",
+      "romanUr": "Istiqaamat aur Qalb ki Sabat-Qadami ki Dua"
+    },
+    "arabic": "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ",
+    "transliteration": "Ya Muqallibal-qulubi thabbit qalbi 'ala deenik",
+    "translation": {
+      "en": "O Turner of the hearts, keep my heart firm upon Your religion.",
+      "ur": "اے دلوں کو پھیرنے والے! میرے دل کو اپنے دین پر مضبوطی سے جما دے۔",
+      "romanUr": "Aye dilon ko pherne walay! Meray dil ko apnay deen par mazbooti se jama de."
+    },
+    "source": {
+      "type": "hadith",
+      "reference": "Jami at-Tirmidhi 2140 & 3522",
+      "collection": "Jami at-Tirmidhi",
+      "hadithNumber": "2140",
+      "grade": "Sahih",
+      "context": {
+        "en": "Umm Salamah (RA) was asked: 'What was the supplication that the Prophet ﷺ said most frequently when he was with you?' She replied: 'His most frequent supplication was: Ya Muqallibal-qulubi thabbit qalbi 'ala deenik.'",
+        "ur": "ام المؤمنین حضرت ام سلمہؓ سے پوچھا گیا کہ رسول اللہ ﷺ جب آپ کے پاس ہوتے تو کون سی دعا سب سے زیادہ پڑھتے تھے؟ انہوں نے فرمایا: آپ ﷺ کی سب سے کثرت سے پڑھی جانے والی دعا یہی تھی: 'یا مقلب القلوب ثبت قلبی علی دینک'۔",
+        "romanUr": "Ummul Momineen Hazrat Umm Salama (RA) se poocha gaya ke Nabi ﷺ ghar me sab se zyada kon si dua parhtay thay? Farmaya: Aap ﷺ sab se zyada yahi dua parhtay thay."
+      }
+    },
+    "hikmat": {
+      "purpose": {
+        "en": "The Arabic word 'Qalb' (heart) literally stems from 'Taqallub' (rapid fluctuation/flipping). The human heart is volatile and susceptible to sudden doubts, temptations, and changes of allegiance. This prayer begs the Sovereign of Hearts to hold our core beliefs anchored until death.",
+        "ur": "عربی میں دل کو 'قلب' اس لیے کہتے ہیں کہ یہ لمحہ بہ لمحہ پلٹتا رہتا ہے۔ آج کا پکا مومن کل فتنے کا شکار ہو سکتا ہے۔ یہ دعا انسان کو خود اعتمادی کے دھوکے سے بچا کر اللہ کے سہارے پر رکھتی ہے۔",
+        "romanUr": "Arabi me dil ko 'Qalb' is liye kehte hain ke ye bar bar p緯at-ta rehta hai. Aaj ka pakka musalman kal kisi fitnay me mubtala ho sakta hai. Yeh dua insaan ke dil ko aakhri saans tak iman par jamaye rakhti hai."
+      },
+      "benefits": [
+        {
+          "en": "Protects against sudden apostasy, ideological confusion, and secret hypocrisy.",
+          "ur": "شکوک و شبہات، گمراہی، فتنوں اور نفاق سے دل کی حفاظت۔",
+          "romanUr": "Shukook-o-shubhat, fitnon aur dil ki be-imani se bachao."
+        },
+        {
+          "en": "Ensures the believer dies with the Kalimah Shahadah firmly on their tongue.",
+          "ur": "خاتمہ بالخیر اور موت کے وقت کلمۂ طیبہ پر زبان کی روانی۔",
+          "romanUr": "Maut ke waqt kalma naseeb hona aur iman par khatma."
+        },
+        {
+          "en": "Bestows inner fortitude against societal peer pressure and moral degeneracy.",
+          "ur": "معاشرتی دباؤ اور گناہوں کے ماحول میں حق پر ڈٹ جانے کی طاقت۔",
+          "romanUr": "Ghalat mahol me bhi sahi baat aur sachai par qaim rehne ki himmat."
+        }
+      ],
+      "timing": {
+        "en": "Recited multiple times daily, in Sujood during Tahajjud and Sunnah prayers.",
+        "ur": "روزانہ سجدوں میں، فرض نمازوں کے بعد اور تہجد کے اوقات میں کثرت سے۔",
+        "romanUr": "Sajday me, namaz ke baad aur aam auqaat me kasrat se."
+      }
+    }
+  }
+]

@@ -134,10 +134,9 @@
   }
 }
 
-/* High-Performance Rendering: Skip off-screen Ayah card calculations until scrolled near */
+/* Ayah Card Anchor & Header Offset for Pixel-Perfect Scrolling */
 .ayah-card-viewport {
-  content-visibility: auto;
-  contain-intrinsic-size: 0 160px;
+  scroll-margin-top: 5.5rem;
 }
 
 /* Custom scrollbars for clean minimal appearance */

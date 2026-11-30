@@ -1,5 +1,5 @@
 import React, { useEffect, Suspense, lazy } from 'react';
-import { HashRouter, Routes, Route } from 'react-router-dom';
+import { HashRouter, Routes, Route, useLocation } from 'react-router-dom';
 import { Layout } from './components/Layout';
 import {
   useSettings,
@@ -19,6 +19,8 @@ const PathDetail = lazy(() => import('./pages/PathDetail').then((m) => ({ defaul
 const Category = lazy(() => import('./pages/Category').then((m) => ({ default: m.Category })));
 const Search = lazy(() => import('./pages/Search').then((m) => ({ default: m.Search })));
 const Bookmarks = lazy(() => import('./pages/Bookmarks').then((m) => ({ default: m.Bookmarks })));
+const Duas = lazy(() => import('./pages/Duas').then((m) => ({ default: m.Duas })));
+const DuaDetail = lazy(() => import('./pages/DuaDetail').then((m) => ({ default: m.DuaDetail })));
 const QuranBrowser = lazy(() => import('./pages/QuranBrowser').then((m) => ({ default: m.QuranBrowser })));
 const QuranSearchResults = lazy(() => import('./pages/QuranSearchResults').then((m) => ({ default: m.QuranSearchResults })));
 const Explore = lazy(() => import('./pages/Explore').then((m) => ({ default: m.Explore })));
@@ -41,6 +43,20 @@ const PageSkeleton: React.FC = () => (
     </div>
   </div>
 );
+
+// Global Scroll Restoration (resets scroll on page change, skips if deep-linking to an ayah)
+const ScrollToTop: React.FC = () => {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    const isAyahDeepLink = /^\/quran\/\d+\/\d+/.test(pathname);
+    if (!isAyahDeepLink) {
+      window.scrollTo(0, 0);
+    }
+  }, [pathname]);
+
+  return null;
+};
 
 export const App: React.FC = () => {
   const { theme, language, urduFont, arabicFont } = useSettings();
@@ -70,6 +86,7 @@ export const App: React.FC = () => {
         import('./pages/Explore');
         import('./pages/Search');
         import('./pages/Bookmarks');
+        import('./pages/Duas');
         import('./pages/Settings');
         import('./pages/LearningPaths');
         import('./pages/Methodology');
@@ -86,6 +103,7 @@ export const App: React.FC = () => {
 
   return (
     <HashRouter>
+      <ScrollToTop />
       <Routes>
         <Route path="/" element={<Layout />}>
           <Route
@@ -157,6 +175,22 @@ export const App: React.FC = () => {
             element={
               <Suspense fallback={<PageSkeleton />}>
                 <Bookmarks />
+              </Suspense>
+            }
+          />
+          <Route
+            path="duas"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <Duas />
+              </Suspense>
+            }
+          />
+          <Route
+            path="duas/:slug"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <DuaDetail />
               </Suspense>
             }
           />

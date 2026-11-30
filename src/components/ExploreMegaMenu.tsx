@@ -8,7 +8,7 @@ import {
   Search,
   Sparkles,
   Bookmark,
-  Award,
+  HeartHandshake,
   Settings as SettingsIcon,
   ArrowRight,
   ShieldCheck,
@@ -93,7 +93,7 @@ export const ExploreMegaMenu: React.FC<ExploreMegaMenuProps> = ({
                 <Link
                   to="/topics"
                   onClick={onClose}
-                  className="group flex items-start gap-3 p-3 rounded-2xl hover:bg-black/5 dark:hover:bg-white/5 transition-all border border-transparent hover:border-border-light dark:hover:border-border-dark"
+                  className="group flex items-start gap-3 p-3 rounded-2xl hover:bg-black/5 dark:hover:bg-white/5 transition-all border border-transparent hover:border-border-light dark:border-border-dark"
                 >
                   <div className="w-9 h-9 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
                     <Compass className="w-4 h-4" />
@@ -169,7 +169,7 @@ export const ExploreMegaMenu: React.FC<ExploreMegaMenuProps> = ({
                   onClick={onClose}
                   className="group flex items-start gap-3 p-3 rounded-2xl hover:bg-black/5 dark:hover:bg-white/5 transition-all border border-transparent hover:border-border-light dark:hover:border-border-dark"
                 >
-                  <div className="w-9 h-9 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                  <div className="w-9 h-9 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
                     <BookOpen className="w-4 h-4" />
                   </div>
                   <div className="min-w-0 flex-1">
@@ -257,19 +257,24 @@ export const ExploreMegaMenu: React.FC<ExploreMegaMenuProps> = ({
                 </Link>
 
                 <Link
-                  to="/topics"
+                  to="/duas"
                   onClick={onClose}
                   className="group flex items-start gap-3 p-3 rounded-2xl hover:bg-black/5 dark:hover:bg-white/5 transition-all border border-transparent hover:border-border-light dark:hover:border-border-dark"
                 >
-                  <div className="w-9 h-9 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
-                    <Award className="w-4 h-4" />
+                  <div className="w-9 h-9 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                    <HeartHandshake className="w-4 h-4" />
                   </div>
                   <div className="min-w-0 flex-1">
-                    <span className="text-xs font-bold text-text-light dark:text-text-dark group-hover:text-brand-gold transition-colors">
-                      Topic Knowledge Quizzes
-                    </span>
+                    <div className="flex items-center justify-between gap-1">
+                      <span className="text-xs font-bold text-text-light dark:text-text-dark group-hover:text-brand-green dark:group-hover:text-emerald-400 transition-colors">
+                        Authentic Islamic Duas
+                      </span>
+                      <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
+                        20 Duas
+                      </span>
+                    </div>
                     <p className="text-[11px] text-text-mutedLight dark:text-text-mutedDark line-clamp-2 mt-0.5">
-                      48+ multiple-choice tests to challenge and verify comprehension of Quran &amp; science.
+                      Masnoon &amp; Quranic prayers with Roman Urdu, Arabic, Hadith citations &amp; benefits.
                     </p>
                   </div>
                 </Link>

@@ -1,0 +1,307 @@
+import React, { useState, useMemo } from 'react';
+import { Link } from 'react-router-dom';
+import {
+  HeartHandshake,
+  Search,
+  X,
+  Copy,
+  Check,
+  Share2,
+  ArrowRight,
+  ShieldCheck,
+} from 'lucide-react';
+import { getAllDuas } from '../lib/dataLoader';
+import { DuaItem } from '../types';
+import { ShareCardModal } from '../components/ShareCardModal';
+import { ShareCardAyah } from '../lib/shareCard';
+
+const CATEGORY_TABS = [
+  { id: 'all', label: { en: 'All Duas', ur: 'تمام دعائیں', romanUr: 'Tamam Duain' } },
+  { id: 'daily', label: { en: 'Daily Routine', ur: 'روزمرہ کے معمولات', romanUr: 'Rozmarrah' } },
+  { id: 'travel', label: { en: 'Travel & Safety', ur: 'سفر و سواری', romanUr: 'Safar' } },
+  { id: 'forgiveness', label: { en: 'Forgiveness', ur: 'مغفرت و استغفار', romanUr: 'Istighfar' } },
+  { id: 'protection', label: { en: 'Protection & Shield', ur: 'حفاظت و پناہ', romanUr: 'Hifazat' } },
+  { id: 'healing', label: { en: 'Health & Healing', ur: 'شفاء و کشائش', romanUr: 'Shifa' } },
+  { id: 'quranic', label: { en: 'Quranic Rabbana', ur: 'قرآنی دعائیں', romanUr: 'Quranic' } },
+];
+
+export const Duas: React.FC = () => {
+  const allDuas = useMemo(() => getAllDuas(), []);
+  const [selectedCategory, setSelectedCategory] = useState('all');
+  const [searchQuery, setSearchQuery] = useState('');
+  const [copiedId, setCopiedId] = useState<string | null>(null);
+  const [shareTarget, setShareTarget] = useState<ShareCardAyah | null>(null);
+
+  // Filter duas based on category & search query
+  const filteredDuas = useMemo(() => {
+    return allDuas.filter((dua) => {
+      // Category filter
+      if (selectedCategory !== 'all' && dua.category !== selectedCategory) {
+        return false;
+      }
+
+      // Search filter
+      const q = searchQuery.trim().toLowerCase();
+      if (!q) return true;
+
+      const matchEn = dua.title.en.toLowerCase().includes(q) || dua.translation.en.toLowerCase().includes(q);
+      const matchUr = dua.title.ur.includes(q) || dua.translation.ur.includes(q);
+      const matchRoman =
+        dua.title.romanUr.toLowerCase().includes(q) ||
+        dua.translation.romanUr.toLowerCase().includes(q) ||
+        dua.transliteration.toLowerCase().includes(q);
+      const matchArabic = dua.arabic.includes(q);
+      const matchRef = dua.source.reference.toLowerCase().includes(q);
+
+      return matchEn || matchUr || matchRoman || matchArabic || matchRef;
+    });
+  }, [allDuas, selectedCategory, searchQuery]);
+
+  // Copy full Dua to clipboard
+  const handleCopyDua = (dua: DuaItem, e: React.MouseEvent) => {
+    e.preventDefault();
+    e.stopPropagation();
+    let text = `${dua.arabic}\n\n`;
+    text += `[Pronunciation]: ${dua.transliteration}\n\n`;
+    text += `[Roman Urdu]: "${dua.translation.romanUr}"\n\n`;
+    text += `[Urdu]: "${dua.translation.ur}"\n\n`;
+    text += `[English]: "${dua.translation.en}"\n\n`;
+    text += `Reference: ${dua.source.reference} (${dua.source.grade || 'Verified'})`;
+
+    navigator.clipboard.writeText(text);
+    setCopiedId(dua.id);
+    setTimeout(() => setCopiedId(null), 2000);
+  };
+
+  // Open share card modal
+  const handleOpenShare = (dua: DuaItem, e: React.MouseEvent) => {
+    e.preventDefault();
+    e.stopPropagation();
+    setShareTarget({
+      surah: dua.source.surah || 1,
+      ayah: dua.source.ayah || 1,
+      arabic: dua.arabic,
+      translationEn: dua.translation.en,
+      translationUr: dua.translation.ur,
+      surahNameEnglish: dua.title.en,
+      surahNameArabic: dua.title.ur,
+    });
+  };
+
+  return (
+    <div className="max-w-7xl mx-auto space-y-8 sm:space-y-10 animate-in fade-in duration-200">
+      {/* Header Banner */}
+      <section className="text-center max-w-3xl mx-auto space-y-3 pt-2">
+        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 text-xs font-semibold tracking-wide border border-brand-green/20">
+          <ShieldCheck className="w-4 h-4 text-brand-green dark:text-emerald-400" />
+          <span>Authentic Masnoon &amp; Quranic Supplications • 100% Verified</span>
+        </div>
+
+        <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-text-light dark:text-text-dark leading-tight">
+          Authentic Islamic Duas
+        </h1>
+
+        <p className="font-urdu text-xl sm:text-2xl text-brand-green dark:text-emerald-400 py-0.5" dir="rtl">
+          مسنون اور قرآنی دعائیں مع مکمل ترجمہ، فضائل، اور حکمت و مقصد
+        </p>
+
+        <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark max-w-2xl mx-auto font-sans leading-relaxed">
+          Comprehensive collection of verified daily supplications. Every Dua includes full vocalized Arabic, Roman Urdu, Urdu &amp; English translations, authentic Hadith/Quran citations, and the profound spiritual reasons and benefits taught by Allah and His Messenger ﷺ.
+        </p>
+      </section>
+
+      {/* Search & Filter Controls: Slider Removed, Wrapped Clean Buttons */}
+      <section className="space-y-4 max-w-5xl mx-auto">
+        {/* Search Input Box */}
+        <div className="relative">
+          <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-brand-green dark:text-emerald-400 pointer-events-none" />
+          <input
+            type="text"
+            value={searchQuery}
+            onChange={(e) => setSearchQuery(e.target.value)}
+            placeholder="Search by Dua name (e.g. Safar, Khana, Neend, Istighfar), Roman Urdu, Arabic or keyword..."
+            className="w-full pl-11 pr-10 py-3 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-xs sm:text-sm text-text-light dark:text-text-dark placeholder-text-mutedLight/70 focus:outline-none focus:ring-2 focus:ring-brand-green shadow-xs transition-all"
+          />
+          {searchQuery && (
+            <button
+              onClick={() => setSearchQuery('')}
+              className="absolute right-3.5 top-1/2 -translate-y-1/2 p-1 rounded-full hover:bg-black/5 dark:hover:bg-white/10 text-text-mutedLight dark:text-text-mutedDark"
+              title="Clear search"
+            >
+              <X className="w-4 h-4" />
+            </button>
+          )}
+        </div>
+
+        {/* Category Filter Buttons: Wrapped cleanly without horizontal slider */}
+        <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
+          <div className="flex flex-wrap items-center gap-2">
+            {CATEGORY_TABS.map((tab) => {
+              const isActive = selectedCategory === tab.id;
+              const count =
+                tab.id === 'all'
+                  ? allDuas.length
+                  : allDuas.filter((d) => d.category === tab.id).length;
+
+              return (
+                <button
+                  key={tab.id}
+                  onClick={() => setSelectedCategory(tab.id)}
+                  className={`px-3.5 py-2 rounded-xl text-xs font-semibold transition-all flex items-center gap-1.5 shadow-2xs ${
+                    isActive
+                      ? 'bg-brand-green text-white shadow-xs font-bold'
+                      : 'bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:border-brand-green hover:text-text-light'
+                  }`}
+                >
+                  <span>{tab.label.en}</span>
+                  <span
+                    className={`text-[10px] px-2 py-0.5 rounded-full font-mono ${
+                      isActive ? 'bg-white/20 text-white' : 'bg-black/5 dark:bg-white/10'
+                    }`}
+                  >
+                    {count}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+
+          <span className="text-xs font-mono font-medium text-brand-gold shrink-0">
+            Showing {filteredDuas.length} of {allDuas.length} Duas
+          </span>
+        </div>
+      </section>
+
+      {/* 3-Column Bento Grid of Dua Cards */}
+      <section>
+        {filteredDuas.length === 0 ? (
+          <div className="p-8 sm:p-12 text-center rounded-3xl border border-dashed border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark space-y-3 max-w-xl mx-auto">
+            <HeartHandshake className="w-10 h-10 text-brand-gold opacity-50 mx-auto" />
+            <h3 className="text-base font-bold text-text-light dark:text-text-dark">
+              No Duas Found for "{searchQuery}"
+            </h3>
+            <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark max-w-sm mx-auto">
+              Try searching with another keyword (e.g. travel, meal, sleep, forgiveness, or health) or pick another category.
+            </p>
+          </div>
+        ) : (
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+            {filteredDuas.map((dua) => {
+              const isQuranic = dua.source.type === 'quran' || dua.source.type === 'both';
+
+              return (
+                <Link
+                  key={dua.id}
+                  to={`/duas/${dua.slug}`}
+                  className="group relative overflow-hidden p-5 sm:p-6 rounded-3xl border border-border-light dark:border-border-dark bg-gradient-to-b from-surface-light to-surfaceElevated-light dark:from-surface-dark dark:to-surfaceElevated-dark hover:border-brand-green/60 dark:hover:border-emerald-400/60 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between"
+                >
+                  {/* Subtle top glow line */}
+                  <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-brand-green/40 dark:via-emerald-400/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+
+                  <div className="space-y-3.5">
+                    {/* Top Meta Bar */}
+                    <div className="flex items-center justify-between gap-2 flex-wrap">
+                      <span className="text-[10px] uppercase font-bold tracking-wider px-2.5 py-0.5 rounded-lg bg-brand-green/10 text-brand-green dark:text-emerald-400 border border-brand-green/20">
+                        {dua.category}
+                      </span>
+
+                      <div className="flex items-center gap-1.5">
+                        <span
+                          className={`text-[10px] font-bold px-2 py-0.5 rounded-md border ${
+                            isQuranic
+                              ? 'bg-amber-500/10 text-amber-700 dark:text-amber-300 border-amber-500/20'
+                              : 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border-emerald-500/20'
+                          }`}
+                        >
+                          {isQuranic ? 'Quranic Dua' : 'Hadith Masnoon'}
+                        </span>
+
+                        <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-black/5 dark:bg-white/5 text-text-mutedLight dark:text-text-mutedDark border border-border-light dark:border-border-dark">
+                          {dua.source.grade || 'Sahih'}
+                        </span>
+                      </div>
+                    </div>
+
+                    {/* Titles */}
+                    <div>
+                      <h2 className="text-base sm:text-lg font-bold text-text-light dark:text-text-dark group-hover:text-brand-green dark:group-hover:text-emerald-400 transition-colors leading-snug line-clamp-1">
+                        {dua.title.en}
+                      </h2>
+                      <p className="font-urdu text-sm sm:text-base text-brand-green dark:text-emerald-400 font-medium leading-[2.2] mt-0.5 truncate" dir="rtl">
+                        {dua.title.ur}
+                      </p>
+                      <p className="text-[11px] font-medium text-brand-gold italic truncate mt-0.5">
+                        {dua.title.romanUr}
+                      </p>
+                    </div>
+
+                    {/* Arabic Text Snippet */}
+                    <div className="p-3.5 rounded-2xl bg-surfaceElevated-light dark:bg-surfaceElevated-dark border border-border-light/60 dark:border-border-dark/60 text-center" dir="rtl">
+                      <p className="font-arabic text-base sm:text-lg text-text-light dark:text-text-dark leading-[2.4] line-clamp-2">
+                        {dua.arabic}
+                      </p>
+                    </div>
+
+                    {/* Roman Urdu Translation preview */}
+                    <div className="space-y-1 text-xs text-text-mutedLight dark:text-text-mutedDark">
+                      <p className="line-clamp-2 leading-relaxed">
+                        <strong className="text-text-light dark:text-text-dark font-sans">Roman Urdu:</strong> "{dua.translation.romanUr}"
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Card Footer Actions */}
+                  <div className="mt-5 pt-3.5 border-t border-border-light dark:border-border-dark flex items-center justify-between gap-2 text-xs">
+                    <span className="text-[11px] font-semibold text-text-mutedLight dark:text-text-mutedDark truncate max-w-[130px]">
+                      {dua.source.reference}
+                    </span>
+
+                    <div className="flex items-center gap-1.5 shrink-0">
+                      <button
+                        onClick={(e) => handleOpenShare(dua, e)}
+                        className="p-1.5 rounded-lg border border-border-light dark:border-border-dark hover:border-brand-green text-text-mutedLight hover:text-brand-green transition-all"
+                        title="Share Image Card"
+                      >
+                        <Share2 className="w-3.5 h-3.5 text-brand-gold" />
+                      </button>
+
+                      <button
+                        onClick={(e) => handleCopyDua(dua, e)}
+                        className={`p-1.5 rounded-lg border text-xs transition-colors ${
+                          copiedId === dua.id
+                            ? 'bg-emerald-500 text-white border-emerald-500'
+                            : 'border-border-light dark:border-border-dark hover:border-brand-green text-text-mutedLight hover:text-brand-green'
+                        }`}
+                        title="Copy Dua"
+                      >
+                        {copiedId === dua.id ? (
+                          <Check className="w-3.5 h-3.5" />
+                        ) : (
+                          <Copy className="w-3.5 h-3.5" />
+                        )}
+                      </button>
+
+                      <span className="inline-flex items-center gap-1 font-bold text-brand-green dark:text-emerald-400 group-hover:translate-x-0.5 transition-transform text-xs ml-1">
+                        <span>Read Dua</span>
+                        <ArrowRight className="w-3.5 h-3.5" />
+                      </span>
+                    </div>
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
+        )}
+      </section>
+
+      {/* Share Image Card Modal */}
+      {shareTarget && (
+        <ShareCardModal
+          isOpen={!!shareTarget}
+          onClose={() => setShareTarget(null)}
+          ayah={shareTarget}
+        />
+      )}
+    </div>
+  );
+};

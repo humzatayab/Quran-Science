@@ -70,18 +70,51 @@ export const QuranBrowser: React.FC = () => {
     }
   }, [routeSurah]);
 
-  // Scroll to ayah if specified in URL
+  // Scroll to ayah if specified in URL with rock-solid multi-frame positioning
   useEffect(() => {
     if (selectedSurahNumber && routeAyah) {
-      const t = setTimeout(() => {
+      let isCancelled = false;
+
+      const scrollToAyah = () => {
         const el = document.getElementById(`ayah-${routeAyah}`);
-        if (el) {
-          el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-          el.classList.add('ring-2', 'ring-brand-green');
-          setTimeout(() => el.classList.remove('ring-2', 'ring-brand-green'), 2500);
+        if (!el) return false;
+
+        // Position element in center with offset
+        el.scrollIntoView({ behavior: 'auto', block: 'center' });
+
+        // Highlight with glowing green ring and light tint
+        el.classList.add('ring-4', 'ring-brand-green', 'bg-brand-green/10', 'transition-all', 'duration-300');
+        setTimeout(() => {
+          if (!isCancelled) {
+            el.classList.remove('bg-brand-green/10');
+            setTimeout(() => {
+              if (!isCancelled) {
+                el.classList.remove('ring-4', 'ring-brand-green');
+              }
+            }, 2500);
+          }
+        }, 1500);
+
+        return true;
+      };
+
+      // Frame 1: Immediate scroll attempt on next animation frame
+      const raf = requestAnimationFrame(() => {
+        if (!scrollToAyah()) {
+          setTimeout(scrollToAyah, 60);
         }
-      }, 300);
-      return () => clearTimeout(t);
+      });
+
+      // Frame 2: Refined scroll after full DOM paint & font layout stabilization
+      const timer1 = setTimeout(scrollToAyah, 150);
+      const timer2 = setTimeout(scrollToAyah, 400);
+
+      return () => {
+        isCancelled = true;
+        cancelAnimationFrame(raf);
+        clearTimeout(timer1);
+        clearTimeout(timer2);
+      };
     }
   }, [selectedSurahNumber, routeAyah]);
 
@@ -180,7 +213,14 @@ export const QuranBrowser: React.FC = () => {
             onJump={(s, a) => {
               if (s === currentSurah.number) {
                 const el = document.getElementById(`ayah-${a}`);
-                el?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                if (el) {
+                  el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                  el.classList.add('ring-4', 'ring-brand-green', 'bg-brand-green/10', 'transition-all', 'duration-300');
+                  setTimeout(() => {
+                    el.classList.remove('bg-brand-green/10');
+                    setTimeout(() => el.classList.remove('ring-4', 'ring-brand-green'), 2500);
+                  }, 1500);
+                }
               } else {
                 navigate(`/quran/${s}/${a}`);
               }

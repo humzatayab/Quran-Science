@@ -38,6 +38,8 @@ function addUrl(loc, priority = '0.8', changefreq = 'weekly') {
 addUrl(`${base}/`, '1.0', 'daily');
 addUrl(`${base}/#/quran`, '0.9', 'weekly');
 addUrl(`${base}/#/topics`, '0.9', 'weekly');
+addUrl(`${base}/#/duas`, '0.9', 'weekly');
+addUrl(`${base}/#/search`, '0.8', 'weekly');
 addUrl(`${base}/#/explore`, '0.8', 'weekly');
 addUrl(`${base}/#/paths`, '0.8', 'weekly');
 addUrl(`${base}/#/methodology`, '0.7', 'monthly');

@@ -16,10 +16,11 @@ import {
   CheckCircle2,
   Layers,
   Globe2,
+  HeartHandshake,
 } from 'lucide-react';
 import { searchQuran, SearchAyahResult } from '../lib/quranSearch';
 import { searchOffline } from '../lib/searchIndex';
-import { getTopicsForAyah } from '../lib/dataLoader';
+import { getTopicsForAyah, getAllDuas } from '../lib/dataLoader';
 import { formatAyahWithEndMarker } from '../lib/arabicUtils';
 import { useSettings } from '../hooks/useSettings';
 import { useBookmarks } from '../hooks/useBookmarks';
@@ -27,7 +28,7 @@ import { ShareCardModal } from '../components/ShareCardModal';
 import { ShareCardAyah } from '../lib/shareCard';
 import { ANNOTATION_CONFIGS } from '../lib/linkIndex';
 
-type SearchTab = 'all' | 'quran' | 'science' | 'surahs';
+type SearchTab = 'all' | 'quran' | 'science' | 'duas' | 'surahs';
 
 export const Search: React.FC = () => {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -76,15 +77,41 @@ export const Search: React.FC = () => {
     return searchOffline(query.trim(), 'topic');
   }, [query]);
 
+  // 3. Islamic Duas Search (20 verified Masnoon & Quranic supplications)
+  const allDuas = useMemo(() => getAllDuas(), []);
+  const duaResults = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    if (!q) return [];
+    return allDuas.filter((d) => {
+      return (
+        d.title.en.toLowerCase().includes(q) ||
+        d.title.ur.includes(q) ||
+        d.title.romanUr.toLowerCase().includes(q) ||
+        d.arabic.includes(q) ||
+        d.translation.en.toLowerCase().includes(q) ||
+        d.translation.ur.includes(q) ||
+        d.translation.romanUr.toLowerCase().includes(q) ||
+        d.transliteration.toLowerCase().includes(q) ||
+        d.source.reference.toLowerCase().includes(q)
+      );
+    });
+  }, [allDuas, query]);
+
   // Aggregate match counters
   const totalQuranAyat = quranResults?.matchingAyat.length || 0;
   const totalSurahs = quranResults?.matchingSurahs.length || 0;
   const totalAnnotations = quranResults?.matchingAnnotations.length || 0;
   const totalScienceTopics = scienceResults.length;
+  const totalDuas = duaResults.length;
   const quickJump = quranResults?.quickJump;
 
   const totalAllMatches =
-    (quickJump ? 1 : 0) + totalQuranAyat + totalSurahs + totalAnnotations + totalScienceTopics;
+    (quickJump ? 1 : 0) +
+    totalQuranAyat +
+    totalSurahs +
+    totalAnnotations +
+    totalScienceTopics +
+    totalDuas;
 
   // Clipboard copy handler
   const handleCopyAyah = (ayah: SearchAyahResult) => {
@@ -173,7 +200,7 @@ export const Search: React.FC = () => {
         </h1>
 
         <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark">
-          Search across the complete Quran (6,236 Ayat in Arabic, Urdu &amp; English), all 114 Surahs, scientific research topics, empirical discoveries, and authentic Hadith.
+          Search across the complete Quran (6,236 Ayat in Arabic, Urdu &amp; English), all 114 Surahs, authentic Islamic Duas, and scientific research topics.
         </p>
       </div>
 
@@ -250,6 +277,18 @@ export const Search: React.FC = () => {
             </button>
 
             <button
+              onClick={() => setActiveTab('duas')}
+              className={`px-3.5 py-1.5 rounded-xl text-xs font-semibold shrink-0 transition-all flex items-center gap-1.5 ${
+                activeTab === 'duas'
+                  ? 'bg-brand-green text-white shadow-sm'
+                  : 'bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:text-text-light'
+              }`}
+            >
+              <HeartHandshake className="w-3.5 h-3.5 text-brand-green dark:text-emerald-400" />
+              <span>Islamic Duas ({totalDuas})</span>
+            </button>
+
+            <button
               onClick={() => setActiveTab('surahs')}
               className={`px-3.5 py-1.5 rounded-xl text-xs font-semibold shrink-0 transition-all flex items-center gap-1.5 ${
                 activeTab === 'surahs'
@@ -258,7 +297,7 @@ export const Search: React.FC = () => {
               }`}
             >
               <Layers className="w-3.5 h-3.5" />
-              <span>Surahs &amp; Duas ({totalSurahs + totalAnnotations})</span>
+              <span>Surahs &amp; Annotations ({totalSurahs + totalAnnotations})</span>
             </button>
           </div>
 
@@ -408,6 +447,78 @@ export const Search: React.FC = () => {
                           <span>{item.topic.ayat.length} Verified Ayat</span>
                           <span className="inline-flex items-center gap-1 text-brand-green dark:text-emerald-400 font-bold group-hover:translate-x-1 transition-transform">
                             <span>Explore Study</span>
+                            <ArrowRight className="w-3.5 h-3.5" />
+                          </span>
+                        </div>
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {/* 4. Matching Authentic Islamic Duas */}
+              {(activeTab === 'all' || activeTab === 'duas') && duaResults.length > 0 && (
+                <div className="space-y-3">
+                  <div className="flex items-center justify-between">
+                    <h2 className="text-xs font-bold uppercase tracking-wider text-text-mutedLight dark:text-text-mutedDark flex items-center gap-1.5">
+                      <HeartHandshake className="w-3.5 h-3.5 text-brand-green dark:text-emerald-400" />
+                      <span>Authentic Islamic Duas ({duaResults.length})</span>
+                    </h2>
+                    <Link
+                      to="/duas"
+                      className="text-xs font-bold text-brand-green dark:text-emerald-400 hover:underline flex items-center gap-1"
+                    >
+                      <span>View All Duas</span>
+                      <ChevronRight className="w-3.5 h-3.5" />
+                    </Link>
+                  </div>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+                    {duaResults.map((dua) => (
+                      <Link
+                        key={dua.id}
+                        to={`/duas/${dua.slug}`}
+                        className="group relative overflow-hidden p-5 rounded-3xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark hover:border-brand-green dark:hover:border-emerald-400 shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between"
+                      >
+                        <div className="space-y-2.5">
+                          <div className="flex items-center justify-between gap-2">
+                            <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-brand-green/10 text-brand-green dark:text-emerald-400 border border-brand-green/20">
+                              {dua.category}
+                            </span>
+                            <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-black/5 dark:bg-white/5 text-text-mutedLight dark:text-text-mutedDark">
+                              {dua.source.collection}
+                            </span>
+                          </div>
+
+                          <div>
+                            <h3 className="text-sm font-bold text-text-light dark:text-text-dark group-hover:text-brand-green transition-colors leading-snug">
+                              {dua.title.en}
+                            </h3>
+                            <p className="font-urdu text-xs text-brand-green dark:text-emerald-400 mt-1 leading-[2.2]" dir="rtl">
+                              {dua.title.ur}
+                            </p>
+                            <p className="text-[11px] font-medium text-brand-gold italic truncate mt-0.5">
+                              {dua.title.romanUr}
+                            </p>
+                          </div>
+
+                          <div className="p-3 rounded-2xl bg-black/5 dark:bg-white/5 text-center" dir="rtl">
+                            <p className="font-arabic text-sm text-text-light dark:text-text-dark leading-[2.2] line-clamp-2">
+                              {dua.arabic}
+                            </p>
+                          </div>
+
+                          <p className="text-xs text-text-mutedLight dark:text-text-mutedDark line-clamp-2 italic">
+                            "{dua.translation.romanUr || dua.translation.en}"
+                          </p>
+                        </div>
+
+                        <div className="mt-3 pt-2.5 border-t border-border-light dark:border-border-dark flex items-center justify-between text-xs font-semibold text-brand-green dark:text-emerald-400">
+                          <span className="text-[11px] text-text-mutedLight dark:text-text-mutedDark font-normal truncate max-w-[140px]">
+                            {dua.source.reference}
+                          </span>
+                          <span className="inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform font-bold">
+                            <span>Open Dua</span>
                             <ArrowRight className="w-3.5 h-3.5" />
                           </span>
                         </div>
@@ -686,7 +797,7 @@ export const Search: React.FC = () => {
                 <span>100% Offline Search • No External Network Requests</span>
               </span>
               <span className="font-mono text-[11px]">
-                Indexes 6,236 Ayat, 114 Surahs &amp; 28 Empirical Studies
+                Indexes 6,236 Ayat, 114 Surahs, 20 Authentic Duas &amp; 28 Empirical Studies
               </span>
             </div>
           </div>

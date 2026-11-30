@@ -253,3 +253,52 @@ export interface AppSettings {
   showUrdu: boolean;
   showEnglish: boolean;
 }
+
+export interface DuaItem {
+  id: string;
+  slug: string;
+  category: 'daily' | 'travel' | 'forgiveness' | 'protection' | 'healing' | 'quranic' | 'spiritual';
+  title: {
+    en: string;
+    ur: string;
+    romanUr: string;
+  };
+  arabic: string;
+  transliteration: string;
+  translation: {
+    en: string;
+    ur: string;
+    romanUr: string;
+  };
+  source: {
+    type: 'quran' | 'hadith' | 'both';
+    reference: string;
+    surah?: number;
+    ayah?: number;
+    collection?: string;
+    hadithNumber?: string;
+    grade?: string;
+    context: {
+      en: string;
+      ur: string;
+      romanUr: string;
+    };
+  };
+  hikmat: {
+    purpose: {
+      en: string;
+      ur: string;
+      romanUr: string;
+    };
+    benefits: Array<{
+      en: string;
+      ur: string;
+      romanUr: string;
+    }>;
+    timing: {
+      en: string;
+      ur: string;
+      romanUr: string;
+    };
+  };
+}
