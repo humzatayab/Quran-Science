@@ -14,11 +14,13 @@ import {
   Award,
   ArrowLeft,
   HeartHandshake,
+  Bookmark,
 } from 'lucide-react';
 import { getDuaBySlug, getAllDuas } from '../lib/dataLoader';
 import { ShareCardModal } from '../components/ShareCardModal';
 import { ShareCardAyah } from '../lib/shareCard';
 import { useSettings } from '../hooks/useSettings';
+import { useBookmarks } from '../hooks/useBookmarks';
 
 export const DuaDetail: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -27,6 +29,27 @@ export const DuaDetail: React.FC = () => {
   const dua = slug ? getDuaBySlug(slug) : undefined;
   const [copied, setCopied] = useState(false);
   const [shareTarget, setShareTarget] = useState<ShareCardAyah | null>(null);
+
+  const { isDuaBookmarked, toggleDuaBookmark } = useBookmarks();
+  const isSaved = dua ? isDuaBookmarked(dua.id) : false;
+
+  const handleToggleBookmark = () => {
+    if (!dua) return;
+    toggleDuaBookmark({
+      id: dua.id,
+      slug: dua.slug,
+      titleEn: dua.title.en,
+      titleUr: dua.title.ur,
+      titleRomanUr: dua.title.romanUr,
+      arabic: dua.arabic,
+      translationEn: dua.translation.en,
+      translationUr: dua.translation.ur,
+      translationRomanUr: dua.translation.romanUr,
+      category: dua.category,
+      reference: dua.source.reference,
+      savedAt: Date.now(),
+    });
+  };
 
   const { showUrdu, showEnglish, translationFontSize, arabicFontSize } = useSettings();
 
@@ -165,8 +188,21 @@ export const DuaDetail: React.FC = () => {
             {dua.arabic}
           </p>
 
-          {/* Quick Copy Action */}
+          {/* Quick Actions */}
           <div className="absolute top-3 left-3 flex items-center gap-1.5" dir="ltr">
+            <button
+              onClick={handleToggleBookmark}
+              className={`p-2 rounded-xl border text-xs shadow-xs transition-all flex items-center gap-1.5 ${
+                isSaved
+                  ? 'bg-brand-gold text-white border-brand-gold font-bold'
+                  : 'bg-surface-light dark:bg-surface-dark border-border-light dark:border-border-dark text-text-mutedLight hover:text-brand-gold'
+              }`}
+              title={isSaved ? 'Remove Bookmark' : 'Bookmark this Dua'}
+            >
+              <Bookmark className={`w-4 h-4 ${isSaved ? 'fill-current' : ''}`} />
+              <span className="text-[11px] hidden sm:inline">{isSaved ? 'Saved' : 'Save'}</span>
+            </button>
+
             <button
               onClick={handleCopy}
               className={`p-2 rounded-xl border text-xs shadow-xs transition-all flex items-center gap-1.5 ${
@@ -362,13 +398,27 @@ export const DuaDetail: React.FC = () => {
 
         {/* Action Buttons Footer */}
         <div className="pt-4 border-t border-border-light dark:border-border-dark flex items-center justify-between gap-3 flex-wrap">
-          <button
-            onClick={handleShare}
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl border border-border-light dark:border-border-dark hover:border-brand-green text-xs font-bold text-text-light dark:text-text-dark transition-all shadow-xs"
-          >
-            <Share2 className="w-4 h-4 text-brand-gold" />
-            <span>Share Image Card</span>
-          </button>
+          <div className="flex items-center gap-2">
+            <button
+              onClick={handleToggleBookmark}
+              className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border text-xs font-bold transition-all shadow-xs ${
+                isSaved
+                  ? 'bg-brand-gold text-white border-brand-gold'
+                  : 'border-border-light dark:border-border-dark hover:border-brand-gold text-text-light dark:text-text-dark'
+              }`}
+            >
+              <Bookmark className={`w-4 h-4 ${isSaved ? 'fill-current' : ''}`} />
+              <span>{isSaved ? 'Bookmarked' : 'Bookmark Dua'}</span>
+            </button>
+
+            <button
+              onClick={handleShare}
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-border-light dark:border-border-dark hover:border-brand-green text-xs font-bold text-text-light dark:text-text-dark transition-all shadow-xs"
+            >
+              <Share2 className="w-4 h-4 text-brand-gold" />
+              <span>Share Card</span>
+            </button>
+          </div>
 
           <button
             onClick={handleCopy}

@@ -9,11 +9,13 @@ import {
   Share2,
   ArrowRight,
   ShieldCheck,
+  Bookmark,
 } from 'lucide-react';
 import { getAllDuas } from '../lib/dataLoader';
 import { DuaItem } from '../types';
 import { ShareCardModal } from '../components/ShareCardModal';
 import { ShareCardAyah } from '../lib/shareCard';
+import { useBookmarks } from '../hooks/useBookmarks';
 
 const CATEGORY_TABS = [
   { id: 'all', label: { en: 'All Duas', ur: 'تمام دعائیں', romanUr: 'Tamam Duain' } },
@@ -23,6 +25,7 @@ const CATEGORY_TABS = [
   { id: 'protection', label: { en: 'Protection & Shield', ur: 'حفاظت و پناہ', romanUr: 'Hifazat' } },
   { id: 'healing', label: { en: 'Health & Healing', ur: 'شفاء و کشائش', romanUr: 'Shifa' } },
   { id: 'quranic', label: { en: 'Quranic Rabbana', ur: 'قرآنی دعائیں', romanUr: 'Quranic' } },
+  { id: 'spiritual', label: { en: 'Spiritual & Faith', ur: 'روحانیت و ایمان', romanUr: 'Roohaniyat' } },
 ];
 
 export const Duas: React.FC = () => {
@@ -31,6 +34,27 @@ export const Duas: React.FC = () => {
   const [searchQuery, setSearchQuery] = useState('');
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [shareTarget, setShareTarget] = useState<ShareCardAyah | null>(null);
+
+  const { isDuaBookmarked, toggleDuaBookmark } = useBookmarks();
+
+  const handleToggleBookmark = (dua: DuaItem, e: React.MouseEvent) => {
+    e.preventDefault();
+    e.stopPropagation();
+    toggleDuaBookmark({
+      id: dua.id,
+      slug: dua.slug,
+      titleEn: dua.title.en,
+      titleUr: dua.title.ur,
+      titleRomanUr: dua.title.romanUr,
+      arabic: dua.arabic,
+      translationEn: dua.translation.en,
+      translationUr: dua.translation.ur,
+      translationRomanUr: dua.translation.romanUr,
+      category: dua.category,
+      reference: dua.source.reference,
+      savedAt: Date.now(),
+    });
+  };
 
   // Filter duas based on category & search query
   const filteredDuas = useMemo(() => {
@@ -257,6 +281,18 @@ export const Duas: React.FC = () => {
                     </span>
 
                     <div className="flex items-center gap-1.5 shrink-0">
+                      <button
+                        onClick={(e) => handleToggleBookmark(dua, e)}
+                        className={`p-1.5 rounded-lg border text-xs transition-colors ${
+                          isDuaBookmarked(dua.id)
+                            ? 'bg-brand-gold text-white border-brand-gold'
+                            : 'border-border-light dark:border-border-dark hover:border-brand-gold text-text-mutedLight hover:text-brand-gold'
+                        }`}
+                        title={isDuaBookmarked(dua.id) ? 'Remove Bookmark' : 'Bookmark Dua'}
+                      >
+                        <Bookmark className={`w-3.5 h-3.5 ${isDuaBookmarked(dua.id) ? 'fill-current' : ''}`} />
+                      </button>
+
                       <button
                         onClick={(e) => handleOpenShare(dua, e)}
                         className="p-1.5 rounded-lg border border-border-light dark:border-border-dark hover:border-brand-green text-text-mutedLight hover:text-brand-green transition-all"

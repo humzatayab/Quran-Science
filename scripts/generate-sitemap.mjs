@@ -9,6 +9,7 @@ const rootDir = path.resolve(__dirname, '..');
 const topicsDir = path.join(rootDir, 'src', 'data', 'topics');
 const categoriesPath = path.join(rootDir, 'src', 'data', 'categories.json');
 const surahsPath = path.join(rootDir, 'src', 'data', 'quran', 'surahs.json');
+const duasPath = path.join(rootDir, 'src', 'data', 'duas.json');
 const sitemapPath = path.join(rootDir, 'public', 'sitemap.xml');
 
 const topics = fs
@@ -18,6 +19,7 @@ const topics = fs
 
 const categories = JSON.parse(fs.readFileSync(categoriesPath, 'utf8'));
 const surahs = JSON.parse(fs.readFileSync(surahsPath, 'utf8'));
+const duas = JSON.parse(fs.readFileSync(duasPath, 'utf8'));
 
 const base = 'https://aafaq.vercel.app';
 
@@ -60,8 +62,13 @@ for (const surah of surahs) {
   addUrl(`${base}/#/quran/${surah.number}`, '0.8', 'monthly');
 }
 
+// All Authentic Islamic Duas
+for (const dua of duas) {
+  addUrl(`${base}/#/duas/${dua.slug}`, '0.8', 'monthly');
+}
+
 xml += `</urlset>
 `;
 
 fs.writeFileSync(sitemapPath, xml, 'utf8');
-console.log(`Generated sitemap.xml at ${sitemapPath} with ${7 + categories.length + topics.length + surahs.length} URLs.`);
+console.log(`Generated sitemap.xml at ${sitemapPath} with ${9 + categories.length + topics.length + surahs.length + duas.length} URLs.`);
