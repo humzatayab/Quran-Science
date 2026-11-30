@@ -248,10 +248,10 @@ export const ExploreMegaMenu: React.FC<ExploreMegaMenuProps> = ({
                   </div>
                   <div className="min-w-0 flex-1">
                     <span className="text-xs font-bold text-text-light dark:text-text-dark group-hover:text-brand-green dark:group-hover:text-emerald-400 transition-colors">
-                      Saved Bookmarks &amp; Ayat
+                      Saved Bookmarks, Ayat &amp; Duas
                     </span>
                     <p className="text-[11px] text-text-mutedLight dark:text-text-mutedDark line-clamp-2 mt-0.5">
-                      Your personal repository of saved verses, studies, and notes for offline reference.
+                      Your personal repository of saved verses, authentic duas, and notes for offline reference.
                     </p>
                   </div>
                 </Link>
@@ -270,7 +270,7 @@ export const ExploreMegaMenu: React.FC<ExploreMegaMenuProps> = ({
                         Authentic Islamic Duas
                       </span>
                       <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
-                        20 Duas
+                        54 Duas
                       </span>
                     </div>
                     <p className="text-[11px] text-text-mutedLight dark:text-text-mutedDark line-clamp-2 mt-0.5">

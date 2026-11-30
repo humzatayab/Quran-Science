@@ -40,7 +40,7 @@ export const Search: React.FC = () => {
   const [shareTarget, setShareTarget] = useState<ShareCardAyah | null>(null);
 
   const { showUrdu, showEnglish, translationFontSize, arabicFontSize } = useSettings();
-  const { isAyahBookmarked, toggleAyahBookmark } = useBookmarks();
+  const { isAyahBookmarked, toggleAyahBookmark, isDuaBookmarked, toggleDuaBookmark } = useBookmarks();
 
   // Sync state if URL query changes
   useEffect(() => {
@@ -485,9 +485,39 @@ export const Search: React.FC = () => {
                             <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-brand-green/10 text-brand-green dark:text-emerald-400 border border-brand-green/20">
                               {dua.category}
                             </span>
-                            <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-black/5 dark:bg-white/5 text-text-mutedLight dark:text-text-mutedDark">
-                              {dua.source.collection}
-                            </span>
+                            <div className="flex items-center gap-1.5">
+                              <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-black/5 dark:bg-white/5 text-text-mutedLight dark:text-text-mutedDark">
+                                {dua.source.collection}
+                              </span>
+                              <button
+                                onClick={(e) => {
+                                  e.preventDefault();
+                                  e.stopPropagation();
+                                  toggleDuaBookmark({
+                                    id: dua.id,
+                                    slug: dua.slug,
+                                    titleEn: dua.title.en,
+                                    titleUr: dua.title.ur,
+                                    titleRomanUr: dua.title.romanUr,
+                                    arabic: dua.arabic,
+                                    translationEn: dua.translation.en,
+                                    translationUr: dua.translation.ur,
+                                    translationRomanUr: dua.translation.romanUr,
+                                    category: dua.category,
+                                    reference: dua.source.reference,
+                                    savedAt: Date.now(),
+                                  });
+                                }}
+                                className={`p-1 rounded-md text-xs transition-colors ${
+                                  isDuaBookmarked(dua.id)
+                                    ? 'bg-brand-gold text-white'
+                                    : 'text-text-mutedLight dark:text-text-mutedDark hover:text-brand-gold'
+                                }`}
+                                title={isDuaBookmarked(dua.id) ? 'Remove Bookmark' : 'Bookmark Dua'}
+                              >
+                                <Bookmark className={`w-3.5 h-3.5 ${isDuaBookmarked(dua.id) ? 'fill-current' : ''}`} />
+                              </button>
+                            </div>
                           </div>
 
                           <div>
@@ -797,7 +827,7 @@ export const Search: React.FC = () => {
                 <span>100% Offline Search • No External Network Requests</span>
               </span>
               <span className="font-mono text-[11px]">
-                Indexes 6,236 Ayat, 114 Surahs, 20 Authentic Duas &amp; 28 Empirical Studies
+                Indexes 6,236 Ayat, 114 Surahs, 54 Authentic Duas &amp; 28 Empirical Studies
               </span>
             </div>
           </div>

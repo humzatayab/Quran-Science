@@ -22,9 +22,25 @@ export interface BookmarkedAyah {
   savedAt: number;
 }
 
+export interface BookmarkedDua {
+  id: string; // e.g. "safar-sawari-dua"
+  slug: string;
+  titleEn: string;
+  titleUr: string;
+  titleRomanUr: string;
+  arabic: string;
+  translationEn: string;
+  translationUr: string;
+  translationRomanUr: string;
+  category: string;
+  reference: string;
+  savedAt: number;
+}
+
 interface BookmarksState {
   topics: BookmarkedTopic[];
   ayat: BookmarkedAyah[];
+  duas: BookmarkedDua[];
   addTopicBookmark: (topic: BookmarkedTopic) => void;
   removeTopicBookmark: (slug: string) => void;
   isTopicBookmarked: (slug: string) => boolean;
@@ -33,6 +49,10 @@ interface BookmarksState {
   removeAyahBookmark: (surah: number, ayah: number) => void;
   isAyahBookmarked: (surah: number, ayah: number) => boolean;
   toggleAyahBookmark: (ayah: BookmarkedAyah) => void;
+  addDuaBookmark: (dua: BookmarkedDua) => void;
+  removeDuaBookmark: (id: string) => void;
+  isDuaBookmarked: (id: string) => boolean;
+  toggleDuaBookmark: (dua: BookmarkedDua) => void;
   clearAllBookmarks: () => void;
   exportBookmarksJson: () => string;
   importBookmarksJson: (jsonStr: string) => boolean;
@@ -48,20 +68,21 @@ const getInitialBookmarks = () => {
       return {
         topics: parsed.topics || [],
         ayat: parsed.ayat || [],
+        duas: parsed.duas || [],
       };
     }
   } catch (e) {
     console.warn('Failed to parse bookmarks from localStorage', e);
   }
-  return { topics: [], ayat: [] };
+  return { topics: [], ayat: [], duas: [] };
 };
 
 export const useBookmarks = create<BookmarksState>((set, get) => {
   const initial = getInitialBookmarks();
 
-  const persist = (topics: BookmarkedTopic[], ayat: BookmarkedAyah[]) => {
+  const persist = (topics: BookmarkedTopic[], ayat: BookmarkedAyah[], duas: BookmarkedDua[]) => {
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify({ topics, ayat }));
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({ topics, ayat, duas }));
     } catch (e) {
       console.warn('Failed to save bookmarks to localStorage', e);
     }
@@ -70,19 +91,20 @@ export const useBookmarks = create<BookmarksState>((set, get) => {
   return {
     topics: initial.topics,
     ayat: initial.ayat,
+    duas: initial.duas,
 
     addTopicBookmark: (topic) => {
       const current = get().topics;
       if (!current.some((t) => t.slug === topic.slug)) {
         const next = [topic, ...current];
-        persist(next, get().ayat);
+        persist(next, get().ayat, get().duas);
         set({ topics: next });
       }
     },
 
     removeTopicBookmark: (slug) => {
       const next = get().topics.filter((t) => t.slug !== slug);
-      persist(next, get().ayat);
+      persist(next, get().ayat, get().duas);
       set({ topics: next });
     },
 
@@ -103,7 +125,7 @@ export const useBookmarks = create<BookmarksState>((set, get) => {
       const key = `${ayah.surah}:${ayah.ayah}`;
       if (!current.some((a) => a.id === key)) {
         const next = [ayah, ...current];
-        persist(get().topics, next);
+        persist(get().topics, next, get().duas);
         set({ ayat: next });
       }
     },
@@ -111,7 +133,7 @@ export const useBookmarks = create<BookmarksState>((set, get) => {
     removeAyahBookmark: (surah, ayah) => {
       const key = `${surah}:${ayah}`;
       const next = get().ayat.filter((a) => a.id !== key);
-      persist(get().topics, next);
+      persist(get().topics, next, get().duas);
       set({ ayat: next });
     },
 
@@ -128,21 +150,49 @@ export const useBookmarks = create<BookmarksState>((set, get) => {
       }
     },
 
+    addDuaBookmark: (dua) => {
+      const current = get().duas;
+      if (!current.some((d) => d.id === dua.id)) {
+        const next = [dua, ...current];
+        persist(get().topics, get().ayat, next);
+        set({ duas: next });
+      }
+    },
+
+    removeDuaBookmark: (id) => {
+      const next = get().duas.filter((d) => d.id !== id);
+      persist(get().topics, get().ayat, next);
+      set({ duas: next });
+    },
+
+    isDuaBookmarked: (id) => {
+      return get().duas.some((d) => d.id === id);
+    },
+
+    toggleDuaBookmark: (dua) => {
+      if (get().isDuaBookmarked(dua.id)) {
+        get().removeDuaBookmark(dua.id);
+      } else {
+        get().addDuaBookmark(dua);
+      }
+    },
+
     clearAllBookmarks: () => {
-      persist([], []);
-      set({ topics: [], ayat: [] });
+      persist([], [], []);
+      set({ topics: [], ayat: [], duas: [] });
     },
 
     exportBookmarksJson: () => {
-      return JSON.stringify({ topics: get().topics, ayat: get().ayat }, null, 2);
+      return JSON.stringify({ topics: get().topics, ayat: get().ayat, duas: get().duas }, null, 2);
     },
 
     importBookmarksJson: (jsonStr: string) => {
       try {
         const data = JSON.parse(jsonStr);
         if (Array.isArray(data.topics) && Array.isArray(data.ayat)) {
-          persist(data.topics, data.ayat);
-          set({ topics: data.topics, ayat: data.ayat });
+          const importedDuas = Array.isArray(data.duas) ? data.duas : [];
+          persist(data.topics, data.ayat, importedDuas);
+          set({ topics: data.topics, ayat: data.ayat, duas: importedDuas });
           return true;
         }
       } catch (e) {
