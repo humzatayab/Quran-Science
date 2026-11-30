@@ -1,226 +1,705 @@
-import React, { useState, useMemo } from 'react';
-import { Link } from 'react-router-dom';
+import React, { useState, useMemo, useEffect } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
 import {
   Search as SearchIcon,
   X,
   ChevronRight,
   Sparkles,
+  BookOpen,
+  Copy,
+  Check,
+  Bookmark,
+  Share2,
+  ExternalLink,
+  Compass,
+  ArrowRight,
+  CheckCircle2,
+  Layers,
+  Globe2,
 } from 'lucide-react';
+import { searchQuran, SearchAyahResult } from '../lib/quranSearch';
 import { searchOffline } from '../lib/searchIndex';
+import { getTopicsForAyah } from '../lib/dataLoader';
+import { formatAyahWithEndMarker } from '../lib/arabicUtils';
+import { useSettings } from '../hooks/useSettings';
+import { useBookmarks } from '../hooks/useBookmarks';
+import { ShareCardModal } from '../components/ShareCardModal';
+import { ShareCardAyah } from '../lib/shareCard';
+import { ANNOTATION_CONFIGS } from '../lib/linkIndex';
+
+type SearchTab = 'all' | 'quran' | 'science' | 'surahs';
 
 export const Search: React.FC = () => {
-  const [query, setQuery] = useState('');
-  const [filterType, setFilterType] = useState<'all' | 'topic' | 'ayah'>('all');
+  const [searchParams, setSearchParams] = useSearchParams();
 
-  const results = useMemo(() => {
-    return searchOffline(query, filterType);
-  }, [query, filterType]);
+  const initialQuery = searchParams.get('q') || '';
+  const [query, setQuery] = useState(initialQuery);
+  const [activeTab, setActiveTab] = useState<SearchTab>('all');
+  const [copiedKey, setCopiedKey] = useState<string | null>(null);
+  const [shareTarget, setShareTarget] = useState<ShareCardAyah | null>(null);
 
-  const popularSuggestions = [
-    { label: 'Expanding Universe', q: 'Expanding Universe' },
-    { label: 'Hubble', q: 'Hubble' },
-    { label: '51:47', q: '51:47' },
-    { label: 'Embryology', q: 'Embryology' },
-    { label: '23:14', q: '23:14' },
-    { label: 'Water Cycle', q: 'Water cycle' },
-    { label: 'کائنات کا پھیلاؤ', q: 'پھیلاؤ' },
-    { label: 'جنین کے مراحل', q: 'جنین' },
-    { label: 'Iron (الحديد)', q: 'Iron' },
-    { label: 'Honeybee (النحل)', q: 'Honey' },
+  const { showUrdu, showEnglish, translationFontSize, arabicFontSize } = useSettings();
+  const { isAyahBookmarked, toggleAyahBookmark } = useBookmarks();
+
+  // Sync state if URL query changes
+  useEffect(() => {
+    const q = searchParams.get('q');
+    if (q !== null && q !== query) {
+      setQuery(q);
+    }
+  }, [searchParams]);
+
+  // Update URL search param on change (debounced feel)
+  const handleQueryChange = (val: string) => {
+    setQuery(val);
+    if (val.trim()) {
+      setSearchParams({ q: val }, { replace: true });
+    } else {
+      setSearchParams({}, { replace: true });
+    }
+  };
+
+  const handleClear = () => {
+    setQuery('');
+    setSearchParams({}, { replace: true });
+  };
+
+  // 1. Quran Full-Text Search (6,236 Ayat across Arabic, Urdu, English + 114 Surahs + Annotations + Quick Jump)
+  const quranResults = useMemo(() => {
+    if (!query.trim()) return null;
+    return searchQuran(query.trim(), 80);
+  }, [query]);
+
+  // 2. Science Studies Search (28 empirical research topics, discoveries, and scientists)
+  const scienceResults = useMemo(() => {
+    if (!query.trim()) return [];
+    return searchOffline(query.trim(), 'topic');
+  }, [query]);
+
+  // Aggregate match counters
+  const totalQuranAyat = quranResults?.matchingAyat.length || 0;
+  const totalSurahs = quranResults?.matchingSurahs.length || 0;
+  const totalAnnotations = quranResults?.matchingAnnotations.length || 0;
+  const totalScienceTopics = scienceResults.length;
+  const quickJump = quranResults?.quickJump;
+
+  const totalAllMatches =
+    (quickJump ? 1 : 0) + totalQuranAyat + totalSurahs + totalAnnotations + totalScienceTopics;
+
+  // Clipboard copy handler
+  const handleCopyAyah = (ayah: SearchAyahResult) => {
+    const key = `${ayah.surah}:${ayah.ayah}`;
+    let text = `${ayah.arabic}\n\n`;
+    if (showEnglish && ayah.translationEn) {
+      text += `"${ayah.translationEn}"\n(Sahih International)\n\n`;
+    }
+    if (showUrdu && ayah.translationUr) {
+      text += `"${ayah.translationUr}"\n(فتح محمد جالندھری)\n\n`;
+    }
+    text += `[Surah ${ayah.surahMeta.nameTransliterated} ${ayah.surah}:${ayah.ayah}]`;
+
+    navigator.clipboard.writeText(text);
+    setCopiedKey(key);
+    setTimeout(() => setCopiedKey(null), 2000);
+  };
+
+  // Bookmark toggle handler
+  const handleToggleBookmark = (ayah: SearchAyahResult) => {
+    const key = `${ayah.surah}:${ayah.ayah}`;
+    toggleAyahBookmark({
+      id: key,
+      surah: ayah.surah,
+      ayah: ayah.ayah,
+      arabic: ayah.arabic,
+      translationEn: ayah.translationEn,
+      translationUr: ayah.translationUr,
+      surahName: `${ayah.surahMeta.nameTransliterated} (${ayah.surahMeta.nameArabic})`,
+      savedAt: Date.now(),
+    });
+  };
+
+  // Curated suggestions categorized
+  const suggestionSections = [
+    {
+      title: 'Popular Quranic Verses',
+      titleUr: 'معروف قرآنی آیات',
+      items: [
+        { label: 'آیت الکرسی (2:255)', q: '2:255' },
+        { label: 'سورۃ یٰسٓ (36:1)', q: '36:1' },
+        { label: 'سورۃ الکہف (18:10)', q: '18:10' },
+        { label: 'سورۃ الملک (67:1)', q: '67:1' },
+        { label: 'سورۃ الفاتحہ (1:1)', q: '1:1' },
+      ],
+    },
+    {
+      title: 'Quran & Scientific Studies',
+      titleUr: 'قرآن اور جدید سائنسی شواہد',
+      items: [
+        { label: 'Expanding Universe (51:47)', q: '51:47' },
+        { label: 'Human Embryology (23:14)', q: '23:14' },
+        { label: 'Aquatic Origin of Life (21:30)', q: '21:30' },
+        { label: 'Mountains as Pegs (78:6)', q: '78:6' },
+        { label: 'Iron from Space (57:25)', q: '57:25' },
+        { label: 'Honeybee Navigation (16:68)', q: '16:68' },
+        { label: 'Internal Ocean Waves (24:40)', q: '24:40' },
+      ],
+    },
+    {
+      title: 'Thematic & Spiritual Keywords',
+      titleUr: 'موضوعاتی و روحانی کلمات',
+      items: [
+        { label: 'صبر و استقامت', q: 'صبر' },
+        { label: 'دعائے یونس (لا إله إلا أنت)', q: 'لا اله الا انت' },
+        { label: 'رحمت و مغفرت', q: 'رحمت' },
+        { label: 'حضرت موسیٰؑ', q: 'موسیٰ' },
+        { label: 'نور السموات والأرض', q: 'نور' },
+        { label: 'Patience & Gratitude', q: 'patience' },
+        { label: 'Repentance (توبہ)', q: 'توبہ' },
+      ],
+    },
   ];
 
   return (
-    <div className="max-w-3xl mx-auto space-y-6 sm:space-y-8 animate-in fade-in duration-200">
-      {/* Search Header */}
-      <div className="space-y-2 pb-2">
-        <h1 className="text-2xl sm:text-3xl font-extrabold text-text-light dark:text-text-dark tracking-tight">
-          Offline Fuzzy Search Engine
+    <div className="max-w-4xl mx-auto space-y-6 sm:space-y-8 animate-in fade-in duration-200">
+      {/* Search Header Banner */}
+      <div className="text-center max-w-2xl mx-auto space-y-2.5 pt-1">
+        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 text-xs font-semibold tracking-wide border border-brand-green/20">
+          <Globe2 className="w-3.5 h-3.5" />
+          <span>Universal Scripture &amp; Science Search Engine</span>
+        </div>
+
+        <h1 className="text-2xl sm:text-4xl font-extrabold text-text-light dark:text-text-dark tracking-tight">
+          Website-Wide Universal Search
         </h1>
+
         <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark">
-          Instant multi-lingual search across English, Urdu, Arabic terms, Surah:Ayah numbers, and scientific citations—no internet needed.
+          Search across the complete Quran (6,236 Ayat in Arabic, Urdu &amp; English), all 114 Surahs, scientific research topics, empirical discoveries, and authentic Hadith.
         </p>
       </div>
 
-      {/* Search Input Box */}
+      {/* Advanced High-Tech Search Bar */}
       <div className="space-y-3">
-        <div className="relative">
-          <SearchIcon className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-brand-green dark:text-emerald-400 pointer-events-none" />
-          <input
-            type="text"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search by topic, verse (e.g. 51:47), scientist, or Urdu/Arabic term..."
-            className="w-full pl-12 pr-10 py-3.5 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-text-light dark:text-text-dark placeholder-text-mutedLight/70 focus:outline-none focus:ring-2 focus:ring-brand-green text-sm sm:text-base shadow-sm transition-all"
-            autoFocus
-          />
-          {query && (
-            <button
-              onClick={() => setQuery('')}
-              className="absolute right-3.5 top-1/2 -translate-y-1/2 p-1 rounded-full hover:bg-black/5 dark:hover:bg-white/10 text-text-mutedLight dark:text-text-mutedDark transition-colors"
-              title="Clear search"
-            >
-              <X className="w-4 h-4" />
-            </button>
-          )}
+        <div className="relative group">
+          <div className="absolute -inset-0.5 bg-gradient-to-r from-brand-green via-emerald-400 to-brand-gold rounded-3xl blur-sm opacity-25 group-focus-within:opacity-75 transition duration-300 pointer-events-none" />
+
+          <div className="relative flex items-center bg-surface-light dark:bg-surface-dark rounded-3xl border-2 border-border-light dark:border-border-dark group-focus-within:border-brand-green dark:group-focus-within:border-emerald-400 shadow-lg px-4 py-2 sm:py-3 transition-all duration-300">
+            <SearchIcon className="w-5 h-5 text-brand-green dark:text-emerald-400 shrink-0 ml-1" />
+
+            <input
+              type="text"
+              value={query}
+              onChange={(e) => handleQueryChange(e.target.value)}
+              placeholder="Search by any word in English, Urdu, Arabic, verse (e.g. 51:47), or science topic..."
+              className="w-full pl-3 pr-10 py-1.5 bg-transparent text-text-light dark:text-text-dark placeholder-text-mutedLight/70 text-sm sm:text-base focus:outline-none"
+              autoFocus
+            />
+
+            {query ? (
+              <button
+                onClick={handleClear}
+                className="p-1.5 rounded-full hover:bg-black/5 dark:hover:bg-white/10 text-text-mutedLight dark:text-text-mutedDark hover:text-text-light dark:hover:text-text-dark transition-colors shrink-0"
+                title="Clear search"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            ) : (
+              <kbd className="hidden sm:inline-block px-2.5 py-1 text-[10px] font-mono font-medium text-text-mutedLight dark:text-text-mutedDark bg-black/5 dark:bg-white/10 rounded-lg border border-black/5 dark:border-white/10 shrink-0">
+                Ctrl+K
+              </kbd>
+            )}
+          </div>
         </div>
 
-        {/* Filter Pills */}
-        <div className="flex items-center justify-between gap-2 text-xs">
+        {/* Filter Tabs & Match Counter */}
+        <div className="flex items-center justify-between gap-2 flex-wrap pt-1">
           <div className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none">
-            <span className="text-text-mutedLight dark:text-text-mutedDark font-semibold shrink-0">
-              Filter:
-            </span>
             <button
-              onClick={() => setFilterType('all')}
-              className={`px-3 py-1 rounded-xl font-medium shrink-0 transition-all ${
-                filterType === 'all'
-                  ? 'bg-brand-green text-white font-bold shadow-sm'
+              onClick={() => setActiveTab('all')}
+              className={`px-3.5 py-1.5 rounded-xl text-xs font-semibold shrink-0 transition-all flex items-center gap-1.5 ${
+                activeTab === 'all'
+                  ? 'bg-brand-green text-white shadow-sm'
                   : 'bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:text-text-light'
               }`}
             >
-              All Types
+              <Globe2 className="w-3.5 h-3.5" />
+              <span>All ({totalAllMatches})</span>
             </button>
+
             <button
-              onClick={() => setFilterType('topic')}
-              className={`px-3 py-1 rounded-xl font-medium shrink-0 transition-all ${
-                filterType === 'topic'
-                  ? 'bg-brand-green text-white font-bold shadow-sm'
+              onClick={() => setActiveTab('quran')}
+              className={`px-3.5 py-1.5 rounded-xl text-xs font-semibold shrink-0 transition-all flex items-center gap-1.5 ${
+                activeTab === 'quran'
+                  ? 'bg-brand-green text-white shadow-sm'
                   : 'bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:text-text-light'
               }`}
             >
-              Topics Only
+              <BookOpen className="w-3.5 h-3.5" />
+              <span>Quran Ayat ({totalQuranAyat})</span>
             </button>
+
             <button
-              onClick={() => setFilterType('ayah')}
-              className={`px-3 py-1 rounded-xl font-medium shrink-0 transition-all ${
-                filterType === 'ayah'
-                  ? 'bg-brand-green text-white font-bold shadow-sm'
+              onClick={() => setActiveTab('science')}
+              className={`px-3.5 py-1.5 rounded-xl text-xs font-semibold shrink-0 transition-all flex items-center gap-1.5 ${
+                activeTab === 'science'
+                  ? 'bg-brand-green text-white shadow-sm'
                   : 'bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:text-text-light'
               }`}
             >
-              Ayat Only
+              <Sparkles className="w-3.5 h-3.5 text-brand-gold" />
+              <span>Science Studies ({totalScienceTopics})</span>
+            </button>
+
+            <button
+              onClick={() => setActiveTab('surahs')}
+              className={`px-3.5 py-1.5 rounded-xl text-xs font-semibold shrink-0 transition-all flex items-center gap-1.5 ${
+                activeTab === 'surahs'
+                  ? 'bg-brand-green text-white shadow-sm'
+                  : 'bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:text-text-light'
+              }`}
+            >
+              <Layers className="w-3.5 h-3.5" />
+              <span>Surahs &amp; Duas ({totalSurahs + totalAnnotations})</span>
             </button>
           </div>
 
           {query && (
-            <span className="text-xs font-mono font-semibold text-brand-green dark:text-emerald-400 shrink-0">
-              {results.length} {results.length === 1 ? 'match' : 'matches'}
+            <span className="text-xs font-mono font-medium text-brand-gold shrink-0">
+              {totalAllMatches} {totalAllMatches === 1 ? 'match' : 'matches'} found
             </span>
           )}
         </div>
       </div>
 
       {/* Results View */}
-      {query ? (
-        <div className="space-y-4 pt-2">
-          {results.length > 0 ? (
-            <div className="space-y-3.5">
-              {results.map((item) => (
-                <div
-                  key={item.id}
-                  className="p-4 sm:p-5 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark shadow-sm hover:border-brand-green dark:hover:border-emerald-500 transition-all space-y-3"
-                >
+      {query.trim() ? (
+        <div className="space-y-6 pt-2">
+          {totalAllMatches === 0 ? (
+            /* No Results Empty State */
+            <div className="p-8 sm:p-12 text-center rounded-3xl border border-dashed border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark space-y-4">
+              <div className="w-14 h-14 rounded-2xl bg-amber-500/10 text-brand-gold flex items-center justify-center mx-auto">
+                <SearchIcon className="w-7 h-7" />
+              </div>
+              <div className="space-y-1">
+                <h3 className="text-lg font-bold text-text-light dark:text-text-dark">
+                  No Results Found for "{query}"
+                </h3>
+                <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark max-w-md mx-auto leading-relaxed">
+                  Try searching by single root word, another language (English, Urdu, or Arabic), a Surah:Ayah reference (e.g. 51:47 or 2:255), or pick from suggested searches below.
+                </p>
+              </div>
+            </div>
+          ) : (
+            <>
+              {/* 1. Direct Scripture Quick Jump Banner */}
+              {(activeTab === 'all' || activeTab === 'quran') && quickJump && (
+                <div className="relative overflow-hidden p-5 sm:p-6 rounded-3xl border-2 border-brand-green/40 bg-gradient-to-br from-brand-greenLight/30 via-surface-light to-surface-light dark:from-brand-green/15 dark:via-surface-dark dark:to-surface-dark shadow-md space-y-3">
                   <div className="flex items-center justify-between gap-2 flex-wrap">
                     <div className="flex items-center gap-2">
-                      <span
-                        className={`text-[10px] sm:text-[11px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-md ${
-                          item.type === 'topic'
-                            ? 'bg-brand-green/10 text-brand-green dark:text-emerald-400'
-                            : 'bg-brand-gold/10 text-brand-gold'
-                        }`}
-                      >
-                        {item.type === 'topic' ? item.category.replace('-', ' ') : 'Quran Ayah'}
+                      <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-green text-white text-xs font-bold">
+                        <CheckCircle2 className="w-3.5 h-3.5" />
+                        <span>Direct Scripture Match</span>
                       </span>
-
-                      {item.ayahRef && (
-                        <span className="text-xs font-mono font-bold text-text-light dark:text-text-dark bg-black/5 dark:bg-white/10 px-2 py-0.5 rounded-md">
-                          {item.ayahRef}
-                        </span>
-                      )}
+                      <span className="text-xs font-mono font-bold text-text-light dark:text-text-dark bg-black/5 dark:bg-white/10 px-2.5 py-1 rounded-lg">
+                        Surah {quickJump.surah}:{quickJump.ayahStart}
+                      </span>
                     </div>
 
-                    {item.strength && (
-                      <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 capitalize">
-                        {item.strength}
-                      </span>
-                    )}
+                    <Link
+                      to={`/quran/${quickJump.surah}/${quickJump.ayahStart}`}
+                      className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-green hover:bg-brand-greenHover text-white text-xs font-bold shadow-sm transition-all"
+                    >
+                      <span>Open in Quran Explorer</span>
+                      <ArrowRight className="w-3.5 h-3.5" />
+                    </Link>
                   </div>
 
-                  <div>
-                    <h3 className="text-base sm:text-lg font-bold text-text-light dark:text-text-dark">
-                      {item.titleEn}
+                  <p className="text-xs text-text-mutedLight dark:text-text-mutedDark">
+                    Direct scripture jump to Surah {quickJump.surahMeta.nameTransliterated} ({quickJump.surahMeta.nameEnglish}) • {quickJump.surahMeta.nameArabic}
+                  </p>
+                </div>
+              )}
+
+              {/* 2. Matching Surahs Directory Cards */}
+              {(activeTab === 'all' || activeTab === 'surahs') &&
+                quranResults &&
+                quranResults.matchingSurahs.length > 0 && (
+                  <div className="space-y-3">
+                    <div className="flex items-center justify-between">
+                      <h2 className="text-xs font-bold uppercase tracking-wider text-text-mutedLight dark:text-text-mutedDark flex items-center gap-1.5">
+                        <Layers className="w-3.5 h-3.5 text-brand-green" />
+                        <span>Matching Surahs ({quranResults.matchingSurahs.length})</span>
+                      </h2>
+                    </div>
+
+                    <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
+                      {quranResults.matchingSurahs.map((surah) => (
+                        <Link
+                          key={surah.number}
+                          to={`/quran/${surah.number}`}
+                          className="p-4 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark hover:border-brand-green dark:hover:border-emerald-400 shadow-sm hover:shadow transition-all group flex items-center justify-between"
+                        >
+                          <div className="flex items-center gap-3">
+                            <span className="w-9 h-9 rounded-xl bg-brand-green/10 text-brand-green dark:text-emerald-400 font-mono font-bold text-xs flex items-center justify-center">
+                              {surah.number}
+                            </span>
+                            <div>
+                              <h3 className="text-sm font-bold text-text-light dark:text-text-dark group-hover:text-brand-green transition-colors leading-tight">
+                                {surah.nameTransliterated}
+                              </h3>
+                              <p className="text-[11px] text-text-mutedLight dark:text-text-mutedDark">
+                                {surah.nameEnglish} • {surah.totalAyat} Ayat
+                              </p>
+                            </div>
+                          </div>
+
+                          <span className="font-arabic text-lg font-bold text-brand-green dark:text-emerald-400" dir="rtl">
+                            {surah.nameArabic}
+                          </span>
+                        </Link>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+              {/* 3. Matching Scientific Studies */}
+              {(activeTab === 'all' || activeTab === 'science') && scienceResults.length > 0 && (
+                <div className="space-y-3">
+                  <div className="flex items-center justify-between">
+                    <h2 className="text-xs font-bold uppercase tracking-wider text-text-mutedLight dark:text-text-mutedDark flex items-center gap-1.5">
+                      <Sparkles className="w-3.5 h-3.5 text-brand-gold" />
+                      <span>Scientific Research Studies ({scienceResults.length})</span>
+                    </h2>
+                  </div>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    {scienceResults.map((item) => (
+                      <Link
+                        key={item.id}
+                        to={`/topics/${item.topicSlug}`}
+                        className="group relative overflow-hidden p-5 rounded-3xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark hover:border-brand-green/60 dark:hover:border-emerald-400/60 shadow-sm hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300 flex flex-col justify-between"
+                      >
+                        <div className="space-y-2.5">
+                          <div className="flex items-center justify-between gap-2 flex-wrap">
+                            <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-brand-green/10 text-brand-green dark:text-emerald-400 border border-brand-green/20">
+                              {item.category.replace('-', ' ')}
+                            </span>
+                            {item.strength && (
+                              <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20 capitalize">
+                                {item.strength} Correlation
+                              </span>
+                            )}
+                          </div>
+
+                          <div>
+                            <h3 className="text-sm sm:text-base font-bold text-text-light dark:text-text-dark group-hover:text-brand-green transition-colors leading-snug">
+                              {item.titleEn}
+                            </h3>
+                            <p className="font-urdu text-xs sm:text-sm text-brand-green dark:text-emerald-400 mt-1 leading-[2.2]" dir="rtl">
+                              {item.titleUr}
+                            </p>
+                          </div>
+
+                          <p className="text-xs text-text-mutedLight dark:text-text-mutedDark line-clamp-2 leading-relaxed">
+                            {item.snippetEn}
+                          </p>
+                        </div>
+
+                        <div className="mt-4 pt-3 border-t border-border-light dark:border-border-dark flex items-center justify-between text-xs font-semibold text-brand-gold">
+                          <span>{item.topic.ayat.length} Verified Ayat</span>
+                          <span className="inline-flex items-center gap-1 text-brand-green dark:text-emerald-400 font-bold group-hover:translate-x-1 transition-transform">
+                            <span>Explore Study</span>
+                            <ArrowRight className="w-3.5 h-3.5" />
+                          </span>
+                        </div>
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {/* 4. Matching Quran Ayat Across 6,236 Verses */}
+              {(activeTab === 'all' || activeTab === 'quran') &&
+                quranResults &&
+                quranResults.matchingAyat.length > 0 && (
+                  <div className="space-y-3">
+                    <div className="flex items-center justify-between">
+                      <h2 className="text-xs font-bold uppercase tracking-wider text-text-mutedLight dark:text-text-mutedDark flex items-center gap-1.5">
+                        <BookOpen className="w-3.5 h-3.5 text-brand-green" />
+                        <span>Matching Quranic Ayat ({quranResults.matchingAyat.length})</span>
+                      </h2>
+                    </div>
+
+                    <div className="space-y-4">
+                      {quranResults.matchingAyat.map((ayah) => {
+                        const key = `${ayah.surah}:${ayah.ayah}`;
+                        const isSaved = isAyahBookmarked(ayah.surah, ayah.ayah);
+                        const formattedArabic = formatAyahWithEndMarker(ayah.arabic, ayah.ayah);
+                        const linkedTopics = getTopicsForAyah(ayah.surah, ayah.ayah);
+
+                        return (
+                          <div
+                            key={key}
+                            id={`ayah-match-${key}`}
+                            className="p-5 sm:p-6 rounded-3xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark space-y-4 shadow-sm hover:border-brand-green/40 dark:hover:border-emerald-500/40 transition-all duration-200"
+                          >
+                            {/* Card Header Bar */}
+                            <div className="flex items-center justify-between pb-3 border-b border-border-light dark:border-border-dark flex-wrap gap-2">
+                              <div className="flex items-center gap-2 flex-wrap">
+                                <Link
+                                  to={`/quran/${ayah.surah}/${ayah.ayah}`}
+                                  className="inline-flex items-center gap-1.5 px-3 py-1 rounded-xl bg-brand-green/10 text-brand-green dark:text-emerald-400 font-mono text-xs font-bold hover:bg-brand-green hover:text-white transition-all border border-brand-green/20"
+                                >
+                                  <span>Surah {ayah.surah}:{ayah.ayah}</span>
+                                  <ExternalLink className="w-3 h-3" />
+                                </Link>
+
+                                <span className="text-xs font-bold text-text-light dark:text-text-dark">
+                                  {ayah.surahMeta.nameTransliterated} ({ayah.surahMeta.nameEnglish})
+                                </span>
+
+                                <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-black/5 dark:bg-white/5 text-text-mutedLight dark:text-text-mutedDark">
+                                  {ayah.surahMeta.revelationType}
+                                </span>
+
+                                <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-brand-gold/10 text-brand-gold capitalize">
+                                  Matched in {ayah.matchField}
+                                </span>
+                              </div>
+
+                              {/* Action Buttons: Card, Copy, Bookmark */}
+                              <div className="flex items-center gap-1.5">
+                                <button
+                                  onClick={() =>
+                                    setShareTarget({
+                                      surah: ayah.surah,
+                                      ayah: ayah.ayah,
+                                      arabic: ayah.arabic,
+                                      translationEn: ayah.translationEn,
+                                      translationUr: ayah.translationUr,
+                                      surahNameEnglish: ayah.surahMeta.nameEnglish,
+                                      surahNameArabic: ayah.surahMeta.nameArabic,
+                                    })
+                                  }
+                                  className="p-1.5 rounded-lg border border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:text-brand-green text-xs flex items-center gap-1 transition-all"
+                                  title="Share Ayah Image Card"
+                                >
+                                  <Share2 className="w-3.5 h-3.5 text-brand-gold" />
+                                  <span className="hidden sm:inline text-[11px]">Card</span>
+                                </button>
+
+                                <button
+                                  onClick={() => handleCopyAyah(ayah)}
+                                  className={`p-1.5 rounded-lg border text-xs transition-colors ${
+                                    copiedKey === key
+                                      ? 'bg-emerald-500 text-white border-emerald-500'
+                                      : 'border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:text-brand-green'
+                                  }`}
+                                  title="Copy verse text"
+                                >
+                                  {copiedKey === key ? (
+                                    <Check className="w-3.5 h-3.5" />
+                                  ) : (
+                                    <Copy className="w-3.5 h-3.5" />
+                                  )}
+                                </button>
+
+                                <button
+                                  onClick={() => handleToggleBookmark(ayah)}
+                                  className={`p-1.5 rounded-lg border text-xs transition-colors ${
+                                    isSaved
+                                      ? 'bg-brand-gold/10 text-brand-gold border-brand-gold/40'
+                                      : 'border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:text-brand-gold'
+                                  }`}
+                                  title={isSaved ? 'Remove Bookmark' : 'Bookmark Ayah'}
+                                >
+                                  <Bookmark
+                                    className={`w-3.5 h-3.5 ${isSaved ? 'fill-brand-gold' : ''}`}
+                                  />
+                                </button>
+                              </div>
+                            </div>
+
+                            {/* Linked Scientific Topics Banner if applicable */}
+                            {linkedTopics.length > 0 && (
+                              <div className="p-3 rounded-2xl bg-brand-goldLight/70 dark:bg-brand-gold/15 border border-brand-gold/30 flex flex-wrap items-center justify-between gap-2">
+                                <div className="flex items-center gap-1.5 text-xs font-bold text-amber-900 dark:text-amber-200">
+                                  <Sparkles className="w-4 h-4 text-brand-gold shrink-0" />
+                                  <span>Linked Science Study:</span>
+                                </div>
+
+                                <div className="flex flex-wrap gap-1.5">
+                                  {linkedTopics.map((top) => (
+                                    <Link
+                                      key={top.id}
+                                      to={`/topics/${top.slug}`}
+                                      className="inline-flex items-center gap-1 px-3 py-1 rounded-xl bg-brand-green text-white text-xs font-semibold hover:bg-brand-greenHover transition-all shadow-sm"
+                                    >
+                                      <span>{top.title.en}</span>
+                                      <ArrowRight className="w-3 h-3" />
+                                    </Link>
+                                  ))}
+                                </div>
+                              </div>
+                            )}
+
+                            {/* Arabic Uthmani Script with decorative end marker */}
+                            <div className="pt-2 text-center" dir="rtl">
+                              <p
+                                className="font-arabic font-normal text-text-light dark:text-text-dark leading-[2.5]"
+                                style={{ fontSize: `${arabicFontSize || 28}px` }}
+                              >
+                                {formattedArabic}
+                              </p>
+                            </div>
+
+                            {/* Translations */}
+                            <div className="space-y-3 pt-3 border-t border-border-light dark:border-border-dark">
+                              {showEnglish && ayah.translationEn && (
+                                <p
+                                  className="text-text-mutedLight dark:text-text-mutedDark leading-relaxed font-sans"
+                                  style={{ fontSize: `${translationFontSize || 15}px` }}
+                                >
+                                  "{ayah.translationEn}"
+                                </p>
+                              )}
+
+                              {showUrdu && ayah.translationUr && (
+                                <p
+                                  className="font-urdu text-brand-green dark:text-emerald-400 font-medium leading-[2.4]"
+                                  style={{ fontSize: `${(translationFontSize || 15) + 3}px` }}
+                                  dir="rtl"
+                                >
+                                  "{ayah.translationUr}"
+                                </p>
+                              )}
+                            </div>
+
+                            {/* Footer link to read in context */}
+                            <div className="pt-2 flex justify-end">
+                              <Link
+                                to={`/quran/${ayah.surah}/${ayah.ayah}`}
+                                className="inline-flex items-center gap-1 text-xs font-bold text-brand-green dark:text-emerald-400 hover:underline"
+                              >
+                                <span>Read in Quran Explorer</span>
+                                <ChevronRight className="w-3.5 h-3.5" />
+                              </Link>
+                            </div>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  </div>
+                )}
+
+              {/* 5. Matching Thematic Annotations (Prophets, Duas, Events) */}
+              {(activeTab === 'all' || activeTab === 'surahs') &&
+                quranResults &&
+                quranResults.matchingAnnotations.length > 0 && (
+                  <div className="space-y-3 pt-2">
+                    <div className="flex items-center justify-between">
+                      <h2 className="text-xs font-bold uppercase tracking-wider text-text-mutedLight dark:text-text-mutedDark flex items-center gap-1.5">
+                        <Compass className="w-3.5 h-3.5 text-brand-gold" />
+                        <span>Quranic Thematic Annotations ({quranResults.matchingAnnotations.length})</span>
+                      </h2>
+                    </div>
+
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                      {quranResults.matchingAnnotations.map((ann) => {
+                        const cfg = ANNOTATION_CONFIGS[ann.type];
+                        return (
+                          <Link
+                            key={ann.id}
+                            to={`/quran/${ann.surah}/${ann.ayahStart}`}
+                            className="p-4 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark hover:border-brand-green shadow-sm hover:shadow transition-all group flex items-start justify-between gap-3"
+                          >
+                            <div className="space-y-1">
+                              <div className="flex items-center gap-1.5">
+                                <span
+                                  className={`text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-md ${
+                                    cfg?.badgeClass || 'bg-brand-green/10 text-brand-green'
+                                  }`}
+                                >
+                                  {cfg?.label.en || ann.type}
+                                </span>
+                                <span className="text-xs font-mono font-bold text-text-mutedLight dark:text-text-mutedDark">
+                                  {ann.surah}:{ann.ayahStart}
+                                </span>
+                              </div>
+                              <h3 className="text-sm font-bold text-text-light dark:text-text-dark group-hover:text-brand-green transition-colors">
+                                {ann.title.en}
+                              </h3>
+                              <p className="font-urdu text-xs text-brand-green dark:text-emerald-400 leading-[2.2]" dir="rtl">
+                                {ann.title.ur}
+                              </p>
+                            </div>
+
+                            <ArrowRight className="w-4 h-4 text-text-mutedLight dark:text-text-mutedDark group-hover:text-brand-green group-hover:translate-x-0.5 transition-all shrink-0 mt-1" />
+                          </Link>
+                        );
+                      })}
+                    </div>
+                  </div>
+                )}
+            </>
+          )}
+        </div>
+      ) : (
+        /* Empty State: Comprehensive Curated Suggestions */
+        <div className="space-y-6 pt-2">
+          <div className="p-6 sm:p-8 rounded-3xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark shadow-sm space-y-6">
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-brand-green dark:text-emerald-400">
+              <Sparkles className="w-4 h-4 text-brand-gold" />
+              <span>Suggested &amp; Popular Discoveries</span>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {suggestionSections.map((sec) => (
+                <div key={sec.title} className="space-y-2.5">
+                  <div className="border-b border-border-light dark:border-border-dark pb-1.5">
+                    <h3 className="text-xs font-bold text-text-light dark:text-text-dark uppercase tracking-wider">
+                      {sec.title}
                     </h3>
-                    <p className="font-urdu text-sm sm:text-base text-brand-green dark:text-emerald-400 mt-1" dir="rtl">
-                      {item.titleUr}
+                    <p className="font-urdu text-[11px] text-text-mutedLight dark:text-text-mutedDark leading-[2]" dir="rtl">
+                      {sec.titleUr}
                     </p>
                   </div>
 
-                  {item.arabicText && (
-                    <div className="pt-2" dir="rtl">
-                      <div className="p-3.5 rounded-xl bg-surfaceElevated-light dark:bg-surfaceElevated-dark border border-border-light dark:border-border-dark">
-                        <p className="font-arabic text-base sm:text-lg text-text-light dark:text-text-dark text-center leading-loose">
-                          {item.arabicText}
-                        </p>
-                      </div>
-                    </div>
-                  )}
-
-                  <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark leading-relaxed line-clamp-3">
-                    {item.snippetEn}
-                  </p>
-
-                  <div className="pt-2 border-t border-border-light dark:border-border-dark flex items-center justify-between">
-                    <span className="text-[11px] text-text-mutedLight dark:text-text-mutedDark">
-                      Topic: {item.topic.title.en}
-                    </span>
-                    <Link
-                      to={`/topics/${item.topicSlug}`}
-                      className="inline-flex items-center gap-1 text-xs font-semibold text-brand-green dark:text-emerald-400 hover:underline"
-                    >
-                      <span>Open Study</span>
-                      <ChevronRight className="w-4 h-4" />
-                    </Link>
+                  <div className="flex flex-col gap-1.5">
+                    {sec.items.map((item) => (
+                      <button
+                        key={item.label}
+                        onClick={() => handleQueryChange(item.q)}
+                        className="text-left px-3 py-2 rounded-xl border border-border-light dark:border-border-dark bg-surfaceElevated-light dark:bg-surfaceElevated-dark hover:border-brand-green dark:hover:border-emerald-400 hover:text-brand-green dark:hover:text-emerald-400 text-xs font-semibold text-text-light dark:text-text-dark transition-all flex items-center justify-between group"
+                      >
+                        <span className="truncate">{item.label}</span>
+                        <ChevronRight className="w-3.5 h-3.5 opacity-40 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all shrink-0" />
+                      </button>
+                    ))}
                   </div>
                 </div>
               ))}
             </div>
-          ) : (
-            <div className="p-8 text-center rounded-2xl border border-dashed border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark space-y-3">
-              <SearchIcon className="w-8 h-8 text-brand-gold opacity-50 mx-auto" />
-              <h3 className="text-base font-bold text-text-light dark:text-text-dark">
-                No Results Found for "{query}"
-              </h3>
-              <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark max-w-sm mx-auto">
-                Try searching by a broader keyword, an ayah number (e.g. 51:47), a scientist name, or click one of the suggested topics below.
-              </p>
+
+            <div className="pt-4 border-t border-border-light dark:border-border-dark flex items-center justify-between text-xs text-text-mutedLight dark:text-text-mutedDark flex-wrap gap-2">
+              <span className="flex items-center gap-1.5">
+                <CheckCircle2 className="w-3.5 h-3.5 text-brand-green" />
+                <span>100% Offline Search • No External Network Requests</span>
+              </span>
+              <span className="font-mono text-[11px]">
+                Indexes 6,236 Ayat, 114 Surahs &amp; 28 Empirical Studies
+              </span>
             </div>
-          )}
-        </div>
-      ) : (
-        /* Empty State with Popular Searches */
-        <div className="p-6 sm:p-8 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark space-y-4">
-          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-text-mutedLight dark:text-text-mutedDark">
-            <Sparkles className="w-4 h-4 text-brand-gold" />
-            <span>Popular &amp; Suggested Searches</span>
-          </div>
-
-          <div className="flex flex-wrap gap-2">
-            {popularSuggestions.map((s) => (
-              <button
-                key={s.label}
-                onClick={() => setQuery(s.q)}
-                className="px-3 py-1.5 rounded-xl border border-border-light dark:border-border-dark bg-surfaceElevated-light dark:bg-surfaceElevated-dark hover:border-brand-green text-xs font-medium text-text-light dark:text-text-dark hover:text-brand-green transition-all"
-              >
-                {s.label}
-              </button>
-            ))}
-          </div>
-
-          <div className="pt-4 border-t border-border-light dark:border-border-dark flex items-center justify-between text-xs text-text-mutedLight dark:text-text-mutedDark">
-            <span>Powered by offline Fuse.js</span>
-            <span>Zero external network latency</span>
           </div>
         </div>
+      )}
+
+      {/* Share Image Card Modal */}
+      {shareTarget && (
+        <ShareCardModal
+          isOpen={!!shareTarget}
+          onClose={() => setShareTarget(null)}
+          ayah={shareTarget}
+        />
       )}
     </div>
   );

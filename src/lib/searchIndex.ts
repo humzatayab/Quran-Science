@@ -80,7 +80,7 @@ function buildSearchDocuments(): SearchDocument[] {
         topicSlug: topic.slug,
         titleEn: `Surah ${ayah.surah}:${ayah.ayah} (${ayah.surahNameEnglish})`,
         titleUr: `سورۃ ${ayah.surah}:${ayah.ayah} (${ayah.surahNameArabic})`,
-        titleAr: `سورة ${ayah.surahNameArabic} (${ayah.surah}:${ayah.ayah})`,
+        titleAr: `${ayah.surahNameArabic} (${ayah.surah}:${ayah.ayah})`,
         category: topic.category,
         summaryEn: ayah.relevance.en,
         summaryUr: ayah.relevance.ur,

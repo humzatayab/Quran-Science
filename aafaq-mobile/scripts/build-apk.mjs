@@ -80,42 +80,20 @@ patchFile(
   'for(let dir = cwd;; dir = _path().default.dirname(dir)){\n        const file = _path().default.resolve(dir, \'package.json\');\n        if (_fs().default.existsSync(file)) {\n            return file;\n        }\n        if (_path().default.dirname(dir) === dir) break;\n    }'
 );
 
-// Step 4.5: Bundle JavaScript and Assets for 100% Offline Standalone APK
-console.log('\n--- Step 4.5: Bundling JS & Assets for 100% Offline APK ---');
-const assetsDir = 'X:/android/app/src/main/assets';
-if (!fs.existsSync(assetsDir)) {
-  fs.mkdirSync(assetsDir, { recursive: true });
-}
-
-cp.execFileSync('node', [
-  'X:/node_modules/expo/bin/cli',
-  'export:embed',
-  '--entry-file', 'index.ts',
-  '--platform', 'android',
-  '--dev', 'false',
-  '--reset-cache',
-  '--bundle-output', 'X:/android/app/src/main/assets/index.android.bundle',
-  '--assets-dest', 'X:/android/app/src/main/res'
-], {
-  cwd: 'X:/',
-  stdio: 'inherit',
-  env: { ...process.env, EXPO_NO_TELEMETRY: '1', CI: '1' }
-});
-
+// Step 4.5: Clean any pre-existing bundle to avoid AGP asset collision
+console.log('\n--- Step 4.5: Preparing clean assets directory ---');
 const bundlePath = 'X:/android/app/src/main/assets/index.android.bundle';
-if (!fs.existsSync(bundlePath)) {
-  console.error('FATAL: index.android.bundle was not generated!');
-  process.exit(1);
+if (fs.existsSync(bundlePath)) {
+  fs.unlinkSync(bundlePath);
+  console.log('Cleaned previous index.android.bundle from src/main/assets');
 }
-const bundleStat = fs.statSync(bundlePath);
-console.log(`Verified index.android.bundle created: ${(bundleStat.size / (1024*1024)).toFixed(2)} MB`);
 
-// Step 5: Run Gradle Wrapper
+// Step 5: Run Gradle Wrapper for 100% Standalone Offline Release APK
 const wrapperJar = 'X:/android/gradle/wrapper/gradle-wrapper.jar';
 const gradleUserHome = 'X:/.gradle';
 const sdkDir = 'X:/android-sdk';
 
-console.log('\n--- Step 5: Running Gradle assembleDebug ---');
+console.log('\n--- Step 5: Running Gradle assembleRelease (Standalone Offline) ---');
 const javaArgs = [
   '-Xmx64m',
   '-Xms64m',
@@ -123,7 +101,7 @@ const javaArgs = [
   '-Dorg.gradle.appname=gradlew',
   '-jar',
   wrapperJar,
-  'assembleDebug',
+  'assembleRelease',
 ];
 
 const child = cp.spawn('java', javaArgs, {
@@ -147,7 +125,7 @@ child.on('exit', (code) => {
   console.log('BUILD SUCCESSFUL! Verifying Standalone APK...');
   console.log('========================================');
 
-  const generatedApk = 'X:/android/app/build/outputs/apk/debug/app-debug.apk';
+  const generatedApk = 'X:/android/app/build/outputs/apk/release/app-release.apk';
   if (!fs.existsSync(generatedApk)) {
     console.error('Generated APK not found at expected location:', generatedApk);
     process.exit(1);
@@ -155,7 +133,7 @@ child.on('exit', (code) => {
 
   const stat = fs.statSync(generatedApk);
   const sizeMb = (stat.size / (1024 * 1024)).toFixed(2);
-  console.log(`Original APK found: ${generatedApk} (${sizeMb} MB)`);
+  console.log(`Release APK found: ${generatedApk} (${sizeMb} MB)`);
 
   const destMobileApk = path.join(mobileRoot, 'aafaq.apk');
   const destWorkspaceApk = path.join(workspaceRoot, 'aafaq.apk');

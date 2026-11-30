@@ -134,6 +134,12 @@
   }
 }
 
+/* High-Performance Rendering: Skip off-screen Ayah card calculations until scrolled near */
+.ayah-card-viewport {
+  content-visibility: auto;
+  contain-intrinsic-size: 0 160px;
+}
+
 /* Custom scrollbars for clean minimal appearance */
 ::-webkit-scrollbar {
   width: 6px;

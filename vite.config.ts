@@ -12,6 +12,8 @@ export default defineConfig({
         'favicon.svg',
         'fonts/*.woff2',
         'icons/*.png',
+        'sitemap.xml',
+        'robots.txt',
       ],
       manifest: {
         name: 'Aafaq (آفاق) — Quran and Science',
@@ -53,6 +55,29 @@ export default defineConfig({
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),
+    },
+  },
+  build: {
+    chunkSizeWarningLimit: 1600,
+    rollupOptions: {
+      output: {
+        manualChunks: (id) => {
+          if (id.includes('node_modules')) {
+            if (id.includes('react') || id.includes('react-dom') || id.includes('react-router-dom') || id.includes('zustand')) {
+              return 'vendor';
+            }
+            if (id.includes('lucide-react')) {
+              return 'ui-icons';
+            }
+          }
+          if (id.includes('src/data/quran/quran-') || id.includes('src/data/quran/surahs.json')) {
+            return 'quran-text';
+          }
+          if (id.includes('src/data/hadith/')) {
+            return 'hadith-data';
+          }
+        },
+      },
     },
   },
   base: '/',

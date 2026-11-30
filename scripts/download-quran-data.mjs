@@ -53,7 +53,17 @@ async function main() {
       const ayahNum = sAr.ayahs[aIdx].numberInSurah;
       const key = `${sAr.number}:${ayahNum}`;
 
-      arabicMap[key] = sAr.ayahs[aIdx].text;
+      let arText = sAr.ayahs[aIdx].text;
+      if (sAr.number === 1 && ayahNum === 1) {
+        arText = arText.replace(/^\uFEFF/, '').trim();
+      } else if (sAr.number !== 1 && sAr.number !== 9 && ayahNum === 1) {
+        // Strip prepended Bismillah from Ayah 1 as it is the Surah Header
+        arText = arText
+          .replace(/^[\uFEFF]?بِّ?سْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ\s*/, '')
+          .trim();
+      }
+
+      arabicMap[key] = arText;
       englishMap[key] = sEn.ayahs[aIdx].text;
       urduMap[key] = sUr.ayahs[aIdx].text;
     }

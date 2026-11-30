@@ -203,7 +203,7 @@ export const QuranBrowser: React.FC = () => {
                 {currentSurah.nameTransliterated} ({currentSurah.nameEnglish})
               </h1>
               <p className="font-arabic text-2xl sm:text-3xl font-bold text-brand-green dark:text-emerald-400" dir="rtl">
-                سُورَةُ {currentSurah.nameArabic}
+                {currentSurah.nameArabic}
               </p>
             </div>
 
@@ -232,6 +232,32 @@ export const QuranBrowser: React.FC = () => {
             )}
           </div>
 
+          {/* Bismillah Header (for all Surahs except Al-Fatiha and At-Tawbah) */}
+          {currentSurah.number !== 1 && currentSurah.number !== 9 && (
+            <div className="p-6 sm:p-8 rounded-2xl bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark text-center space-y-3 shadow-xs">
+              <p
+                className="font-arabic text-2xl sm:text-3xl text-brand-green dark:text-emerald-400 font-normal leading-loose select-text"
+                dir="rtl"
+              >
+                بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ
+              </p>
+              {showTranslations && (
+                <div className="space-y-1 text-xs text-text-mutedLight dark:text-text-mutedDark pt-1">
+                  {showEnglish && (
+                    <p className="italic font-sans">
+                      "In the name of Allah, the Entirely Merciful, the Especially Merciful."
+                    </p>
+                  )}
+                  {showUrdu && (
+                    <p className="font-urdu pt-0.5 text-sm text-text-mutedLight dark:text-text-mutedDark" dir="rtl">
+                      "شروع اللہ کا نام لے کر جو بڑا مہربان نہایت رحم والا ہے"
+                    </p>
+                  )}
+                </div>
+              )}
+            </div>
+          )}
+
           {/* Ayah List */}
           <div className="space-y-4">
             {currentAyat.map((ayah) => {
@@ -246,7 +272,7 @@ export const QuranBrowser: React.FC = () => {
                 <div
                   key={ayah.ayah}
                   id={`ayah-${ayah.ayah}`}
-                  className="p-5 sm:p-6 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark space-y-4 shadow-sm hover:border-brand-green/40 transition-all"
+                  className="ayah-card-viewport p-5 sm:p-6 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark space-y-4 shadow-sm hover:border-brand-green/40 transition-all"
                 >
                   {/* Top Bar with Number, Annotations chips and Actions */}
                   <div className="flex items-center justify-between pb-2 border-b border-border-light dark:border-border-dark flex-wrap gap-2">

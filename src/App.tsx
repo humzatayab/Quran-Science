@@ -1,23 +1,46 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, Suspense, lazy } from 'react';
 import { HashRouter, Routes, Route } from 'react-router-dom';
 import { Layout } from './components/Layout';
-import { Home } from './pages/Home';
-import { Topics } from './pages/Topics';
-import { TopicDetail } from './pages/TopicDetail';
-import { Category } from './pages/Category';
-import { Search } from './pages/Search';
-import { Bookmarks } from './pages/Bookmarks';
-import { QuranBrowser } from './pages/QuranBrowser';
-import { QuranSearchResults } from './pages/QuranSearchResults';
-import { Explore } from './pages/Explore';
-import { Methodology } from './pages/Methodology';
-import { About } from './pages/About';
-import { Settings } from './pages/Settings';
-import { LearningPaths } from './pages/LearningPaths';
-import { PathDetail } from './pages/PathDetail';
-import { Quiz } from './pages/Quiz';
-import { NotFound } from './pages/NotFound';
-import { useSettings, applyThemeToDocument, applyLanguageToDocument, applyUrduFontToDocument, applyArabicFontToDocument } from './hooks/useSettings';
+import {
+  useSettings,
+  applyThemeToDocument,
+  applyLanguageToDocument,
+  applyUrduFontToDocument,
+  applyArabicFontToDocument,
+} from './hooks/useSettings';
+
+// Lazy-loaded route pages for optimal initial load time
+const Home = lazy(() => import('./pages/Home').then((m) => ({ default: m.Home })));
+const Topics = lazy(() => import('./pages/Topics').then((m) => ({ default: m.Topics })));
+const TopicDetail = lazy(() => import('./pages/TopicDetail').then((m) => ({ default: m.TopicDetail })));
+const Quiz = lazy(() => import('./pages/Quiz').then((m) => ({ default: m.Quiz })));
+const LearningPaths = lazy(() => import('./pages/LearningPaths').then((m) => ({ default: m.LearningPaths })));
+const PathDetail = lazy(() => import('./pages/PathDetail').then((m) => ({ default: m.PathDetail })));
+const Category = lazy(() => import('./pages/Category').then((m) => ({ default: m.Category })));
+const Search = lazy(() => import('./pages/Search').then((m) => ({ default: m.Search })));
+const Bookmarks = lazy(() => import('./pages/Bookmarks').then((m) => ({ default: m.Bookmarks })));
+const QuranBrowser = lazy(() => import('./pages/QuranBrowser').then((m) => ({ default: m.QuranBrowser })));
+const QuranSearchResults = lazy(() => import('./pages/QuranSearchResults').then((m) => ({ default: m.QuranSearchResults })));
+const Explore = lazy(() => import('./pages/Explore').then((m) => ({ default: m.Explore })));
+const Methodology = lazy(() => import('./pages/Methodology').then((m) => ({ default: m.Methodology })));
+const About = lazy(() => import('./pages/About').then((m) => ({ default: m.About })));
+const Settings = lazy(() => import('./pages/Settings').then((m) => ({ default: m.Settings })));
+const NotFound = lazy(() => import('./pages/NotFound').then((m) => ({ default: m.NotFound })));
+
+// Non-blocking content skeleton matching real cards
+const PageSkeleton: React.FC = () => (
+  <div className="max-w-4xl mx-auto space-y-6 animate-pulse py-2">
+    <div className="space-y-2">
+      <div className="h-7 bg-black/5 dark:bg-white/10 rounded-xl w-48" />
+      <div className="h-4 bg-black/5 dark:bg-white/10 rounded-md w-72" />
+    </div>
+    <div className="space-y-4 pt-2">
+      <div className="h-36 rounded-2xl bg-black/5 dark:bg-white/5 border border-border-light/40 dark:border-border-dark/40" />
+      <div className="h-28 rounded-2xl bg-black/5 dark:bg-white/5 border border-border-light/40 dark:border-border-dark/40" />
+      <div className="h-28 rounded-2xl bg-black/5 dark:bg-white/5 border border-border-light/40 dark:border-border-dark/40" />
+    </div>
+  </div>
+);
 
 export const App: React.FC = () => {
   const { theme, language, urduFont, arabicFont } = useSettings();
@@ -38,28 +61,177 @@ export const App: React.FC = () => {
     applyArabicFontToDocument(arabicFont);
   }, [arabicFont]);
 
+  // Idle prefetching: Silently warms cache for all primary views so clicks feel instant (0ms delay)
+  useEffect(() => {
+    if (typeof window !== 'undefined') {
+      const prefetch = () => {
+        import('./pages/QuranBrowser');
+        import('./pages/Topics');
+        import('./pages/Explore');
+        import('./pages/Search');
+        import('./pages/Bookmarks');
+        import('./pages/Settings');
+        import('./pages/LearningPaths');
+        import('./pages/Methodology');
+        import('./pages/About');
+      };
+
+      if ('requestIdleCallback' in window) {
+        (window as any).requestIdleCallback(prefetch, { timeout: 2000 });
+      } else {
+        setTimeout(prefetch, 1200);
+      }
+    }
+  }, []);
+
   return (
     <HashRouter>
       <Routes>
         <Route path="/" element={<Layout />}>
-          <Route index element={<Home />} />
-          <Route path="topics" element={<Topics />} />
-          <Route path="topics/:slug" element={<TopicDetail />} />
-          <Route path="topics/:slug/quiz" element={<Quiz />} />
-          <Route path="paths" element={<LearningPaths />} />
-          <Route path="paths/:id" element={<PathDetail />} />
-          <Route path="category/:id" element={<Category />} />
-          <Route path="search" element={<Search />} />
-          <Route path="bookmarks" element={<Bookmarks />} />
-          <Route path="quran" element={<QuranBrowser />} />
-          <Route path="quran/:surah" element={<QuranBrowser />} />
-          <Route path="quran/:surah/:ayah" element={<QuranBrowser />} />
-          <Route path="quran/search/:query" element={<QuranSearchResults />} />
-          <Route path="explore" element={<Explore />} />
-          <Route path="methodology" element={<Methodology />} />
-          <Route path="about" element={<About />} />
-          <Route path="settings" element={<Settings />} />
-          <Route path="*" element={<NotFound />} />
+          <Route
+            index
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <Home />
+              </Suspense>
+            }
+          />
+          <Route
+            path="topics"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <Topics />
+              </Suspense>
+            }
+          />
+          <Route
+            path="topics/:slug"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <TopicDetail />
+              </Suspense>
+            }
+          />
+          <Route
+            path="topics/:slug/quiz"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <Quiz />
+              </Suspense>
+            }
+          />
+          <Route
+            path="paths"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <LearningPaths />
+              </Suspense>
+            }
+          />
+          <Route
+            path="paths/:id"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <PathDetail />
+              </Suspense>
+            }
+          />
+          <Route
+            path="category/:id"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <Category />
+              </Suspense>
+            }
+          />
+          <Route
+            path="search"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <Search />
+              </Suspense>
+            }
+          />
+          <Route
+            path="bookmarks"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <Bookmarks />
+              </Suspense>
+            }
+          />
+          <Route
+            path="quran"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <QuranBrowser />
+              </Suspense>
+            }
+          />
+          <Route
+            path="quran/:surah"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <QuranBrowser />
+              </Suspense>
+            }
+          />
+          <Route
+            path="quran/:surah/:ayah"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <QuranBrowser />
+              </Suspense>
+            }
+          />
+          <Route
+            path="quran/search/:query"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <QuranSearchResults />
+              </Suspense>
+            }
+          />
+          <Route
+            path="explore"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <Explore />
+              </Suspense>
+            }
+          />
+          <Route
+            path="methodology"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <Methodology />
+              </Suspense>
+            }
+          />
+          <Route
+            path="about"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <About />
+              </Suspense>
+            }
+          />
+          <Route
+            path="settings"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <Settings />
+              </Suspense>
+            }
+          />
+          <Route
+            path="*"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <NotFound />
+              </Suspense>
+            }
+          />
         </Route>
       </Routes>
     </HashRouter>

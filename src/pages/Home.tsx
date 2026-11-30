@@ -3,7 +3,6 @@ import { Link, useNavigate } from 'react-router-dom';
 import {
   Search,
   Sparkles,
-  Calendar,
   CheckCircle2,
   ArrowRight,
   ShieldCheck,
@@ -18,10 +17,137 @@ import {
   Activity,
   Clock,
   Cpu,
+  BookOpen,
+  Map,
+  Orbit,
+  Dna,
+  TreePine,
+  Scale,
 } from 'lucide-react';
 import { getAllTopics, getCategories, getLearningPaths } from '../lib/dataLoader';
 import { TopicCard } from '../components/TopicCard';
-import { Map, Orbit, Dna, TreePine, Scale } from 'lucide-react';
+
+interface CategoryTheme {
+  gradient: string;
+  glowBorder: string;
+  iconBg: string;
+  iconColor: string;
+  badge: string;
+  hoverText: string;
+  dot: string;
+}
+
+const CATEGORY_THEMES: Record<string, CategoryTheme> = {
+  physics: {
+    gradient: 'from-blue-500/10 via-surface-light to-surface-light dark:from-blue-950/25 dark:via-surface-dark dark:to-surface-dark',
+    glowBorder: 'hover:border-blue-500/50 dark:hover:border-blue-400/50',
+    iconBg: 'bg-gradient-to-br from-blue-500/20 to-indigo-500/10 border-blue-500/20',
+    iconColor: 'text-blue-600 dark:text-blue-400',
+    badge: 'bg-blue-500/10 text-blue-700 dark:text-blue-300 border-blue-500/20',
+    hoverText: 'group-hover:text-blue-600 dark:group-hover:text-blue-400',
+    dot: 'bg-blue-500 dark:bg-blue-400',
+  },
+  astronomy: {
+    gradient: 'from-purple-500/10 via-surface-light to-surface-light dark:from-purple-950/25 dark:via-surface-dark dark:to-surface-dark',
+    glowBorder: 'hover:border-purple-500/50 dark:hover:border-purple-400/50',
+    iconBg: 'bg-gradient-to-br from-purple-500/20 to-indigo-500/10 border-purple-500/20',
+    iconColor: 'text-purple-600 dark:text-purple-400',
+    badge: 'bg-purple-500/10 text-purple-700 dark:text-purple-300 border-purple-500/20',
+    hoverText: 'group-hover:text-purple-600 dark:group-hover:text-purple-400',
+    dot: 'bg-purple-500 dark:bg-purple-400',
+  },
+  biology: {
+    gradient: 'from-emerald-500/10 via-surface-light to-surface-light dark:from-emerald-950/25 dark:via-surface-dark dark:to-surface-dark',
+    glowBorder: 'hover:border-emerald-500/50 dark:hover:border-emerald-400/50',
+    iconBg: 'bg-gradient-to-br from-emerald-500/20 to-teal-500/10 border-emerald-500/20',
+    iconColor: 'text-emerald-600 dark:text-emerald-400',
+    badge: 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border-emerald-500/20',
+    hoverText: 'group-hover:text-emerald-600 dark:group-hover:text-emerald-400',
+    dot: 'bg-emerald-500 dark:bg-emerald-400',
+  },
+  'earth-science': {
+    gradient: 'from-teal-500/10 via-surface-light to-surface-light dark:from-teal-950/25 dark:via-surface-dark dark:to-surface-dark',
+    glowBorder: 'hover:border-teal-500/50 dark:hover:border-teal-400/50',
+    iconBg: 'bg-gradient-to-br from-teal-500/20 to-emerald-500/10 border-teal-500/20',
+    iconColor: 'text-teal-600 dark:text-teal-400',
+    badge: 'bg-teal-500/10 text-teal-700 dark:text-teal-300 border-teal-500/20',
+    hoverText: 'group-hover:text-teal-600 dark:group-hover:text-teal-400',
+    dot: 'bg-teal-500 dark:bg-teal-400',
+  },
+  medicine: {
+    gradient: 'from-rose-500/10 via-surface-light to-surface-light dark:from-rose-950/25 dark:via-surface-dark dark:to-surface-dark',
+    glowBorder: 'hover:border-rose-500/50 dark:hover:border-rose-400/50',
+    iconBg: 'bg-gradient-to-br from-rose-500/20 to-pink-500/10 border-rose-500/20',
+    iconColor: 'text-rose-600 dark:text-rose-400',
+    badge: 'bg-rose-500/10 text-rose-700 dark:text-rose-300 border-rose-500/20',
+    hoverText: 'group-hover:text-rose-600 dark:group-hover:text-rose-400',
+    dot: 'bg-rose-500 dark:bg-rose-400',
+  },
+  oceanography: {
+    gradient: 'from-cyan-500/10 via-surface-light to-surface-light dark:from-cyan-950/25 dark:via-surface-dark dark:to-surface-dark',
+    glowBorder: 'hover:border-cyan-500/50 dark:hover:border-cyan-400/50',
+    iconBg: 'bg-gradient-to-br from-cyan-500/20 to-blue-500/10 border-cyan-500/20',
+    iconColor: 'text-cyan-600 dark:text-cyan-400',
+    badge: 'bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border-cyan-500/20',
+    hoverText: 'group-hover:text-cyan-600 dark:group-hover:text-cyan-400',
+    dot: 'bg-cyan-500 dark:bg-cyan-400',
+  },
+  history: {
+    gradient: 'from-amber-500/10 via-surface-light to-surface-light dark:from-amber-950/25 dark:via-surface-dark dark:to-surface-dark',
+    glowBorder: 'hover:border-amber-500/50 dark:hover:border-amber-400/50',
+    iconBg: 'bg-gradient-to-br from-amber-500/20 to-orange-500/10 border-amber-500/20',
+    iconColor: 'text-amber-600 dark:text-amber-400',
+    badge: 'bg-amber-500/10 text-amber-700 dark:text-amber-300 border-amber-500/20',
+    hoverText: 'group-hover:text-amber-600 dark:group-hover:text-amber-400',
+    dot: 'bg-amber-500 dark:bg-amber-400',
+  },
+  environment: {
+    gradient: 'from-lime-500/10 via-surface-light to-surface-light dark:from-lime-950/25 dark:via-surface-dark dark:to-surface-dark',
+    glowBorder: 'hover:border-lime-500/50 dark:hover:border-lime-400/50',
+    iconBg: 'bg-gradient-to-br from-lime-500/20 to-emerald-500/10 border-lime-500/20',
+    iconColor: 'text-lime-600 dark:text-lime-400',
+    badge: 'bg-lime-500/10 text-lime-700 dark:text-lime-300 border-lime-500/20',
+    hoverText: 'group-hover:text-lime-600 dark:group-hover:text-lime-400',
+    dot: 'bg-lime-500 dark:bg-lime-400',
+  },
+  'health-lifestyle': {
+    gradient: 'from-pink-500/10 via-surface-light to-surface-light dark:from-pink-950/25 dark:via-surface-dark dark:to-surface-dark',
+    glowBorder: 'hover:border-pink-500/50 dark:hover:border-pink-400/50',
+    iconBg: 'bg-gradient-to-br from-pink-500/20 to-rose-500/10 border-pink-500/20',
+    iconColor: 'text-pink-600 dark:text-pink-400',
+    badge: 'bg-pink-500/10 text-pink-700 dark:text-pink-300 border-pink-500/20',
+    hoverText: 'group-hover:text-pink-600 dark:group-hover:text-pink-400',
+    dot: 'bg-pink-500 dark:bg-pink-400',
+  },
+  'math-time': {
+    gradient: 'from-violet-500/10 via-surface-light to-surface-light dark:from-violet-950/25 dark:via-surface-dark dark:to-surface-dark',
+    glowBorder: 'hover:border-violet-500/50 dark:hover:border-violet-400/50',
+    iconBg: 'bg-gradient-to-br from-violet-500/20 to-purple-500/10 border-violet-500/20',
+    iconColor: 'text-violet-600 dark:text-violet-400',
+    badge: 'bg-violet-500/10 text-violet-700 dark:text-violet-300 border-violet-500/20',
+    hoverText: 'group-hover:text-violet-600 dark:group-hover:text-violet-400',
+    dot: 'bg-violet-500 dark:bg-violet-400',
+  },
+  technology: {
+    gradient: 'from-sky-500/10 via-surface-light to-surface-light dark:from-sky-950/25 dark:via-surface-dark dark:to-surface-dark',
+    glowBorder: 'hover:border-sky-500/50 dark:hover:border-sky-400/50',
+    iconBg: 'bg-gradient-to-br from-sky-500/20 to-cyan-500/10 border-sky-500/20',
+    iconColor: 'text-sky-600 dark:text-sky-400',
+    badge: 'bg-sky-500/10 text-sky-700 dark:text-sky-300 border-sky-500/20',
+    hoverText: 'group-hover:text-sky-600 dark:group-hover:text-sky-400',
+    dot: 'bg-sky-500 dark:bg-sky-400',
+  },
+};
+
+const defaultTheme: CategoryTheme = {
+  gradient: 'from-emerald-500/10 via-surface-light to-surface-light dark:from-emerald-950/25 dark:via-surface-dark dark:to-surface-dark',
+  glowBorder: 'hover:border-brand-green dark:hover:border-emerald-400',
+  iconBg: 'bg-brand-green/10 dark:bg-brand-green/20 border-brand-green/20',
+  iconColor: 'text-brand-green dark:text-emerald-400',
+  badge: 'bg-brand-green/10 text-brand-green dark:text-emerald-400 border-brand-green/20',
+  hoverText: 'group-hover:text-brand-green dark:group-hover:text-emerald-400',
+  dot: 'bg-brand-green dark:bg-emerald-400',
+};
 
 export const Home: React.FC = () => {
   const navigate = useNavigate();
@@ -51,17 +177,17 @@ export const Home: React.FC = () => {
   };
 
   return (
-    <div className="space-y-10 sm:space-y-12 animate-in fade-in duration-200">
+    <div className="space-y-12 sm:space-y-16 animate-in fade-in duration-300">
       {/* Hero Section */}
-      <section className="text-center max-w-3xl mx-auto space-y-4 pt-2 sm:pt-6 px-1">
+      <section className="text-center max-w-3xl mx-auto space-y-4 pt-3 sm:pt-8 px-2">
         <div className="flex justify-center mb-1">
-          <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-3xl overflow-hidden border-2 border-brand-gold/40 shadow-md p-0.5 bg-brand-green/10">
+          <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-3xl overflow-hidden border-2 border-brand-gold/40 shadow-lg p-0.5 bg-brand-green/10 hover:scale-105 transition-transform duration-300">
             <img src="/logo-app.png" alt="Aafaq Logo" className="w-full h-full object-cover rounded-[22px]" />
           </div>
         </div>
 
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 text-xs font-semibold tracking-wide">
-          <ShieldCheck className="w-3.5 h-3.5" />
+        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 text-xs font-semibold tracking-wide border border-brand-green/20 shadow-xs">
+          <ShieldCheck className="w-4 h-4" />
           <span>Tanzil.net Verified Uthmani Quran &amp; Authentic Hadith</span>
         </div>
 
@@ -73,7 +199,7 @@ export const Home: React.FC = () => {
           قرآنی آیات، مستند احادیث اور جدید سائنسی حقائق کا ایک مکمل اور تصدیق شدہ مجموعہ
         </p>
 
-        <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark max-w-2xl mx-auto font-sans">
+        <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark max-w-2xl mx-auto font-sans leading-relaxed">
           Explore objective scientific discoveries—from cosmological expansion to human embryogenesis—faithfully cross-referenced with verified scripture and authentic Hadith.
         </p>
 
@@ -81,13 +207,13 @@ export const Home: React.FC = () => {
         <div className="pt-2 max-w-xl mx-auto">
           <div
             onClick={() => navigate('/search')}
-            className="flex items-center gap-3 w-full px-4 py-3 rounded-xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark shadow-sm hover:border-brand-green dark:hover:border-emerald-500 cursor-pointer transition-all"
+            className="flex items-center gap-3 w-full px-4 py-3.5 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark shadow-sm hover:border-brand-green dark:hover:border-emerald-500 hover:shadow-md cursor-pointer transition-all duration-200"
           >
             <Search className="w-4 h-4 text-brand-green dark:text-emerald-400 shrink-0" />
             <span className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark flex-1 text-left">
               Search by science topic, ayah (e.g. 51:47), scientist, or keyword...
             </span>
-            <kbd className="hidden sm:inline-block px-2 py-0.5 text-[10px] font-mono text-text-mutedLight dark:text-text-mutedDark bg-black/5 dark:bg-white/10 rounded border border-black/5 dark:border-white/10">
+            <kbd className="hidden sm:inline-block px-2.5 py-1 text-[10px] font-mono font-medium text-text-mutedLight dark:text-text-mutedDark bg-black/5 dark:bg-white/10 rounded-lg border border-black/5 dark:border-white/10">
               Ctrl+K
             </kbd>
           </div>
@@ -96,26 +222,26 @@ export const Home: React.FC = () => {
 
       {/* Topic of the Day Spotlight */}
       {topicOfTheDay && (
-        <section className="p-5 sm:p-7 rounded-2xl border border-brand-gold/40 bg-gradient-to-br from-brand-goldLight/40 via-surface-light to-surface-light dark:from-brand-gold/10 dark:via-surface-dark dark:to-surface-dark shadow-sm">
-          <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
-            <div className="space-y-3 max-w-2xl">
+        <section className="relative overflow-hidden p-6 sm:p-8 rounded-3xl border border-brand-gold/40 bg-gradient-to-br from-brand-gold/15 via-surface-light to-surfaceElevated-light dark:from-brand-gold/10 dark:via-surface-dark dark:to-surfaceElevated-dark shadow-md hover:shadow-xl transition-all duration-300">
+          <div className="absolute top-0 right-0 w-80 h-80 bg-brand-gold/10 rounded-full blur-3xl pointer-events-none -mr-20 -mt-20" />
+          
+          <div className="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+            <div className="space-y-3.5 max-w-2xl">
               <div className="flex items-center gap-2 flex-wrap">
-                <span className="p-1 rounded-md bg-brand-gold/20 text-brand-gold">
-                  <Calendar className="w-4 h-4" />
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-gold/20 text-brand-gold border border-brand-gold/30 text-xs font-bold uppercase tracking-wider">
+                  <Sparkles className="w-3.5 h-3.5" />
+                  <span>Topic of the Day</span>
                 </span>
-                <span className="text-xs font-bold uppercase tracking-wider text-brand-gold">
-                  Topic of the Day
-                </span>
-                <span className="text-xs px-2.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 font-bold capitalize">
+                <span className="text-xs px-3 py-1 rounded-full bg-emerald-500/10 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 font-bold capitalize border border-emerald-500/30">
                   {topicOfTheDay.interpretationStrength} Correlation
                 </span>
               </div>
 
               <div>
-                <h2 className="text-xl sm:text-2xl font-bold text-text-light dark:text-text-dark">
+                <h2 className="text-xl sm:text-3xl font-extrabold text-text-light dark:text-text-dark tracking-tight">
                   {topicOfTheDay.title.en}
                 </h2>
-                <p className="font-urdu text-lg sm:text-xl text-brand-green dark:text-emerald-400 mt-1" dir="rtl">
+                <p className="font-urdu text-lg sm:text-2xl text-brand-green dark:text-emerald-400 mt-1 leading-[2.2]" dir="rtl">
                   {topicOfTheDay.title.ur}
                 </p>
               </div>
@@ -124,103 +250,164 @@ export const Home: React.FC = () => {
                 {topicOfTheDay.summary.en}
               </p>
 
-              <div className="flex items-center gap-3 text-xs font-medium text-brand-green dark:text-emerald-400 flex-wrap">
-                <span className="flex items-center gap-1 font-mono">
-                  <CheckCircle2 className="w-3.5 h-3.5" />
-                  {topicOfTheDay.ayat.length} Verified {topicOfTheDay.ayat.length === 1 ? 'Ayah' : 'Ayat'}
+              <div className="flex items-center gap-4 text-xs font-medium text-brand-green dark:text-emerald-400 flex-wrap pt-1">
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-brand-green/10 dark:bg-brand-green/20 border border-brand-green/20 font-mono text-[11px] font-bold">
+                  <BookOpen className="w-3.5 h-3.5" />
+                  <span>{topicOfTheDay.ayat.length} Verified {topicOfTheDay.ayat.length === 1 ? 'Ayah' : 'Ayat'}</span>
                 </span>
-                <span className="flex items-center gap-1">
-                  <CheckCircle2 className="w-3.5 h-3.5" />
-                  Peer-Reviewed Citations
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-black/5 dark:bg-white/5 border border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark font-medium text-[11px]">
+                  <CheckCircle2 className="w-3.5 h-3.5 text-brand-green dark:text-emerald-400" />
+                  <span>Peer-Reviewed Citations</span>
                 </span>
               </div>
             </div>
 
             <Link
               to={`/topics/${topicOfTheDay.slug}`}
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-brand-green hover:bg-brand-greenHover text-white font-semibold text-xs sm:text-sm shadow-sm transition-all shrink-0"
+              className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-brand-green to-brand-greenHover hover:brightness-110 text-white font-bold text-xs sm:text-sm shadow-md hover:shadow-lg transition-all duration-200 shrink-0 group"
             >
-              <span>Explore Study</span>
-              <ArrowRight className="w-4 h-4" />
+              <span>Explore Full Study</span>
+              <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </Link>
           </div>
         </section>
       )}
 
-      {/* Scientific Domains Grid */}
-      <section className="space-y-4">
+      {/* Scientific Domains Bento Grid */}
+      <section className="space-y-5">
         <div className="flex items-center justify-between">
           <div>
-            <h2 className="text-lg sm:text-xl font-bold text-text-light dark:text-text-dark">
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-brand-green dark:text-emerald-400 mb-1">
+              <Compass className="w-3.5 h-3.5" />
+              <span>Disciplines of Knowledge</span>
+            </div>
+            <h2 className="text-xl sm:text-2xl font-extrabold text-text-light dark:text-text-dark tracking-tight">
               Scientific Domains
             </h2>
-            <p className="text-xs text-text-mutedLight dark:text-text-mutedDark">
-              Categorized by major empirical science branches
+            <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark mt-0.5">
+              Empirical sciences cross-referenced with divine signs in the universe and human creation
             </p>
           </div>
 
           <Link
             to="/topics"
-            className="text-xs font-semibold text-brand-green dark:text-emerald-400 hover:underline flex items-center gap-1"
+            className="text-xs sm:text-sm font-bold text-brand-green dark:text-emerald-400 hover:underline flex items-center gap-1 group shrink-0"
           >
             <span>View All ({allTopics.length})</span>
-            <ArrowRight className="w-3.5 h-3.5" />
+            <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
           </Link>
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
           {categories.map((cat) => {
             const count = allTopics.filter((t) => t.category === cat.id).length;
+            const theme = CATEGORY_THEMES[cat.id] || defaultTheme;
+
             return (
               <Link
                 key={cat.id}
                 to={`/category/${cat.id}`}
-                className="p-3.5 sm:p-4 rounded-xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark hover:border-brand-green dark:hover:border-emerald-500 shadow-sm hover:shadow transition-all group flex flex-col justify-between"
+                className={`group relative overflow-hidden p-5 rounded-3xl border border-border-light dark:border-border-dark bg-gradient-to-b ${theme.gradient} ${theme.glowBorder} shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between`}
               >
-                <div className="w-8 h-8 rounded-lg bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 flex items-center justify-center mb-2.5 group-hover:scale-110 transition-transform">
-                  {getCategoryIcon(cat.id)}
-                </div>
+                {/* Top subtle highlight glow */}
+                <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-current to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
 
                 <div>
-                  <h3 className="text-xs sm:text-sm font-bold text-text-light dark:text-text-dark leading-tight">
-                    {cat.title.en}
-                  </h3>
-                  <p className="font-urdu text-[11px] text-text-mutedLight dark:text-text-mutedDark mt-0.5" dir="rtl">
-                    {cat.title.ur}
-                  </p>
+                  {/* Top Bar: Icon Container & Count Pill */}
+                  <div className="flex items-center justify-between gap-2 mb-3.5">
+                    <div className={`w-11 h-11 rounded-2xl ${theme.iconBg} ${theme.iconColor} flex items-center justify-center border shadow-xs group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300`}>
+                      {getCategoryIcon(cat.id)}
+                    </div>
+                    <span className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[10px] font-bold border ${theme.badge}`}>
+                      <span className={`w-1.5 h-1.5 rounded-full ${theme.dot}`} />
+                      <span>{count} {count === 1 ? 'Study' : 'Studies'}</span>
+                    </span>
+                  </div>
+
+                  {/* Titles */}
+                  <div className="space-y-1">
+                    <h3 className={`text-sm sm:text-base font-bold text-text-light dark:text-text-dark ${theme.hoverText} transition-colors leading-snug`}>
+                      {cat.title.en}
+                    </h3>
+                    <p className="font-urdu text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark leading-[2.2] group-hover:text-emerald-500/90 transition-colors" dir="rtl">
+                      {cat.title.ur}
+                    </p>
+                  </div>
                 </div>
 
-                <span className="text-[10px] font-mono font-medium text-brand-gold mt-2">
-                  {count} {count === 1 ? 'topic' : 'topics'}
-                </span>
+                {/* Footer Micro-Action */}
+                <div className="mt-4 pt-3.5 border-t border-border-light/60 dark:border-border-dark/60 flex items-center justify-between text-xs font-semibold text-text-mutedLight dark:text-text-mutedDark group-hover:text-text-light dark:group-hover:text-text-dark transition-colors">
+                  <span>Explore Domain</span>
+                  <div className="w-6 h-6 rounded-full bg-black/5 dark:bg-white/5 flex items-center justify-center group-hover:bg-brand-green group-hover:text-white transition-colors">
+                    <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+                  </div>
+                </div>
               </Link>
             );
           })}
+
+          {/* 12th Card: Complete Research Index */}
+          <Link
+            to="/topics"
+            className="group relative overflow-hidden p-5 rounded-3xl border border-dashed border-brand-gold/40 hover:border-brand-gold bg-gradient-to-b from-brand-gold/10 via-surface-light to-surface-light dark:from-brand-gold/5 dark:via-surface-dark dark:to-surface-dark shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between"
+          >
+            <div>
+              <div className="flex items-center justify-between gap-2 mb-3.5">
+                <div className="w-11 h-11 rounded-2xl bg-brand-gold/20 text-brand-gold flex items-center justify-center border border-brand-gold/30 shadow-xs group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300">
+                  <Sparkles className="w-5 h-5" />
+                </div>
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[10px] font-bold border bg-brand-gold/15 text-brand-gold border-brand-gold/30">
+                  <span className="w-1.5 h-1.5 rounded-full bg-brand-gold animate-pulse" />
+                  <span>All {allTopics.length} Studies</span>
+                </span>
+              </div>
+
+              <div className="space-y-1">
+                <h3 className="text-sm sm:text-base font-bold text-brand-gold group-hover:text-brand-goldHover transition-colors leading-snug">
+                  Complete Research Index
+                </h3>
+                <p className="font-urdu text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark leading-[2.2]" dir="rtl">
+                  تمام سائنسی تحقیقات کی مکمل فہرست
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-4 pt-3.5 border-t border-brand-gold/25 flex items-center justify-between text-xs font-bold text-brand-gold">
+              <span>View All Topics</span>
+              <div className="w-6 h-6 rounded-full bg-brand-gold/15 flex items-center justify-center group-hover:bg-brand-gold group-hover:text-white transition-colors">
+                <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+              </div>
+            </div>
+          </Link>
         </div>
       </section>
 
       {/* Featured Research Topics Grid */}
-      <section className="space-y-4">
+      <section className="space-y-5">
         <div className="flex items-center justify-between">
           <div>
-            <h2 className="text-lg sm:text-xl font-bold text-text-light dark:text-text-dark">
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-brand-green dark:text-emerald-400 mb-1">
+              <BookOpen className="w-3.5 h-3.5" />
+              <span>Peer-Reviewed Evidence</span>
+            </div>
+            <h2 className="text-xl sm:text-2xl font-extrabold text-text-light dark:text-text-dark tracking-tight">
               Featured Investigations
             </h2>
-            <p className="text-xs text-text-mutedLight dark:text-text-mutedDark">
+            <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark mt-0.5">
               Core studies mapping cosmological and biological sciences to divine signs
             </p>
           </div>
 
           <Link
             to="/topics"
-            className="text-xs font-semibold text-brand-green dark:text-emerald-400 hover:underline flex items-center gap-1"
+            className="text-xs sm:text-sm font-bold text-brand-green dark:text-emerald-400 hover:underline flex items-center gap-1 group shrink-0"
           >
             <span>See All Topics</span>
-            <ArrowRight className="w-3.5 h-3.5" />
+            <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
           {featuredTopics.map((topic) => (
             <TopicCard key={topic.id} topic={topic} />
           ))}
@@ -228,73 +415,81 @@ export const Home: React.FC = () => {
       </section>
 
       {/* Curated Learning Paths Showcase */}
-      <section className="space-y-4 pt-2">
+      <section className="space-y-5 pt-2">
         <div className="flex items-center justify-between">
           <div>
             <div className="flex items-center gap-1.5 text-brand-green dark:text-emerald-400 font-bold text-xs uppercase tracking-wider mb-1">
               <Map className="w-3.5 h-3.5" />
-              <span>Step-by-Step Tracks</span>
+              <span>Guided Tracks</span>
             </div>
-            <h2 className="text-lg sm:text-xl font-bold text-text-light dark:text-text-dark">
+            <h2 className="text-xl sm:text-2xl font-extrabold text-text-light dark:text-text-dark tracking-tight">
               Curated Learning Paths
             </h2>
-            <p className="text-xs text-text-mutedLight dark:text-text-mutedDark">
+            <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark mt-0.5">
               Sequential research tracks structured around core themes of creation and existence
             </p>
           </div>
 
           <Link
             to="/paths"
-            className="text-xs font-semibold text-brand-green dark:text-emerald-400 hover:underline flex items-center gap-1"
+            className="text-xs sm:text-sm font-bold text-brand-green dark:text-emerald-400 hover:underline flex items-center gap-1 group shrink-0"
           >
             <span>Explore All Paths</span>
-            <ArrowRight className="w-3.5 h-3.5" />
+            <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          {learningPaths.map((lp) => (
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          {learningPaths.map((lp, index) => (
             <Link
               key={lp.id}
               to={`/paths/${lp.id}`}
-              className="p-4 sm:p-5 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark hover:border-brand-green/40 dark:hover:border-emerald-500/40 shadow-sm hover:shadow transition-all group flex flex-col justify-between"
+              className="group relative overflow-hidden p-5 sm:p-6 rounded-3xl border border-border-light dark:border-border-dark bg-gradient-to-b from-surface-light to-surfaceElevated-light dark:from-surface-dark dark:to-surfaceElevated-dark hover:border-brand-green/50 dark:hover:border-emerald-400/50 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between"
             >
-              <div className="space-y-2.5">
-                <div className="w-10 h-10 rounded-xl bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 flex items-center justify-center group-hover:scale-105 transition-transform">
-                  {lp.id === 'cosmos' ? (
-                    <Orbit className="w-5 h-5" />
-                  ) : lp.id === 'human-body' ? (
-                    <Dna className="w-5 h-5" />
-                  ) : lp.id === 'earth-oceans' ? (
-                    <Globe2 className="w-5 h-5" />
-                  ) : lp.id === 'history-archaeology' ? (
-                    <Landmark className="w-5 h-5" />
-                  ) : lp.id === 'health-lifestyle' ? (
-                    <HeartPulse className="w-5 h-5" />
-                  ) : lp.id === 'math-time-balance' ? (
-                    <Scale className="w-5 h-5" />
-                  ) : (
-                    <TreePine className="w-5 h-5" />
-                  )}
+              <div className="space-y-3.5">
+                <div className="flex items-center justify-between gap-2">
+                  <div className="w-12 h-12 rounded-2xl bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 flex items-center justify-center border border-brand-green/20 group-hover:scale-105 transition-transform duration-300">
+                    {lp.id === 'cosmos' ? (
+                      <Orbit className="w-6 h-6" />
+                    ) : lp.id === 'human-body' ? (
+                      <Dna className="w-6 h-6" />
+                    ) : lp.id === 'earth-oceans' ? (
+                      <Globe2 className="w-6 h-6" />
+                    ) : lp.id === 'history-archaeology' ? (
+                      <Landmark className="w-6 h-6" />
+                    ) : lp.id === 'health-lifestyle' ? (
+                      <HeartPulse className="w-6 h-6" />
+                    ) : lp.id === 'math-time-balance' ? (
+                      <Scale className="w-6 h-6" />
+                    ) : (
+                      <TreePine className="w-6 h-6" />
+                    )}
+                  </div>
+
+                  <span className="text-[10px] font-mono font-bold px-2.5 py-1 rounded-full bg-black/5 dark:bg-white/5 text-text-mutedLight dark:text-text-mutedDark border border-border-light dark:border-border-dark">
+                    Track 0{index + 1}
+                  </span>
                 </div>
 
                 <div>
-                  <h3 className="text-sm font-bold text-text-light dark:text-text-dark group-hover:text-brand-green transition-colors">
+                  <h3 className="text-base font-bold text-text-light dark:text-text-dark group-hover:text-brand-green dark:group-hover:text-emerald-400 transition-colors leading-snug">
                     {lp.title.en}
                   </h3>
-                  <p className="font-urdu text-xs text-brand-green dark:text-emerald-400 font-medium leading-[2.2] pt-0.5" dir="rtl">
+                  <p className="font-urdu text-xs sm:text-sm text-brand-green dark:text-emerald-400 font-medium leading-[2.2] pt-1" dir="rtl">
                     {lp.title.ur}
                   </p>
                 </div>
 
-                <p className="text-[11px] text-text-mutedLight dark:text-text-mutedDark line-clamp-2 leading-relaxed">
+                <p className="text-xs text-text-mutedLight dark:text-text-mutedDark line-clamp-2 leading-relaxed">
                   {lp.description.en}
                 </p>
               </div>
 
-              <div className="pt-3 border-t border-border-light dark:border-border-dark mt-3 flex items-center justify-between text-[11px] font-semibold text-brand-gold">
-                <span>{lp.topicIds.length} Sequential Topics</span>
-                <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+              <div className="pt-4 border-t border-border-light dark:border-border-dark mt-4 flex items-center justify-between text-xs font-semibold text-brand-gold">
+                <span className="font-mono text-[11px] font-bold">{lp.topicIds.length} Sequential Studies</span>
+                <div className="w-6 h-6 rounded-full bg-brand-gold/15 flex items-center justify-center group-hover:bg-brand-gold group-hover:text-white transition-colors">
+                  <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+                </div>
               </div>
             </Link>
           ))}

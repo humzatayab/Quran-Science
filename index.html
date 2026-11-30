@@ -4,8 +4,20 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
     <meta name="theme-color" content="#1F5C4D" />
-    <meta name="description" content="Aafaq (آفاق) - Quran and Science at a glance. An offline-first reference mapping scientific topics to verified Quran ayat and authentic Hadith." />
+    <title>Aafaq (آفاق) | Quran and Science at a glance</title>
+
+    <!-- Core SEO Meta -->
+    <meta name="description" content="Aafaq (آفاق) - Quran and Science at a glance. An offline-first educational reference mapping scientific topics and discoveries to verified Tanzil Quran ayat and authentic Hadith." />
+    <meta name="keywords" content="Quran, Science, Quran and Science, Islamic Science, Tanzil, Authentic Hadith, Astronomy in Quran, Embryology in Quran, Physics, Biology, Geology, Offline Quran, Urdu Quran, Sahih International, Aafaq, آفاق, قرآن اور سائنس" />
+    <meta name="author" content="Aafaq (آفاق)" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <link rel="canonical" href="https://aafaq.vercel.app/" />
     
+    <!-- Preload Critical Typography for Zero-Flicker Instant Paint -->
+    <link rel="preload" href="/fonts/inter-regular.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/inter-semibold.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/uthmanic-hafs.woff2" as="font" type="font/woff2" crossorigin />
+
     <!-- Instant theme initialization to eliminate theme flicker -->
     <script>
       (function() {
@@ -38,23 +50,70 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
 
-    <!-- Open Graph / Social Sharing (Zero External CDN) -->
+    <!-- Open Graph / Social Sharing -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Aafaq | Quran and Science at a glance" />
-    <meta property="og:description" content="An offline-first educational reference mapping scientific topics to verified Quran ayat and authentic Hadith." />
+    <meta property="og:url" content="https://aafaq.vercel.app/" />
+    <meta property="og:title" content="Aafaq (آفاق) | Quran and Science at a glance" />
+    <meta property="og:description" content="An offline-first educational reference mapping scientific topics and discoveries to verified Tanzil Quran ayat and authentic Hadith." />
     <meta property="og:image" content="/og-image.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Aafaq - Quran and Science at a glance" />
-    <meta property="og:site_name" content="Aafaq" />
+    <meta property="og:site_name" content="Aafaq (آفاق)" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ur_PK" />
+    <meta property="og:locale:alternate" content="ar_SA" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Aafaq | Quran and Science at a glance" />
-    <meta name="twitter:description" content="An offline-first educational reference mapping scientific topics to verified Quran ayat and authentic Hadith." />
+    <meta name="twitter:url" content="https://aafaq.vercel.app/" />
+    <meta name="twitter:title" content="Aafaq (آفاق) | Quran and Science at a glance" />
+    <meta name="twitter:description" content="An offline-first educational reference mapping scientific topics and discoveries to verified Tanzil Quran ayat and authentic Hadith." />
     <meta name="twitter:image" content="/og-image.png" />
 
-    <title>Aafaq | Quran and Science at a glance</title>
+    <!-- Structured Data: JSON-LD for Google Rich Results (WebSite & WebApplication) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://aafaq.vercel.app/#website",
+            "url": "https://aafaq.vercel.app/",
+            "name": "Aafaq (آفاق)",
+            "description": "Quran and Science at a glance. Verified Tanzil scripture and authentic Hadith mapped to modern scientific topics.",
+            "inLanguage": ["en", "ur", "ar"],
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "https://aafaq.vercel.app/#/quran/search/{search_term_string}",
+              "query-input": "required name=search_term_string"
+            }
+          },
+          {
+            "@type": "WebApplication",
+            "@id": "https://aafaq.vercel.app/#app",
+            "name": "Aafaq (آفاق)",
+            "url": "https://aafaq.vercel.app/",
+            "applicationCategory": "EducationalApplication",
+            "operatingSystem": "All",
+            "browserRequirements": "Requires JavaScript. Requires HTML5.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "featureList": [
+              "100% Offline-First Architecture",
+              "Verified Tanzil.net Uthmani Script",
+              "28 Peer-Reviewed Scientific Topics",
+              "Authentic Sahih Bukhari & Muslim Hadith",
+              "English & Urdu Multilingual Translations",
+              "Custom Sharable Image Cards"
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body class="bg-[#FAFAF8] text-[#1A1A1A] antialiased transition-colors duration-200">
     <div id="root"></div>
