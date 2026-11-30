@@ -25,7 +25,9 @@ export const APP_CONFIG = {
   instagramHandle: '@aafaq.app',
   version: '2.0.0',
   license: 'MIT',
-  githubUrl: 'https://github.com/aafaq/aafaq',
+  githubUrl: 'https://github.com/humzatayab/Quran-Science',
+  apkDownloadUrl: 'https://github.com/humzatayab/Quran-Science/releases/latest/download/aafaq.apk',
+  apkReleaseUrl: 'https://github.com/humzatayab/Quran-Science/releases',
 };
 
 /**

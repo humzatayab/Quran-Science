@@ -203,10 +203,12 @@ export const Header: React.FC = () => {
 
             {/* Download App Button */}
             <a
-              href="/aafaq.apk"
+              href={typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') ? '/aafaq.apk' : APP_CONFIG.apkDownloadUrl}
               download="aafaq.apk"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-brand-green/10 hover:bg-brand-green/20 text-brand-green dark:text-emerald-400 dark:bg-emerald-500/10 dark:hover:bg-emerald-500/20 border border-brand-green/30 dark:border-emerald-500/30 text-xs font-bold transition-all shadow-xs group"
-              title="Download Aafaq Android APK (Offline Mobile App)"
+              title="Download Aafaq Android APK (Offline Mobile App from GitHub)"
             >
               <Smartphone className="w-3.5 h-3.5 group-hover:scale-110 transition-transform" />
               <span className="hidden sm:inline">Download App</span>
@@ -248,10 +250,12 @@ export const Header: React.FC = () => {
         <div className="md:hidden border-b border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark px-4 pt-3 pb-5 space-y-3">
           <div className="flex items-center justify-between pb-3 border-b border-border-light dark:border-border-dark">
             <a
-              href="/aafaq.apk"
+              href={typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') ? '/aafaq.apk' : APP_CONFIG.apkDownloadUrl}
               download="aafaq.apk"
-              onClick={handleDownloadApk}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-brand-green text-white text-xs font-bold shadow-sm"
+              title="Download Aafaq Android APK from GitHub"
             >
               <Smartphone className="w-4 h-4" />
               <span>Download App (APK)</span>
