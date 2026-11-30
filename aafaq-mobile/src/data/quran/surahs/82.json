@@ -1,1 +1,116 @@
-[{"ayah":1,"ar":"بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ إِذَا ٱلسَّمَآءُ ٱنفَطَرَتْ","en":"When the sky breaks apart","ur":"جب آسمان پھٹ جائے گا"},{"ayah":2,"ar":"وَإِذَا ٱلْكَوَاكِبُ ٱنتَثَرَتْ","en":"And when the stars fall, scattering,","ur":"اور جب تارے جھڑ پڑیں گے"},{"ayah":3,"ar":"وَإِذَا ٱلْبِحَارُ فُجِّرَتْ","en":"And when the seas are erupted","ur":"اور جب دریا بہہ (کر ایک دوسرے سے مل) جائیں گے"},{"ayah":4,"ar":"وَإِذَا ٱلْقُبُورُ بُعْثِرَتْ","en":"And when the [contents of] graves are scattered,","ur":"اور جب قبریں اکھیڑ دی جائیں گی"},{"ayah":5,"ar":"عَلِمَتْ نَفْسٌۭ مَّا قَدَّمَتْ وَأَخَّرَتْ","en":"A soul will [then] know what it has put forth and kept back.","ur":"تب ہر شخص معلوم کرلے گا کہ اس نے آگے کیا بھیجا تھا اور پیچھے کیا چھوڑا تھا"},{"ayah":6,"ar":"يَٰٓأَيُّهَا ٱلْإِنسَٰنُ مَا غَرَّكَ بِرَبِّكَ ٱلْكَرِيمِ","en":"O mankind, what has deceived you concerning your Lord, the Generous,","ur":"اے انسان تجھ کو اپنے پروردگار کرم گستر کے باب میں کس چیز نے دھوکا دیا"},{"ayah":7,"ar":"ٱلَّذِى خَلَقَكَ فَسَوَّىٰكَ فَعَدَلَكَ","en":"Who created you, proportioned you, and balanced you?","ur":"(وہی تو ہے) جس نے تجھے بنایا اور (تیرے اعضا کو) ٹھیک کیا اور (تیرے قامت کو) معتدل رکھا"},{"ayah":8,"ar":"فِىٓ أَىِّ صُورَةٍۢ مَّا شَآءَ رَكَّبَكَ","en":"In whatever form He willed has He assembled you.","ur":"اور جس صورت میں چاہا تجھے جوڑ دیا"},{"ayah":9,"ar":"كَلَّا بَلْ تُكَذِّبُونَ بِٱلدِّينِ","en":"No! But you deny the Recompense.","ur":"مگر ہیہات تم لوگ جزا کو جھٹلاتے ہو"},{"ayah":10,"ar":"وَإِنَّ عَلَيْكُمْ لَحَٰفِظِينَ","en":"And indeed, [appointed] over you are keepers,","ur":"حالانکہ تم پر نگہبان مقرر ہیں"},{"ayah":11,"ar":"كِرَامًۭا كَٰتِبِينَ","en":"Noble and recording;","ur":"عالی قدر (تمہاری باتوں کے) لکھنے والے"},{"ayah":12,"ar":"يَعْلَمُونَ مَا تَفْعَلُونَ","en":"They know whatever you do.","ur":"جو تم کرتے ہو وہ اسے جانتے ہیں"},{"ayah":13,"ar":"إِنَّ ٱلْأَبْرَارَ لَفِى نَعِيمٍۢ","en":"Indeed, the righteous will be in pleasure,","ur":"بے شک نیکوکار نعمتوں (کی بہشت) میں ہوں گے۔"},{"ayah":14,"ar":"وَإِنَّ ٱلْفُجَّارَ لَفِى جَحِيمٍۢ","en":"And indeed, the wicked will be in Hellfire.","ur":"اور بدکردار دوزخ میں"},{"ayah":15,"ar":"يَصْلَوْنَهَا يَوْمَ ٱلدِّينِ","en":"They will [enter to] burn therein on the Day of Recompense,","ur":"(یعنی) جزا کے دن اس میں داخل ہوں گے"},{"ayah":16,"ar":"وَمَا هُمْ عَنْهَا بِغَآئِبِينَ","en":"And never therefrom will they be absent.","ur":"اور اس سے چھپ نہیں سکیں گے"},{"ayah":17,"ar":"وَمَآ أَدْرَىٰكَ مَا يَوْمُ ٱلدِّينِ","en":"And what can make you know what is the Day of Recompense?","ur":"اور تمہیں کیا معلوم کہ جزا کا دن کیسا ہے؟"},{"ayah":18,"ar":"ثُمَّ مَآ أَدْرَىٰكَ مَا يَوْمُ ٱلدِّينِ","en":"Then, what can make you know what is the Day of Recompense?","ur":"پھر تمہیں کیا معلوم کہ جزا کا دن کیسا ہے؟"},{"ayah":19,"ar":"يَوْمَ لَا تَمْلِكُ نَفْسٌۭ لِّنَفْسٍۢ شَيْـًۭٔا ۖ وَٱلْأَمْرُ يَوْمَئِذٍۢ لِّلَّهِ","en":"It is the Day when a soul will not possess for another soul [power to do] a thing; and the command, that Day, is [entirely] with Allah.","ur":"جس روز کوئی کسی کا بھلا نہ کر سکے گا اور حکم اس روز خدا ہی کا ہو گا"}]
+[
+  {
+    "ayah": 1,
+    "ar": "إِذَا ٱلسَّمَآءُ ٱنفَطَرَتْ",
+    "en": "When the sky breaks apart",
+    "ur": "جب آسمان پھٹ جائے گا"
+  },
+  {
+    "ayah": 2,
+    "ar": "وَإِذَا ٱلْكَوَاكِبُ ٱنتَثَرَتْ",
+    "en": "And when the stars fall, scattering,",
+    "ur": "اور جب تارے جھڑ پڑیں گے"
+  },
+  {
+    "ayah": 3,
+    "ar": "وَإِذَا ٱلْبِحَارُ فُجِّرَتْ",
+    "en": "And when the seas are erupted",
+    "ur": "اور جب دریا بہہ (کر ایک دوسرے سے مل) جائیں گے"
+  },
+  {
+    "ayah": 4,
+    "ar": "وَإِذَا ٱلْقُبُورُ بُعْثِرَتْ",
+    "en": "And when the [contents of] graves are scattered,",
+    "ur": "اور جب قبریں اکھیڑ دی جائیں گی"
+  },
+  {
+    "ayah": 5,
+    "ar": "عَلِمَتْ نَفْسٌ مَّا قَدَّمَتْ وَأَخَّرَتْ",
+    "en": "A soul will [then] know what it has put forth and kept back.",
+    "ur": "تب ہر شخص معلوم کرلے گا کہ اس نے آگے کیا بھیجا تھا اور پیچھے کیا چھوڑا تھا"
+  },
+  {
+    "ayah": 6,
+    "ar": "يَـٰٓأَيُّهَا ٱلْإِنسَـٰنُ مَا غَرَّكَ بِرَبِّكَ ٱلْكَرِيمِ",
+    "en": "O mankind, what has deceived you concerning your Lord, the Generous,",
+    "ur": "اے انسان تجھ کو اپنے پروردگار کرم گستر کے باب میں کس چیز نے دھوکا دیا"
+  },
+  {
+    "ayah": 7,
+    "ar": "ٱلَّذِى خَلَقَكَ فَسَوَّىٰكَ فَعَدَلَكَ",
+    "en": "Who created you, proportioned you, and balanced you?",
+    "ur": "(وہی تو ہے) جس نے تجھے بنایا اور (تیرے اعضا کو) ٹھیک کیا اور (تیرے قامت کو) معتدل رکھا"
+  },
+  {
+    "ayah": 8,
+    "ar": "فِىٓ أَىِّ صُورَةٍ مَّا شَآءَ رَكَّبَكَ",
+    "en": "In whatever form He willed has He assembled you.",
+    "ur": "اور جس صورت میں چاہا تجھے جوڑ دیا"
+  },
+  {
+    "ayah": 9,
+    "ar": "كَلَّا بَلْ تُكَذِّبُونَ بِٱلدِّينِ",
+    "en": "No! But you deny the Recompense.",
+    "ur": "مگر ہیہات تم لوگ جزا کو جھٹلاتے ہو"
+  },
+  {
+    "ayah": 10,
+    "ar": "وَإِنَّ عَلَيْكُمْ لَحَـٰفِظِينَ",
+    "en": "And indeed, [appointed] over you are keepers,",
+    "ur": "حالانکہ تم پر نگہبان مقرر ہیں"
+  },
+  {
+    "ayah": 11,
+    "ar": "كِرَامًا كَـٰتِبِينَ",
+    "en": "Noble and recording;",
+    "ur": "عالی قدر (تمہاری باتوں کے) لکھنے والے"
+  },
+  {
+    "ayah": 12,
+    "ar": "يَعْلَمُونَ مَا تَفْعَلُونَ",
+    "en": "They know whatever you do.",
+    "ur": "جو تم کرتے ہو وہ اسے جانتے ہیں"
+  },
+  {
+    "ayah": 13,
+    "ar": "إِنَّ ٱلْأَبْرَارَ لَفِى نَعِيمٍ",
+    "en": "Indeed, the righteous will be in pleasure,",
+    "ur": "بے شک نیکوکار نعمتوں (کی بہشت) میں ہوں گے۔"
+  },
+  {
+    "ayah": 14,
+    "ar": "وَإِنَّ ٱلْفُجَّارَ لَفِى جَحِيمٍ",
+    "en": "And indeed, the wicked will be in Hellfire.",
+    "ur": "اور بدکردار دوزخ میں"
+  },
+  {
+    "ayah": 15,
+    "ar": "يَصْلَوْنَهَا يَوْمَ ٱلدِّينِ",
+    "en": "They will [enter to] burn therein on the Day of Recompense,",
+    "ur": "(یعنی) جزا کے دن اس میں داخل ہوں گے"
+  },
+  {
+    "ayah": 16,
+    "ar": "وَمَا هُمْ عَنْهَا بِغَآئِبِينَ",
+    "en": "And never therefrom will they be absent.",
+    "ur": "اور اس سے چھپ نہیں سکیں گے"
+  },
+  {
+    "ayah": 17,
+    "ar": "وَمَآ أَدْرَىٰكَ مَا يَوْمُ ٱلدِّينِ",
+    "en": "And what can make you know what is the Day of Recompense?",
+    "ur": "اور تمہیں کیا معلوم کہ جزا کا دن کیسا ہے؟"
+  },
+  {
+    "ayah": 18,
+    "ar": "ثُمَّ مَآ أَدْرَىٰكَ مَا يَوْمُ ٱلدِّينِ",
+    "en": "Then, what can make you know what is the Day of Recompense?",
+    "ur": "پھر تمہیں کیا معلوم کہ جزا کا دن کیسا ہے؟"
+  },
+  {
+    "ayah": 19,
+    "ar": "يَوْمَ لَا تَمْلِكُ نَفْسٌ لِّنَفْسٍ شَيْـًٔا ۖ وَٱلْأَمْرُ يَوْمَئِذٍ لِّلَّهِ",
+    "en": "It is the Day when a soul will not possess for another soul [power to do] a thing; and the command, that Day, is [entirely] with Allah.",
+    "ur": "جس روز کوئی کسی کا بھلا نہ کر سکے گا اور حکم اس روز خدا ہی کا ہو گا"
+  }
+]

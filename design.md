@@ -114,6 +114,43 @@ Quranic text is always displayed inside a dedicated reading container:
 * **Feedback**: Instant inline validation. When a valid reference is recognized, it displays a green checkmark pill with the Surah name and verse count preview.
 * **Execution**: Pressing `Enter` jumps directly to that verse with auto-scroll and highlight ring.
 
+### 5.4 Ayah Bookmark Folder Modal (`AyahFolderModal.tsx`)
+* **Trigger**: Clicking the Bookmark icon on any Ayah across Quran Browser, Science Topics, or Universal Search.
+* **Layout**: Centered modal with backdrop blur (`backdrop-blur-sm bg-black/70`).
+* **Content**:
+  - Scripture reference & brief Arabic/English preview.
+  - Radio list of folders with saved verse counts and folder icon (`📁`).
+  - Inline `+ New Folder` expandable form with autofocus input and validation.
+  - Actions: "Save to {Folder}" (Primary Emerald button) and "Remove" (Rose icon button if already saved).
+
+### 5.5 Last Read Position Banner & Ayah Card Indicators
+* **Ayah Action Button**: Dedicated Clock icon on every Ayah card header.
+  - Active state: `bg-brand-green text-white font-semibold` with "Last Read" label.
+  - Inactive state: Bordered icon button with "Last Seen" tooltip.
+* **Resume Recitation Banner**:
+  - Displayed at the top of Quran Explorer (`/quran`) when a position is recorded in `localStorage`.
+  - Gradient styling: `bg-gradient-to-r from-brand-green/10 via-surfaceElevated to-surface`.
+  - Details: Surah English & Arabic name, Ayah number, saved date.
+  - Primary button: "Continue Reading →", triggering multi-frame smooth scroll and glowing green highlight ring (`ring-4 ring-brand-green bg-brand-green/10`).
+
+### 5.6 Authentic Islamic Dua Card & Detail Layout
+* **Grid Layout**: 3 cards per row on desktop (`grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5`), 2 on tablets, 1 on mobile.
+* **Dua Card Elements**:
+  - Category pill badge & authentic collection reference tag.
+  - English title, Urdu title (Nastaliq), Roman Urdu pronunciation.
+  - Dedicated vocalized Arabic box (`leading-[2.4] text-center`).
+  - Roman Urdu translation preview.
+* **Dua Detail Page**:
+  - Large Uthmani Arabic recitation frame (`leading-[3.0]`).
+  - Synchronized translations: Roman Urdu, Urdu (Nastaliq), English.
+  - Hadith Context section with collection, book number, and authentic grade.
+  - Spiritual Wisdom (*Hikmat*) card explaining why Allah and His Messenger ﷺ instructed this prayer.
+  - Quranic Duas include a direct "Read in Quran Explorer" deep-link button.
+
+### 5.7 Keyboard Shortcut Indicator (`<kbd>Ctrl+K</kbd>`)
+* **Styling**: `px-2.5 py-1 text-[10px] font-mono font-medium rounded-lg border bg-black/5 dark:bg-white/10`.
+* **Interactivity**: Highlighted on hover/focus in search inputs across Home and Navigation bars. Pressing `Ctrl+K` (or `Cmd+K`) anywhere globally navigates to `/#/search` and focuses the search input.
+
 ---
 
 ## 6. Social Share Card Canvas Design (`shareCard.ts`)

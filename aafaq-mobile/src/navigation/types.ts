@@ -15,6 +15,8 @@ export type RootStackParamList = {
   PathDetail: { pathId: string };
   Bookmarks: undefined;
   LearningPaths: undefined;
+  Duas: undefined;
+  DuaDetail: { slug: string };
   Settings: undefined;
   Methodology: undefined;
   About: undefined;

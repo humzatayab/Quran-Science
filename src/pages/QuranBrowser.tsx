@@ -203,7 +203,7 @@ export const QuranBrowser: React.FC = () => {
                 </span>
               </div>
               <p className="text-sm font-bold text-text-light dark:text-text-dark">
-                Surah {lastRead.surahNameEnglish} ({lastRead.surahNameArabic}) — Ayah {lastRead.ayah}
+                Surah {lastRead.surahNameEnglish} ({lastRead.surahNameArabic}) — {lastRead.surah}:{lastRead.ayah}
               </p>
             </div>
           </div>
@@ -384,8 +384,8 @@ export const QuranBrowser: React.FC = () => {
                   {/* Top Bar with Number, Annotations chips and Actions */}
                   <div className="flex items-center justify-between pb-2 border-b border-border-light dark:border-border-dark flex-wrap gap-2">
                     <div className="flex items-center gap-2 flex-wrap">
-                      <span className="w-7 h-7 rounded-lg bg-black/5 dark:bg-white/10 text-text-light dark:text-text-dark font-mono text-xs font-bold flex items-center justify-center">
-                        {ayah.ayah}
+                      <span className="px-2.5 py-1 rounded-lg bg-black/5 dark:bg-white/10 text-text-light dark:text-text-dark font-mono text-xs font-bold flex items-center justify-center tracking-tight">
+                        {currentSurah.number}:{ayah.ayah}
                       </span>
 
                       {/* Categorical Annotation Chips */}

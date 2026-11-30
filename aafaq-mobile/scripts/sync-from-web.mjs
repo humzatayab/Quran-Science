@@ -61,6 +61,12 @@ try {
   const hadith = JSON.parse(fs.readFileSync(path.join(mobileDataDir, 'hadith', 'hadith-data.json'), 'utf8'));
   console.log(`  ✓ Synced ${hadith.length} authentic Sahih/Hasan Hadith records.`);
 
+  // 2.5 Sync Authentic Islamic Duas
+  console.log('\n2.5 Syncing Authentic Islamic Duas...');
+  copyFileSafe(path.join(webDataDir, 'duas.json'), path.join(mobileDataDir, 'duas.json'));
+  const duas = JSON.parse(fs.readFileSync(path.join(mobileDataDir, 'duas.json'), 'utf8'));
+  console.log(`  ✓ Synced ${duas.length} authentic Islamic Duas.`);
+
   // 3. Sync Topics
   console.log('\n3. Syncing Knowledge Topics...');
   const topicCount = copyDirSafe(

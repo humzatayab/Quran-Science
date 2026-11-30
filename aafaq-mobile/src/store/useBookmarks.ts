@@ -6,9 +6,15 @@ export interface BookmarkedAyah {
   surah: number;
   ayah: number;
   timestamp: number;
+  folder?: string;
 }
 
 export interface BookmarkedTopic {
+  slug: string;
+  timestamp: number;
+}
+
+export interface BookmarkedDua {
   slug: string;
   timestamp: number;
 }
@@ -29,16 +35,38 @@ export interface BookmarkCollection {
   createdAt: number;
 }
 
+export const DEFAULT_AYAH_FOLDERS = [
+  'General',
+  'Favorites',
+  'Daily Recitation',
+  'Tadabbur & Reflection',
+  'Supplications & Duas',
+];
+
 export interface BookmarksState {
   ayat: BookmarkedAyah[];
   topics: BookmarkedTopic[];
+  duas: BookmarkedDua[];
+  folders: string[];
   notes: AyahNote[];
   collections: BookmarkCollection[];
   searchHistory: string[];
 
   // Ayah bookmarks
   toggleBookmarkAyah: (surah: number, ayah: number) => void;
+  toggleBookmarkAyahWithFolder: (surah: number, ayah: number, folder?: string) => void;
   isAyahBookmarked: (surah: number, ayah: number) => boolean;
+  getAyahFolder: (surah: number, ayah: number) => string;
+  moveAyahToFolder: (surah: number, ayah: number, folder: string) => void;
+
+  // Folder management
+  createFolder: (name: string) => void;
+  deleteFolder: (name: string) => void;
+
+  // Dua bookmarks
+  toggleBookmarkDua: (slug: string) => void;
+  toggleDuaBookmark: (slug: string) => void;
+  isDuaBookmarked: (slug: string) => boolean;
 
   // Topic bookmarks
   toggleBookmarkTopic: (slug: string) => void;
@@ -64,6 +92,8 @@ export const useBookmarks = create<BookmarksState>()(
     (set, get) => ({
       ayat: [],
       topics: [],
+      duas: [],
+      folders: DEFAULT_AYAH_FOLDERS,
       notes: [],
       collections: [],
       searchHistory: [],
@@ -74,12 +104,84 @@ export const useBookmarks = create<BookmarksState>()(
         if (index >= 0) {
           set({ ayat: existing.filter((_, i) => i !== index) });
         } else {
-          set({ ayat: [{ surah, ayah, timestamp: Date.now() }, ...existing] });
+          set({ ayat: [{ surah, ayah, timestamp: Date.now(), folder: 'General' }, ...existing] });
+        }
+      },
+
+      toggleBookmarkAyahWithFolder: (surah, ayah, folder = 'General') => {
+        const existing = get().ayat;
+        const index = existing.findIndex((b) => b.surah === surah && b.ayah === ayah);
+        if (index >= 0) {
+          // If already in this folder, remove; if in different folder, update folder
+          if (existing[index].folder === folder) {
+            set({ ayat: existing.filter((_, i) => i !== index) });
+          } else {
+            const updated = [...existing];
+            updated[index] = { ...updated[index], folder };
+            set({ ayat: updated });
+          }
+        } else {
+          set({ ayat: [{ surah, ayah, timestamp: Date.now(), folder }, ...existing] });
         }
       },
 
       isAyahBookmarked: (surah, ayah) => {
         return get().ayat.some((b) => b.surah === surah && b.ayah === ayah);
+      },
+
+      getAyahFolder: (surah, ayah) => {
+        const found = get().ayat.find((b) => b.surah === surah && b.ayah === ayah);
+        return found?.folder || 'General';
+      },
+
+      moveAyahToFolder: (surah, ayah, folder) => {
+        const existing = get().ayat;
+        const index = existing.findIndex((b) => b.surah === surah && b.ayah === ayah);
+        if (index >= 0) {
+          const updated = [...existing];
+          updated[index] = { ...updated[index], folder };
+          set({ ayat: updated });
+        } else {
+          set({ ayat: [{ surah, ayah, timestamp: Date.now(), folder }, ...existing] });
+        }
+      },
+
+      createFolder: (name) => {
+        const trimmed = name.trim();
+        if (!trimmed) return;
+        const currentFolders = get().folders;
+        if (!currentFolders.includes(trimmed)) {
+          set({ folders: [...currentFolders, trimmed] });
+        }
+      },
+
+      deleteFolder: (name) => {
+        const currentFolders = get().folders;
+        if (name === 'General') return; // Cannot delete General
+        // Move any ayat in this folder back to General
+        const updatedAyat = get().ayat.map((a) => (a.folder === name ? { ...a, folder: 'General' } : a));
+        set({
+          folders: currentFolders.filter((f) => f !== name),
+          ayat: updatedAyat,
+        });
+      },
+
+      toggleBookmarkDua: (slug) => {
+        const existing = get().duas || [];
+        const index = existing.findIndex((d) => d.slug === slug);
+        if (index >= 0) {
+          set({ duas: existing.filter((_, i) => i !== index) });
+        } else {
+          set({ duas: [{ slug, timestamp: Date.now() }, ...existing] });
+        }
+      },
+
+      toggleDuaBookmark: (slug) => {
+        get().toggleBookmarkDua(slug);
+      },
+
+      isDuaBookmarked: (slug) => {
+        return (get().duas || []).some((d) => d.slug === slug);
       },
 
       toggleBookmarkTopic: (slug) => {
@@ -101,7 +203,6 @@ export const useBookmarks = create<BookmarksState>()(
         const idx = existingNotes.findIndex((n) => n.surah === surah && n.ayah === ayah);
 
         if (!text.trim()) {
-          // If empty text, delete if existed
           if (idx >= 0) {
             set({ notes: existingNotes.filter((_, i) => i !== idx) });
           }
@@ -150,11 +251,13 @@ export const useBookmarks = create<BookmarksState>()(
       exportBackup: () => {
         const state = get();
         const backupData = {
-          version: '1.0',
+          version: '1.1',
           appName: 'Aafaq',
           exportedAt: new Date().toISOString(),
           ayat: state.ayat,
           topics: state.topics,
+          duas: state.duas,
+          folders: state.folders,
           notes: state.notes,
           collections: state.collections,
         };
@@ -164,12 +267,14 @@ export const useBookmarks = create<BookmarksState>()(
       importBackup: (backupJson: string) => {
         try {
           const parsed = JSON.parse(backupJson);
-          if (!parsed || (!parsed.ayat && !parsed.topics && !parsed.notes)) {
+          if (!parsed || (!parsed.ayat && !parsed.topics && !parsed.notes && !parsed.duas)) {
             return false;
           }
           set({
             ayat: Array.isArray(parsed.ayat) ? parsed.ayat : [],
             topics: Array.isArray(parsed.topics) ? parsed.topics : [],
+            duas: Array.isArray(parsed.duas) ? parsed.duas : [],
+            folders: Array.isArray(parsed.folders) ? parsed.folders : DEFAULT_AYAH_FOLDERS,
             notes: Array.isArray(parsed.notes) ? parsed.notes : [],
             collections: Array.isArray(parsed.collections) ? parsed.collections : [],
           });
@@ -180,7 +285,15 @@ export const useBookmarks = create<BookmarksState>()(
       },
 
       clearAllUserData: () => {
-        set({ ayat: [], topics: [], notes: [], collections: [], searchHistory: [] });
+        set({
+          ayat: [],
+          topics: [],
+          duas: [],
+          folders: DEFAULT_AYAH_FOLDERS,
+          notes: [],
+          collections: [],
+          searchHistory: [],
+        });
       },
     }),
     {

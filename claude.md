@@ -51,17 +51,22 @@ This document is the authoritative instruction manual for any AI coding agent (C
 | Subsystem | File / Directory | Purpose |
 |---|---|---|
 | **Scripture Datasets** | `src/data/quran/` | `quran-arabic.json` (Tanzil), `quran-en.json`, `quran-ur.json`, `surahs.json` |
-| **Scientific Topics** | `src/data/topics/` | 10 Topic definitions + `index.json` |
+| **Scientific Topics** | `src/data/topics/` | 28 Topic definitions + `index.json` |
+| **Authentic Duas** | `src/data/duas/` | 54 Authentic Islamic supplications with Hadith citations & hikmat |
 | **Thematic Annotations**| `src/data/annotations/` | 11 Annotation files (Prophets, Events, Duas, Sajdah, Laws, etc.) + `index.json` |
-| **Learning Paths** | `src/data/paths/` | 4 Curated tracks (Cosmos, Human Body, Earth/Oceans, Nature) + `index.json` |
-| **Data Hydrator** | `src/lib/dataLoader.ts` | Pure functions hydrating topics and ayat from disk |
+| **Learning Paths** | `src/data/paths/` | 7 Curated tracks (Cosmos, Human Body, Earth/Oceans, Nature, etc.) + `index.json` |
+| **Data Hydrator** | `src/lib/dataLoader.ts` | Pure functions hydrating topics, ayat, and authentic duas from disk |
 | **Unified Link Index** | `src/lib/linkIndex.ts` | Multi-type indexing connecting surahs/ayat to all annotations |
 | **Reference Parser** | `src/lib/parseReference.ts` | Universal reference parser (`12:56`, `۱۲:۵۶`, `yusuf 56`, etc.) |
 | **Quran Search Engine** | `src/lib/quranSearch.ts` | Full-text multilingual search with diacritic normalization |
+| **Universal Search** | `src/pages/Search.tsx` | Site-wide search across Quran, Duas & Science (Global Ctrl+K) |
 | **Arabic Normalizer** | `src/lib/arabicNormalize.ts`| Strips tashkeel, waqf, unifies Alif/Yaa/Taa-Marbuta |
+| **Bookmark Folders** | `src/hooks/useBookmarks.ts` | Persistent folder-based bookmark store for topics, ayat, and duas |
+| **Folder Selection Modal**| `src/components/AyahFolderModal.tsx` | Modal popup to select or create folders when saving verses |
+| **Reading Tracker** | `src/hooks/useLastRead.ts` | Persistent Quran reading position tracker (`quran_last_read_v1`) |
 | **Canvas Share Engine** | `src/lib/shareCard.ts` | Two-pass auto-scaling canvas card renderer (1:1 and 9:16) |
 | **Typography & Styles** | `src/styles/` | `fonts.css` (@font-face) and `index.css` (Tailwind, themes) |
-| **Validation Suite** | `scripts/verify-quran.mjs` | Automated 3,000+ assertion scripture & schema integrity checker |
+| **Validation Suite** | `scripts/verify-quran.mjs` | Automated 5,500+ assertion scripture & schema integrity checker |
 | **Unit Test Suite** | `scripts/test-unit.mjs` | Standalone unit tests for parser, normalizer, and canvas budget |
 
 ---
@@ -107,6 +112,22 @@ This document is the authoritative instruction manual for any AI coding agent (C
   ```bash
   npm test
   ```
+
+### Recipe 4: Adding an Authentic Islamic Dua
+1. In `src/data/duas/`, create or update the supplication entry matching the `Dua` interface.
+2. Must include:
+   - `arabic`: Fully vocalized with correct harakat.
+   - `translation`: English, Urdu, and Roman Urdu.
+   - `source`: Authentic collection (e.g. Bukhari, Muslim, Tirmidhi) and reference.
+   - `hikmat`: Spiritual wisdom, context, and practical benefits.
+   - If Quranic: `relatedAyahRef: { surah: number, ayah: number }` to enable 1-click Quran Explorer jump.
+3. Verify with `npm run validate` and `npm test`.
+
+### Recipe 5: Saving Verses & Folder Management
+* Never save an Ayah directly to `localStorage` without a designated `folder`.
+* Default to `'General'` if unspecified.
+* Use `AyahFolderModal` whenever triggering a bookmark from the UI.
+* Use `useLastRead` (`setLastRead`) for reading position tracking, storing `{ surah, ayah, ... }`.
 
 ---
 

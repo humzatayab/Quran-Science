@@ -6,6 +6,7 @@ import {
   ScrollView,
   TouchableOpacity,
   FlatList,
+  TextInput,
   useColorScheme,
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -13,7 +14,7 @@ import { useNavigation } from '@react-navigation/native';
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { RootStackParamList } from '../navigation/types';
 import { useSettings } from '../store/useSettings';
-import { LIGHT_THEME, DARK_THEME, SEPIA_THEME, ThemeColors, BADGE_COLORS } from '../theme/colors';
+import { LIGHT_THEME, DARK_THEME, SEPIA_THEME, ThemeColors } from '../theme/colors';
 import { getStrings, isRTLLanguage } from '../i18n';
 import { FONTS, getUrduTextStyle } from '../theme/typography';
 import { getAllAnnotations, ANNOTATION_CONFIGS } from '../lib/linkIndex';
@@ -29,23 +30,36 @@ import {
   Award,
   BookMarked,
   Sparkles,
-  ArrowRight,
-  ArrowLeft,
   ChevronRight,
   BookOpen,
+  Search,
+  X,
+  Layers,
 } from 'lucide-react-native';
 
-const EXPLORE_CATEGORIES: { id: AnnotationType; icon: any }[] = [
-  { id: 'prophet', icon: UserCheck },
-  { id: 'story', icon: BookMarked },
-  { id: 'event', icon: Calendar },
-  { id: 'dua', icon: HeartHandshake },
-  { id: 'sajdah', icon: Compass },
-  { id: 'law', icon: Scale },
-  { id: 'virtue', icon: Award },
-  { id: 'parable', icon: Sparkles },
-  { id: 'akhirat', icon: Sparkles },
-  { id: 'nature-sign', icon: Compass },
+type ExploreFilterId = 'all' | AnnotationType;
+
+interface CategoryTab {
+  id: ExploreFilterId;
+  label: { en: string; ur: string };
+  icon: any;
+  color: string;
+}
+
+const EXPLORE_CATEGORIES: CategoryTab[] = [
+  { id: 'all', label: { en: 'All Themes', ur: 'تمام موضوعات' }, icon: Layers, color: '#10B981' },
+  { id: 'science', label: { en: 'Science Studies', ur: 'سائنسی حقائق' }, icon: Sparkles, color: '#B8964B' },
+  { id: 'makki-madani', label: { en: 'Makki / Madani', ur: 'مکی و مدنی' }, icon: BookOpen, color: '#64748B' },
+  { id: 'prophet', label: { en: 'Prophets', ur: 'انبیاء کرام' }, icon: UserCheck, color: '#6366F1' },
+  { id: 'story', label: { en: 'Stories', ur: 'قرآنی قصص' }, icon: BookMarked, color: '#3B82F6' },
+  { id: 'event', label: { en: 'Events', ur: 'تاریخی واقعات' }, icon: Calendar, color: '#F97316' },
+  { id: 'dua', label: { en: 'Duas', ur: 'قرآنی دعائیں' }, icon: HeartHandshake, color: '#10B981' },
+  { id: 'sajdah', label: { en: 'Sajdah', ur: 'سجدۂ تلاوت' }, icon: Compass, color: '#8B5CF6' },
+  { id: 'law', label: { en: 'Laws', ur: 'شرعی احکام' }, icon: Scale, color: '#14B8A6' },
+  { id: 'virtue', label: { en: 'Virtues', ur: 'فضائل و برکات' }, icon: Award, color: '#F43F5E' },
+  { id: 'parable', label: { en: 'Parables', ur: 'قرآنی تمثیلات' }, icon: Sparkles, color: '#06B6D4' },
+  { id: 'akhirat', label: { en: 'Hereafter', ur: 'آخرت و قیامت' }, icon: Sparkles, color: '#EF4444' },
+  { id: 'nature-sign', label: { en: 'Nature Signs', ur: 'کائناتی نشانیاں' }, icon: Compass, color: '#059669' },
 ];
 
 export const ExploreScreen: React.FC = () => {
@@ -54,7 +68,8 @@ export const ExploreScreen: React.FC = () => {
   const systemScheme = useColorScheme();
   const { theme, language, urduFont } = useSettings();
 
-  const [activeCategory, setActiveCategory] = useState<AnnotationType>('prophet');
+  const [activeCategory, setActiveCategory] = useState<ExploreFilterId>('all');
+  const [searchQuery, setSearchQuery] = useState('');
 
   const activeTheme: ThemeColors =
     theme === 'system'
@@ -72,33 +87,63 @@ export const ExploreScreen: React.FC = () => {
 
   const allAnnotations = useMemo(() => getAllAnnotations(), []);
 
-  // Filter annotations for active category
-  const filteredAnnotations = useMemo(() => {
-    return allAnnotations.filter((ann) => ann.type === activeCategory);
-  }, [allAnnotations, activeCategory]);
-
   // Counts map for category badges
   const categoryCounts = useMemo(() => {
-    const counts: Record<string, number> = {};
+    const counts: Record<string, number> = { all: allAnnotations.length };
     for (const ann of allAnnotations) {
       counts[ann.type] = (counts[ann.type] || 0) + 1;
     }
     return counts;
   }, [allAnnotations]);
 
+  // Filter annotations by active category and search keyword
+  const filteredAnnotations = useMemo(() => {
+    let list =
+      activeCategory === 'all'
+        ? allAnnotations
+        : allAnnotations.filter((ann) => ann.type === activeCategory);
+
+    const q = searchQuery.trim().toLowerCase();
+    if (q) {
+      list = list.filter((ann) => {
+        const titleEn = ann.title?.en?.toLowerCase() || '';
+        const titleUr = ann.title?.ur?.toLowerCase() || '';
+        const sumEn = ann.summary?.en?.toLowerCase() || '';
+        const sumUr = ann.summary?.ur?.toLowerCase() || '';
+        const ref = `${ann.surah}:${ann.ayahStart}`;
+        const surahMeta = getSurah(ann.surah);
+        const surahName = (surahMeta?.nameTransliterated || '').toLowerCase();
+
+        return (
+          titleEn.includes(q) ||
+          titleUr.includes(q) ||
+          sumEn.includes(q) ||
+          sumUr.includes(q) ||
+          ref.includes(q) ||
+          surahName.includes(q)
+        );
+      });
+    }
+
+    return list;
+  }, [allAnnotations, activeCategory, searchQuery]);
+
   return (
     <View style={[styles.container, { backgroundColor: activeTheme.bg, paddingTop: insets.top }]}>
       {/* Header */}
       <View style={[styles.header, { flexDirection: isRTL ? 'row-reverse' : 'row' }]}>
         <View style={{ flex: 1 }}>
-          <Text
-            style={[
-              styles.title,
-              { color: activeTheme.text, textAlign: isRTL ? 'right' : 'left' },
-            ]}
-          >
-            {t.tabExplore}
-          </Text>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+            <Compass size={22} color={activeTheme.brandGold} />
+            <Text
+              style={[
+                styles.title,
+                { color: activeTheme.text, textAlign: isRTL ? 'right' : 'left' },
+              ]}
+            >
+              {t.tabExplore}
+            </Text>
+          </View>
           <Text
             style={[
               styles.subtitle,
@@ -107,13 +152,34 @@ export const ExploreScreen: React.FC = () => {
           >
             {allAnnotations.length}{' '}
             {language === 'ur'
-              ? 'قرآنی مقامات اور موضوعاتی ابواب'
-              : 'Thematic Quranic Annotations'}
+              ? 'مکمل قرآنی مقامات، سائنسی و موضوعاتی ابواب'
+              : 'Thematic Quranic & Scientific Annotations'}
           </Text>
         </View>
       </View>
 
-      {/* Horizontal Tabs for Categories */}
+      {/* Search Input Bar */}
+      <View style={[styles.searchBox, { backgroundColor: activeTheme.surface, borderColor: activeTheme.border }]}>
+        <Search size={16} color={activeTheme.textMuted} />
+        <TextInput
+          style={[styles.searchInput, { color: activeTheme.text, textAlign: isRTL ? 'right' : 'left' }]}
+          placeholder={
+            language === 'ur'
+              ? 'موضوع، نبی، تاریخی واقعہ، آیت تلاش کریں...'
+              : 'Search 237 themes by prophet, event, ayah...'
+          }
+          placeholderTextColor={activeTheme.textMuted}
+          value={searchQuery}
+          onChangeText={setSearchQuery}
+        />
+        {searchQuery.length > 0 && (
+          <TouchableOpacity onPress={() => setSearchQuery('')} hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}>
+            <X size={16} color={activeTheme.textMuted} />
+          </TouchableOpacity>
+        )}
+      </View>
+
+      {/* Horizontal Scrollable Tabs for ALL 13 Categories */}
       <View style={[styles.tabsWrapper, { borderBottomColor: activeTheme.border }]}>
         <ScrollView
           horizontal
@@ -125,9 +191,9 @@ export const ExploreScreen: React.FC = () => {
         >
           {EXPLORE_CATEGORIES.map((cat) => {
             const isSelected = activeCategory === cat.id;
-            const config = ANNOTATION_CONFIGS[cat.id];
             const count = categoryCounts[cat.id] || 0;
-            const label = language === 'ur' ? config.label.ur : config.label.en;
+            const label = language === 'ur' ? cat.label.ur : cat.label.en;
+            const IconComp = cat.icon;
 
             return (
               <TouchableOpacity
@@ -136,17 +202,12 @@ export const ExploreScreen: React.FC = () => {
                 style={[
                   styles.tabChip,
                   {
-                    backgroundColor: isSelected ? config.pillColor : activeTheme.surface,
-                    borderColor: isSelected ? config.pillColor : activeTheme.border,
+                    backgroundColor: isSelected ? cat.color : activeTheme.surface,
+                    borderColor: isSelected ? cat.color : activeTheme.border,
                   },
                 ]}
               >
-                <View
-                  style={[
-                    styles.tabDot,
-                    { backgroundColor: isSelected ? '#FFFFFF' : config.pillColor },
-                  ]}
-                />
+                <IconComp size={13} color={isSelected ? '#FFFFFF' : cat.color} />
                 <Text
                   style={[
                     styles.tabText,
@@ -169,23 +230,41 @@ export const ExploreScreen: React.FC = () => {
       <FlatList
         data={filteredAnnotations}
         keyExtractor={(item, index) => `${item.id}_${index}`}
-        contentContainerStyle={styles.listContent}
-        initialNumToRender={10}
+        contentContainerStyle={[styles.listContent, { paddingBottom: 110 }]}
+        initialNumToRender={12}
         ListHeaderComponent={
-          <View
-            style={[
-              styles.categoryInfoBox,
-              { backgroundColor: activeTheme.surfaceElevated, borderColor: activeTheme.border },
-            ]}
-          >
-            <Text
+          activeCategory !== 'all' && ANNOTATION_CONFIGS[activeCategory] ? (
+            <View
               style={[
-                styles.categoryInfoDesc,
-                { color: activeTheme.textMuted, textAlign: isRTL ? 'right' : 'left' },
+                styles.categoryInfoBox,
+                { backgroundColor: activeTheme.surfaceElevated, borderColor: activeTheme.border },
               ]}
             >
-              {(ANNOTATION_CONFIGS[activeCategory]?.description as any)[language] ||
-                ANNOTATION_CONFIGS[activeCategory]?.description.en}
+              <Text
+                style={[
+                  styles.categoryInfoDesc,
+                  { color: activeTheme.textMuted, textAlign: isRTL ? 'right' : 'left' },
+                  language === 'ur' && getUrduTextStyle(urduFont, 13),
+                ]}
+              >
+                {(ANNOTATION_CONFIGS[activeCategory]?.description as any)[language] ||
+                  ANNOTATION_CONFIGS[activeCategory]?.description.en}
+              </Text>
+            </View>
+          ) : (
+            <View style={{ marginBottom: 6 }}>
+              <Text style={{ fontSize: 12, fontFamily: FONTS.sansMedium, color: activeTheme.textMuted }}>
+                Showing {filteredAnnotations.length} of {allAnnotations.length} thematic annotations
+              </Text>
+            </View>
+          )
+        }
+        ListEmptyComponent={
+          <View style={styles.emptyBox}>
+            <Text style={[styles.emptyText, { color: activeTheme.textMuted }]}>
+              {language === 'ur'
+                ? 'کوئی موضوعاتی اندراج نہیں ملا'
+                : 'No annotations found matching your search.'}
             </Text>
           </View>
         }
@@ -195,66 +274,94 @@ export const ExploreScreen: React.FC = () => {
             ? `${item.ayahStart}-${item.ayahEnd}`
             : `${item.ayahStart}`;
 
+          const isScience = item.type === 'science';
+
           return (
             <TouchableOpacity
               activeOpacity={0.7}
               style={[
-                styles.annotationCard,
-                { backgroundColor: activeTheme.surface, borderColor: activeTheme.border },
+                styles.card,
+                {
+                  backgroundColor: activeTheme.surface,
+                  borderColor: activeTheme.border,
+                },
               ]}
-              onPress={() =>
-                navigation.navigate('SurahReader', {
-                  surah: item.surah,
-                  initialAyah: item.ayahStart,
-                })
-              }
+              onPress={() => {
+                if (isScience && item.sourceNote) {
+                  navigation.navigate('TopicDetail', { slug: item.sourceNote });
+                } else {
+                  // Direct jump without auto-marking as Last Seen
+                  navigation.navigate('SurahReader', {
+                    surah: item.surah,
+                    initialAyah: item.ayahStart,
+                  });
+                }
+              }}
             >
               <View
-                style={[styles.cardHeaderRow, { flexDirection: isRTL ? 'row-reverse' : 'row' }]}
-              >
-                <BadgePill type={item.type} />
-                <Text style={[styles.surahRef, { color: activeTheme.brandGreen }]}>
-                  {surahMeta?.nameTransliterated} {item.surah}:{rangeText}
-                </Text>
-              </View>
-
-              <Text
                 style={[
-                  styles.cardTitleEn,
-                  { color: activeTheme.text, textAlign: isRTL ? 'right' : 'left' },
+                  styles.cardHeader,
+                  { flexDirection: isRTL ? 'row-reverse' : 'row' },
                 ]}
               >
-                {item.title.en}
-              </Text>
-
-              {item.title.ur && (
-                <Text
+                <View
                   style={[
-                    styles.cardTitleUr,
-                    getUrduTextStyle(urduFont, 15),
+                    styles.refBadge,
                     {
-                      color: activeTheme.brandGold,
-                      textAlign: isRTL ? 'right' : 'left',
-                      marginTop: 3,
+                      backgroundColor: activeTheme.surfaceElevated,
+                      borderColor: activeTheme.border,
                     },
                   ]}
                 >
-                  {item.title.ur}
-                </Text>
-              )}
+                  <Text style={[styles.refText, { color: activeTheme.text }]}>
+                    {surahMeta?.nameTransliterated || `Surah ${item.surah}`} {item.surah}:{rangeText}
+                  </Text>
+                </View>
 
-              {item.summary && (
+                <BadgePill type={item.type} size="sm" />
+              </View>
+
+              {/* Title En & Ur */}
+              <View style={styles.titleWrapper}>
                 <Text
                   style={[
-                    styles.cardDesc,
-                    { color: activeTheme.textMuted, textAlign: isRTL ? 'right' : 'left' },
+                    styles.cardTitleEn,
+                    { color: activeTheme.text, textAlign: isRTL ? 'right' : 'left' },
                   ]}
-                  numberOfLines={2}
                 >
-                  {(item.summary as any)[language] || item.summary.en}
+                  {item.title.en}
+                </Text>
+
+                {item.title.ur && (
+                  <Text
+                    style={[
+                      styles.cardTitleUr,
+                      getUrduTextStyle(urduFont, 15),
+                      { color: activeTheme.brandGreen, textAlign: 'right' },
+                    ]}
+                  >
+                    {item.title.ur}
+                  </Text>
+                )}
+              </View>
+
+              {/* Summary */}
+              {item.summary && (
+                <Text
+                  numberOfLines={3}
+                  style={[
+                    styles.summaryText,
+                    { color: activeTheme.textMuted, textAlign: isRTL ? 'right' : 'left' },
+                    language === 'ur' && getUrduTextStyle(urduFont, 13),
+                  ]}
+                >
+                  {language === 'ur' && item.summary.ur
+                    ? item.summary.ur
+                    : item.summary.en}
                 </Text>
               )}
 
+              {/* Card Footer */}
               <View
                 style={[
                   styles.cardFooter,
@@ -264,18 +371,35 @@ export const ExploreScreen: React.FC = () => {
                   },
                 ]}
               >
-                <View
-                  style={[styles.jumpAyahBtn, { flexDirection: isRTL ? 'row-reverse' : 'row' }]}
-                >
-                  <Text style={[styles.jumpAyahText, { color: activeTheme.brandGreen }]}>
-                    {t.goToAyah}
+                <View style={styles.readMore}>
+                  <Text
+                    style={[
+                      styles.readMoreText,
+                      { color: activeTheme.brandGreen },
+                    ]}
+                  >
+                    {isScience
+                      ? language === 'ur'
+                        ? 'سائنسی مطالعہ کھولیں ←'
+                        : 'Open Scientific Study →'
+                      : language === 'ur'
+                      ? 'قرآن میں تلاوت کریں ←'
+                      : 'Read in Quran Explorer →'}
                   </Text>
-                  {isRTL ? (
-                    <ArrowLeft size={13} color={activeTheme.brandGreen} style={{ marginRight: 4 }} />
-                  ) : (
-                    <ArrowRight size={13} color={activeTheme.brandGreen} style={{ marginLeft: 4 }} />
-                  )}
+                  <ChevronRight size={14} color={activeTheme.brandGreen} />
                 </View>
+
+                {item.sourceTitle && (
+                  <Text
+                    style={[
+                      styles.sourceText,
+                      { color: activeTheme.textMuted },
+                    ]}
+                    numberOfLines={1}
+                  >
+                    {item.sourceTitle}
+                  </Text>
+                )}
               </View>
             </TouchableOpacity>
           );
@@ -290,42 +414,55 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   header: {
-    paddingHorizontal: 18,
-    paddingTop: 12,
-    paddingBottom: 8,
+    paddingHorizontal: 16,
+    paddingTop: 8,
+    paddingBottom: 6,
     alignItems: 'center',
-    justifyContent: 'space-between',
   },
   title: {
-    fontSize: 26,
-    fontFamily: FONTS.sansSemibold,
+    fontSize: 22,
+    fontFamily: FONTS.sansBold,
     letterSpacing: -0.3,
   },
   subtitle: {
-    fontSize: 13,
+    fontSize: 12,
     marginTop: 2,
+    fontFamily: FONTS.sansMedium,
+  },
+  searchBox: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginHorizontal: 16,
+    marginVertical: 6,
+    paddingHorizontal: 12,
+    paddingVertical: 8,
+    borderRadius: 12,
+    borderWidth: 1,
+    gap: 8,
+  },
+  searchInput: {
+    flex: 1,
+    fontSize: 13,
+    paddingVertical: 0,
+    fontFamily: FONTS.sansRegular,
   },
   tabsWrapper: {
     borderBottomWidth: 1,
-    paddingVertical: 8,
+    paddingVertical: 6,
   },
   tabsContent: {
     paddingHorizontal: 16,
     gap: 8,
+    alignItems: 'center',
   },
   tabChip: {
     flexDirection: 'row',
     alignItems: 'center',
-    paddingHorizontal: 11,
-    paddingVertical: 6,
+    paddingHorizontal: 10,
+    paddingVertical: 7,
     borderRadius: 18,
     borderWidth: 1,
-  },
-  tabDot: {
-    width: 6,
-    height: 6,
-    borderRadius: 3,
-    marginRight: 6,
+    gap: 5,
   },
   tabText: {
     fontSize: 12,
@@ -333,59 +470,85 @@ const styles = StyleSheet.create({
   listContent: {
     paddingHorizontal: 16,
     paddingTop: 12,
-    paddingBottom: 40,
-    gap: 12,
   },
   categoryInfoBox: {
-    padding: 12,
     borderRadius: 12,
     borderWidth: 1,
-    marginBottom: 10,
+    padding: 12,
+    marginBottom: 12,
   },
   categoryInfoDesc: {
     fontSize: 12.5,
-    lineHeight: 18,
-    fontFamily: FONTS.sans,
+    lineHeight: 19,
+    fontFamily: FONTS.sansRegular,
   },
-  annotationCard: {
-    padding: 14,
-    borderRadius: 14,
+  emptyBox: {
+    paddingVertical: 40,
+    alignItems: 'center',
+  },
+  emptyText: {
+    fontSize: 13,
+    fontFamily: FONTS.sansMedium,
+  },
+  card: {
+    borderRadius: 16,
     borderWidth: 1,
-    marginBottom: 4,
+    padding: 14,
+    marginBottom: 12,
   },
-  cardHeaderRow: {
+  cardHeader: {
     justifyContent: 'space-between',
     alignItems: 'center',
     marginBottom: 8,
   },
-  surahRef: {
-    fontSize: 12,
-    fontFamily: FONTS.sansSemibold,
+  refBadge: {
+    paddingHorizontal: 8,
+    paddingVertical: 3,
+    borderRadius: 6,
+    borderWidth: 1,
+  },
+  refText: {
+    fontSize: 11.5,
+    fontFamily: FONTS.sansBold,
+  },
+  titleWrapper: {
+    marginBottom: 6,
+    gap: 2,
   },
   cardTitleEn: {
-    fontSize: 15.5,
-    fontFamily: FONTS.sansSemibold,
+    fontSize: 15,
+    fontFamily: FONTS.sansBold,
   },
   cardTitleUr: {
-    fontSize: 14,
+    fontSize: 15,
+    lineHeight: 26,
   },
-  cardDesc: {
+  summaryText: {
     fontSize: 12.5,
-    lineHeight: 18,
-    fontFamily: FONTS.sans,
-    marginTop: 6,
+    lineHeight: 19,
+    fontFamily: FONTS.sansRegular,
+    marginBottom: 10,
   },
   cardFooter: {
-    marginTop: 10,
+    borderTopWidth: StyleSheet.hairlineWidth,
     paddingTop: 8,
-    borderTopWidth: 1,
-    justifyContent: 'flex-end',
-  },
-  jumpAyahBtn: {
+    justifyContent: 'space-between',
     alignItems: 'center',
+    gap: 8,
   },
-  jumpAyahText: {
-    fontSize: 12,
+  readMore: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 4,
+  },
+  readMoreText: {
+    fontSize: 11.5,
     fontFamily: FONTS.sansSemibold,
+  },
+  sourceText: {
+    fontSize: 11,
+    fontFamily: FONTS.sansRegular,
+    flex: 1,
+    textAlign: 'right',
   },
 });

@@ -1,6 +1,7 @@
 import surahsData from '../data/quran/surahs.json';
 import categoriesData from '../data/categories.json';
 import hadithData from '../data/hadith/hadith-data.json';
+import duasData from '../data/duas.json';
 import { SURAH_REQUIRE_MAP, PerSurahAyah } from '../data/quran/surahMap';
 import { ALL_TOPIC_SLUGS, TOPICS_MAP } from '../data/topics/topicsMap';
 import { ALL_PATH_IDS, PATHS_MAP } from '../data/paths/pathsMap';
@@ -14,6 +15,7 @@ import {
   CategoryMeta,
   CategoryId,
   LearningPath,
+  DuaItem,
 } from '../types';
 
 const surahsList = surahsData as SurahMeta[];
@@ -189,4 +191,19 @@ export function getLearningPaths(): LearningPath[] {
 
 export function getTopicLearningPaths(topicId: string): LearningPath[] {
   return getLearningPaths().filter((p) => p.topicIds.includes(topicId));
+}
+
+const allDuasList = duasData as DuaItem[];
+
+export function getAllDuas(): DuaItem[] {
+  return allDuasList;
+}
+
+export function getDuaBySlug(slugOrId: string): DuaItem | undefined {
+  return allDuasList.find((d) => d.slug === slugOrId || d.id === slugOrId);
+}
+
+export function getDuasByCategory(category: string): DuaItem[] {
+  if (category === 'all') return allDuasList;
+  return allDuasList.filter((d) => d.category === category);
 }

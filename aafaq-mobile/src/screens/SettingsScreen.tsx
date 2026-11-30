@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import {
   View,
   Text,
@@ -7,11 +7,14 @@ import {
   TouchableOpacity,
   Switch,
   Alert,
+  Modal,
   useColorScheme,
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useNavigation } from '@react-navigation/native';
 import { useSettings } from '../store/useSettings';
+import { usePrayerNotifications } from '../store/usePrayerNotifications';
+import { POPULAR_CITIES, parse24HourTo12Hour } from '../lib/prayerTimes';
 import { LIGHT_THEME, DARK_THEME, SEPIA_THEME, ThemeColors, ThemeMode } from '../theme/colors';
 import { LanguageCode } from '../i18n/strings';
 import { UrduFontKey, FONTS, getUrduTextStyle } from '../theme/typography';
@@ -30,12 +33,21 @@ import {
   Smartphone,
   Eye,
   Check,
+  Clock,
+  Compass,
+  MapPin,
+  Plus,
+  Edit2,
+  ChevronRight,
+  X,
+  Volume2,
 } from 'lucide-react-native';
 
 export const SettingsScreen: React.FC = () => {
   const insets = useSafeAreaInsets();
   const navigation = useNavigation();
   const systemScheme = useColorScheme();
+
   const {
     theme,
     language,
@@ -59,6 +71,31 @@ export const SettingsScreen: React.FC = () => {
     setDailyReminder,
     resetDefaults,
   } = useSettings();
+
+  const {
+    enabled: prayerNotificationsEnabled,
+    selectedCity,
+    calculationMode,
+    manualTimes,
+    fajrEnabled,
+    dhuhrEnabled,
+    asrEnabled,
+    maghribEnabled,
+    ishaEnabled,
+    setCity,
+    setCalculationMode,
+    setManualPrayerTime,
+    resetToDefaultTimes,
+    toggleAllNotifications,
+    togglePrayer,
+  } = usePrayerNotifications();
+
+  // Time editing modal state
+  type PrayerKey = 'fajr' | 'dhuhr' | 'asr' | 'maghrib' | 'isha';
+  const [editingPrayer, setEditingPrayer] = useState<PrayerKey | null>(null);
+  const [editHour, setEditHour] = useState<number>(5);
+  const [editMinute, setEditMinute] = useState<number>(30);
+  const [cityModalVisible, setCityModalVisible] = useState(false);
 
   const activeTheme: ThemeColors =
     theme === 'system'
@@ -91,6 +128,41 @@ export const SettingsScreen: React.FC = () => {
     }
   };
 
+  const handlePrayerMasterToggle = async (val: boolean) => {
+    const success = await toggleAllNotifications(val);
+    if (!success && val) {
+      Alert.alert(
+        'Permission Needed',
+        'Notification permission is required to deliver Azan and Namaz reminders at precise prayer times.'
+      );
+    }
+  };
+
+  const openTimeEditor = (prayer: PrayerKey) => {
+    const timeStr = manualTimes[prayer] || '05:30';
+    const [h, m] = timeStr.split(':').map((s) => parseInt(s, 10));
+    setEditHour(isNaN(h) ? 5 : h);
+    setEditMinute(isNaN(m) ? 0 : m);
+    setEditingPrayer(prayer);
+  };
+
+  const saveEditedTime = () => {
+    if (editingPrayer) {
+      const hh = editHour.toString().padStart(2, '0');
+      const mm = editMinute.toString().padStart(2, '0');
+      setManualPrayerTime(editingPrayer, `${hh}:${mm}`);
+      setEditingPrayer(null);
+    }
+  };
+
+  const adjustHour = (delta: number) => {
+    setEditHour((prev) => (prev + delta + 24) % 24);
+  };
+
+  const adjustMinute = (delta: number) => {
+    setEditMinute((prev) => (prev + delta + 60) % 60);
+  };
+
   const handleReset = () => {
     Alert.alert(
       language === 'ur' ? 'ترتیبات بحال کریں؟' : 'Reset All Settings?',
@@ -104,10 +176,19 @@ export const SettingsScreen: React.FC = () => {
           style: 'destructive',
           onPress: () => {
             resetDefaults();
+            resetToDefaultTimes();
           },
         },
       ]
     );
+  };
+
+  const PRAYER_NAMES: Record<PrayerKey, { en: string; ur: string }> = {
+    fajr: { en: 'Fajr (Dawn)', ur: 'فجر' },
+    dhuhr: { en: 'Dhuhr (Noon)', ur: 'ظہر' },
+    asr: { en: 'Asr (Afternoon)', ur: 'عصر' },
+    maghrib: { en: 'Maghrib (Sunset)', ur: 'مغرب' },
+    isha: { en: 'Isha (Night)', ur: 'عشاء' },
   };
 
   return (
@@ -148,9 +229,217 @@ export const SettingsScreen: React.FC = () => {
       </View>
 
       <ScrollView
-        contentContainerStyle={[styles.content, { paddingBottom: Math.max(insets.bottom, 24) + 40 }]}
+        contentContainerStyle={[styles.content, { paddingBottom: Math.max(insets.bottom, 24) + 60 }]}
         showsVerticalScrollIndicator={false}
       >
+        {/* Section: Namaz Timings & Azan Notifications */}
+        <View style={styles.sectionBlock}>
+          <View style={styles.sectionHeaderRow}>
+            <Clock size={16} color={activeTheme.brandGreen} />
+            <Text style={[styles.sectionLabel, { color: activeTheme.textMuted }]}>
+              {language === 'ur' ? 'نماز کے اوقات اور اذان یاد دہانی' : 'Namaz Timings & Azan Alerts'}
+            </Text>
+          </View>
+
+          <View
+            style={[
+              styles.cardBox,
+              { backgroundColor: activeTheme.surface, borderColor: activeTheme.border },
+            ]}
+          >
+            {/* Master Notification Switch */}
+            <View
+              style={[
+                styles.switchRow,
+                {
+                  borderBottomColor: activeTheme.border,
+                  flexDirection: isRTL ? 'row-reverse' : 'row',
+                },
+              ]}
+            >
+              <View style={{ flex: 1 }}>
+                <Text style={[styles.switchLabel, { color: activeTheme.text }]}>
+                  {language === 'ur' ? 'نماز اور اذان کی اطلاع حاصل کریں' : 'Enable Namaz & Azan Alerts'}
+                </Text>
+                <Text style={[styles.switchSublabel, { color: activeTheme.textMuted }]}>
+                  {prayerNotificationsEnabled
+                    ? 'Active • High-priority alert at every prayer time'
+                    : 'Off • Tap to get notified when it is time to pray'}
+                </Text>
+              </View>
+              <Switch
+                value={prayerNotificationsEnabled}
+                onValueChange={handlePrayerMasterToggle}
+                thumbColor="#FFFFFF"
+                trackColor={{ false: activeTheme.border, true: activeTheme.brandGreen }}
+              />
+            </View>
+
+            {/* Calculation Mode Radio */}
+            <View style={{ paddingHorizontal: 16, paddingTop: 14, paddingBottom: 6 }}>
+              <Text style={[styles.subSectionTitle, { color: activeTheme.text }]}>
+                {language === 'ur' ? 'اوقات کے تعین کا طریقہ:' : 'Calculation Method:'}
+              </Text>
+            </View>
+
+            {/* Option 1: Default Astronomical Mode */}
+            <TouchableOpacity
+              style={[
+                styles.radioRow,
+                {
+                  borderBottomColor: activeTheme.border,
+                  flexDirection: isRTL ? 'row-reverse' : 'row',
+                  backgroundColor:
+                    calculationMode === 'default' ? `${activeTheme.brandGreen}10` : 'transparent',
+                },
+              ]}
+              onPress={() => setCalculationMode('default')}
+            >
+              <View style={{ flex: 1 }}>
+                <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+                  <Text style={[styles.radioLabel, { color: activeTheme.text, fontFamily: FONTS.sansBold }]}>
+                    Default (Astronomical Calculation)
+                  </Text>
+                </View>
+                <Text style={[styles.switchSublabel, { color: activeTheme.textMuted, marginTop: 2 }]}>
+                  Automatic solar declination across all 365 days (Lahore, Karachi, Islamabad Hanafi standard)
+                </Text>
+              </View>
+              {calculationMode === 'default' && <Check size={18} color={activeTheme.brandGreen} />}
+            </TouchableOpacity>
+
+            {/* City Selector (if Default mode) */}
+            {calculationMode === 'default' && (
+              <TouchableOpacity
+                style={[
+                  styles.citySelectorRow,
+                  {
+                    borderBottomColor: activeTheme.border,
+                    backgroundColor: activeTheme.surfaceElevated,
+                  },
+                ]}
+                onPress={() => setCityModalVisible(true)}
+              >
+                <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+                  <MapPin size={16} color={activeTheme.brandGreen} />
+                  <Text style={[styles.cityText, { color: activeTheme.text }]}>
+                    Selected City: <Text style={{ fontFamily: FONTS.sansBold }}>{selectedCity.nameEn} ({selectedCity.nameUr})</Text>
+                  </Text>
+                </View>
+                <View style={{ flexDirection: 'row', alignItems: 'center', gap: 4 }}>
+                  <Text style={[styles.changeText, { color: activeTheme.brandGreen }]}>Change</Text>
+                  <ChevronRight size={14} color={activeTheme.brandGreen} />
+                </View>
+              </TouchableOpacity>
+            )}
+
+            {/* Option 2: Manual Custom Mode */}
+            <TouchableOpacity
+              style={[
+                styles.radioRow,
+                {
+                  borderBottomColor: activeTheme.border,
+                  flexDirection: isRTL ? 'row-reverse' : 'row',
+                  backgroundColor:
+                    calculationMode === 'manual' ? `${activeTheme.brandGreen}10` : 'transparent',
+                },
+              ]}
+              onPress={() => setCalculationMode('manual')}
+            >
+              <View style={{ flex: 1 }}>
+                <Text style={[styles.radioLabel, { color: activeTheme.text, fontFamily: FONTS.sansBold }]}>
+                  Manual Custom Timings
+                </Text>
+                <Text style={[styles.switchSublabel, { color: activeTheme.textMuted, marginTop: 2 }]}>
+                  Set custom exact times for international locations or your local mosque
+                </Text>
+              </View>
+              {calculationMode === 'manual' && <Check size={18} color={activeTheme.brandGreen} />}
+            </TouchableOpacity>
+
+            {/* Manual Prayer Times Schedule Editor */}
+            <View style={{ padding: 14 }}>
+              <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: 10 }}>
+                <Text style={[styles.scheduleHeading, { color: activeTheme.brandGold }]}>
+                  {calculationMode === 'manual' ? 'Custom Prayer Timings:' : 'Active Prayer Timings:'}
+                </Text>
+                {calculationMode === 'manual' && (
+                  <TouchableOpacity onPress={resetToDefaultTimes}>
+                    <Text style={[styles.resetManualLink, { color: activeTheme.brandGreen }]}>
+                      Reset to Standard
+                    </Text>
+                  </TouchableOpacity>
+                )}
+              </View>
+
+              {(['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'] as const).map((pk) => {
+                const time24 = manualTimes[pk];
+                const time12 = parse24HourTo12Hour(time24);
+                const isEnabled =
+                  pk === 'fajr'
+                    ? fajrEnabled
+                    : pk === 'dhuhr'
+                    ? dhuhrEnabled
+                    : pk === 'asr'
+                    ? asrEnabled
+                    : pk === 'maghrib'
+                    ? maghribEnabled
+                    : ishaEnabled;
+
+                return (
+                  <View
+                    key={pk}
+                    style={[
+                      styles.prayerTimeItemRow,
+                      {
+                        backgroundColor: activeTheme.surfaceElevated,
+                        borderColor: activeTheme.border,
+                      },
+                    ]}
+                  >
+                    <View style={{ flex: 1 }}>
+                      <Text style={[styles.prayerItemName, { color: activeTheme.text }]}>
+                        {PRAYER_NAMES[pk].en}{' '}
+                        <Text style={[styles.prayerItemNameUr, getUrduTextStyle(urduFont, 14), { color: activeTheme.brandGreen }]}>
+                          ({PRAYER_NAMES[pk].ur})
+                        </Text>
+                      </Text>
+                      <Text style={[styles.prayerItemTime, { color: activeTheme.brandGold }]}>
+                        {time12} ({time24})
+                      </Text>
+                    </View>
+
+                    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+                      <TouchableOpacity
+                        style={[
+                          styles.editTimeBtn,
+                          {
+                            backgroundColor: activeTheme.surface,
+                            borderColor: activeTheme.brandGreen,
+                          },
+                        ]}
+                        onPress={() => openTimeEditor(pk)}
+                      >
+                        <Edit2 size={12} color={activeTheme.brandGreen} />
+                        <Text style={[styles.editTimeText, { color: activeTheme.brandGreen }]}>
+                          Adjust
+                        </Text>
+                      </TouchableOpacity>
+
+                      <Switch
+                        value={isEnabled}
+                        onValueChange={() => togglePrayer(pk)}
+                        thumbColor="#FFFFFF"
+                        trackColor={{ false: activeTheme.border, true: activeTheme.brandGreen }}
+                      />
+                    </View>
+                  </View>
+                );
+              })}
+            </View>
+          </View>
+        </View>
+
         {/* Section 1: Appearance & Theme */}
         <View style={styles.sectionBlock}>
           <Text style={[styles.sectionLabel, { color: activeTheme.textMuted }]}>
@@ -475,6 +764,177 @@ export const SettingsScreen: React.FC = () => {
           </Text>
         </View>
       </ScrollView>
+
+      {/* Time Adjustment Modal */}
+      {editingPrayer && (
+        <Modal
+          visible={true}
+          transparent
+          animationType="fade"
+          onRequestClose={() => setEditingPrayer(null)}
+        >
+          <View style={styles.modalBackdrop}>
+            <View
+              style={[
+                styles.timeModalCard,
+                { backgroundColor: activeTheme.surface, borderColor: activeTheme.border },
+              ]}
+            >
+              <View style={styles.timeModalHeader}>
+                <Text style={[styles.timeModalTitle, { color: activeTheme.text }]}>
+                  Adjust {PRAYER_NAMES[editingPrayer].en} Time
+                </Text>
+                <TouchableOpacity onPress={() => setEditingPrayer(null)}>
+                  <X size={20} color={activeTheme.textMuted} />
+                </TouchableOpacity>
+              </View>
+
+              <Text style={[styles.timeModalDesc, { color: activeTheme.textMuted }]}>
+                Set the precise time when you want to receive the notification alert:
+              </Text>
+
+              {/* Time Stepper Display */}
+              <View
+                style={[
+                  styles.timeDisplayBox,
+                  { backgroundColor: activeTheme.surfaceElevated, borderColor: activeTheme.brandGreen },
+                ]}
+              >
+                <Text style={[styles.timeDisplayMain, { color: activeTheme.brandGold }]}>
+                  {parse24HourTo12Hour(
+                    `${editHour.toString().padStart(2, '0')}:${editMinute.toString().padStart(2, '0')}`
+                  )}
+                </Text>
+                <Text style={[styles.timeDisplay24h, { color: activeTheme.textMuted }]}>
+                  24h Format: {editHour.toString().padStart(2, '0')}:{editMinute.toString().padStart(2, '0')}
+                </Text>
+              </View>
+
+              {/* Stepper Controls */}
+              <View style={styles.steppersContainer}>
+                {/* Hours */}
+                <View style={styles.stepperGroup}>
+                  <Text style={[styles.stepperLabel, { color: activeTheme.textMuted }]}>Hour</Text>
+                  <View style={styles.stepperRow}>
+                    <TouchableOpacity
+                      style={[styles.stepperBtn, { backgroundColor: activeTheme.surfaceElevated, borderColor: activeTheme.border }]}
+                      onPress={() => adjustHour(-1)}
+                    >
+                      <Text style={[styles.stepperBtnText, { color: activeTheme.text }]}>-1</Text>
+                    </TouchableOpacity>
+                    <Text style={[styles.stepperVal, { color: activeTheme.text }]}>
+                      {editHour.toString().padStart(2, '0')}
+                    </Text>
+                    <TouchableOpacity
+                      style={[styles.stepperBtn, { backgroundColor: activeTheme.surfaceElevated, borderColor: activeTheme.border }]}
+                      onPress={() => adjustHour(1)}
+                    >
+                      <Text style={[styles.stepperBtnText, { color: activeTheme.text }]}>+1</Text>
+                    </TouchableOpacity>
+                  </View>
+                </View>
+
+                {/* Minutes */}
+                <View style={styles.stepperGroup}>
+                  <Text style={[styles.stepperLabel, { color: activeTheme.textMuted }]}>Minute</Text>
+                  <View style={styles.stepperRow}>
+                    <TouchableOpacity
+                      style={[styles.stepperBtn, { backgroundColor: activeTheme.surfaceElevated, borderColor: activeTheme.border }]}
+                      onPress={() => adjustMinute(-5)}
+                    >
+                      <Text style={[styles.stepperBtnText, { color: activeTheme.text }]}>-5m</Text>
+                    </TouchableOpacity>
+                    <Text style={[styles.stepperVal, { color: activeTheme.text }]}>
+                      {editMinute.toString().padStart(2, '0')}
+                    </Text>
+                    <TouchableOpacity
+                      style={[styles.stepperBtn, { backgroundColor: activeTheme.surfaceElevated, borderColor: activeTheme.border }]}
+                      onPress={() => adjustMinute(5)}
+                    >
+                      <Text style={[styles.stepperBtnText, { color: activeTheme.text }]}>+5m</Text>
+                    </TouchableOpacity>
+                  </View>
+                </View>
+              </View>
+
+              {/* Save & Cancel */}
+              <View style={styles.modalActionRow}>
+                <TouchableOpacity
+                  style={[styles.cancelModalBtn, { borderColor: activeTheme.border }]}
+                  onPress={() => setEditingPrayer(null)}
+                >
+                  <Text style={[styles.cancelModalText, { color: activeTheme.textMuted }]}>Cancel</Text>
+                </TouchableOpacity>
+
+                <TouchableOpacity
+                  style={[styles.saveModalBtn, { backgroundColor: activeTheme.brandGreen }]}
+                  onPress={saveEditedTime}
+                >
+                  <Text style={styles.saveModalText}>Save Time</Text>
+                </TouchableOpacity>
+              </View>
+            </View>
+          </View>
+        </Modal>
+      )}
+
+      {/* City Selection Modal */}
+      <Modal
+        visible={cityModalVisible}
+        transparent
+        animationType="slide"
+        onRequestClose={() => setCityModalVisible(false)}
+      >
+        <View style={styles.modalBackdrop}>
+          <View
+            style={[
+              styles.cityModalCard,
+              { backgroundColor: activeTheme.surface, borderColor: activeTheme.border },
+            ]}
+          >
+            <View style={styles.cityModalHeader}>
+              <Text style={[styles.cityModalTitle, { color: activeTheme.text }]}>
+                Select City for Astronomical Times
+              </Text>
+              <TouchableOpacity onPress={() => setCityModalVisible(false)}>
+                <X size={20} color={activeTheme.textMuted} />
+              </TouchableOpacity>
+            </View>
+
+            <ScrollView style={{ maxHeight: 380 }}>
+              {POPULAR_CITIES.map((c) => {
+                const isSelected = selectedCity.nameEn === c.nameEn;
+                return (
+                  <TouchableOpacity
+                    key={c.nameEn}
+                    style={[
+                      styles.cityItemRow,
+                      {
+                        borderBottomColor: activeTheme.border,
+                        backgroundColor: isSelected ? `${activeTheme.brandGreen}15` : 'transparent',
+                      },
+                    ]}
+                    onPress={() => {
+                      setCity(c);
+                      setCityModalVisible(false);
+                    }}
+                  >
+                    <View>
+                      <Text style={[styles.cityNameText, { color: activeTheme.text }]}>
+                        {c.nameEn} ({c.nameUr})
+                      </Text>
+                      <Text style={[styles.cityCoordText, { color: activeTheme.textMuted }]}>
+                        Lat: {c.lat.toFixed(2)}°, Lon: {c.lng.toFixed(2)}°
+                      </Text>
+                    </View>
+                    {isSelected && <Check size={18} color={activeTheme.brandGreen} />}
+                  </TouchableOpacity>
+                );
+              })}
+            </ScrollView>
+          </View>
+        </View>
+      </Modal>
     </View>
   );
 };
@@ -509,12 +969,21 @@ const styles = StyleSheet.create({
   sectionBlock: {
     marginBottom: 20,
   },
+  sectionHeaderRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+    marginBottom: 8,
+  },
   sectionLabel: {
     fontSize: 12,
     fontFamily: FONTS.sansSemibold,
     textTransform: 'uppercase',
     letterSpacing: 0.5,
-    marginBottom: 8,
+  },
+  subSectionTitle: {
+    fontSize: 13,
+    fontFamily: FONTS.sansSemibold,
   },
   cardBox: {
     borderRadius: 14,
@@ -531,6 +1000,66 @@ const styles = StyleSheet.create({
   radioLabel: {
     fontSize: 14,
     fontFamily: FONTS.sans,
+  },
+  citySelectorRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    paddingHorizontal: 16,
+    paddingVertical: 11,
+    borderBottomWidth: 1,
+  },
+  cityText: {
+    fontSize: 13,
+    fontFamily: FONTS.sans,
+  },
+  changeText: {
+    fontSize: 12,
+    fontFamily: FONTS.sansSemibold,
+  },
+  scheduleHeading: {
+    fontSize: 12,
+    fontFamily: FONTS.sansBold,
+    textTransform: 'uppercase',
+    letterSpacing: 0.5,
+  },
+  resetManualLink: {
+    fontSize: 12,
+    fontFamily: FONTS.sansSemibold,
+  },
+  prayerTimeItemRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    padding: 12,
+    borderRadius: 10,
+    borderWidth: 1,
+    marginBottom: 8,
+  },
+  prayerItemName: {
+    fontSize: 13.5,
+    fontFamily: FONTS.sansSemibold,
+  },
+  prayerItemNameUr: {
+    fontSize: 14,
+  },
+  prayerItemTime: {
+    fontSize: 13,
+    fontFamily: FONTS.sansBold,
+    marginTop: 2,
+  },
+  editTimeBtn: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 4,
+    paddingHorizontal: 8,
+    paddingVertical: 5,
+    borderRadius: 6,
+    borderWidth: 1,
+  },
+  editTimeText: {
+    fontSize: 11,
+    fontFamily: FONTS.sansSemibold,
   },
   fontPreviewSample: {
     fontSize: 14,
@@ -600,5 +1129,140 @@ const styles = StyleSheet.create({
   offlineText: {
     fontSize: 11,
     fontFamily: FONTS.sans,
+  },
+  modalBackdrop: {
+    flex: 1,
+    backgroundColor: 'rgba(0,0,0,0.6)',
+    justifyContent: 'center',
+    padding: 20,
+  },
+  timeModalCard: {
+    borderRadius: 18,
+    borderWidth: 1,
+    padding: 18,
+  },
+  timeModalHeader: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: 10,
+  },
+  timeModalTitle: {
+    fontSize: 16,
+    fontFamily: FONTS.sansBold,
+  },
+  timeModalDesc: {
+    fontSize: 12,
+    fontFamily: FONTS.sans,
+    marginBottom: 14,
+  },
+  timeDisplayBox: {
+    alignItems: 'center',
+    padding: 14,
+    borderRadius: 12,
+    borderWidth: 1.5,
+    marginBottom: 16,
+  },
+  timeDisplayMain: {
+    fontSize: 26,
+    fontFamily: FONTS.sansBold,
+    letterSpacing: 1,
+  },
+  timeDisplay24h: {
+    fontSize: 11,
+    fontFamily: FONTS.sans,
+    marginTop: 4,
+  },
+  steppersContainer: {
+    flexDirection: 'row',
+    justifyContent: 'space-around',
+    marginBottom: 18,
+  },
+  stepperGroup: {
+    alignItems: 'center',
+  },
+  stepperLabel: {
+    fontSize: 11,
+    fontFamily: FONTS.sansSemibold,
+    textTransform: 'uppercase',
+    marginBottom: 6,
+  },
+  stepperRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+  },
+  stepperBtn: {
+    paddingHorizontal: 12,
+    paddingVertical: 8,
+    borderRadius: 8,
+    borderWidth: 1,
+  },
+  stepperBtnText: {
+    fontSize: 12,
+    fontFamily: FONTS.sansBold,
+  },
+  stepperVal: {
+    fontSize: 18,
+    fontFamily: FONTS.sansBold,
+    minWidth: 28,
+    textAlign: 'center',
+  },
+  modalActionRow: {
+    flexDirection: 'row',
+    justifyContent: 'flex-end',
+    gap: 10,
+  },
+  cancelModalBtn: {
+    paddingHorizontal: 16,
+    paddingVertical: 10,
+    borderRadius: 8,
+    borderWidth: 1,
+  },
+  cancelModalText: {
+    fontSize: 13,
+    fontFamily: FONTS.sansSemibold,
+  },
+  saveModalBtn: {
+    paddingHorizontal: 20,
+    paddingVertical: 10,
+    borderRadius: 8,
+  },
+  saveModalText: {
+    fontSize: 13,
+    fontFamily: FONTS.sansBold,
+    color: '#FFFFFF',
+  },
+  cityModalCard: {
+    borderRadius: 18,
+    borderWidth: 1,
+    padding: 18,
+    maxHeight: '75%',
+  },
+  cityModalHeader: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: 12,
+  },
+  cityModalTitle: {
+    fontSize: 15,
+    fontFamily: FONTS.sansBold,
+  },
+  cityItemRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    paddingVertical: 12,
+    paddingHorizontal: 10,
+    borderBottomWidth: 1,
+  },
+  cityNameText: {
+    fontSize: 14,
+    fontFamily: FONTS.sansSemibold,
+  },
+  cityCoordText: {
+    fontSize: 11,
+    marginTop: 2,
   },
 });

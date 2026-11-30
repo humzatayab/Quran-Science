@@ -1,1 +1,122 @@
-[{"ayah":1,"ar":"بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ لَآ أُقْسِمُ بِهَٰذَا ٱلْبَلَدِ","en":"I swear by this city, Makkah -","ur":"ہمیں اس شہر (مکہ) کی قسم"},{"ayah":2,"ar":"وَأَنتَ حِلٌّۢ بِهَٰذَا ٱلْبَلَدِ","en":"And you, [O Muhammad], are free of restriction in this city -","ur":"اور تم اسی شہر میں تو رہتے ہو"},{"ayah":3,"ar":"وَوَالِدٍۢ وَمَا وَلَدَ","en":"And [by] the father and that which was born [of him],","ur":"اور باپ (یعنی آدم) اور اس کی اولاد کی قسم"},{"ayah":4,"ar":"لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِى كَبَدٍ","en":"We have certainly created man into hardship.","ur":"کہ ہم نے انسان کو تکلیف (کی حالت) میں (رہنے والا) بنایا ہے"},{"ayah":5,"ar":"أَيَحْسَبُ أَن لَّن يَقْدِرَ عَلَيْهِ أَحَدٌۭ","en":"Does he think that never will anyone overcome him?","ur":"کیا وہ خیال رکھتا ہے کہ اس پر کوئی قابو نہ پائے گا"},{"ayah":6,"ar":"يَقُولُ أَهْلَكْتُ مَالًۭا لُّبَدًا","en":"He says, \"I have spent wealth in abundance.\"","ur":"کہتا ہے کہ میں نے بہت سا مال برباد کیا"},{"ayah":7,"ar":"أَيَحْسَبُ أَن لَّمْ يَرَهُۥٓ أَحَدٌ","en":"Does he think that no one has seen him?","ur":"کیا اسے یہ گمان ہے کہ اس کو کسی نے دیکھا نہیں"},{"ayah":8,"ar":"أَلَمْ نَجْعَل لَّهُۥ عَيْنَيْنِ","en":"Have We not made for him two eyes?","ur":"بھلا ہم نےاس کو دو آنکھیں نہیں دیں؟"},{"ayah":9,"ar":"وَلِسَانًۭا وَشَفَتَيْنِ","en":"And a tongue and two lips?","ur":"اور زبان اور دو ہونٹ (نہیں دیئے)"},{"ayah":10,"ar":"وَهَدَيْنَٰهُ ٱلنَّجْدَيْنِ","en":"And have shown him the two ways?","ur":"(یہ چیزیں بھی دیں) اور اس کو (خیر و شر کے) دونوں رستے بھی دکھا دیئے"},{"ayah":11,"ar":"فَلَا ٱقْتَحَمَ ٱلْعَقَبَةَ","en":"But he has not broken through the difficult pass.","ur":"مگر وہ گھاٹی پر سے ہو کر نہ گزرا"},{"ayah":12,"ar":"وَمَآ أَدْرَىٰكَ مَا ٱلْعَقَبَةُ","en":"And what can make you know what is [breaking through] the difficult pass?","ur":"اور تم کیا سمجھے کہ گھاٹی کیا ہے؟"},{"ayah":13,"ar":"فَكُّ رَقَبَةٍ","en":"It is the freeing of a slave","ur":"کسی (کی) گردن کا چھڑانا"},{"ayah":14,"ar":"أَوْ إِطْعَٰمٌۭ فِى يَوْمٍۢ ذِى مَسْغَبَةٍۢ","en":"Or feeding on a day of severe hunger","ur":"یا بھوک کے دن کھانا کھلانا"},{"ayah":15,"ar":"يَتِيمًۭا ذَا مَقْرَبَةٍ","en":"An orphan of near relationship","ur":"یتیم رشتہ دار کو"},{"ayah":16,"ar":"أَوْ مِسْكِينًۭا ذَا مَتْرَبَةٍۢ","en":"Or a needy person in misery","ur":"یا فقیر خاکسار کو"},{"ayah":17,"ar":"ثُمَّ كَانَ مِنَ ٱلَّذِينَ ءَامَنُوا۟ وَتَوَاصَوْا۟ بِٱلصَّبْرِ وَتَوَاصَوْا۟ بِٱلْمَرْحَمَةِ","en":"And then being among those who believed and advised one another to patience and advised one another to compassion.","ur":"پھر ان لوگوں میں بھی (داخل) ہو جو ایمان لائے اور صبر کی نصیحت اور (لوگوں پر) شفقت کرنے کی وصیت کرتے رہے"},{"ayah":18,"ar":"أُو۟لَٰٓئِكَ أَصْحَٰبُ ٱلْمَيْمَنَةِ","en":"Those are the companions of the right.","ur":"یہی لوگ صاحب سعادت ہیں"},{"ayah":19,"ar":"وَٱلَّذِينَ كَفَرُوا۟ بِـَٔايَٰتِنَا هُمْ أَصْحَٰبُ ٱلْمَشْـَٔمَةِ","en":"But they who disbelieved in Our signs - those are the companions of the left.","ur":"اور جنہوں نے ہماری آیتوں کو نہ مانا وہ بدبخت ہیں"},{"ayah":20,"ar":"عَلَيْهِمْ نَارٌۭ مُّؤْصَدَةٌۢ","en":"Over them will be fire closed in.","ur":"یہ لوگ آگ میں بند کر دیئے جائیں گے"}]
+[
+  {
+    "ayah": 1,
+    "ar": "لَآ أُقْسِمُ بِهَـٰذَا ٱلْبَلَدِ",
+    "en": "I swear by this city, Makkah -",
+    "ur": "ہمیں اس شہر (مکہ) کی قسم"
+  },
+  {
+    "ayah": 2,
+    "ar": "وَأَنتَ حِلٌّ بِهَـٰذَا ٱلْبَلَدِ",
+    "en": "And you, [O Muhammad], are free of restriction in this city -",
+    "ur": "اور تم اسی شہر میں تو رہتے ہو"
+  },
+  {
+    "ayah": 3,
+    "ar": "وَوَالِدٍ وَمَا وَلَدَ",
+    "en": "And [by] the father and that which was born [of him],",
+    "ur": "اور باپ (یعنی آدم) اور اس کی اولاد کی قسم"
+  },
+  {
+    "ayah": 4,
+    "ar": "لَقَدْ خَلَقْنَا ٱلْإِنسَـٰنَ فِى كَبَدٍ",
+    "en": "We have certainly created man into hardship.",
+    "ur": "کہ ہم نے انسان کو تکلیف (کی حالت) میں (رہنے والا) بنایا ہے"
+  },
+  {
+    "ayah": 5,
+    "ar": "أَيَحْسَبُ أَن لَّن يَقْدِرَ عَلَيْهِ أَحَدٌ",
+    "en": "Does he think that never will anyone overcome him?",
+    "ur": "کیا وہ خیال رکھتا ہے کہ اس پر کوئی قابو نہ پائے گا"
+  },
+  {
+    "ayah": 6,
+    "ar": "يَقُولُ أَهْلَكْتُ مَالًا لُّبَدًا",
+    "en": "He says, \"I have spent wealth in abundance.\"",
+    "ur": "کہتا ہے کہ میں نے بہت سا مال برباد کیا"
+  },
+  {
+    "ayah": 7,
+    "ar": "أَيَحْسَبُ أَن لَّمْ يَرَهُۥٓ أَحَدٌ",
+    "en": "Does he think that no one has seen him?",
+    "ur": "کیا اسے یہ گمان ہے کہ اس کو کسی نے دیکھا نہیں"
+  },
+  {
+    "ayah": 8,
+    "ar": "أَلَمْ نَجْعَل لَّهُۥ عَيْنَيْنِ",
+    "en": "Have We not made for him two eyes?",
+    "ur": "بھلا ہم نےاس کو دو آنکھیں نہیں دیں؟"
+  },
+  {
+    "ayah": 9,
+    "ar": "وَلِسَانًا وَشَفَتَيْنِ",
+    "en": "And a tongue and two lips?",
+    "ur": "اور زبان اور دو ہونٹ (نہیں دیئے)"
+  },
+  {
+    "ayah": 10,
+    "ar": "وَهَدَيْنَـٰهُ ٱلنَّجْدَيْنِ",
+    "en": "And have shown him the two ways?",
+    "ur": "(یہ چیزیں بھی دیں) اور اس کو (خیر و شر کے) دونوں رستے بھی دکھا دیئے"
+  },
+  {
+    "ayah": 11,
+    "ar": "فَلَا ٱقْتَحَمَ ٱلْعَقَبَةَ",
+    "en": "But he has not broken through the difficult pass.",
+    "ur": "مگر وہ گھاٹی پر سے ہو کر نہ گزرا"
+  },
+  {
+    "ayah": 12,
+    "ar": "وَمَآ أَدْرَىٰكَ مَا ٱلْعَقَبَةُ",
+    "en": "And what can make you know what is [breaking through] the difficult pass?",
+    "ur": "اور تم کیا سمجھے کہ گھاٹی کیا ہے؟"
+  },
+  {
+    "ayah": 13,
+    "ar": "فَكُّ رَقَبَةٍ",
+    "en": "It is the freeing of a slave",
+    "ur": "کسی (کی) گردن کا چھڑانا"
+  },
+  {
+    "ayah": 14,
+    "ar": "أَوْ إِطْعَـٰمٌ فِى يَوْمٍ ذِى مَسْغَبَةٍ",
+    "en": "Or feeding on a day of severe hunger",
+    "ur": "یا بھوک کے دن کھانا کھلانا"
+  },
+  {
+    "ayah": 15,
+    "ar": "يَتِيمًا ذَا مَقْرَبَةٍ",
+    "en": "An orphan of near relationship",
+    "ur": "یتیم رشتہ دار کو"
+  },
+  {
+    "ayah": 16,
+    "ar": "أَوْ مِسْكِينًا ذَا مَتْرَبَةٍ",
+    "en": "Or a needy person in misery",
+    "ur": "یا فقیر خاکسار کو"
+  },
+  {
+    "ayah": 17,
+    "ar": "ثُمَّ كَانَ مِنَ ٱلَّذِينَ ءَامَنُوا وَتَوَاصَوْا بِٱلصَّبْرِ وَتَوَاصَوْا بِٱلْمَرْحَمَةِ",
+    "en": "And then being among those who believed and advised one another to patience and advised one another to compassion.",
+    "ur": "پھر ان لوگوں میں بھی (داخل) ہو جو ایمان لائے اور صبر کی نصیحت اور (لوگوں پر) شفقت کرنے کی وصیت کرتے رہے"
+  },
+  {
+    "ayah": 18,
+    "ar": "أُولَـٰٓئِكَ أَصْحَـٰبُ ٱلْمَيْمَنَةِ",
+    "en": "Those are the companions of the right.",
+    "ur": "یہی لوگ صاحب سعادت ہیں"
+  },
+  {
+    "ayah": 19,
+    "ar": "وَٱلَّذِينَ كَفَرُوا بِـَٔايَـٰتِنَا هُمْ أَصْحَـٰبُ ٱلْمَشْـَٔمَةِ",
+    "en": "But they who disbelieved in Our signs - those are the companions of the left.",
+    "ur": "اور جنہوں نے ہماری آیتوں کو نہ مانا وہ بدبخت ہیں"
+  },
+  {
+    "ayah": 20,
+    "ar": "عَلَيْهِمْ نَارٌ مُّؤْصَدَةٌ",
+    "en": "Over them will be fire closed in.",
+    "ur": "یہ لوگ آگ میں بند کر دیئے جائیں گے"
+  }
+]

@@ -14,10 +14,10 @@ import {
   BookOpen,
   Map,
   Bookmark,
+  Smartphone,
+  Download,
 } from 'lucide-react';
 import { ThemeToggle } from './ThemeToggle';
-import { LanguageSelector } from './LanguageSelector';
-import { OfflineBadge } from './OfflineBadge';
 import { ExploreMegaMenu } from './ExploreMegaMenu';
 import { useSettings } from '../hooks/useSettings';
 import { APP_CONFIG } from '../config';
@@ -201,9 +201,20 @@ export const Header: React.FC = () => {
               <Search className="w-4 h-4" />
             </Link>
 
+            {/* Download App Button */}
+            <a
+              href="/aafaq.apk"
+              download="aafaq.apk"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-brand-green/10 hover:bg-brand-green/20 text-brand-green dark:text-emerald-400 dark:bg-emerald-500/10 dark:hover:bg-emerald-500/20 border border-brand-green/30 dark:border-emerald-500/30 text-xs font-bold transition-all shadow-xs group"
+              title="Download Aafaq Android APK (Offline Mobile App)"
+            >
+              <Smartphone className="w-3.5 h-3.5 group-hover:scale-110 transition-transform" />
+              <span className="hidden sm:inline">Download App</span>
+              <span className="sm:hidden">App</span>
+              <Download className="w-3 h-3 opacity-70 group-hover:translate-y-0.5 transition-transform" />
+            </a>
+
             <div className="hidden md:flex items-center gap-1.5">
-              <OfflineBadge />
-              <LanguageSelector />
               <ThemeToggle />
             </div>
 
@@ -236,12 +247,16 @@ export const Header: React.FC = () => {
       {mobileMenuOpen && (
         <div className="md:hidden border-b border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark px-4 pt-3 pb-5 space-y-3">
           <div className="flex items-center justify-between pb-3 border-b border-border-light dark:border-border-dark">
-            <OfflineBadge />
+            <a
+              href="/aafaq.apk"
+              download="aafaq.apk"
+              className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-brand-green text-white text-xs font-bold shadow-sm"
+            >
+              <Smartphone className="w-4 h-4" />
+              <span>Download App (APK)</span>
+              <Download className="w-3.5 h-3.5" />
+            </a>
             <ThemeToggle />
-          </div>
-
-          <div className="py-1">
-            <LanguageSelector />
           </div>
 
           <div className="grid grid-cols-2 gap-2 pt-2">

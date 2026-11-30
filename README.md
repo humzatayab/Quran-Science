@@ -33,6 +33,25 @@ Inspired by the noble verse:
   * 3–5 multi-choice questions per topic.
   * Instant feedback with comprehensive explanations.
   * Score dashboard and offline progress tracker in Settings.
+* **Authentic Islamic Duas (`/duas` & `/duas/:slug`)**:
+  * 54 authentic Masnoon & Quranic prayers verified from Sahih Bukhari, Sahih Muslim, Abu Dawud, and Tirmidhi.
+  * Full vocalized Arabic, Roman Urdu, Urdu, and English translations.
+  * Spiritual purpose, hikmat, and benefits taught by Allah and His Messenger ﷺ.
+  * Thematic filters: Daily Routine, Travel & Safety, Forgiveness, Protection & Shield, Health & Healing, Quranic Rabbana, Morning & Evening, and Prayer & Solace.
+  * Direct deep linking to Quran Explorer for all Quranic supplications.
+* **Ayat Bookmark Folder System (`/bookmarks`)**:
+  * Organize saved Quranic verses into customized folders (`General`, `Favorites`, `Daily Recitation`, `Tadabbur & Reflection`, `Supplications & Duas`, or user-created custom folders).
+  * Interactive popup modal (`AyahFolderModal`) when saving any verse across Quran Browser, Science Studies, or Universal Search.
+  * In-place folder switching, folder filtering chips with verse counts, and folder deletion with safe migration to General.
+* **Quran Explorer "Last Read / Last Seen" (آخری تلاوت)**:
+  * Dedicated reading position tracker on every Ayah card in the Quran Browser.
+  * Active green highlight and "Last Read" badge on the last saved verse.
+  * Top-level "Resume Recitation / آخری تلاوت" banner with 1-click jump back to the exact Surah and Ayah with a glowing highlight animation.
+  * Persisted offline in `localStorage` across browsing sessions.
+* **Website-Wide Universal Search & Global `Ctrl + K` Shortcut**:
+  * Full-text search across 6,236 Quranic Ayat (Arabic, Urdu, English), 114 Surahs, 54 authentic Duas, and 28 scientific studies.
+  * Global keyboard shortcut `Ctrl + K` (and `Cmd + K` on macOS) available on any page for instant search access.
+  * Live URL query synchronization (`/#/search?q=...`) for shareable search links and reload persistence.
 * **Canvas Share Card Generator**:
   * Client-side off-screen HTML5 Canvas generator.
   * Formats: Square 1:1 (Instagram feed) and Story 9:16 (Status / Reels / Stories).
@@ -103,6 +122,7 @@ aafaq/
 ├── src/
 │   ├── components/          # Reusable UI components
 │   │   ├── AyahCard.tsx
+│   │   ├── AyahFolderModal.tsx  # Folder selection & creation popup
 │   │   ├── HadithCard.tsx
 │   │   ├── StatusBadge.tsx
 │   │   ├── TafsirSnippets.tsx
@@ -116,12 +136,14 @@ aafaq/
 │   ├── data/
 │   │   ├── quran/           # 6,236 ayat across Tanzil Arabic, English & Urdu
 │   │   ├── hadith/          # Verified authentic hadiths
+│   │   ├── duas/            # 54 Authentic Islamic Duas with citations & hikmat
 │   │   ├── paths/           # Curated learning path tracks
-│   │   ├── topics/          # 10 comprehensive scientific investigations
+│   │   ├── topics/          # 28 comprehensive scientific investigations
 │   │   └── categories.json
 │   ├── hooks/
 │   │   ├── useSettings.ts
-│   │   ├── useBookmarks.ts
+│   │   ├── useBookmarks.ts  # Folder-based bookmarks for topics, ayat & duas
+│   │   ├── useLastRead.ts   # Persistent reading position tracker
 │   │   ├── usePathProgress.ts
 │   │   └── useQuizScores.ts
 │   └── pages/
@@ -130,10 +152,13 @@ aafaq/
 │       ├── TopicDetail.tsx
 │       ├── LearningPaths.tsx
 │       ├── PathDetail.tsx
+│       ├── Duas.tsx          # Authentic Islamic Duas catalog (3-per-row grid)
+│       ├── DuaDetail.tsx     # Full dua view with Arabic, Roman Urdu, Hadith & Hikmat
 │       ├── Quiz.tsx
-│       ├── Search.tsx
-│       ├── QuranBrowser.tsx
-│       ├── Bookmarks.tsx
+│       ├── Search.tsx        # Universal scripture, dua & science search (Ctrl+K)
+│       ├── QuranBrowser.tsx  # 114 Surahs catalog, reader & Last Read resume
+│       ├── QuranSearchResults.tsx
+│       ├── Bookmarks.tsx     # Folders management & saved items
 │       ├── Methodology.tsx
 │       ├── About.tsx
 │       └── Settings.tsx

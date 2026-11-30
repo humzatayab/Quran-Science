@@ -8,7 +8,7 @@ import { useSettings } from '../store/useSettings';
 import { LIGHT_THEME, DARK_THEME, SEPIA_THEME } from '../theme/colors';
 import { getStrings, isRTLLanguage } from '../i18n';
 import { FONTS } from '../theme/typography';
-import { Bookmark, Compass, Settings, Info, BookOpenCheck, ChevronRight } from 'lucide-react-native';
+import { Bookmark, Compass, Settings, Info, BookOpenCheck, ChevronRight, HeartHandshake } from 'lucide-react-native';
 
 export const MoreScreen: React.FC = () => {
   const insets = useSafeAreaInsets();
@@ -31,6 +31,7 @@ export const MoreScreen: React.FC = () => {
   const isRTL = isRTLLanguage(language);
 
   const menuItems = [
+    { title: 'Authentic Duas (54 مسنون دعائیں)', icon: HeartHandshake, route: 'Duas' as const },
     { title: t.learningPaths, icon: Compass, route: 'LearningPaths' as const },
     { title: t.bookmarksTitle, icon: Bookmark, route: 'Bookmarks' as const },
     { title: t.methodologyTitle, icon: BookOpenCheck, route: 'Methodology' as const },
@@ -89,7 +90,7 @@ const styles = StyleSheet.create({
   },
   scrollContent: {
     paddingHorizontal: 18,
-    paddingBottom: 40,
+    paddingBottom: 110,
     gap: 10,
   },
   menuItem: {

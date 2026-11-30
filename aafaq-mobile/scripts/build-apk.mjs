@@ -11,18 +11,26 @@ console.log('=== AAFAQ ANDROID STANDALONE APK BUILD RUNNER ===');
 console.log('Mobile root:', mobileRoot);
 console.log('Workspace root:', workspaceRoot);
 
-// Step 1: Mount X: drive to mobileRoot
-console.log('Mounting X: drive to aafaq-mobile...');
-try {
-  cp.execSync('subst X: /D', { stdio: 'ignore' });
-} catch (e) {}
+// Step 1: Check or mount X: drive to mobileRoot
+console.log('Checking X: drive for mobile root...');
+if (fs.existsSync('X:/android')) {
+  console.log('X: drive is already mounted and ready.');
+} else {
+  try {
+    cp.execSync('subst X: /D', { stdio: 'ignore' });
+  } catch (e) {}
 
-try {
-  cp.execSync(`subst X: "${mobileRoot}"`);
-  console.log('Successfully mounted X: ->', mobileRoot);
-} catch (e) {
-  console.error('Failed to mount X: drive:', e.message);
-  process.exit(1);
+  try {
+    cp.execSync(`subst X: "${mobileRoot}"`);
+    console.log('Successfully mounted X: ->', mobileRoot);
+  } catch (e) {
+    if (fs.existsSync('X:/android')) {
+      console.log('X: drive is ready.');
+    } else {
+      console.error('Failed to mount X: drive:', e.message);
+      process.exit(1);
+    }
+  }
 }
 
 // Step 2: Ensure Android SDK licenses
@@ -88,25 +96,18 @@ if (fs.existsSync(bundlePath)) {
   console.log('Cleaned previous index.android.bundle from src/main/assets');
 }
 
-// Step 5: Run Gradle Wrapper for 100% Standalone Offline Release APK
-const wrapperJar = 'X:/android/gradle/wrapper/gradle-wrapper.jar';
+// Step 5: Run Gradle assembleRelease with --no-daemon for 100% Standalone Offline Release APK
+const gradleBat = 'X:/.gradle/wrapper/dists/gradle-9.4.1-bin/arn2x92ynaizyzdaamcbpbhtj/gradle-9.4.1/bin/gradle.bat';
 const gradleUserHome = 'X:/.gradle';
 const sdkDir = 'X:/android-sdk';
 
-console.log('\n--- Step 5: Running Gradle assembleRelease (Standalone Offline) ---');
-const javaArgs = [
-  '-Xmx64m',
-  '-Xms64m',
-  `-Dgradle.user.home=${gradleUserHome}`,
-  '-Dorg.gradle.appname=gradlew',
-  '-jar',
-  wrapperJar,
-  'assembleRelease',
-];
+console.log('\n--- Step 5: Running Gradle assembleRelease (Standalone Offline, --no-daemon) ---');
+const gradleArgs = ['assembleRelease', '--no-daemon'];
 
-const child = cp.spawn('java', javaArgs, {
+const child = cp.spawn(gradleBat, gradleArgs, {
   cwd: 'X:/android',
   stdio: 'inherit',
+  shell: true,
   env: {
     ...process.env,
     GRADLE_USER_HOME: gradleUserHome,

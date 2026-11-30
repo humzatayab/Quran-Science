@@ -11,6 +11,8 @@ import { BookmarksScreen } from '../screens/BookmarksScreen';
 import { LearningPathsScreen } from '../screens/LearningPathsScreen';
 import { PathDetailScreen } from '../screens/PathDetailScreen';
 import { SearchModalScreen } from '../screens/SearchModalScreen';
+import { DuasScreen } from '../screens/DuasScreen';
+import { DuaDetailScreen } from '../screens/DuaDetailScreen';
 
 const Stack = createNativeStackNavigator<RootStackParamList>();
 
@@ -25,6 +27,8 @@ export const RootNavigator: React.FC = () => {
       <Stack.Screen name="MainTabs" component={BottomTabNavigator} />
       <Stack.Screen name="TopicDetail" component={TopicDetailScreen} />
       <Stack.Screen name="SurahReader" component={SurahReaderScreen} />
+      <Stack.Screen name="Duas" component={DuasScreen} />
+      <Stack.Screen name="DuaDetail" component={DuaDetailScreen} />
       <Stack.Screen name="Settings" component={SettingsScreen} />
       <Stack.Screen name="About" component={AboutScreen} />
       <Stack.Screen name="Methodology" component={MethodologyScreen} />

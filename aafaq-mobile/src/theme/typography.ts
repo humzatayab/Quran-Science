@@ -6,17 +6,23 @@ export const FONTS = {
   // Arabic Quran
   quranArabic: 'UthmanicHafs',
   quranIndoPak: 'IndoPakQuran',
+  arabicHafs: 'UthmanicHafs',
   arabicSerif: 'AmiriRegular',
   arabicSerifBold: 'AmiriBold',
+  arabicBold: 'AmiriBold',
 
   // Urdu Fonts
   urduClean: 'NotoSansArabic',
   urduNastaliq: 'NotoNastaliqUrdu',
   urduKasheeda: 'JameelNooriNastaleeq',
+  nastaliq: 'NotoNastaliqUrdu',
 
   // Latin / UI
   sans: 'InterRegular',
+  sansRegular: 'InterRegular',
+  sansMedium: 'InterSemiBold',
   sansSemibold: 'InterSemiBold',
+  sansBold: 'InterSemiBold',
 };
 
 export interface TypographySpecs {

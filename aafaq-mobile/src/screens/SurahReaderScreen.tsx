@@ -38,7 +38,13 @@ export const SurahReaderScreen: React.FC = () => {
   const navigation = useNavigation<NativeStackNavigationProp<RootStackParamList>>();
   const route = useRoute<RouteProp<RootStackParamList, 'SurahReader'>>();
   const systemScheme = useColorScheme();
-  const { theme, language, urduFont } = useSettings();
+  const {
+    theme,
+    language,
+    urduFont,
+    showEnglishTranslation,
+    showUrduTranslation,
+  } = useSettings();
 
   const surahNum = route.params?.surah || 1;
   const initialAyah = route.params?.initialAyah;
@@ -81,12 +87,12 @@ export const SurahReaderScreen: React.FC = () => {
       setHighlightedAyah(initialAyah);
       const timer = setTimeout(() => {
         setHighlightedAyah(null);
-      }, 3500);
+      }, 4000);
       return () => clearTimeout(timer);
     }
   }, [initialAyah, surahNum]);
 
-  // Auto-scroll to initial ayah
+  // Auto-scroll to initial ayah with precise two-phase landing
   useEffect(() => {
     if (initialAyah && initialAyah > 1 && allAyat.length >= initialAyah) {
       const scrollTimer = setTimeout(() => {
@@ -94,12 +100,29 @@ export const SurahReaderScreen: React.FC = () => {
           flashListRef.current?.scrollToIndex({
             index: initialAyah - 1,
             animated: true,
+            viewPosition: 0.15,
           });
         } catch {
           // Fallback if measurement pending
         }
       }, 250);
-      return () => clearTimeout(scrollTimer);
+
+      const secondTimer = setTimeout(() => {
+        try {
+          flashListRef.current?.scrollToIndex({
+            index: initialAyah - 1,
+            animated: false,
+            viewPosition: 0.15,
+          });
+        } catch {
+          // Fallback
+        }
+      }, 650);
+
+      return () => {
+        clearTimeout(scrollTimer);
+        clearTimeout(secondTimer);
+      };
     }
   }, [initialAyah, allAyat]);
 
@@ -290,6 +313,45 @@ export const SurahReaderScreen: React.FC = () => {
         data={displayedAyat}
         keyExtractor={(item) => `${surahNum}:${item.ayah}`}
         contentContainerStyle={styles.listContent}
+        ListHeaderComponent={
+          surahNum !== 1 && surahNum !== 9 ? (
+            <View
+              style={[
+                styles.bismillahBox,
+                { backgroundColor: activeTheme.surface, borderColor: activeTheme.border },
+              ]}
+            >
+              <Text
+                style={[
+                  styles.bismillahArabic,
+                  { color: activeTheme.brandGreen, fontFamily: FONTS.quranArabic },
+                ]}
+              >
+                بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ
+              </Text>
+              {(showEnglishTranslation || showUrduTranslation) && (
+                <View style={styles.bismillahTranslationContainer}>
+                  {showEnglishTranslation && (
+                    <Text style={[styles.bismillahEn, { color: activeTheme.textMuted }]}>
+                      "In the name of Allah, the Entirely Merciful, the Especially Merciful."
+                    </Text>
+                  )}
+                  {showUrduTranslation && (
+                    <Text
+                      style={[
+                        styles.bismillahUr,
+                        getUrduTextStyle(urduFont, 14),
+                        { color: activeTheme.brandGreen },
+                      ]}
+                    >
+                      "شروع اللہ کا نام لے کر جو بڑا مہربان نہایت رحم والا ہے"
+                    </Text>
+                  )}
+                </View>
+              )}
+            </View>
+          ) : null
+        }
         renderItem={({ item }) => {
           const annotations = getAnnotationsForAyah(surahNum, item.ayah);
           const isHighlighted = highlightedAyah === item.ayah;
@@ -528,5 +590,37 @@ const styles = StyleSheet.create({
     fontSize: 13,
     fontFamily: FONTS.sansSemibold,
     marginTop: 2,
+  },
+  bismillahBox: {
+    paddingVertical: 18,
+    paddingHorizontal: 16,
+    borderRadius: 16,
+    borderWidth: 1,
+    alignItems: 'center',
+    marginBottom: 16,
+  },
+  bismillahArabic: {
+    fontSize: 24,
+    textAlign: 'center',
+    lineHeight: 44,
+  },
+  bismillahTranslationContainer: {
+    marginTop: 8,
+    alignItems: 'center',
+    width: '100%',
+    paddingTop: 8,
+    borderTopWidth: StyleSheet.hairlineWidth,
+    borderTopColor: 'rgba(255, 255, 255, 0.08)',
+    gap: 4,
+  },
+  bismillahEn: {
+    fontSize: 12,
+    textAlign: 'center',
+    fontStyle: 'italic',
+  },
+  bismillahUr: {
+    fontSize: 13,
+    textAlign: 'center',
+    lineHeight: 24,
   },
 });

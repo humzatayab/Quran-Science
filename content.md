@@ -88,6 +88,94 @@ export interface Annotation {
 }
 ```
 
+### 3.3 Authentic Islamic Dua Schema
+```typescript
+export interface Dua {
+  id: string;                                // e.g. "safar-sawari-dua"
+  slug: string;
+  title: {
+    en: string;
+    ur: string;
+    romanUr: string;                         // Roman Urdu transliterated title
+  };
+  arabic: string;                            // Fully vocalized Uthmani Arabic
+  translation: {
+    en: string;
+    ur: string;
+    romanUr?: string;                        // Roman Urdu translation
+  };
+  transliteration?: string;
+  category: DuaCategory;                     // "daily" | "travel" | "forgiveness" | "protection" | ...
+  source: {
+    collection: string;                      // e.g. "Sahih al-Bukhari", "Quran 43:13-14"
+    reference: string;                       // e.g. "Book 75, Hadith 381"
+    grade?: string;                          // "Sahih" | "Hasan"
+    type: "Hadith Masnoon" | "Quranic Dua";
+  };
+  contextHadith?: {                          // Hadith background & narrative
+    en: string;
+    ur: string;
+    romanUr: string;
+  };
+  hikmat: {                                  // Spiritual rationale & hikmat
+    en: string;
+    ur: string;
+    romanUr: string;
+  };
+  benefits: Array<{ en: string; ur: string; romanUr: string }>;
+  tags: string[];
+  relatedAyahRef?: {                         // Direct trigger to Quran Explorer
+    surah: number;
+    ayah: number;
+  };
+}
+```
+
+### 3.4 Bookmark & Folder Schema
+```typescript
+export interface BookmarkedAyah {
+  id: string;                                // e.g. "51:47"
+  surah: number;
+  ayah: number;
+  surahName: string;
+  arabic: string;
+  translationEn: string;
+  translationUr: string;
+  topicSlug?: string;
+  topicTitle?: string;
+  folder?: string;                           // Defaults to 'General'
+  savedAt: number;
+}
+
+export interface BookmarkedDua {
+  id: string;
+  slug: string;
+  titleEn: string;
+  titleUr: string;
+  titleRomanUr: string;
+  arabic: string;
+  translationEn: string;
+  translationUr: string;
+  translationRomanUr: string;
+  category: string;
+  reference: string;
+  savedAt: number;
+}
+```
+
+### 3.5 Last Read Position Schema
+```typescript
+export interface LastReadPosition {
+  surah: number;
+  ayah: number;
+  surahNameEnglish: string;
+  surahNameArabic: string;
+  surahNameTransliterated: string;
+  arabicSnippet?: string;
+  timestamp: number;
+}
+```
+
 ---
 
 ## 4. The 10 Seed Scientific Topics

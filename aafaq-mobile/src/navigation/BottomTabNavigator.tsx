@@ -1,6 +1,7 @@
 import React from 'react';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { useColorScheme } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { BottomTabParamList } from './types';
 import { HomeScreen } from '../screens/HomeScreen';
 import { TopicsScreen } from '../screens/TopicsScreen';
@@ -16,6 +17,7 @@ const Tab = createBottomTabNavigator<BottomTabParamList>();
 
 export const BottomTabNavigator: React.FC = () => {
   const systemScheme = useColorScheme();
+  const insets = useSafeAreaInsets();
   const { theme, language } = useSettings();
 
   const activeTheme =
@@ -30,6 +32,7 @@ export const BottomTabNavigator: React.FC = () => {
       : LIGHT_THEME;
 
   const t = getStrings(language);
+  const bottomInset = Math.max(insets.bottom, 12);
 
   return (
     <Tab.Navigator
@@ -38,16 +41,17 @@ export const BottomTabNavigator: React.FC = () => {
         tabBarStyle: {
           backgroundColor: activeTheme.tabBarBg,
           borderTopColor: activeTheme.tabBarBorder,
-          elevation: 4,
-          height: 60,
-          paddingBottom: 8,
-          paddingTop: 6,
+          elevation: 8,
+          height: 60 + bottomInset,
+          paddingBottom: bottomInset + 4,
+          paddingTop: 8,
         },
         tabBarActiveTintColor: activeTheme.brandGold,
         tabBarInactiveTintColor: activeTheme.textMuted,
         tabBarLabelStyle: {
           fontSize: 11,
-          fontWeight: '500',
+          fontWeight: '600',
+          marginTop: 2,
         },
       }}
     >

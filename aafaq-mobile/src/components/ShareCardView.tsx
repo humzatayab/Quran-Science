@@ -1,6 +1,7 @@
 import React from 'react';
-import { View, Text, StyleSheet } from 'react-native';
-import { FONTS } from '../theme/typography';
+import { View, Text, StyleSheet, Image } from 'react-native';
+import { FONTS, getUrduTextStyle } from '../theme/typography';
+import { useSettings } from '../store/useSettings';
 import { formatAyahWithEndMarker } from '../lib/arabicUtils';
 
 export type CardAspectRatio = 'square' | 'story';
@@ -53,6 +54,9 @@ const PALETTES = {
   },
 };
 
+const cardLogoDark = require('../../assets/card-logo-dark.png');
+const cardLogoLight = require('../../assets/card-logo-light.png');
+
 export const ShareCardView = React.forwardRef<any, ShareCardViewProps>(
   (
     {
@@ -69,6 +73,7 @@ export const ShareCardView = React.forwardRef<any, ShareCardViewProps>(
     },
     ref
   ) => {
+    const { urduFont } = useSettings();
     const palette = PALETTES[theme] || PALETTES.dark;
     const isStory = aspectRatio === 'story';
 
@@ -119,9 +124,13 @@ export const ShareCardView = React.forwardRef<any, ShareCardViewProps>(
             },
           ]}
         >
-          {/* Header */}
+          {/* Header with Official Logo */}
           <View style={styles.header}>
-            <Text style={[styles.brandHeader, { color: palette.gold }]}>AAFAQ • آفاق</Text>
+            <Image
+              source={theme === 'dark' ? cardLogoDark : cardLogoLight}
+              style={styles.brandLogo}
+              resizeMode="contain"
+            />
 
             {topicTitle && (
               <Text style={[styles.topicPill, { color: palette.textMuted }]} numberOfLines={1}>
@@ -170,9 +179,9 @@ export const ShareCardView = React.forwardRef<any, ShareCardViewProps>(
                 <Text
                   style={[
                     styles.translationUr,
+                    getUrduTextStyle(urduFont, isStory ? 13.5 : 12),
                     {
                       color: palette.textMuted,
-                      fontSize: isStory ? 13.5 : 12,
                       marginTop: transLang === 'both' ? 4 : 0,
                     },
                   ]}
@@ -187,7 +196,7 @@ export const ShareCardView = React.forwardRef<any, ShareCardViewProps>(
           {/* Footer */}
           <View style={[styles.footer, { borderTopColor: palette.border }]}>
             <Text style={[styles.footerText, { color: palette.textMuted }]}>
-              Aafaq • aafaq.app • Verified Tanzil.net Scripture
+              Aafaq • @aafaq.app • Verified Tanzil.net Scripture
             </Text>
           </View>
         </View>
@@ -208,17 +217,16 @@ const styles = StyleSheet.create({
     borderRadius: 14,
     borderWidth: 1,
     paddingHorizontal: 14,
-    paddingTop: 12,
+    paddingTop: 10,
     paddingBottom: 8,
     justifyContent: 'space-between',
   },
   header: {
     alignItems: 'center',
   },
-  brandHeader: {
-    fontSize: 10.5,
-    fontFamily: FONTS.sansSemibold,
-    letterSpacing: 2,
+  brandLogo: {
+    width: 140,
+    height: 28,
     marginBottom: 4,
   },
   topicPill: {
@@ -260,9 +268,7 @@ const styles = StyleSheet.create({
     lineHeight: 16,
   },
   translationUr: {
-    fontFamily: FONTS.urduNastaliq,
     textAlign: 'center',
-    lineHeight: 22,
   },
   footer: {
     paddingTop: 6,

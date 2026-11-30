@@ -1,1 +1,56 @@
-[{"ayah":1,"ar":"بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَيْلٌۭ لِّكُلِّ هُمَزَةٍۢ لُّمَزَةٍ","en":"Woe to every scorner and mocker","ur":"ہر طعن آمیز اشارتیں کرنے والے چغل خور کی خرابی ہے"},{"ayah":2,"ar":"ٱلَّذِى جَمَعَ مَالًۭا وَعَدَّدَهُۥ","en":"Who collects wealth and [continuously] counts it.","ur":"جو مال جمع کرتا اور اس کو گن گن کر رکھتا ہے"},{"ayah":3,"ar":"يَحْسَبُ أَنَّ مَالَهُۥٓ أَخْلَدَهُۥ","en":"He thinks that his wealth will make him immortal.","ur":"(اور) خیال کرتا ہے کہ اس کا مال اس کی ہمیشہ کی زندگی کا موجب ہو گا"},{"ayah":4,"ar":"كَلَّا ۖ لَيُنۢبَذَنَّ فِى ٱلْحُطَمَةِ","en":"No! He will surely be thrown into the Crusher.","ur":"ہر گز نہیں وہ ضرور حطمہ میں ڈالا جائے گا"},{"ayah":5,"ar":"وَمَآ أَدْرَىٰكَ مَا ٱلْحُطَمَةُ","en":"And what can make you know what is the Crusher?","ur":"اور تم کیا سمجھے حطمہ کیا ہے؟"},{"ayah":6,"ar":"نَارُ ٱللَّهِ ٱلْمُوقَدَةُ","en":"It is the fire of Allah, [eternally] fueled,","ur":"وہ خدا کی بھڑکائی ہوئی آگ ہے"},{"ayah":7,"ar":"ٱلَّتِى تَطَّلِعُ عَلَى ٱلْأَفْـِٔدَةِ","en":"Which mounts directed at the hearts.","ur":"جو دلوں پر جا لپٹے گی"},{"ayah":8,"ar":"إِنَّهَا عَلَيْهِم مُّؤْصَدَةٌۭ","en":"Indeed, Hellfire will be closed down upon them","ur":"(اور) وہ اس میں بند کر دیئے جائیں گے"},{"ayah":9,"ar":"فِى عَمَدٍۢ مُّمَدَّدَةٍۭ","en":"In extended columns.","ur":"(یعنی آگ کے) لمبے لمبے ستونوں میں"}]
+[
+  {
+    "ayah": 1,
+    "ar": "وَيْلٌ لِّكُلِّ هُمَزَةٍ لُّمَزَةٍ",
+    "en": "Woe to every scorner and mocker",
+    "ur": "ہر طعن آمیز اشارتیں کرنے والے چغل خور کی خرابی ہے"
+  },
+  {
+    "ayah": 2,
+    "ar": "ٱلَّذِى جَمَعَ مَالًا وَعَدَّدَهُۥ",
+    "en": "Who collects wealth and [continuously] counts it.",
+    "ur": "جو مال جمع کرتا اور اس کو گن گن کر رکھتا ہے"
+  },
+  {
+    "ayah": 3,
+    "ar": "يَحْسَبُ أَنَّ مَالَهُۥٓ أَخْلَدَهُۥ",
+    "en": "He thinks that his wealth will make him immortal.",
+    "ur": "(اور) خیال کرتا ہے کہ اس کا مال اس کی ہمیشہ کی زندگی کا موجب ہو گا"
+  },
+  {
+    "ayah": 4,
+    "ar": "كَلَّا ۖ لَيُنبَذَنَّ فِى ٱلْحُطَمَةِ",
+    "en": "No! He will surely be thrown into the Crusher.",
+    "ur": "ہر گز نہیں وہ ضرور حطمہ میں ڈالا جائے گا"
+  },
+  {
+    "ayah": 5,
+    "ar": "وَمَآ أَدْرَىٰكَ مَا ٱلْحُطَمَةُ",
+    "en": "And what can make you know what is the Crusher?",
+    "ur": "اور تم کیا سمجھے حطمہ کیا ہے؟"
+  },
+  {
+    "ayah": 6,
+    "ar": "نَارُ ٱللَّهِ ٱلْمُوقَدَةُ",
+    "en": "It is the fire of Allah, [eternally] fueled,",
+    "ur": "وہ خدا کی بھڑکائی ہوئی آگ ہے"
+  },
+  {
+    "ayah": 7,
+    "ar": "ٱلَّتِى تَطَّلِعُ عَلَى ٱلْأَفْـِٔدَةِ",
+    "en": "Which mounts directed at the hearts.",
+    "ur": "جو دلوں پر جا لپٹے گی"
+  },
+  {
+    "ayah": 8,
+    "ar": "إِنَّهَا عَلَيْهِم مُّؤْصَدَةٌ",
+    "en": "Indeed, Hellfire will be closed down upon them",
+    "ur": "(اور) وہ اس میں بند کر دیئے جائیں گے"
+  },
+  {
+    "ayah": 9,
+    "ar": "فِى عَمَدٍ مُّمَدَّدَةٍ",
+    "en": "In extended columns.",
+    "ur": "(یعنی آگ کے) لمبے لمبے ستونوں میں"
+  }
+]

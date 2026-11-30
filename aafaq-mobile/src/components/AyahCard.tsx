@@ -9,7 +9,8 @@ import { formatAyahWithEndMarker } from '../lib/arabicUtils';
 import { getUrduTextStyle, getQuranicArabicStyle, FONTS } from '../theme/typography';
 import { Annotation } from '../types';
 import { BadgePill } from './BadgePill';
-import { Bookmark, Share2, Copy, Sparkles, Check } from 'lucide-react-native';
+import { Bookmark, Share2, Copy, Sparkles, Check, BookmarkCheck } from 'lucide-react-native';
+import { useLastRead } from '../store/useLastRead';
 
 export interface AyahCardProps {
   surah: number;
@@ -53,6 +54,9 @@ export const AyahCard: React.FC<AyahCardProps> = ({
 
   const { isAyahBookmarked, toggleBookmarkAyah } = useBookmarks();
   const bookmarked = isAyahBookmarked(surah, ayah);
+
+  const { setLastRead, isLastRead } = useLastRead();
+  const isThisLastRead = isLastRead(surah, ayah);
 
   const [copied, setCopied] = React.useState(false);
 
@@ -109,8 +113,18 @@ export const AyahCard: React.FC<AyahCardProps> = ({
     >
       {/* Top Reference & Badges Strip */}
       <View style={styles.topStrip}>
-        <View style={styles.referenceBadge}>
-          <Text style={[styles.referenceText, { color: activeTheme.textMuted }]}>
+        <View
+          style={[
+            styles.referenceBadge,
+            {
+              backgroundColor:
+                theme === 'dark'
+                  ? 'rgba(255, 255, 255, 0.08)'
+                  : 'rgba(0, 0, 0, 0.05)',
+            },
+          ]}
+        >
+          <Text style={[styles.referenceText, { color: activeTheme.text }]}>
             {surah}:{ayah}
           </Text>
         </View>
@@ -209,6 +223,30 @@ export const AyahCard: React.FC<AyahCardProps> = ({
             size={18}
             color={bookmarked ? activeTheme.brandGold : activeTheme.textMuted}
             fill={bookmarked ? activeTheme.brandGold : 'none'}
+          />
+        </TouchableOpacity>
+
+        <TouchableOpacity
+          style={[styles.toolBtn, isThisLastRead && { backgroundColor: activeTheme.brandGreenMuted, borderRadius: 6 }]}
+          onPress={() => {
+            if (hapticsEnabled) {
+              Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
+            }
+            setLastRead({
+              surah,
+              ayah,
+              surahNameEnglish,
+              surahNameArabic: surahNameArabic || '',
+              surahNameTransliterated: surahNameEnglish,
+              arabicSnippet: arabic.slice(0, 60),
+              timestamp: Date.now(),
+            });
+          }}
+          accessibilityLabel="Mark as Last Read"
+        >
+          <BookmarkCheck
+            size={18}
+            color={isThisLastRead ? activeTheme.brandGreen : activeTheme.textMuted}
           />
         </TouchableOpacity>
 

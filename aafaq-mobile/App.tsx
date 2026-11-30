@@ -1,4 +1,4 @@
-import React, { useEffect, useCallback } from 'react';
+import React, { useState, useCallback } from 'react';
 import { View, StyleSheet, useColorScheme } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { NavigationContainer } from '@react-navigation/native';
@@ -8,14 +8,16 @@ import { useFonts } from 'expo-font';
 import { RootNavigator } from './src/navigation/RootNavigator';
 import { linking } from './src/navigation/linking';
 import { useSettings } from './src/store/useSettings';
+import { StartupSplashScreen } from './src/components/StartupSplashScreen';
 import { LIGHT_THEME, DARK_THEME, SEPIA_THEME } from './src/theme/colors';
 
-// Keep splash screen visible while fonts load
+// Keep native splash screen visible while initial fonts load
 SplashScreen.preventAutoHideAsync().catch(() => {});
 
 export default function App() {
   const systemScheme = useColorScheme();
   const { theme } = useSettings();
+  const [splashFinished, setSplashFinished] = useState(false);
 
   const [fontsLoaded, fontError] = useFonts({
     UthmanicHafs: require('./assets/fonts/uthmanic-hafs.ttf'),
@@ -54,9 +56,14 @@ export default function App() {
     <SafeAreaProvider onLayout={onLayoutRootView}>
       <View style={[styles.container, { backgroundColor: activeTheme.bg }]}>
         <StatusBar style={activeTheme.mode === 'dark' ? 'light' : 'dark'} />
-        <NavigationContainer linking={linking}>
-          <RootNavigator />
-        </NavigationContainer>
+        
+        {!splashFinished ? (
+          <StartupSplashScreen onFinish={() => setSplashFinished(true)} />
+        ) : (
+          <NavigationContainer linking={linking}>
+            <RootNavigator />
+          </NavigationContainer>
+        )}
       </View>
     </SafeAreaProvider>
   );

@@ -20,6 +20,8 @@ import { ResolvedTopic, ObjectionItem, TafsirSnippet, TopicHadithRef } from '../
 import { HealthDisclaimer } from '../components/HealthDisclaimer';
 import { AyahCard } from '../components/AyahCard';
 import { QuizView } from '../components/QuizView';
+import { TopicAudioPlayer } from '../components/TopicAudioPlayer';
+import { UrduExplanationDropdown } from '../components/UrduExplanationDropdown';
 import {
   ArrowLeft,
   ArrowRight,
@@ -32,7 +34,10 @@ import {
   ExternalLink,
   ShieldCheck,
   CheckCircle2,
-  Share2,
+  Compass,
+  Layers,
+  HelpCircle,
+  Award,
 } from 'lucide-react-native';
 
 const CATEGORY_COLORS: Record<string, string> = {
@@ -97,10 +102,6 @@ export const TopicDetailScreen: React.FC = () => {
   const categoryColor = CATEGORY_COLORS[topic.category] || activeTheme.brandGreen;
   const isHealthTopic = topic.category === 'health-lifestyle' || !!topic.medicalDisclaimer;
 
-  const ayatCount = topic.ayat?.length || 0;
-  const hadithCount = topic.hadith?.length || 0;
-  const isHadithOnly = ayatCount === 0 && hadithCount > 0;
-
   return (
     <View style={[styles.container, { backgroundColor: activeTheme.bg, paddingTop: insets.top }]}>
       {/* Top Header */}
@@ -140,7 +141,7 @@ export const TopicDetailScreen: React.FC = () => {
       </View>
 
       <ScrollView
-        contentContainerStyle={[styles.contentContainer, { paddingBottom: Math.max(insets.bottom, 24) + 40 }]}
+        contentContainerStyle={[styles.contentContainer, { paddingBottom: Math.max(insets.bottom, 24) + 60 }]}
         showsVerticalScrollIndicator={false}
       >
         {/* Badges & Category Header */}
@@ -203,11 +204,12 @@ export const TopicDetailScreen: React.FC = () => {
           <Text
             style={[
               styles.mainTitleUr,
-              getUrduTextStyle(urduFont, 20),
+              getUrduTextStyle(urduFont, 22),
               {
-                color: activeTheme.brandGold,
+                color: activeTheme.brandGreen,
                 textAlign: isRTL ? 'right' : 'left',
                 marginTop: 6,
+                lineHeight: 38,
               },
             ]}
           >
@@ -216,17 +218,17 @@ export const TopicDetailScreen: React.FC = () => {
         )}
 
         {topic.title.ar && (
-          <Text
-            style={[
-              styles.mainTitleAr,
-              {
-                color: activeTheme.textMuted,
-                textAlign: isRTL ? 'right' : 'left',
-              },
-            ]}
-          >
-            {topic.title.ar}
-          </Text>
+          <View style={styles.arabicTitleBadge}>
+            <View style={[styles.goldDot, { backgroundColor: activeTheme.brandGold }]} />
+            <Text
+              style={[
+                styles.mainTitleAr,
+                { color: activeTheme.brandGold },
+              ]}
+            >
+              {topic.title.ar}
+            </Text>
+          </View>
         )}
 
         {/* Summary Description */}
@@ -248,11 +250,12 @@ export const TopicDetailScreen: React.FC = () => {
             <Text
               style={[
                 styles.summaryUrduText,
-                getUrduTextStyle(urduFont, 14),
+                getUrduTextStyle(urduFont, 15),
                 {
                   color: activeTheme.textMuted,
                   textAlign: isRTL ? 'right' : 'left',
                   marginTop: 10,
+                  lineHeight: 28,
                 },
               ]}
             >
@@ -264,18 +267,35 @@ export const TopicDetailScreen: React.FC = () => {
         {/* Health Disclaimer if applicable */}
         {isHealthTopic && <HealthDisclaimer />}
 
-        {/* 1. Scientific Background & Empirical Mechanism */}
+        {/* Interactive Story Audio Player */}
+        <TopicAudioPlayer
+          topicId={topic.id}
+          topicTitleEn={topic.title.en}
+          topicTitleUr={topic.title.ur}
+        />
+
+        {/* ========================================================================= */}
+        {/* STEP 1: Scientific Background & Empirical Mechanism                       */}
+        {/* ========================================================================= */}
         <View style={styles.section}>
-          <View style={[styles.sectionHeader, { flexDirection: isRTL ? 'row-reverse' : 'row' }]}>
-            <Sparkles size={18} color={activeTheme.brandGreen} />
-            <Text
-              style={[
-                styles.sectionTitle,
-                { color: activeTheme.text, textAlign: isRTL ? 'right' : 'left' },
-              ]}
-            >
-              {t.scientificExplanation}
-            </Text>
+          <View style={[styles.stepBanner, { backgroundColor: `${activeTheme.brandGreen}12`, borderColor: activeTheme.brandGreen }]}>
+            <View style={[styles.stepNumberBadge, { backgroundColor: activeTheme.brandGreen }]}>
+              <Text style={styles.stepNumberText}>1</Text>
+            </View>
+            <View style={{ flex: 1 }}>
+              <Text style={[styles.stepBannerTitle, { color: activeTheme.brandGreen }]}>
+                STEP 1: EMPIRICAL SCIENCE & MECHANISM
+              </Text>
+              <Text
+                style={[
+                  styles.stepBannerSubtitleUr,
+                  getUrduTextStyle(urduFont, 14),
+                  { color: activeTheme.text },
+                ]}
+              >
+                سائنسی پس منظر اور مشاہداتی نظام
+              </Text>
+            </View>
           </View>
 
           <View
@@ -293,6 +313,7 @@ export const TopicDetailScreen: React.FC = () => {
               {topic.scienceExplanation.en}
             </Text>
 
+            {/* Dedicated High-Legibility Urdu Scientific Explanation */}
             {topic.scienceExplanation.ur && (
               <View
                 style={[
@@ -300,19 +321,23 @@ export const TopicDetailScreen: React.FC = () => {
                   { backgroundColor: activeTheme.surfaceElevated, borderColor: activeTheme.border },
                 ]}
               >
-                <Text
-                  style={[
-                    styles.urduBoxTitle,
-                    { color: activeTheme.brandGold, textAlign: isRTL ? 'right' : 'left' },
-                  ]}
-                >
-                  سائنسی تصریح و پس منظر (Urdu Scientific Summary)
-                </Text>
+                <View style={styles.urduBoxHeader}>
+                  <View style={[styles.greenDot, { backgroundColor: activeTheme.brandGreen }]} />
+                  <Text
+                    style={[
+                      styles.urduBoxTitle,
+                      { color: activeTheme.brandGreen, textAlign: isRTL ? 'right' : 'left' },
+                    ]}
+                  >
+                    سائنسی تصریح و پس منظر (Urdu Scientific Summary)
+                  </Text>
+                </View>
+
                 <Text
                   style={[
                     styles.urduBoxText,
-                    getUrduTextStyle(urduFont, 14),
-                    { color: activeTheme.text, textAlign: isRTL ? 'right' : 'left' },
+                    getUrduTextStyle(urduFont, 15),
+                    { color: activeTheme.text, textAlign: isRTL ? 'right' : 'left', lineHeight: 32 },
                   ]}
                 >
                   {topic.scienceExplanation.ur}
@@ -320,6 +345,10 @@ export const TopicDetailScreen: React.FC = () => {
               </View>
             )}
 
+            {/* Easy Explanation Dropdown (Roman Urdu, Aasan Urdu, English) */}
+            <UrduExplanationDropdown topicSlug={topic.slug} />
+
+            {/* Scientific Boundaries and Limits */}
             {topic.confidenceNotes && (
               <View
                 style={[
@@ -327,30 +356,54 @@ export const TopicDetailScreen: React.FC = () => {
                   { backgroundColor: activeTheme.surfaceElevated, borderColor: activeTheme.border },
                 ]}
               >
-                <Text style={[styles.confidenceLabel, { color: activeTheme.textMuted }]}>
-                  {language === 'ur' ? 'سائنسی دائرہ کار و حدود:' : 'Scope & Boundaries:'}
-                </Text>
+                <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, marginBottom: 4 }}>
+                  <ShieldCheck size={14} color={activeTheme.brandGold} />
+                  <Text style={[styles.confidenceLabel, { color: activeTheme.brandGold }]}>
+                    {language === 'ur' ? 'سائنسی دائرہ کار و حدود:' : 'Scope & Boundaries (تحقیقی حدود):'}
+                  </Text>
+                </View>
                 <Text style={[styles.confidenceText, { color: activeTheme.text }]}>
                   {(topic.confidenceNotes as any)[language] || topic.confidenceNotes.en}
                 </Text>
+                {topic.confidenceNotes.ur && (
+                  <Text
+                    style={[
+                      styles.confidenceTextUrdu,
+                      getUrduTextStyle(urduFont, 13),
+                      { color: activeTheme.textMuted, marginTop: 4, lineHeight: 24 },
+                    ]}
+                  >
+                    {topic.confidenceNotes.ur}
+                  </Text>
+                )}
               </View>
             )}
           </View>
         </View>
 
-        {/* 2. Empirical Discoveries & Timeline */}
+        {/* ========================================================================= */}
+        {/* STEP 2: Empirical Discoveries & Timeline Milestones                       */}
+        {/* ========================================================================= */}
         {topic.discovery && topic.discovery.length > 0 && (
           <View style={styles.section}>
-            <View style={[styles.sectionHeader, { flexDirection: isRTL ? 'row-reverse' : 'row' }]}>
-              <Calendar size={18} color={activeTheme.brandGreen} />
-              <Text
-                style={[
-                  styles.sectionTitle,
-                  { color: activeTheme.text, textAlign: isRTL ? 'right' : 'left' },
-                ]}
-              >
-                {t.discoveryTimeline}
-              </Text>
+            <View style={[styles.stepBanner, { backgroundColor: 'rgba(59, 130, 246, 0.1)', borderColor: '#3B82F6' }]}>
+              <View style={[styles.stepNumberBadge, { backgroundColor: '#3B82F6' }]}>
+                <Text style={styles.stepNumberText}>2</Text>
+              </View>
+              <View style={{ flex: 1 }}>
+                <Text style={[styles.stepBannerTitle, { color: '#3B82F6' }]}>
+                  STEP 2: DISCOVERY TIMELINE & HISTORICAL RECORD
+                </Text>
+                <Text
+                  style={[
+                    styles.stepBannerSubtitleUr,
+                    getUrduTextStyle(urduFont, 14),
+                    { color: activeTheme.text },
+                  ]}
+                >
+                  سائنسی دریافت کے تاریخی سنگ میل
+                </Text>
+              </View>
             </View>
 
             {topic.discovery.map((item, idx) => (
@@ -406,11 +459,12 @@ export const TopicDetailScreen: React.FC = () => {
                   <Text
                     style={[
                       styles.discoveryDescUrdu,
-                      getUrduTextStyle(urduFont, 13),
+                      getUrduTextStyle(urduFont, 14),
                       {
                         color: activeTheme.textMuted,
                         textAlign: isRTL ? 'right' : 'left',
-                        marginTop: 6,
+                        marginTop: 8,
+                        lineHeight: 26,
                       },
                     ]}
                   >
@@ -434,171 +488,56 @@ export const TopicDetailScreen: React.FC = () => {
           </View>
         )}
 
-        {/* 3. Verified Quranic Scripture References */}
-        {topic.ayat && topic.ayat.length > 0 && (
-          <View style={styles.section}>
-            <View style={[styles.sectionHeader, { flexDirection: isRTL ? 'row-reverse' : 'row' }]}>
-              <BookOpen size={18} color={activeTheme.brandGreen} />
+        {/* ========================================================================= */}
+        {/* STEP 3: Verified Scripture References (Quran & Hadith)                    */}
+        {/* ========================================================================= */}
+        <View style={styles.section}>
+          <View style={[styles.stepBanner, { backgroundColor: `${activeTheme.brandGold}15`, borderColor: activeTheme.brandGold }]}>
+            <View style={[styles.stepNumberBadge, { backgroundColor: activeTheme.brandGold }]}>
+              <Text style={styles.stepNumberText}>3</Text>
+            </View>
+            <View style={{ flex: 1 }}>
+              <Text style={[styles.stepBannerTitle, { color: activeTheme.brandGold }]}>
+                STEP 3: VERIFIED SCRIPTURAL REFERENCES
+              </Text>
               <Text
                 style={[
-                  styles.sectionTitle,
-                  { color: activeTheme.text, textAlign: isRTL ? 'right' : 'left' },
+                  styles.stepBannerSubtitleUr,
+                  getUrduTextStyle(urduFont, 14),
+                  { color: activeTheme.text },
                 ]}
               >
-                {t.scriptureReferences} ({topic.ayat.length})
+                قرآنی آیات اور صحیح احادیثِ نبویہ
               </Text>
             </View>
-
-            {topic.ayat.map((ayahRef, idx) => (
-              <View key={idx} style={styles.ayahItemWrapper}>
-                <AyahCard
-                  surah={ayahRef.surah}
-                  ayah={ayahRef.ayah}
-                  arabic={ayahRef.arabic}
-                  translationEn={ayahRef.translationEn}
-                  translationUr={ayahRef.translationUr}
-                  surahNameEnglish={ayahRef.surahNameEnglish}
-                  surahNameArabic={ayahRef.surahNameArabic}
-                />
-
-                {/* Relevance explanation & In-Context Button */}
-                <View
-                  style={[
-                    styles.relevanceBox,
-                    {
-                      backgroundColor: activeTheme.surfaceElevated,
-                      borderColor: activeTheme.border,
-                    },
-                  ]}
-                >
-                  <Text
-                    style={[
-                      styles.relevanceText,
-                      { color: activeTheme.text, textAlign: isRTL ? 'right' : 'left' },
-                    ]}
-                  >
-                    {(ayahRef.relevance as any)[language] || ayahRef.relevance.en}
-                  </Text>
-
-                  <TouchableOpacity
-                    style={[
-                      styles.readInContextBtn,
-                      {
-                        backgroundColor: activeTheme.surface,
-                        borderColor: activeTheme.brandGreen,
-                        flexDirection: isRTL ? 'row-reverse' : 'row',
-                      },
-                    ]}
-                    onPress={() =>
-                      navigation.navigate('SurahReader', {
-                        surah: ayahRef.surah,
-                        initialAyah: ayahRef.ayah,
-                        fromTopicSlug: topic.slug,
-                      })
-                    }
-                  >
-                    <Text style={[styles.readInContextText, { color: activeTheme.brandGreen }]}>
-                      {t.readInContext}
-                    </Text>
-                    {isRTL ? (
-                      <ArrowLeft size={14} color={activeTheme.brandGreen} style={{ marginRight: 6 }} />
-                    ) : (
-                      <ArrowRight size={14} color={activeTheme.brandGreen} style={{ marginLeft: 6 }} />
-                    )}
-                  </TouchableOpacity>
-                </View>
-              </View>
-            ))}
           </View>
-        )}
 
-        {/* 4. Authentic Hadith Section */}
-        {topic.hadith && topic.hadith.length > 0 && (
-          <View style={styles.section}>
-            <View style={[styles.sectionHeader, { flexDirection: isRTL ? 'row-reverse' : 'row' }]}>
-              <BookOpen size={18} color={activeTheme.brandGreen} />
-              <Text
-                style={[
-                  styles.sectionTitle,
-                  { color: activeTheme.text, textAlign: isRTL ? 'right' : 'left' },
-                ]}
-              >
-                {t.authenticHadith} ({topic.hadith.length})
-              </Text>
-            </View>
+          {/* Quranic Ayat */}
+          {topic.ayat && topic.ayat.length > 0 && (
+            <View style={{ marginBottom: 12 }}>
+              <View style={[styles.subSectionHeading, { flexDirection: isRTL ? 'row-reverse' : 'row' }]}>
+                <BookOpen size={16} color={activeTheme.brandGreen} />
+                <Text style={[styles.subSectionTitleText, { color: activeTheme.text }]}>
+                  {t.scriptureReferences} ({topic.ayat.length})
+                </Text>
+              </View>
 
-            {topic.hadith.map((h, idx) => (
-              <View
-                key={idx}
-                style={[
-                  styles.hadithCard,
-                  { backgroundColor: activeTheme.surface, borderColor: activeTheme.border },
-                ]}
-              >
-                <View
-                  style={[styles.hadithHeader, { flexDirection: isRTL ? 'row-reverse' : 'row' }]}
-                >
-                  <Text style={[styles.hadithCollection, { color: activeTheme.brandGreen }]}>
-                    {h.collection} #{h.hadithNumber}
-                  </Text>
+              {topic.ayat.map((ayahRef, idx) => (
+                <View key={idx} style={styles.ayahItemWrapper}>
+                  <AyahCard
+                    surah={ayahRef.surah}
+                    ayah={ayahRef.ayah}
+                    arabic={ayahRef.arabic}
+                    translationEn={ayahRef.translationEn}
+                    translationUr={ayahRef.translationUr}
+                    surahNameEnglish={ayahRef.surahNameEnglish}
+                    surahNameArabic={ayahRef.surahNameArabic}
+                  />
+
+                  {/* Relevance explanation & In-Context Button */}
                   <View
                     style={[
-                      styles.gradePill,
-                      {
-                        backgroundColor:
-                          h.grade === 'Sahih' ? 'rgba(16, 185, 129, 0.15)' : 'rgba(245, 158, 11, 0.15)',
-                        borderColor: h.grade === 'Sahih' ? '#10B981' : '#F59E0B',
-                      },
-                    ]}
-                  >
-                    <Text
-                      style={[
-                        styles.gradeText,
-                        { color: h.grade === 'Sahih' ? '#10B981' : '#F59E0B' },
-                      ]}
-                    >
-                      {h.grade}
-                    </Text>
-                  </View>
-                </View>
-
-                {h.arabicText && (
-                  <Text style={[styles.hadithArabic, { color: activeTheme.text }]}>
-                    {h.arabicText}
-                  </Text>
-                )}
-
-                {h.englishText && (
-                  <Text
-                    style={[
-                      styles.hadithTranslationEn,
-                      { color: activeTheme.text, textAlign: isRTL ? 'right' : 'left' },
-                    ]}
-                  >
-                    "{h.englishText}"
-                  </Text>
-                )}
-
-                {h.urduText && (
-                  <Text
-                    style={[
-                      styles.hadithTranslationUr,
-                      getUrduTextStyle(urduFont, 14),
-                      {
-                        color: activeTheme.textMuted,
-                        textAlign: isRTL ? 'right' : 'left',
-                        marginTop: 6,
-                      },
-                    ]}
-                  >
-                    "{h.urduText}"
-                  </Text>
-                )}
-
-                {h.relevance && (
-                  <View
-                    style={[
-                      styles.hadithRelevance,
+                      styles.relevanceBox,
                       {
                         backgroundColor: activeTheme.surfaceElevated,
                         borderColor: activeTheme.border,
@@ -607,186 +546,329 @@ export const TopicDetailScreen: React.FC = () => {
                   >
                     <Text
                       style={[
-                        styles.hadithRelevanceText,
+                        styles.relevanceText,
                         { color: activeTheme.text, textAlign: isRTL ? 'right' : 'left' },
                       ]}
                     >
-                      {(h.relevance as any)[language] || h.relevance.en}
+                      {(ayahRef.relevance as any)[language] || ayahRef.relevance.en}
                     </Text>
+
+                    <TouchableOpacity
+                      style={[
+                        styles.readInContextBtn,
+                        {
+                          backgroundColor: activeTheme.surface,
+                          borderColor: activeTheme.brandGreen,
+                          flexDirection: isRTL ? 'row-reverse' : 'row',
+                        },
+                      ]}
+                      onPress={() =>
+                        navigation.navigate('SurahReader', {
+                          surah: ayahRef.surah,
+                          initialAyah: ayahRef.ayah,
+                          fromTopicSlug: topic.slug,
+                        })
+                      }
+                    >
+                      <Text style={[styles.readInContextText, { color: activeTheme.brandGreen }]}>
+                        {t.readInContext}
+                      </Text>
+                      {isRTL ? (
+                        <ArrowLeft size={14} color={activeTheme.brandGreen} style={{ marginRight: 6 }} />
+                      ) : (
+                        <ArrowRight size={14} color={activeTheme.brandGreen} style={{ marginLeft: 6 }} />
+                      )}
+                    </TouchableOpacity>
                   </View>
-                )}
-              </View>
-            ))}
-          </View>
-        )}
-
-        {/* 5. Epistemic Objections & Alternative Views Accordion */}
-        {topic.objections && topic.objections.length > 0 && (
-          <View style={styles.section}>
-            <View style={[styles.sectionHeader, { flexDirection: isRTL ? 'row-reverse' : 'row' }]}>
-              <ShieldCheck size={18} color={activeTheme.brandGreen} />
-              <Text
-                style={[
-                  styles.sectionTitle,
-                  { color: activeTheme.text, textAlign: isRTL ? 'right' : 'left' },
-                ]}
-              >
-                {t.objectionsTitle}
-              </Text>
+                </View>
+              ))}
             </View>
+          )}
 
-            {topic.objections.map((obj, idx) => {
-              const isOpen = expandedObjection === idx;
-              const qText = obj.question[language] || obj.question.en;
-              const ansText = obj.response[language] || obj.response.en;
+          {/* Authentic Hadith */}
+          {topic.hadith && topic.hadith.length > 0 && (
+            <View style={{ marginTop: 8 }}>
+              <View style={[styles.subSectionHeading, { flexDirection: isRTL ? 'row-reverse' : 'row' }]}>
+                <BookOpen size={16} color={activeTheme.brandGold} />
+                <Text style={[styles.subSectionTitleText, { color: activeTheme.text }]}>
+                  {t.authenticHadith} ({topic.hadith.length})
+                </Text>
+              </View>
 
-              return (
+              {topic.hadith.map((h, idx) => (
                 <View
                   key={idx}
                   style={[
-                    styles.objectionCard,
+                    styles.hadithCard,
                     { backgroundColor: activeTheme.surface, borderColor: activeTheme.border },
                   ]}
                 >
-                  <TouchableOpacity
-                    style={[
-                      styles.objectionQuestionRow,
-                      { flexDirection: isRTL ? 'row-reverse' : 'row' },
-                    ]}
-                    onPress={() => setExpandedObjection(isOpen ? null : idx)}
-                    activeOpacity={0.7}
+                  <View
+                    style={[styles.hadithHeader, { flexDirection: isRTL ? 'row-reverse' : 'row' }]}
                   >
-                    <Text
-                      style={[
-                        styles.objectionQuestionText,
-                        language === 'ur' && getUrduTextStyle(urduFont, 14),
-                        {
-                          color: activeTheme.text,
-                          textAlign: isRTL ? 'right' : 'left',
-                          flex: 1,
-                          fontFamily: FONTS.sansSemibold,
-                        },
-                      ]}
-                    >
-                      {qText}
+                    <Text style={[styles.hadithCollection, { color: activeTheme.brandGreen }]}>
+                      {h.collection} #{h.hadithNumber}
                     </Text>
-                    {isOpen ? (
-                      <ChevronUp size={18} color={activeTheme.brandGreen} />
-                    ) : (
-                      <ChevronDown size={18} color={activeTheme.textMuted} />
-                    )}
-                  </TouchableOpacity>
-
-                  {isOpen && (
                     <View
                       style={[
-                        styles.objectionAnswerBox,
+                        styles.gradePill,
                         {
-                          backgroundColor: activeTheme.surfaceElevated,
-                          borderTopColor: activeTheme.border,
+                          backgroundColor:
+                            h.grade === 'Sahih' ? 'rgba(16, 185, 129, 0.15)' : 'rgba(245, 158, 11, 0.15)',
+                          borderColor: h.grade === 'Sahih' ? '#10B981' : '#F59E0B',
                         },
                       ]}
                     >
                       <Text
                         style={[
-                          styles.objectionAnswerText,
-                          language === 'ur' && getUrduTextStyle(urduFont, 13),
-                          {
-                            color: activeTheme.text,
-                            textAlign: isRTL ? 'right' : 'left',
-                            fontFamily: FONTS.sans,
-                          },
+                          styles.gradeText,
+                          { color: h.grade === 'Sahih' ? '#10B981' : '#F59E0B' },
                         ]}
                       >
-                        {ansText}
+                        {h.grade}
+                      </Text>
+                    </View>
+                  </View>
+
+                  {h.arabicText && (
+                    <Text style={[styles.hadithArabic, { color: activeTheme.text }]}>
+                      {h.arabicText}
+                    </Text>
+                  )}
+
+                  {h.englishText && (
+                    <Text
+                      style={[
+                        styles.hadithTranslationEn,
+                        { color: activeTheme.text, textAlign: isRTL ? 'right' : 'left' },
+                      ]}
+                    >
+                      "{h.englishText}"
+                    </Text>
+                  )}
+
+                  {h.urduText && (
+                    <Text
+                      style={[
+                        styles.hadithTranslationUr,
+                        getUrduTextStyle(urduFont, 14),
+                        {
+                          color: activeTheme.textMuted,
+                          textAlign: isRTL ? 'right' : 'left',
+                          marginTop: 6,
+                          lineHeight: 26,
+                        },
+                      ]}
+                    >
+                      "{h.urduText}"
+                    </Text>
+                  )}
+
+                  {h.relevance && (
+                    <View
+                      style={[
+                        styles.hadithRelevance,
+                        {
+                          backgroundColor: activeTheme.surfaceElevated,
+                          borderColor: activeTheme.border,
+                        },
+                      ]}
+                    >
+                      <Text
+                        style={[
+                          styles.hadithRelevanceText,
+                          { color: activeTheme.text, textAlign: isRTL ? 'right' : 'left' },
+                        ]}
+                      >
+                        {(h.relevance as any)[language] || h.relevance.en}
                       </Text>
                     </View>
                   )}
                 </View>
-              );
-            })}
-          </View>
-        )}
+              ))}
+            </View>
+          )}
+        </View>
 
-        {/* 6. Classical Tafsir Notes */}
-        {topic.tafsirSnippets && topic.tafsirSnippets.length > 0 && (
-          <View style={styles.section}>
-            <View style={[styles.sectionHeader, { flexDirection: isRTL ? 'row-reverse' : 'row' }]}>
-              <BookOpen size={18} color={activeTheme.brandGreen} />
+        {/* ========================================================================= */}
+        {/* STEP 4: Classical Tafsir Synthesis, Boundaries & Objections               */}
+        {/* ========================================================================= */}
+        <View style={styles.section}>
+          <View style={[styles.stepBanner, { backgroundColor: 'rgba(139, 92, 246, 0.1)', borderColor: '#8B5CF6' }]}>
+            <View style={[styles.stepNumberBadge, { backgroundColor: '#8B5CF6' }]}>
+              <Text style={styles.stepNumberText}>4</Text>
+            </View>
+            <View style={{ flex: 1 }}>
+              <Text style={[styles.stepBannerTitle, { color: '#8B5CF6' }]}>
+                STEP 4: SCHOLARLY TAFSIR & EPISTEMIC HARMONY
+              </Text>
               <Text
                 style={[
-                  styles.sectionTitle,
-                  { color: activeTheme.text, textAlign: isRTL ? 'right' : 'left' },
+                  styles.stepBannerSubtitleUr,
+                  getUrduTextStyle(urduFont, 14),
+                  { color: activeTheme.text },
                 ]}
               >
-                {t.tafsirNotes}
+                کلاسیکی تفاسیر اور علمی تحقیق
               </Text>
             </View>
+          </View>
 
-            {topic.tafsirSnippets.map((snip, idx) => (
-              <View
-                key={idx}
-                style={[
-                  styles.tafsirCard,
-                  { backgroundColor: activeTheme.surface, borderColor: activeTheme.border },
-                ]}
-              >
-                <View
-                  style={[styles.tafsirHeader, { flexDirection: isRTL ? 'row-reverse' : 'row' }]}
-                >
-                  <Text style={[styles.scholarName, { color: activeTheme.brandGold }]}>
-                    {snip.scholar}
-                  </Text>
-                  <Text style={[styles.tafsirRef, { color: activeTheme.textMuted }]}>
-                    Surah {snip.surah}:{snip.ayah}
-                  </Text>
-                </View>
-
-                <Text
-                  style={[
-                    styles.tafsirQuote,
-                    language === 'ur' && getUrduTextStyle(urduFont, 13.5),
-                    {
-                      color: activeTheme.text,
-                      textAlign: isRTL ? 'right' : 'left',
-                      fontFamily: FONTS.sans,
-                    },
-                  ]}
-                >
-                  "{snip.text[language] || snip.text.en}"
-                </Text>
-
-                <Text
-                  style={[
-                    styles.tafsirSource,
-                    { color: activeTheme.textMuted, textAlign: isRTL ? 'right' : 'left' },
-                  ]}
-                >
-                  — {snip.sourceTitle}
+          {/* Classical Tafsir Notes */}
+          {topic.tafsirSnippets && topic.tafsirSnippets.length > 0 && (
+            <View style={{ marginBottom: 16 }}>
+              <View style={[styles.subSectionHeading, { flexDirection: isRTL ? 'row-reverse' : 'row' }]}>
+                <BookOpen size={16} color={activeTheme.brandGreen} />
+                <Text style={[styles.subSectionTitleText, { color: activeTheme.text }]}>
+                  {t.tafsirNotes}
                 </Text>
               </View>
-            ))}
-          </View>
-        )}
 
-        {/* 7. Interactive Quiz Section */}
-        {topic.quiz && topic.quiz.length > 0 && (
-          <View style={styles.section}>
-            <View style={[styles.sectionHeader, { flexDirection: isRTL ? 'row-reverse' : 'row' }]}>
-              <Sparkles size={18} color={activeTheme.brandGold} />
-              <Text
-                style={[
-                  styles.sectionTitle,
-                  { color: activeTheme.text, textAlign: isRTL ? 'right' : 'left' },
-                ]}
-              >
-                {t.takeQuiz}
-              </Text>
+              {topic.tafsirSnippets.map((snip, idx) => (
+                <View
+                  key={idx}
+                  style={[
+                    styles.tafsirCard,
+                    { backgroundColor: activeTheme.surface, borderColor: activeTheme.border },
+                  ]}
+                >
+                  <View
+                    style={[styles.tafsirHeader, { flexDirection: isRTL ? 'row-reverse' : 'row' }]}
+                  >
+                    <Text style={[styles.scholarName, { color: activeTheme.brandGold }]}>
+                      {snip.scholar}
+                    </Text>
+                    <Text style={[styles.tafsirRef, { color: activeTheme.textMuted }]}>
+                      Surah {snip.surah}:{snip.ayah}
+                    </Text>
+                  </View>
+
+                  <Text
+                    style={[
+                      styles.tafsirQuote,
+                      language === 'ur' && getUrduTextStyle(urduFont, 14),
+                      {
+                        color: activeTheme.text,
+                        textAlign: isRTL ? 'right' : 'left',
+                        fontFamily: FONTS.sans,
+                        lineHeight: 26,
+                      },
+                    ]}
+                  >
+                    "{snip.text[language] || snip.text.en}"
+                  </Text>
+
+                  <Text
+                    style={[
+                      styles.tafsirSource,
+                      { color: activeTheme.textMuted, textAlign: isRTL ? 'right' : 'left' },
+                    ]}
+                  >
+                    — {snip.sourceTitle}
+                  </Text>
+                </View>
+              ))}
             </View>
+          )}
 
-            <QuizView questions={topic.quiz} />
-          </View>
-        )}
+          {/* Epistemic Objections & Alternative Views Accordion */}
+          {topic.objections && topic.objections.length > 0 && (
+            <View style={{ marginBottom: 16 }}>
+              <View style={[styles.subSectionHeading, { flexDirection: isRTL ? 'row-reverse' : 'row' }]}>
+                <ShieldCheck size={16} color={activeTheme.brandGreen} />
+                <Text style={[styles.subSectionTitleText, { color: activeTheme.text }]}>
+                  {t.objectionsTitle}
+                </Text>
+              </View>
+
+              {topic.objections.map((obj, idx) => {
+                const isOpen = expandedObjection === idx;
+                const qText = obj.question[language] || obj.question.en;
+                const ansText = obj.response[language] || obj.response.en;
+
+                return (
+                  <View
+                    key={idx}
+                    style={[
+                      styles.objectionCard,
+                      { backgroundColor: activeTheme.surface, borderColor: activeTheme.border },
+                    ]}
+                  >
+                    <TouchableOpacity
+                      style={[
+                        styles.objectionQuestionRow,
+                        { flexDirection: isRTL ? 'row-reverse' : 'row' },
+                      ]}
+                      onPress={() => setExpandedObjection(isOpen ? null : idx)}
+                      activeOpacity={0.7}
+                    >
+                      <Text
+                        style={[
+                          styles.objectionQuestionText,
+                          language === 'ur' && getUrduTextStyle(urduFont, 14),
+                          {
+                            color: activeTheme.text,
+                            textAlign: isRTL ? 'right' : 'left',
+                            flex: 1,
+                            fontFamily: FONTS.sansSemibold,
+                          },
+                        ]}
+                      >
+                        {qText}
+                      </Text>
+                      {isOpen ? (
+                        <ChevronUp size={18} color={activeTheme.brandGreen} />
+                      ) : (
+                        <ChevronDown size={18} color={activeTheme.textMuted} />
+                      )}
+                    </TouchableOpacity>
+
+                    {isOpen && (
+                      <View
+                        style={[
+                          styles.objectionAnswerBox,
+                          {
+                            backgroundColor: activeTheme.surfaceElevated,
+                            borderTopColor: activeTheme.border,
+                          },
+                        ]}
+                      >
+                        <Text
+                          style={[
+                            styles.objectionAnswerText,
+                            language === 'ur' && getUrduTextStyle(urduFont, 14),
+                            {
+                              color: activeTheme.text,
+                              textAlign: isRTL ? 'right' : 'left',
+                              fontFamily: FONTS.sans,
+                              lineHeight: 24,
+                            },
+                          ]}
+                        >
+                          {ansText}
+                        </Text>
+                      </View>
+                    )}
+                  </View>
+                );
+              })}
+            </View>
+          )}
+
+          {/* Interactive Quiz Section */}
+          {topic.quiz && topic.quiz.length > 0 && (
+            <View style={{ marginTop: 8 }}>
+              <View style={[styles.subSectionHeading, { flexDirection: isRTL ? 'row-reverse' : 'row' }]}>
+                <Sparkles size={16} color={activeTheme.brandGold} />
+                <Text style={[styles.subSectionTitleText, { color: activeTheme.text }]}>
+                  {t.takeQuiz}
+                </Text>
+              </View>
+
+              <QuizView questions={topic.quiz} />
+            </View>
+          )}
+        </View>
       </ScrollView>
     </View>
   );
@@ -850,168 +932,227 @@ const styles = StyleSheet.create({
   },
   tagPillText: {
     fontSize: 11,
-    fontFamily: FONTS.sansSemibold,
+    fontFamily: FONTS.sansMedium,
   },
   mainTitleEn: {
     fontSize: 22,
-    fontFamily: FONTS.sansSemibold,
+    fontFamily: FONTS.sansBold,
     lineHeight: 28,
   },
   mainTitleUr: {
-    fontSize: 20,
+    fontSize: 22,
+  },
+  arabicTitleBadge: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+    marginTop: 6,
+  },
+  goldDot: {
+    width: 6,
+    height: 6,
+    borderRadius: 3,
   },
   mainTitleAr: {
-    fontSize: 17,
-    fontFamily: FONTS.arabicSerif,
-    marginTop: 4,
+    fontSize: 16,
+    fontFamily: FONTS.quranArabic,
   },
   summaryCard: {
-    padding: 14,
     borderRadius: 14,
     borderWidth: 1,
-    marginVertical: 12,
+    padding: 14,
+    marginTop: 14,
   },
   summaryText: {
-    fontSize: 14,
-    lineHeight: 20,
+    fontSize: 13.5,
     fontFamily: FONTS.sans,
+    lineHeight: 21,
   },
   summaryUrduText: {
     fontSize: 14,
   },
   section: {
-    marginTop: 20,
+    marginTop: 22,
   },
-  sectionHeader: {
+  stepBanner: {
+    flexDirection: 'row',
     alignItems: 'center',
-    gap: 8,
-    marginBottom: 10,
+    gap: 12,
+    paddingHorizontal: 14,
+    paddingVertical: 10,
+    borderRadius: 14,
+    borderWidth: 1.5,
+    marginBottom: 12,
   },
-  sectionTitle: {
-    fontSize: 16,
-    fontFamily: FONTS.sansSemibold,
+  stepNumberBadge: {
+    width: 28,
+    height: 28,
+    borderRadius: 14,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  stepNumberText: {
+    fontSize: 14,
+    fontFamily: FONTS.sansBold,
+    color: '#FFFFFF',
+  },
+  stepBannerTitle: {
+    fontSize: 11,
+    fontFamily: FONTS.sansBold,
+    letterSpacing: 0.5,
+  },
+  stepBannerSubtitleUr: {
+    fontSize: 14,
+    marginTop: 2,
+  },
+  subSectionHeading: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+    marginBottom: 10,
+    marginTop: 6,
+  },
+  subSectionTitleText: {
+    fontSize: 14,
+    fontFamily: FONTS.sansBold,
   },
   sectionCard: {
-    padding: 14,
     borderRadius: 14,
     borderWidth: 1,
+    padding: 14,
   },
   bodyText: {
-    fontSize: 14,
-    lineHeight: 21,
+    fontSize: 13.5,
     fontFamily: FONTS.sans,
+    lineHeight: 21,
   },
   urduBox: {
-    marginTop: 12,
-    padding: 12,
     borderRadius: 12,
     borderWidth: 1,
+    padding: 14,
+    marginTop: 14,
+  },
+  urduBoxHeader: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+    marginBottom: 8,
+  },
+  greenDot: {
+    width: 6,
+    height: 6,
+    borderRadius: 3,
   },
   urduBoxTitle: {
     fontSize: 12,
-    fontFamily: FONTS.sansSemibold,
-    marginBottom: 6,
+    fontFamily: FONTS.sansBold,
   },
   urduBoxText: {
-    fontSize: 14,
+    fontSize: 15,
   },
   confidenceBox: {
-    marginTop: 10,
-    padding: 10,
     borderRadius: 10,
     borderWidth: 1,
+    padding: 12,
+    marginTop: 14,
   },
   confidenceLabel: {
     fontSize: 11,
-    fontFamily: FONTS.sansSemibold,
+    fontFamily: FONTS.sansBold,
+    letterSpacing: 0.5,
     textTransform: 'uppercase',
-    marginBottom: 2,
   },
   confidenceText: {
     fontSize: 12.5,
     fontFamily: FONTS.sans,
+    lineHeight: 19,
+    marginTop: 4,
+  },
+  confidenceTextUrdu: {
+    fontSize: 13,
   },
   timelineCard: {
-    padding: 14,
     borderRadius: 14,
     borderWidth: 1,
+    padding: 14,
     marginBottom: 10,
   },
   timelineHeader: {
     justifyContent: 'space-between',
     alignItems: 'center',
+    marginBottom: 4,
   },
   scientistName: {
-    fontSize: 15,
-    fontFamily: FONTS.sansSemibold,
+    fontSize: 14,
+    fontFamily: FONTS.sansBold,
   },
   yearPill: {
     paddingHorizontal: 8,
-    paddingVertical: 3,
-    borderRadius: 8,
+    paddingVertical: 2,
+    borderRadius: 6,
     borderWidth: 1,
   },
   yearText: {
-    fontSize: 12,
+    fontSize: 11,
     fontFamily: FONTS.sansSemibold,
   },
   institutionText: {
-    fontSize: 12,
+    fontSize: 11.5,
     fontFamily: FONTS.sans,
-    marginTop: 2,
     marginBottom: 6,
   },
   discoveryDesc: {
     fontSize: 13,
-    lineHeight: 19,
     fontFamily: FONTS.sans,
+    lineHeight: 20,
   },
   discoveryDescUrdu: {
-    fontSize: 13,
+    fontSize: 14,
   },
   citationRow: {
-    marginTop: 8,
     alignItems: 'center',
     gap: 6,
+    marginTop: 8,
   },
   citationText: {
-    fontSize: 11.5,
-    fontFamily: FONTS.sansSemibold,
+    fontSize: 11,
+    fontFamily: FONTS.sansMedium,
   },
   ayahItemWrapper: {
-    marginBottom: 16,
+    marginBottom: 14,
   },
   relevanceBox: {
-    marginTop: -4,
-    borderBottomLeftRadius: 16,
-    borderBottomRightRadius: 16,
+    borderBottomLeftRadius: 12,
+    borderBottomRightRadius: 12,
     borderWidth: 1,
     borderTopWidth: 0,
     padding: 12,
+    marginTop: -4,
   },
   relevanceText: {
     fontSize: 12.5,
-    lineHeight: 18,
     fontFamily: FONTS.sans,
+    lineHeight: 19,
+    marginBottom: 8,
   },
   readInContextBtn: {
-    marginTop: 10,
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingVertical: 8,
     paddingHorizontal: 12,
-    paddingVertical: 7,
     borderRadius: 8,
     borderWidth: 1,
     alignSelf: 'flex-start',
-    alignItems: 'center',
   },
   readInContextText: {
     fontSize: 12,
     fontFamily: FONTS.sansSemibold,
   },
   hadithCard: {
-    padding: 14,
     borderRadius: 14,
     borderWidth: 1,
-    marginBottom: 12,
+    padding: 14,
+    marginBottom: 10,
   },
   hadithHeader: {
     justifyContent: 'space-between',
@@ -1020,73 +1161,73 @@ const styles = StyleSheet.create({
   },
   hadithCollection: {
     fontSize: 13,
-    fontFamily: FONTS.sansSemibold,
+    fontFamily: FONTS.sansBold,
   },
   gradePill: {
-    paddingHorizontal: 7,
+    paddingHorizontal: 8,
     paddingVertical: 2,
     borderRadius: 6,
     borderWidth: 1,
   },
   gradeText: {
-    fontSize: 11,
+    fontSize: 10.5,
     fontFamily: FONTS.sansSemibold,
   },
   hadithArabic: {
-    fontSize: 19,
-    fontFamily: FONTS.arabicSerif,
-    lineHeight: 32,
+    fontSize: 16,
+    fontFamily: FONTS.quranArabic,
     textAlign: 'right',
+    lineHeight: 28,
     marginBottom: 8,
   },
   hadithTranslationEn: {
     fontSize: 13,
-    lineHeight: 19,
-    fontStyle: 'italic',
     fontFamily: FONTS.sans,
+    lineHeight: 20,
   },
   hadithTranslationUr: {
     fontSize: 14,
   },
   hadithRelevance: {
-    marginTop: 10,
-    padding: 10,
-    borderRadius: 10,
+    borderRadius: 8,
     borderWidth: 1,
+    padding: 8,
+    marginTop: 8,
   },
   hadithRelevanceText: {
-    fontSize: 12,
+    fontSize: 11.5,
     fontFamily: FONTS.sans,
-    lineHeight: 17,
+    lineHeight: 18,
   },
   objectionCard: {
-    borderRadius: 14,
+    borderRadius: 12,
     borderWidth: 1,
-    marginBottom: 10,
+    marginBottom: 8,
     overflow: 'hidden',
   },
   objectionQuestionRow: {
-    padding: 14,
-    justifyContent: 'space-between',
+    padding: 12,
     alignItems: 'center',
+    justifyContent: 'space-between',
+    gap: 8,
   },
   objectionQuestionText: {
-    fontSize: 13.5,
-    lineHeight: 19,
-  },
-  objectionAnswerBox: {
-    padding: 14,
-    borderTopWidth: 1,
-  },
-  objectionAnswerText: {
     fontSize: 13,
     lineHeight: 19,
   },
+  objectionAnswerBox: {
+    padding: 12,
+    borderTopWidth: 1,
+  },
+  objectionAnswerText: {
+    fontSize: 12.5,
+    lineHeight: 20,
+  },
   tafsirCard: {
-    padding: 14,
-    borderRadius: 14,
+    borderRadius: 12,
     borderWidth: 1,
-    marginBottom: 10,
+    padding: 12,
+    marginBottom: 8,
   },
   tafsirHeader: {
     justifyContent: 'space-between',
@@ -1094,21 +1235,20 @@ const styles = StyleSheet.create({
     marginBottom: 6,
   },
   scholarName: {
-    fontSize: 14,
-    fontFamily: FONTS.sansSemibold,
+    fontSize: 13,
+    fontFamily: FONTS.sansBold,
   },
   tafsirRef: {
-    fontSize: 12,
+    fontSize: 11,
     fontFamily: FONTS.sans,
   },
   tafsirQuote: {
     fontSize: 13,
-    lineHeight: 19,
     fontStyle: 'italic',
   },
   tafsirSource: {
-    fontSize: 11.5,
-    fontFamily: FONTS.sans,
+    fontSize: 11,
+    fontFamily: FONTS.sansMedium,
     marginTop: 6,
   },
 });

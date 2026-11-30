@@ -16,29 +16,33 @@ graph TD
     subgraph UI_Layer [Presentation & Interaction Layer]
         Router[HashRouter & Deep Linking]
         App --> Router
-        Router --> Pages[Pages: Home, Topics, QuranBrowser, Search, Explore, Paths, Bookmarks]
-        Pages --> Components[Components: AyahCard, QuickJump, ShareCardModal, Badges]
+        Router --> Pages[Pages: Home, Topics, QuranBrowser, Search, Duas, Explore, Paths, Bookmarks]
+        Pages --> Components[Components: AyahCard, AyahFolderModal, QuickJump, ShareCardModal, Badges]
     end
 
     subgraph State_Layer [Reactive State Layer]
         ZustandSettings[useSettings: Theme, Language, Typography]
-        ZustandBookmarks[useBookmarks: Persistent LocalStorage]
+        ZustandBookmarks[useBookmarks: Folders & Persistent LocalStorage]
+        ZustandLastRead[useLastRead: Quran Reading Position Tracking]
         Components --> ZustandSettings
         Components --> ZustandBookmarks
+        Components --> ZustandLastRead
     end
 
     subgraph Core_Engines [Client-Side Computational Engines]
         LinkIndex[Unified Link Index / linkIndex.ts]
-        SearchEngine[Quran Search & Normalization / quranSearch.ts]
+        SearchEngine[Universal Scripture, Dua & Science Search / quranSearch.ts & searchIndex.ts]
         RefParser[Reference Parser / parseReference.ts]
         CanvasEngine[Share Card Canvas Generator / shareCard.ts]
+        KeyboardShortcuts[Global Shortcut Handler: Ctrl+K / Cmd+K]
     end
 
     subgraph Data_Tier [100% Bundled Scripture & Content Tier]
         TanzilQuran[Verified Tanzil.net 6,236 Ayat: AR, EN, UR]
         AnnotationsData[180 Thematic Annotations: 11 Categories]
-        TopicsData[10 Scientific Topics with Peer Citations]
-        PathsData[4 Curated Learning Paths]
+        TopicsData[28 Scientific Topics with Peer Citations]
+        PathsData[7 Curated Learning Paths]
+        DuasData[54 Authentic Islamic Duas with Citations & Hikmat]
         HadithData[Authentic Hadith Records: Sahih / Hasan]
     end
 
@@ -74,6 +78,7 @@ aafaq/
 ├── src/
 │   ├── components/              # UI components
 │   │   ├── AyahCard.tsx         # Unified verse reader with audio/share/bookmark
+│   │   ├── AyahFolderModal.tsx  # Folder selection & creation popup
 │   │   ├── BadgeGuideModal.tsx  # Legend modal explaining all badges
 │   │   ├── BottomNav.tsx        # Mobile tab navigation
 │   │   ├── Header.tsx           # Global responsive navigation header
@@ -82,13 +87,14 @@ aafaq/
 │   │   └── SurahBadgesPopover.tsx # Categorical annotations listing popover
 │   ├── data/
 │   │   ├── annotations/         # 11 Categorical annotation JSON files + index.json
+│   │   ├── duas/                # 54 Authentic Islamic Duas with citations & hikmat
 │   │   ├── hadith/              # Authentic Hadith records
 │   │   ├── paths/               # Curated learning tracks + index.json
 │   │   ├── quran/               # Verified 6,236 ayat (AR, EN, UR) + surahs.json
-│   │   ├── topics/              # 10 Scientific research topic definitions
+│   │   ├── topics/              # 28 Scientific research topic definitions
 │   │   ├── categories.json      # Scientific domains metadata
 │   │   └── search-keywords.json # Default quick-search queries
-│   ├── hooks/                   # Reactive state hooks (useSettings, useBookmarks)
+│   ├── hooks/                   # Reactive state hooks (useSettings, useBookmarks, useLastRead)
 │   ├── lib/                     # Algorithmic and indexing modules
 │   │   ├── arabicNormalize.ts   # Diacritic stripping and text normalization
 │   │   ├── arabicUtils.ts       # Quranic end marker (U+06DD) and numeral utils
@@ -96,18 +102,22 @@ aafaq/
 │   │   ├── linkIndex.ts         # Unified multi-type annotation index
 │   │   ├── parseReference.ts    # Fuzzy reference parser (12:56, Yusuf 56, etc.)
 │   │   ├── quranSearch.ts       # Full-text multi-field Quran search engine
+│   │   ├── searchIndex.ts       # Fuse.js offline indexer for science & topics
 │   │   └── shareCard.ts         # Multi-pass HTML5 canvas rendering engine
 │   ├── pages/                   # Application views
 │   │   ├── About.tsx
-│   │   ├── Bookmarks.tsx
+│   │   ├── Bookmarks.tsx        # Folders management & saved items
+│   │   ├── Duas.tsx             # Authentic Islamic Duas catalog (3-per-row grid)
+│   │   ├── DuaDetail.tsx        # Full dua view with Arabic, Roman Urdu, Hadith & Hikmat
 │   │   ├── Explore.tsx          # Cross-Quran thematic directory (7 tabs)
 │   │   ├── Home.tsx
 │   │   ├── LearningPaths.tsx
 │   │   ├── Methodology.tsx
 │   │   ├── PathDetail.tsx
-│   │   ├── QuranBrowser.tsx     # 114 Surahs catalog & detailed reader
+│   │   ├── QuranBrowser.tsx     # 114 Surahs catalog, reader & Last Read resume
 │   │   ├── QuranSearchResults.tsx # Dedicated verse search results
 │   │   ├── Quiz.tsx
+│   │   ├── Search.tsx           # Universal scripture, dua & science search (Ctrl+K)
 │   │   ├── Settings.tsx
 │   │   ├── TopicDetail.tsx
 │   │   └── Topics.tsx
@@ -198,23 +208,54 @@ Generates high-resolution social cards entirely in the browser:
    - Renders vector Instagram camera glyph alongside `@aafaq.app` in brand gold:
      `Aafaq (آفاق) • 📸 @aafaq.app • Verified Tanzil.net Scripture`
 
+### 3.6 Authentic Islamic Duas Engine (`data/duas/` & `dataLoader.ts`)
+A dedicated collection of 54 authentic prayers structured as:
+- Vocalized Uthmani Arabic script, Roman Urdu pronunciation, classical Urdu translation, and English translation.
+- Authentic Hadith or Quranic citation (Sahih Bukhari, Sahih Muslim, Tirmidhi, Abu Dawud, etc.).
+- Categorical classification: Daily Routine, Travel & Safety, Forgiveness, Protection & Shield, Health & Healing, Quranic Rabbana, Morning & Evening, Prayer & Solace.
+- Deep spiritual wisdom (*hikmat*) explaining why Allah and His Messenger ﷺ taught this specific supplication.
+- Quranic supplications include direct deep-link triggers jumping into the Quran Browser (`/quran/:surah/:ayah`).
+
+### 3.7 Bookmark Folder System (`useBookmarks.ts` & `AyahFolderModal.tsx`)
+Zustand store with persistent offline `localStorage` (`quran_science_bookmarks_v1`):
+- `folders`: String array initialized with default categories (`General`, `Favorites`, `Daily Recitation`, `Tadabbur & Reflection`, `Supplications & Duas`), dynamically extensible with custom user folders.
+- `ayat`: Array of `BookmarkedAyah` with `{ id, surah, ayah, folder, savedAt, ... }`.
+- `duas`: Array of `BookmarkedDua` with `{ id, slug, titleEn, titleUr, category, reference, savedAt, ... }`.
+- `AyahFolderModal`: Triggered from any bookmark icon across Quran Browser, Science Topics, or Search, providing folder selection, inline folder creation, and bookmark removal.
+- In-place folder switching, folder deletion with auto-migration to `General`, and JSON backup import/export.
+
+### 3.8 Reading Position Tracking (`useLastRead.ts`)
+Zustand store persisted offline in `localStorage` (`quran_last_read_v1`):
+- Stores `{ surah, ayah, surahNameEnglish, surahNameArabic, surahNameTransliterated, timestamp }`.
+- On every Ayah card, a dedicated Clock button marks/updates the active reading position with a green badge.
+- A top-level "Resume Recitation / آخری تلاوت" banner appears in the Quran Browser; clicking it uses multi-frame RAF DOM positioning to smoothly scroll to and illuminate the exact verse with a glowing green ring.
+
+### 3.9 Global Keyboard Shortcuts & Universal Search (`Ctrl+K`)
+In `Layout.tsx`, a global `window.addEventListener('keydown')` catches `Ctrl+K` (Windows/Linux) and `Cmd+K` (macOS):
+- Prevents default browser shortcuts and navigates to `/#/search`.
+- If already on `/#/search`, automatically focuses and selects all text in `#search-page-input`.
+- Search queries synchronize to URL parameters (`/#/search?q=...`) with `{ replace: true }` enabling instant link sharing and reload persistence.
+
 ---
 
 ## 4. Routing & Deep Linking Strategy
 
 The application uses `HashRouter` (`/#/...`) for 100% static host compatibility (Vercel, GitHub Pages, or local file system execution):
-- `/` — Homepage with curated tracks, categories, and latest topics.
-- `/topics` — Directory of all 10 scientific topics with filter chips.
+- `/` — Homepage with curated tracks, categories, universal search, and latest topics.
+- `/topics` — Directory of all 28 scientific topics with filter chips.
 - `/topics/:slug` — Deep-dive scientific topic view with ayat, hadiths, discoveries, tafsir, and objections.
 - `/topics/:slug/quiz` — Interactive 3–5 question quiz for that topic.
-- `/paths` — Curated sequential learning paths catalog.
+- `/paths` — Curated sequential learning paths catalog (7 paths).
 - `/paths/:id` — Sequential path detail with progress tracker.
-- `/quran` — 114 Surahs catalog with multi-type annotation badges.
-- `/quran/:surah` — Surah reader.
+- `/duas` — 54 Authentic Islamic Duas directory in responsive 3-per-row grid with category chips.
+- `/duas/:slug` — Dedicated Dua view with vocalized Arabic, Roman Urdu, Hadith citations, and spiritual hikmat.
+- `/quran` — 114 Surahs catalog with multi-type annotation badges and Last Read resume banner.
+- `/quran/:surah` — Surah reader with Last Read marking.
 - `/quran/:surah/:ayah` — Direct deep link to a specific ayah with highlight and auto-scroll.
-- `/quran/search/:query` — Dedicated search results page.
+- `/search` — Universal scripture, dua, and scientific research search engine (Ctrl+K).
+- `/quran/search/:query` — Dedicated Quran verse search results page.
 - `/explore` — Comprehensive cross-Quran directory with 7 thematic tabs (Prophets, Stories, Events, Duas, Sajdah, Laws, Virtues).
-- `/bookmarks` — Saved ayat and topic bookmarks.
+- `/bookmarks` — Saved ayat (with folder organization), saved duas, and saved topic bookmarks.
 - `/methodology` — Scholarly and scientific standards manifesto.
 - `/settings` — Theme, language, font family, and font size configuration.
 

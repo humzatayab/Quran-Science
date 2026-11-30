@@ -1,1 +1,50 @@
-[{"ayah":1,"ar":"بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ","en":"Did We not expand for you, [O Muhammad], your breast?","ur":"(اے محمدﷺ) کیا ہم نے تمہارا سینہ کھول نہیں دیا؟ (بےشک کھول دیا)"},{"ayah":2,"ar":"وَوَضَعْنَا عَنكَ وِزْرَكَ","en":"And We removed from you your burden","ur":"اور تم پر سے بوجھ بھی اتار دیا"},{"ayah":3,"ar":"ٱلَّذِىٓ أَنقَضَ ظَهْرَكَ","en":"Which had weighed upon your back","ur":"جس نے تمہاری پیٹھ توڑ رکھی تھی"},{"ayah":4,"ar":"وَرَفَعْنَا لَكَ ذِكْرَكَ","en":"And raised high for you your repute.","ur":"اور تمہارا ذکر بلند کیا"},{"ayah":5,"ar":"فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا","en":"For indeed, with hardship [will be] ease.","ur":"ہاں ہاں مشکل کے ساتھ آسانی بھی ہے"},{"ayah":6,"ar":"إِنَّ مَعَ ٱلْعُسْرِ يُسْرًۭا","en":"Indeed, with hardship [will be] ease.","ur":"(اور) بے شک مشکل کے ساتھ آسانی ہے"},{"ayah":7,"ar":"فَإِذَا فَرَغْتَ فَٱنصَبْ","en":"So when you have finished [your duties], then stand up [for worship].","ur":"تو جب فارغ ہوا کرو تو (عبادت میں) محنت کیا کرو"},{"ayah":8,"ar":"وَإِلَىٰ رَبِّكَ فَٱرْغَب","en":"And to your Lord direct [your] longing.","ur":"اور اپنے پروردگار کی طرف متوجہ ہو جایا کرو"}]
+[
+  {
+    "ayah": 1,
+    "ar": "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ",
+    "en": "Did We not expand for you, [O Muhammad], your breast?",
+    "ur": "(اے محمدﷺ) کیا ہم نے تمہارا سینہ کھول نہیں دیا؟ (بےشک کھول دیا)"
+  },
+  {
+    "ayah": 2,
+    "ar": "وَوَضَعْنَا عَنكَ وِزْرَكَ",
+    "en": "And We removed from you your burden",
+    "ur": "اور تم پر سے بوجھ بھی اتار دیا"
+  },
+  {
+    "ayah": 3,
+    "ar": "ٱلَّذِىٓ أَنقَضَ ظَهْرَكَ",
+    "en": "Which had weighed upon your back",
+    "ur": "جس نے تمہاری پیٹھ توڑ رکھی تھی"
+  },
+  {
+    "ayah": 4,
+    "ar": "وَرَفَعْنَا لَكَ ذِكْرَكَ",
+    "en": "And raised high for you your repute.",
+    "ur": "اور تمہارا ذکر بلند کیا"
+  },
+  {
+    "ayah": 5,
+    "ar": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+    "en": "For indeed, with hardship [will be] ease.",
+    "ur": "ہاں ہاں مشکل کے ساتھ آسانی بھی ہے"
+  },
+  {
+    "ayah": 6,
+    "ar": "إِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+    "en": "Indeed, with hardship [will be] ease.",
+    "ur": "(اور) بے شک مشکل کے ساتھ آسانی ہے"
+  },
+  {
+    "ayah": 7,
+    "ar": "فَإِذَا فَرَغْتَ فَٱنصَبْ",
+    "en": "So when you have finished [your duties], then stand up [for worship].",
+    "ur": "تو جب فارغ ہوا کرو تو (عبادت میں) محنت کیا کرو"
+  },
+  {
+    "ayah": 8,
+    "ar": "وَإِلَىٰ رَبِّكَ فَٱرْغَب",
+    "en": "And to your Lord direct [your] longing.",
+    "ur": "اور اپنے پروردگار کی طرف متوجہ ہو جایا کرو"
+  }
+]
