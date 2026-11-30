@@ -5,6 +5,7 @@ import { useSettings } from '../hooks/useSettings';
 import { useBookmarks } from '../hooks/useBookmarks';
 import { formatAyahWithEndMarker } from '../lib/arabicUtils';
 import { ShareCardModal } from './ShareCardModal';
+import { AyahFolderModal } from './AyahFolderModal';
 
 interface AyahCardProps {
   ayah: ResolvedAyah;
@@ -15,8 +16,9 @@ interface AyahCardProps {
 export const AyahCard: React.FC<AyahCardProps> = ({ ayah, topicTitle, topicSlug }) => {
   const [copied, setCopied] = useState(false);
   const [shareModalOpen, setShareModalOpen] = useState(false);
+  const [folderModalOpen, setFolderModalOpen] = useState(false);
   const { arabicFontSize, translationFontSize, showTranslations, showUrdu, showEnglish } = useSettings();
-  const { isAyahBookmarked, toggleAyahBookmark } = useBookmarks();
+  const { isAyahBookmarked } = useBookmarks();
 
   const isBookmarked = isAyahBookmarked(ayah.surah, ayah.ayah);
 
@@ -41,18 +43,7 @@ export const AyahCard: React.FC<AyahCardProps> = ({ ayah, topicTitle, topicSlug 
   };
 
   const handleBookmarkToggle = () => {
-    toggleAyahBookmark({
-      id: `${ayah.surah}:${ayah.ayah}`,
-      surah: ayah.surah,
-      ayah: ayah.ayah,
-      surahName: ayah.surahNameEnglish,
-      arabic: ayah.arabic,
-      translationEn: ayah.translationEn,
-      translationUr: ayah.translationUr,
-      topicSlug,
-      topicTitle,
-      savedAt: Date.now(),
-    });
+    setFolderModalOpen(true);
   };
 
   return (
@@ -191,6 +182,22 @@ export const AyahCard: React.FC<AyahCardProps> = ({ ayah, topicTitle, topicSlug 
         onClose={() => setShareModalOpen(false)}
         ayah={ayah}
         topicTitle={topicTitle}
+      />
+
+      {/* Bookmark Folder Modal */}
+      <AyahFolderModal
+        isOpen={folderModalOpen}
+        onClose={() => setFolderModalOpen(false)}
+        ayah={{
+          surah: ayah.surah,
+          ayah: ayah.ayah,
+          surahName: ayah.surahNameEnglish,
+          arabic: ayah.arabic,
+          translationEn: ayah.translationEn,
+          translationUr: ayah.translationUr,
+          topicSlug,
+          topicTitle,
+        }}
       />
     </div>
   );

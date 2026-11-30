@@ -207,13 +207,22 @@ export const Home: React.FC = () => {
         <div className="pt-2 max-w-xl mx-auto">
           <div
             onClick={() => navigate('/search')}
-            className="flex items-center gap-3 w-full px-4 py-3.5 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark shadow-sm hover:border-brand-green dark:hover:border-emerald-500 hover:shadow-md cursor-pointer transition-all duration-200"
+            role="button"
+            tabIndex={0}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                navigate('/search');
+              }
+            }}
+            aria-label="Universal Search (Ctrl+K)"
+            className="flex items-center gap-3 w-full px-4 py-3.5 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark shadow-sm hover:border-brand-green dark:hover:border-emerald-500 hover:shadow-md cursor-pointer transition-all duration-200 select-none group"
           >
-            <Search className="w-4 h-4 text-brand-green dark:text-emerald-400 shrink-0" />
+            <Search className="w-4 h-4 text-brand-green dark:text-emerald-400 shrink-0 group-hover:scale-110 transition-transform" />
             <span className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark flex-1 text-left">
               Search by science topic, ayah (e.g. 51:47), scientist, or keyword...
             </span>
-            <kbd className="hidden sm:inline-block px-2.5 py-1 text-[10px] font-mono font-medium text-text-mutedLight dark:text-text-mutedDark bg-black/5 dark:bg-white/10 rounded-lg border border-black/5 dark:border-white/10">
+            <kbd className="hidden sm:inline-block px-2.5 py-1 text-[10px] font-mono font-medium text-text-mutedLight dark:text-text-mutedDark bg-black/5 dark:bg-white/10 rounded-lg border border-black/5 dark:border-white/10 group-hover:border-brand-green/30 group-hover:text-brand-green transition-colors">
               Ctrl+K
             </kbd>
           </div>

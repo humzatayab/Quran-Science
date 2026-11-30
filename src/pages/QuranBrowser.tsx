@@ -11,15 +11,19 @@ import {
   Share2,
   Info,
   Filter,
+  Clock,
+  Trash2,
 } from 'lucide-react';
 import { getSurahs, getSurah, getSurahAyat, getTopicsForAyah, getTopicsForSurah } from '../lib/dataLoader';
 import { useSettings } from '../hooks/useSettings';
 import { useBookmarks } from '../hooks/useBookmarks';
+import { useLastRead } from '../hooks/useLastRead';
 import { formatAyahWithEndMarker } from '../lib/arabicUtils';
 import { QuickJump } from '../components/QuickJump';
 import { BadgeGuideModal } from '../components/BadgeGuideModal';
 import { SurahBadgesPopover } from '../components/SurahBadgesPopover';
 import { ShareCardModal } from '../components/ShareCardModal';
+import { AyahFolderModal } from '../components/AyahFolderModal';
 import { ShareCardAyah } from '../lib/shareCard';
 import { getSurahBadges, getAyahAnnotations, ANNOTATION_CONFIGS } from '../lib/linkIndex';
 import { AnnotationType } from '../types';
@@ -52,9 +56,18 @@ export const QuranBrowser: React.FC = () => {
   const [badgeGuideOpen, setBadgeGuideOpen] = useState(false);
   const [popoverSurah, setPopoverSurah] = useState<{ number: number; name: string } | null>(null);
   const [shareTarget, setShareTarget] = useState<ShareCardAyah | null>(null);
+  const [folderModalAyah, setFolderModalAyah] = useState<{
+    surah: number;
+    ayah: number;
+    surahName: string;
+    arabic: string;
+    translationEn: string;
+    translationUr: string;
+  } | null>(null);
 
   const { arabicFontSize, translationFontSize, showTranslations, showUrdu, showEnglish } = useSettings();
-  const { isAyahBookmarked, toggleAyahBookmark } = useBookmarks();
+  const { isAyahBookmarked } = useBookmarks();
+  const { lastRead, setLastRead, clearLastRead, isLastRead } = useLastRead();
 
   const allSurahs = useMemo(() => getSurahs(), []);
 
@@ -173,6 +186,60 @@ export const QuranBrowser: React.FC = () => {
 
   return (
     <div className="space-y-6 sm:space-y-8 animate-in fade-in duration-200">
+      {/* Resume Recitation / Last Read Banner */}
+      {lastRead && (
+        <div className="max-w-4xl mx-auto p-4 sm:p-5 rounded-2xl border border-brand-green/30 bg-gradient-to-r from-brand-green/10 via-surfaceElevated-light to-surface-light dark:from-brand-green/20 dark:via-surfaceElevated-dark dark:to-surface-dark flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-xs">
+          <div className="flex items-center gap-3">
+            <div className="w-10 h-10 rounded-xl bg-brand-green text-white flex items-center justify-center shrink-0 shadow-sm">
+              <Clock className="w-5 h-5" />
+            </div>
+            <div>
+              <div className="flex items-center gap-2">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-brand-green dark:text-emerald-400">
+                  Resume Recitation • آخری تلاوت
+                </span>
+                <span className="text-[10px] text-text-mutedLight dark:text-text-mutedDark">
+                  {new Date(lastRead.timestamp).toLocaleDateString()}
+                </span>
+              </div>
+              <p className="text-sm font-bold text-text-light dark:text-text-dark">
+                Surah {lastRead.surahNameEnglish} ({lastRead.surahNameArabic}) — Ayah {lastRead.ayah}
+              </p>
+            </div>
+          </div>
+          <div className="flex items-center gap-2 self-end sm:self-auto">
+            <button
+              onClick={() => clearLastRead()}
+              className="p-2 rounded-xl text-text-mutedLight dark:text-text-mutedDark hover:text-rose-500 hover:bg-black/5 dark:hover:bg-white/5 transition-colors text-xs"
+              title="Clear Last Read marker"
+            >
+              <Trash2 className="w-4 h-4" />
+            </button>
+            <button
+              onClick={() => {
+                if (selectedSurahNumber === lastRead.surah) {
+                  const el = document.getElementById(`ayah-${lastRead.ayah}`);
+                  if (el) {
+                    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    el.classList.add('ring-4', 'ring-brand-green', 'bg-brand-green/10', 'transition-all', 'duration-300');
+                    setTimeout(() => {
+                      el.classList.remove('bg-brand-green/10');
+                      setTimeout(() => el.classList.remove('ring-4', 'ring-brand-green'), 2500);
+                    }, 1500);
+                  }
+                } else {
+                  navigate(`/quran/${lastRead.surah}/${lastRead.ayah}`);
+                }
+              }}
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-green hover:bg-brand-greenHover text-white text-xs font-bold transition-all shadow-sm"
+            >
+              <span>Continue Reading</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </button>
+          </div>
+        </div>
+      )}
+
       {/* If viewing a single Surah */}
       {currentSurah ? (
         <div className="max-w-4xl mx-auto space-y-6">
@@ -339,6 +406,36 @@ export const QuranBrowser: React.FC = () => {
                     </div>
 
                     <div className="flex items-center gap-1.5">
+                      {/* Last Read / Last Seen Button */}
+                      <button
+                        onClick={() =>
+                          setLastRead({
+                            surah: currentSurah.number,
+                            ayah: ayah.ayah,
+                            surahNameEnglish: currentSurah.nameEnglish,
+                            surahNameArabic: currentSurah.nameArabic,
+                            surahNameTransliterated: currentSurah.nameTransliterated,
+                            arabicSnippet: ayah.arabic.slice(0, 50),
+                            timestamp: Date.now(),
+                          })
+                        }
+                        className={`p-1.5 rounded-lg border text-xs flex items-center gap-1 transition-all ${
+                          isLastRead(currentSurah.number, ayah.ayah)
+                            ? 'bg-brand-green text-white border-brand-green font-semibold shadow-xs'
+                            : 'border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:text-brand-green hover:border-brand-green'
+                        }`}
+                        title={
+                          isLastRead(currentSurah.number, ayah.ayah)
+                            ? 'Current Last Read / آخری تلاوت'
+                            : 'Mark as Last Read / یہاں تک تلاوت محفوظ کریں'
+                        }
+                      >
+                        <Clock className="w-3.5 h-3.5" />
+                        <span className="hidden sm:inline text-[11px]">
+                          {isLastRead(currentSurah.number, ayah.ayah) ? 'Last Read' : 'Last Seen'}
+                        </span>
+                      </button>
+
                       {/* Share Card Button */}
                       <button
                         onClick={() =>
@@ -384,18 +481,16 @@ export const QuranBrowser: React.FC = () => {
                         )}
                       </button>
 
-                      {/* Bookmark Button */}
+                      {/* Bookmark Button (Opens Folder Modal) */}
                       <button
                         onClick={() =>
-                          toggleAyahBookmark({
-                            id: key,
+                          setFolderModalAyah({
                             surah: currentSurah.number,
                             ayah: ayah.ayah,
                             surahName: currentSurah.nameEnglish,
                             arabic: ayah.arabic,
                             translationEn: ayah.translationEn,
                             translationUr: ayah.translationUr,
-                            savedAt: Date.now(),
                           })
                         }
                         className={`p-1.5 rounded-lg border text-xs transition-colors ${
@@ -403,7 +498,7 @@ export const QuranBrowser: React.FC = () => {
                             ? 'bg-brand-gold text-white border-brand-gold'
                             : 'border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:text-brand-gold'
                         }`}
-                        title="Bookmark Ayah"
+                        title="Bookmark Ayah to Folder"
                       >
                         <Bookmark className={`w-3.5 h-3.5 ${isSaved ? 'fill-current' : ''}`} />
                       </button>
@@ -675,6 +770,15 @@ export const QuranBrowser: React.FC = () => {
           isOpen={!!shareTarget}
           onClose={() => setShareTarget(null)}
           ayah={shareTarget}
+        />
+      )}
+
+      {/* Ayah Bookmark Folder Modal */}
+      {folderModalAyah && (
+        <AyahFolderModal
+          isOpen={!!folderModalAyah}
+          onClose={() => setFolderModalAyah(null)}
+          ayah={folderModalAyah}
         />
       )}
     </div>

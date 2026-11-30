@@ -19,6 +19,7 @@ export interface BookmarkedAyah {
   translationUr: string;
   topicSlug?: string;
   topicTitle?: string;
+  folder?: string; // Default: 'General'
   savedAt: number;
 }
 
@@ -37,10 +38,19 @@ export interface BookmarkedDua {
   savedAt: number;
 }
 
+export const DEFAULT_AYAH_FOLDERS = [
+  'General',
+  'Favorites',
+  'Daily Recitation',
+  'Tadabbur & Reflection',
+  'Supplications & Duas',
+];
+
 interface BookmarksState {
   topics: BookmarkedTopic[];
   ayat: BookmarkedAyah[];
   duas: BookmarkedDua[];
+  folders: string[];
   addTopicBookmark: (topic: BookmarkedTopic) => void;
   removeTopicBookmark: (slug: string) => void;
   isTopicBookmarked: (slug: string) => boolean;
@@ -48,7 +58,11 @@ interface BookmarksState {
   addAyahBookmark: (ayah: BookmarkedAyah) => void;
   removeAyahBookmark: (surah: number, ayah: number) => void;
   isAyahBookmarked: (surah: number, ayah: number) => boolean;
+  getAyahBookmark: (surah: number, ayah: number) => BookmarkedAyah | undefined;
   toggleAyahBookmark: (ayah: BookmarkedAyah) => void;
+  moveAyahToFolder: (surah: number, ayah: number, folder: string) => void;
+  createFolder: (folderName: string) => void;
+  deleteFolder: (folderName: string) => void;
   addDuaBookmark: (dua: BookmarkedDua) => void;
   removeDuaBookmark: (id: string) => void;
   isDuaBookmarked: (id: string) => boolean;
@@ -65,24 +79,45 @@ const getInitialBookmarks = () => {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (raw) {
       const parsed = JSON.parse(raw);
+      const loadedAyat: BookmarkedAyah[] = (parsed.ayat || []).map((a: BookmarkedAyah) => ({
+        ...a,
+        folder: a.folder || 'General',
+      }));
+
+      const folderSet = new Set<string>(DEFAULT_AYAH_FOLDERS);
+      if (Array.isArray(parsed.folders)) {
+        parsed.folders.forEach((f: string) => {
+          if (f && typeof f === 'string') folderSet.add(f.trim());
+        });
+      }
+      loadedAyat.forEach((a: BookmarkedAyah) => {
+        if (a.folder) folderSet.add(a.folder.trim());
+      });
+
       return {
         topics: parsed.topics || [],
-        ayat: parsed.ayat || [],
+        ayat: loadedAyat,
         duas: parsed.duas || [],
+        folders: Array.from(folderSet),
       };
     }
   } catch (e) {
     console.warn('Failed to parse bookmarks from localStorage', e);
   }
-  return { topics: [], ayat: [], duas: [] };
+  return { topics: [], ayat: [], duas: [], folders: DEFAULT_AYAH_FOLDERS };
 };
 
 export const useBookmarks = create<BookmarksState>((set, get) => {
   const initial = getInitialBookmarks();
 
-  const persist = (topics: BookmarkedTopic[], ayat: BookmarkedAyah[], duas: BookmarkedDua[]) => {
+  const persist = (
+    topics: BookmarkedTopic[],
+    ayat: BookmarkedAyah[],
+    duas: BookmarkedDua[],
+    folders: string[]
+  ) => {
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify({ topics, ayat, duas }));
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({ topics, ayat, duas, folders }));
     } catch (e) {
       console.warn('Failed to save bookmarks to localStorage', e);
     }
@@ -92,19 +127,20 @@ export const useBookmarks = create<BookmarksState>((set, get) => {
     topics: initial.topics,
     ayat: initial.ayat,
     duas: initial.duas,
+    folders: initial.folders,
 
     addTopicBookmark: (topic) => {
       const current = get().topics;
       if (!current.some((t) => t.slug === topic.slug)) {
         const next = [topic, ...current];
-        persist(next, get().ayat, get().duas);
+        persist(next, get().ayat, get().duas, get().folders);
         set({ topics: next });
       }
     },
 
     removeTopicBookmark: (slug) => {
       const next = get().topics.filter((t) => t.slug !== slug);
-      persist(next, get().ayat, get().duas);
+      persist(next, get().ayat, get().duas, get().folders);
       set({ topics: next });
     },
 
@@ -123,23 +159,41 @@ export const useBookmarks = create<BookmarksState>((set, get) => {
     addAyahBookmark: (ayah) => {
       const current = get().ayat;
       const key = `${ayah.surah}:${ayah.ayah}`;
-      if (!current.some((a) => a.id === key)) {
-        const next = [ayah, ...current];
-        persist(get().topics, next, get().duas);
-        set({ ayat: next });
+      const folderName = (ayah.folder || 'General').trim();
+
+      let updatedFolders = get().folders;
+      if (!updatedFolders.includes(folderName)) {
+        updatedFolders = [...updatedFolders, folderName];
       }
+
+      const existingIndex = current.findIndex((a) => a.id === key);
+      let nextAyat: BookmarkedAyah[];
+      if (existingIndex >= 0) {
+        nextAyat = [...current];
+        nextAyat[existingIndex] = { ...ayah, id: key, folder: folderName };
+      } else {
+        nextAyat = [{ ...ayah, id: key, folder: folderName }, ...current];
+      }
+
+      persist(get().topics, nextAyat, get().duas, updatedFolders);
+      set({ ayat: nextAyat, folders: updatedFolders });
     },
 
     removeAyahBookmark: (surah, ayah) => {
       const key = `${surah}:${ayah}`;
       const next = get().ayat.filter((a) => a.id !== key);
-      persist(get().topics, next, get().duas);
+      persist(get().topics, next, get().duas, get().folders);
       set({ ayat: next });
     },
 
     isAyahBookmarked: (surah, ayah) => {
       const key = `${surah}:${ayah}`;
       return get().ayat.some((a) => a.id === key);
+    },
+
+    getAyahBookmark: (surah, ayah) => {
+      const key = `${surah}:${ayah}`;
+      return get().ayat.find((a) => a.id === key);
     },
 
     toggleAyahBookmark: (ayah) => {
@@ -150,18 +204,48 @@ export const useBookmarks = create<BookmarksState>((set, get) => {
       }
     },
 
+    moveAyahToFolder: (surah, ayah, folder) => {
+      const key = `${surah}:${ayah}`;
+      const targetFolder = (folder || 'General').trim();
+      let updatedFolders = get().folders;
+      if (!updatedFolders.includes(targetFolder)) {
+        updatedFolders = [...updatedFolders, targetFolder];
+      }
+      const next = get().ayat.map((a) => (a.id === key ? { ...a, folder: targetFolder } : a));
+      persist(get().topics, next, get().duas, updatedFolders);
+      set({ ayat: next, folders: updatedFolders });
+    },
+
+    createFolder: (folderName) => {
+      const trimmed = folderName.trim();
+      if (!trimmed) return;
+      if (!get().folders.includes(trimmed)) {
+        const next = [...get().folders, trimmed];
+        persist(get().topics, get().ayat, get().duas, next);
+        set({ folders: next });
+      }
+    },
+
+    deleteFolder: (folderName) => {
+      if (folderName === 'General') return;
+      const nextFolders = get().folders.filter((f) => f !== folderName);
+      const nextAyat = get().ayat.map((a) => (a.folder === folderName ? { ...a, folder: 'General' } : a));
+      persist(get().topics, nextAyat, get().duas, nextFolders);
+      set({ folders: nextFolders, ayat: nextAyat });
+    },
+
     addDuaBookmark: (dua) => {
       const current = get().duas;
       if (!current.some((d) => d.id === dua.id)) {
         const next = [dua, ...current];
-        persist(get().topics, get().ayat, next);
+        persist(get().topics, get().ayat, next, get().folders);
         set({ duas: next });
       }
     },
 
     removeDuaBookmark: (id) => {
       const next = get().duas.filter((d) => d.id !== id);
-      persist(get().topics, get().ayat, next);
+      persist(get().topics, get().ayat, next, get().folders);
       set({ duas: next });
     },
 
@@ -178,12 +262,21 @@ export const useBookmarks = create<BookmarksState>((set, get) => {
     },
 
     clearAllBookmarks: () => {
-      persist([], [], []);
-      set({ topics: [], ayat: [], duas: [] });
+      persist([], [], [], DEFAULT_AYAH_FOLDERS);
+      set({ topics: [], ayat: [], duas: [], folders: DEFAULT_AYAH_FOLDERS });
     },
 
     exportBookmarksJson: () => {
-      return JSON.stringify({ topics: get().topics, ayat: get().ayat, duas: get().duas }, null, 2);
+      return JSON.stringify(
+        {
+          topics: get().topics,
+          ayat: get().ayat,
+          duas: get().duas,
+          folders: get().folders,
+        },
+        null,
+        2
+      );
     },
 
     importBookmarksJson: (jsonStr: string) => {
@@ -191,8 +284,28 @@ export const useBookmarks = create<BookmarksState>((set, get) => {
         const data = JSON.parse(jsonStr);
         if (Array.isArray(data.topics) && Array.isArray(data.ayat)) {
           const importedDuas = Array.isArray(data.duas) ? data.duas : [];
-          persist(data.topics, data.ayat, importedDuas);
-          set({ topics: data.topics, ayat: data.ayat, duas: importedDuas });
+          const folderSet = new Set<string>(DEFAULT_AYAH_FOLDERS);
+          if (Array.isArray(data.folders)) {
+            data.folders.forEach((f: string) => {
+              if (f && typeof f === 'string') folderSet.add(f.trim());
+            });
+          }
+          const loadedAyat: BookmarkedAyah[] = data.ayat.map((a: BookmarkedAyah) => ({
+            ...a,
+            folder: a.folder || 'General',
+          }));
+          loadedAyat.forEach((a) => {
+            if (a.folder) folderSet.add(a.folder);
+          });
+          const importedFolders = Array.from(folderSet);
+
+          persist(data.topics, loadedAyat, importedDuas, importedFolders);
+          set({
+            topics: data.topics,
+            ayat: loadedAyat,
+            duas: importedDuas,
+            folders: importedFolders,
+          });
           return true;
         }
       } catch (e) {

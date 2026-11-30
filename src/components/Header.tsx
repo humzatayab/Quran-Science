@@ -194,9 +194,9 @@ export const Header: React.FC = () => {
 
             <Link
               to="/search"
-              aria-label="Search topics and verses"
+              aria-label="Search topics and verses (Ctrl+K)"
               className="p-2 rounded-lg text-text-mutedLight dark:text-text-mutedDark hover:text-text-light dark:hover:text-text-dark hover:bg-black/5 dark:hover:bg-white/5 transition-colors"
-              title="Search"
+              title="Search (Ctrl+K)"
             >
               <Search className="w-4 h-4" />
             </Link>

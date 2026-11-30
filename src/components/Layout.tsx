@@ -1,5 +1,5 @@
-import React from 'react';
-import { Outlet, Link } from 'react-router-dom';
+import React, { useEffect } from 'react';
+import { Outlet, Link, useNavigate, useLocation } from 'react-router-dom';
 import { Header } from './Header';
 import { BottomNav } from './BottomNav';
 import { useSettings } from '../hooks/useSettings';
@@ -9,6 +9,31 @@ import { APP_CONFIG } from '../config';
 export const Layout: React.FC = () => {
   const { language } = useSettings();
   const isRtl = language === 'ur' || language === 'ar';
+  const navigate = useNavigate();
+  const location = useLocation();
+
+  // Global Ctrl+K / Cmd+K Search Shortcut listener
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      // Trigger on Ctrl+K (Windows/Linux) or Cmd+K (Mac)
+      if ((e.ctrlKey || e.metaKey) && (e.key === 'k' || e.key === 'K')) {
+        e.preventDefault();
+        if (location.pathname !== '/search') {
+          navigate('/search');
+        } else {
+          // If already on /search, select and focus the search bar
+          const input = document.getElementById('search-page-input') as HTMLInputElement | null;
+          if (input) {
+            input.focus();
+            input.select();
+          }
+        }
+      }
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [navigate, location.pathname]);
 
   return (
     <div

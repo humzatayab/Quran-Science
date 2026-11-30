@@ -17,6 +17,7 @@ import { formatAyahWithEndMarker } from '../lib/arabicUtils';
 import { useSettings } from '../hooks/useSettings';
 import { useBookmarks } from '../hooks/useBookmarks';
 import { ShareCardModal } from '../components/ShareCardModal';
+import { AyahFolderModal } from '../components/AyahFolderModal';
 import { ShareCardAyah } from '../lib/shareCard';
 import { ANNOTATION_CONFIGS } from '../lib/linkIndex';
 import defaultKeywords from '../data/search-keywords.json';
@@ -27,10 +28,18 @@ export const QuranSearchResults: React.FC = () => {
   const [searchInput, setSearchInput] = useState(urlQuery ? decodeURIComponent(urlQuery) : '');
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
   const [shareTarget, setShareTarget] = useState<ShareCardAyah | null>(null);
+  const [folderModalAyah, setFolderModalAyah] = useState<{
+    surah: number;
+    ayah: number;
+    surahName: string;
+    arabic: string;
+    translationEn: string;
+    translationUr: string;
+  } | null>(null);
 
   const { arabicFontSize, translationFontSize, showTranslations, showUrdu, showEnglish } =
     useSettings();
-  const { isAyahBookmarked, toggleAyahBookmark } = useBookmarks();
+  const { isAyahBookmarked } = useBookmarks();
 
   const currentQuery = urlQuery ? decodeURIComponent(urlQuery) : '';
 
@@ -306,15 +315,13 @@ export const QuranSearchResults: React.FC = () => {
 
                     <button
                       onClick={() =>
-                        toggleAyahBookmark({
-                          id: key,
+                        setFolderModalAyah({
                           surah: ayah.surah,
                           ayah: ayah.ayah,
                           surahName: ayah.surahMeta.nameEnglish,
                           arabic: ayah.arabic,
                           translationEn: ayah.translationEn,
                           translationUr: ayah.translationUr,
-                          savedAt: Date.now(),
                         })
                       }
                       className={`p-1.5 rounded-lg border text-xs transition-colors ${
@@ -322,7 +329,7 @@ export const QuranSearchResults: React.FC = () => {
                           ? 'bg-brand-gold text-white border-brand-gold'
                           : 'border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:text-brand-gold'
                       }`}
-                      title="Bookmark verse"
+                      title={isSaved ? 'Bookmark Saved' : 'Bookmark verse'}
                     >
                       <Bookmark className={`w-3.5 h-3.5 ${isSaved ? 'fill-current' : ''}`} />
                     </button>
@@ -375,6 +382,15 @@ export const QuranSearchResults: React.FC = () => {
           isOpen={!!shareTarget}
           onClose={() => setShareTarget(null)}
           ayah={shareTarget}
+        />
+      )}
+
+      {/* Ayah Bookmark Folder Modal */}
+      {folderModalAyah && (
+        <AyahFolderModal
+          isOpen={!!folderModalAyah}
+          onClose={() => setFolderModalAyah(null)}
+          ayah={folderModalAyah}
         />
       )}
     </div>

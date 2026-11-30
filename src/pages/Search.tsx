@@ -25,6 +25,7 @@ import { formatAyahWithEndMarker } from '../lib/arabicUtils';
 import { useSettings } from '../hooks/useSettings';
 import { useBookmarks } from '../hooks/useBookmarks';
 import { ShareCardModal } from '../components/ShareCardModal';
+import { AyahFolderModal } from '../components/AyahFolderModal';
 import { ShareCardAyah } from '../lib/shareCard';
 import { ANNOTATION_CONFIGS } from '../lib/linkIndex';
 
@@ -38,9 +39,17 @@ export const Search: React.FC = () => {
   const [activeTab, setActiveTab] = useState<SearchTab>('all');
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
   const [shareTarget, setShareTarget] = useState<ShareCardAyah | null>(null);
+  const [folderModalAyah, setFolderModalAyah] = useState<{
+    surah: number;
+    ayah: number;
+    arabic: string;
+    translationEn: string;
+    translationUr: string;
+    surahName: string;
+  } | null>(null);
 
   const { showUrdu, showEnglish, translationFontSize, arabicFontSize } = useSettings();
-  const { isAyahBookmarked, toggleAyahBookmark, isDuaBookmarked, toggleDuaBookmark } = useBookmarks();
+  const { isAyahBookmarked, isDuaBookmarked, toggleDuaBookmark } = useBookmarks();
 
   // Sync state if URL query changes
   useEffect(() => {
@@ -132,16 +141,13 @@ export const Search: React.FC = () => {
 
   // Bookmark toggle handler
   const handleToggleBookmark = (ayah: SearchAyahResult) => {
-    const key = `${ayah.surah}:${ayah.ayah}`;
-    toggleAyahBookmark({
-      id: key,
+    setFolderModalAyah({
       surah: ayah.surah,
       ayah: ayah.ayah,
       arabic: ayah.arabic,
       translationEn: ayah.translationEn,
       translationUr: ayah.translationUr,
       surahName: `${ayah.surahMeta.nameTransliterated} (${ayah.surahMeta.nameArabic})`,
-      savedAt: Date.now(),
     });
   };
 
@@ -213,6 +219,7 @@ export const Search: React.FC = () => {
             <SearchIcon className="w-5 h-5 text-brand-green dark:text-emerald-400 shrink-0 ml-1" />
 
             <input
+              id="search-page-input"
               type="text"
               value={query}
               onChange={(e) => handleQueryChange(e.target.value)}
@@ -840,6 +847,15 @@ export const Search: React.FC = () => {
           isOpen={!!shareTarget}
           onClose={() => setShareTarget(null)}
           ayah={shareTarget}
+        />
+      )}
+
+      {/* Ayah Folder Modal */}
+      {folderModalAyah && (
+        <AyahFolderModal
+          isOpen={!!folderModalAyah}
+          onClose={() => setFolderModalAyah(null)}
+          ayah={folderModalAyah}
         />
       )}
     </div>

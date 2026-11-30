@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import {
   Bookmark,
@@ -12,6 +12,8 @@ import {
   ChevronRight,
   HeartHandshake,
   ArrowRight,
+  Folder,
+  FolderPlus,
 } from 'lucide-react';
 import { useBookmarks } from '../hooks/useBookmarks';
 import { formatAyahWithEndMarker } from '../lib/arabicUtils';
@@ -19,11 +21,18 @@ import { formatAyahWithEndMarker } from '../lib/arabicUtils';
 export const Bookmarks: React.FC = () => {
   const [activeTab, setActiveTab] = useState<'topics' | 'ayat' | 'duas'>('topics');
   const [copiedId, setCopiedId] = useState<string | null>(null);
+  const [selectedFolder, setSelectedFolder] = useState<string>('all');
+  const [showNewFolderInput, setShowNewFolderInput] = useState(false);
+  const [newFolderName, setNewFolderName] = useState('');
 
   const {
     topics,
     ayat,
     duas = [],
+    folders = [],
+    createFolder,
+    deleteFolder,
+    moveAyahToFolder,
     removeTopicBookmark,
     removeAyahBookmark,
     removeDuaBookmark,
@@ -31,6 +40,21 @@ export const Bookmarks: React.FC = () => {
     exportBookmarksJson,
     importBookmarksJson,
   } = useBookmarks();
+
+  const filteredAyat = useMemo(() => {
+    if (selectedFolder === 'all') return ayat;
+    return ayat.filter((a) => (a.folder || 'General') === selectedFolder);
+  }, [ayat, selectedFolder]);
+
+  const handleCreateFolder = (e: React.FormEvent) => {
+    e.preventDefault();
+    const trimmed = newFolderName.trim();
+    if (!trimmed) return;
+    createFolder(trimmed);
+    setSelectedFolder(trimmed);
+    setNewFolderName('');
+    setShowNewFolderInput(false);
+  };
 
   const handleExport = () => {
     const jsonStr = exportBookmarksJson();
@@ -238,18 +262,156 @@ export const Bookmarks: React.FC = () => {
       {/* Tab: Saved Ayat */}
       {activeTab === 'ayat' && (
         <div className="space-y-4">
-          {ayat.length > 0 ? (
+          {/* Folders Management & Filters */}
+          <div className="p-4 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark space-y-3">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div className="flex items-center gap-2">
+                <Folder className="w-4 h-4 text-brand-gold" />
+                <span className="text-xs font-bold uppercase tracking-wider text-text-light dark:text-text-dark">
+                  Ayat Folders (فولڈرز)
+                </span>
+                <span className="text-xs text-text-mutedLight dark:text-text-mutedDark">
+                  ({folders.length} Folders)
+                </span>
+              </div>
+
+              {!showNewFolderInput && (
+                <button
+                  type="button"
+                  onClick={() => setShowNewFolderInput(true)}
+                  className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-brand-green/10 text-brand-green dark:text-emerald-400 hover:bg-brand-green hover:text-white text-xs font-bold transition-all self-start sm:self-auto"
+                >
+                  <FolderPlus className="w-3.5 h-3.5" />
+                  <span>+ New Folder</span>
+                </button>
+              )}
+            </div>
+
+            {/* Inline New Folder Input */}
+            {showNewFolderInput && (
+              <form onSubmit={handleCreateFolder} className="p-3 rounded-xl bg-brand-green/5 border border-brand-green/20 space-y-2">
+                <label className="text-xs font-medium text-text-light dark:text-text-dark block">
+                  Create New Folder:
+                </label>
+                <div className="flex items-center gap-2">
+                  <input
+                    type="text"
+                    value={newFolderName}
+                    onChange={(e) => setNewFolderName(e.target.value)}
+                    placeholder="e.g. Daily Recitation, Favorites, Memorization..."
+                    className="flex-1 px-3 py-1.5 rounded-lg border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-xs text-text-light dark:text-text-dark focus:outline-none focus:border-brand-green"
+                    autoFocus
+                  />
+                  <button
+                    type="submit"
+                    disabled={!newFolderName.trim()}
+                    className="px-3 py-1.5 rounded-lg bg-brand-green text-white text-xs font-semibold disabled:opacity-40 hover:bg-brand-greenHover transition-colors"
+                  >
+                    Add
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setShowNewFolderInput(false)}
+                    className="px-2 py-1.5 rounded-lg text-xs text-text-mutedLight dark:text-text-mutedDark hover:text-text-light"
+                  >
+                    Cancel
+                  </button>
+                </div>
+              </form>
+            )}
+
+            {/* Folder Filter Chips */}
+            <div className="flex items-center gap-1.5 flex-wrap pt-1">
+              <button
+                onClick={() => setSelectedFolder('all')}
+                className={`px-3 py-1.5 rounded-xl text-xs font-semibold border transition-all flex items-center gap-1.5 ${
+                  selectedFolder === 'all'
+                    ? 'border-brand-green bg-brand-green text-white shadow-xs'
+                    : 'border-border-light dark:border-border-dark bg-surfaceElevated-light dark:bg-surfaceElevated-dark text-text-mutedLight dark:text-text-mutedDark hover:text-text-light'
+                }`}
+              >
+                <span>All Folders</span>
+                <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-black/10 dark:bg-white/10">
+                  {ayat.length}
+                </span>
+              </button>
+
+              {folders.map((folder) => {
+                const isSelected = selectedFolder === folder;
+                const count = ayat.filter((a) => (a.folder || 'General') === folder).length;
+
+                return (
+                  <button
+                    key={folder}
+                    onClick={() => setSelectedFolder(folder)}
+                    className={`px-3 py-1.5 rounded-xl text-xs font-semibold border transition-all flex items-center gap-1.5 ${
+                      isSelected
+                        ? 'border-brand-green bg-brand-green text-white shadow-xs'
+                        : 'border-border-light dark:border-border-dark bg-surfaceElevated-light dark:bg-surfaceElevated-dark text-text-mutedLight dark:text-text-mutedDark hover:text-text-light'
+                    }`}
+                  >
+                    <Folder className="w-3 h-3" />
+                    <span>{folder}</span>
+                    <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-black/10 dark:bg-white/10">
+                      {count}
+                    </span>
+                  </button>
+                );
+              })}
+
+              {/* Delete folder button if custom non-General folder is active */}
+              {selectedFolder !== 'all' && selectedFolder !== 'General' && (
+                <button
+                  onClick={() => {
+                    if (
+                      window.confirm(
+                        `Are you sure you want to delete folder "${selectedFolder}"? Saved verses will be moved to General.`
+                      )
+                    ) {
+                      deleteFolder(selectedFolder);
+                      setSelectedFolder('all');
+                    }
+                  }}
+                  className="px-2.5 py-1.5 rounded-xl border border-rose-200 dark:border-rose-900/40 text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-950/20 text-xs font-semibold transition-colors flex items-center gap-1 ml-auto"
+                  title="Delete this folder"
+                >
+                  <Trash2 className="w-3 h-3" />
+                  <span>Delete Folder</span>
+                </button>
+              )}
+            </div>
+          </div>
+
+          {filteredAyat.length > 0 ? (
             <div className="space-y-4">
-              {ayat.map((item) => (
+              {filteredAyat.map((item) => (
                 <div
                   key={item.id}
                   className="p-5 sm:p-6 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark space-y-4 shadow-sm"
                 >
-                  <div className="flex items-center justify-between pb-3 border-b border-border-light dark:border-border-dark gap-2">
-                    <div className="flex items-center gap-2">
+                  <div className="flex items-center justify-between pb-3 border-b border-border-light dark:border-border-dark gap-2 flex-wrap">
+                    <div className="flex items-center gap-2 flex-wrap">
                       <span className="px-2.5 py-1 rounded-lg bg-brand-green/10 text-brand-green dark:text-emerald-400 text-xs font-mono font-bold">
                         Surah {item.surah}:{item.ayah} ({item.surahName})
                       </span>
+
+                      {/* Folder Dropdown Switcher */}
+                      <div className="flex items-center gap-1.5">
+                        <Folder className="w-3.5 h-3.5 text-brand-gold" />
+                        <select
+                          value={item.folder || 'General'}
+                          onChange={(e) => moveAyahToFolder(item.surah, item.ayah, e.target.value)}
+                          className="px-2 py-0.5 rounded-lg border border-border-light dark:border-border-dark bg-surfaceElevated-light dark:bg-surfaceElevated-dark text-xs font-semibold text-brand-green dark:text-emerald-400 focus:outline-none focus:border-brand-green"
+                          title="Change folder"
+                        >
+                          {folders.map((f) => (
+                            <option key={f} value={f}>
+                              {f}
+                            </option>
+                          ))}
+                        </select>
+                      </div>
+
                       {item.topicTitle && item.topicSlug && (
                         <Link
                           to={`/topics/${item.topicSlug}`}
@@ -262,6 +424,15 @@ export const Bookmarks: React.FC = () => {
                     </div>
 
                     <div className="flex items-center gap-1.5">
+                      <Link
+                        to={`/quran/${item.surah}/${item.ayah}`}
+                        className="p-1.5 rounded-lg border border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:text-brand-green hover:border-brand-green text-xs font-medium flex items-center gap-1 transition-all"
+                        title="Read in Quran Explorer"
+                      >
+                        <BookOpen className="w-4 h-4" />
+                        <span className="hidden sm:inline text-[11px]">Quran</span>
+                      </Link>
+
                       <button
                         onClick={() => handleCopyAyah(item.id, item.arabic, item.translationEn, item.translationUr, `${item.surah}:${item.ayah}`)}
                         className={`p-1.5 rounded-lg border text-xs font-medium transition-all ${
@@ -319,6 +490,26 @@ export const Bookmarks: React.FC = () => {
                 </div>
               ))}
             </div>
+          ) : ayat.length > 0 ? (
+            <div className="p-8 sm:p-12 text-center rounded-2xl border border-dashed border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark space-y-3">
+              <div className="w-12 h-12 rounded-full bg-brand-gold/10 text-brand-gold mx-auto flex items-center justify-center">
+                <Folder className="w-6 h-6" />
+              </div>
+              <h3 className="text-base font-bold text-text-light dark:text-text-dark">
+                No Verses in "{selectedFolder}" Folder
+              </h3>
+              <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark max-w-sm mx-auto">
+                You haven't saved any verses into this folder yet. Select a verse and choose "{selectedFolder}" to organize it here.
+              </p>
+              <div className="pt-2">
+                <button
+                  onClick={() => setSelectedFolder('all')}
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-green text-white text-xs font-semibold shadow-sm"
+                >
+                  <span>View All Saved Verses</span>
+                </button>
+              </div>
+            </div>
           ) : (
             <div className="p-8 sm:p-12 text-center rounded-2xl border border-dashed border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark space-y-3">
               <div className="w-12 h-12 rounded-full bg-brand-green/10 text-brand-green dark:text-emerald-400 mx-auto flex items-center justify-center">
@@ -328,7 +519,7 @@ export const Bookmarks: React.FC = () => {
                 No Quranic Verses Saved Yet
               </h3>
               <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark max-w-sm mx-auto">
-                While reviewing Ayat in any scientific topic or the Quran Browser, click the bookmark icon on any card to save it here.
+                While reviewing Ayat in any scientific topic or the Quran Browser, click the bookmark icon on any card to save it into a folder.
               </p>
               <div className="pt-2">
                 <Link
