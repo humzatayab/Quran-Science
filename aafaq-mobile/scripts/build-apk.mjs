@@ -96,13 +96,13 @@ if (fs.existsSync(bundlePath)) {
   console.log('Cleaned previous index.android.bundle from src/main/assets');
 }
 
-// Step 5: Run Gradle assembleRelease with --no-daemon for 100% Standalone Offline Release APK
+// Step 5: Run Gradle clean assembleRelease with --no-daemon for 100% Standalone Offline Release APK
 const gradleBat = 'X:/.gradle/wrapper/dists/gradle-9.4.1-bin/arn2x92ynaizyzdaamcbpbhtj/gradle-9.4.1/bin/gradle.bat';
 const gradleUserHome = 'X:/.gradle';
 const sdkDir = 'X:/android-sdk';
 
-console.log('\n--- Step 5: Running Gradle assembleRelease (Standalone Offline, --no-daemon) ---');
-const gradleArgs = ['assembleRelease', '--no-daemon'];
+console.log('\n--- Step 5: Running Gradle clean assembleRelease (Standalone Offline, --no-daemon) ---');
+const gradleArgs = ['clean', 'assembleRelease', '--no-daemon'];
 
 const child = cp.spawn(gradleBat, gradleArgs, {
   cwd: 'X:/android',
@@ -138,12 +138,19 @@ child.on('exit', (code) => {
 
   const destMobileApk = path.join(mobileRoot, 'aafaq.apk');
   const destWorkspaceApk = path.join(workspaceRoot, 'aafaq.apk');
+  const destPublicApk = path.join(workspaceRoot, 'public', 'aafaq.apk');
+  const destDistApk = path.join(workspaceRoot, 'dist', 'aafaq.apk');
 
   fs.copyFileSync(generatedApk, destMobileApk);
   fs.copyFileSync(generatedApk, destWorkspaceApk);
+  fs.copyFileSync(generatedApk, destPublicApk);
+  if (fs.existsSync(path.join(workspaceRoot, 'dist'))) {
+    fs.copyFileSync(generatedApk, destDistApk);
+  }
 
   console.log('Copied APK to:', destMobileApk);
   console.log('Copied APK to workspace root:', destWorkspaceApk);
+  console.log('Copied APK to web public:', destPublicApk);
   console.log(`\n>>> FINAL STANDALONE OFFLINE APK READY: ${destWorkspaceApk} (${sizeMb} MB) <<<`);
 
   process.exit(0);

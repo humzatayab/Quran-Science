@@ -250,6 +250,7 @@ export const Header: React.FC = () => {
             <a
               href="/aafaq.apk"
               download="aafaq.apk"
+              onClick={handleDownloadApk}
               className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-brand-green text-white text-xs font-bold shadow-sm"
             >
               <Smartphone className="w-4 h-4" />

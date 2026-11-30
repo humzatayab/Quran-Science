@@ -2,10 +2,72 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 import path from 'path';
+import fs from 'fs';
 
 export default defineConfig({
   plugins: [
     react(),
+    {
+      name: 'serve-apk-attachment',
+      configureServer(server) {
+        server.middlewares.use((req, res, next) => {
+          const rawUrl = req.url ? req.url.split('?')[0] : '';
+          if (rawUrl === '/aafaq.apk' || rawUrl === '/public/aafaq.apk') {
+            const apkPath = path.resolve(__dirname, 'public/aafaq.apk');
+            if (fs.existsSync(apkPath)) {
+              const stat = fs.statSync(apkPath);
+              if (req.method === 'HEAD') {
+                res.writeHead(200, {
+                  'Content-Type': 'application/vnd.android.package-archive',
+                  'Content-Disposition': 'attachment; filename="aafaq.apk"',
+                  'Content-Length': stat.size,
+                });
+                res.end();
+                return;
+              }
+              res.writeHead(200, {
+                'Content-Type': 'application/vnd.android.package-archive',
+                'Content-Disposition': 'attachment; filename="aafaq.apk"',
+                'Content-Length': stat.size,
+                'Cache-Control': 'no-cache, no-store, must-revalidate',
+              });
+              fs.createReadStream(apkPath).pipe(res);
+              return;
+            }
+          }
+          next();
+        });
+      },
+      configurePreviewServer(server) {
+        server.middlewares.use((req, res, next) => {
+          const rawUrl = req.url ? req.url.split('?')[0] : '';
+          if (rawUrl === '/aafaq.apk' || rawUrl === '/public/aafaq.apk') {
+            const apkPath = path.resolve(__dirname, 'dist/aafaq.apk');
+            if (fs.existsSync(apkPath)) {
+              const stat = fs.statSync(apkPath);
+              if (req.method === 'HEAD') {
+                res.writeHead(200, {
+                  'Content-Type': 'application/vnd.android.package-archive',
+                  'Content-Disposition': 'attachment; filename="aafaq.apk"',
+                  'Content-Length': stat.size,
+                });
+                res.end();
+                return;
+              }
+              res.writeHead(200, {
+                'Content-Type': 'application/vnd.android.package-archive',
+                'Content-Disposition': 'attachment; filename="aafaq.apk"',
+                'Content-Length': stat.size,
+                'Cache-Control': 'no-cache, no-store, must-revalidate',
+              });
+              fs.createReadStream(apkPath).pipe(res);
+              return;
+            }
+          }
+          next();
+        });
+      },
+    },
     VitePWA({
       registerType: 'autoUpdate',
       includeAssets: [
@@ -48,6 +110,13 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,ico,png,svg,woff2,json}'],
         maximumFileSizeToCacheInBytes: 15 * 1024 * 1024, // 15MB to precache all fonts and full Quran data
         navigateFallback: 'index.html',
+        navigateFallbackDenylist: [/aafaq\.apk/i, /\.apk/i],
+        runtimeCaching: [
+          {
+            urlPattern: /.*\.apk(\?.*)?$/i,
+            handler: 'NetworkOnly',
+          },
+        ],
         cleanupOutdatedCaches: true,
       },
     }),
