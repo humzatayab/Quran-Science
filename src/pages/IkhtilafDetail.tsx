@@ -77,23 +77,23 @@ export const IkhtilafDetail: React.FC = () => {
   };
 
   return (
-    <div className="max-w-4xl mx-auto space-y-6 pb-14">
+    <div className="max-w-5xl mx-auto space-y-5 sm:space-y-6 pb-14">
       {/* Top Breadcrumb & Controls */}
-      <div className="flex flex-wrap items-center justify-between gap-3">
+      <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
         <Link
           to="/ikhtilaf"
-          className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-text-mutedLight dark:text-text-mutedDark hover:text-brand-green dark:hover:text-emerald-400 transition-colors"
+          className="self-start inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-text-mutedLight dark:text-text-mutedDark hover:text-brand-green dark:hover:text-emerald-400 transition-colors"
         >
           <ArrowLeft className="w-4 h-4" />
           <span>All Ikhtilafi Masail</span>
         </Link>
 
-        <div className="flex flex-wrap items-center gap-2.5">
+        <div className="flex flex-col xs:flex-row sm:flex-row items-stretch xs:items-center gap-2">
           {/* View All vs Step-by-Step Toggle */}
           <button
             type="button"
             onClick={() => setViewAll(!viewAll)}
-            className={`h-9 inline-flex items-center gap-1.5 px-3.5 rounded-full text-xs font-bold border transition-all ${
+            className={`h-9 inline-flex items-center justify-center gap-1.5 px-3.5 rounded-full text-xs font-bold border transition-all whitespace-nowrap ${
               viewAll
                 ? 'bg-brand-green/15 text-brand-green dark:text-emerald-400 border-brand-green/30 shadow-xs'
                 : 'bg-surface-light dark:bg-surface-dark border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:border-brand-green/40 hover:text-text-light dark:hover:text-text-dark'
@@ -104,14 +104,14 @@ export const IkhtilafDetail: React.FC = () => {
           </button>
 
           {/* Language Mode Switcher */}
-          <div className="inline-flex items-center gap-1 rounded-full border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark p-1 shadow-xs">
-            <span className="pl-2 pr-0.5 text-text-mutedLight dark:text-text-mutedDark flex items-center">
+          <div className="inline-flex items-center justify-between sm:justify-start gap-1 rounded-full border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark p-1 shadow-xs">
+            <span className="hidden sm:flex pl-2 pr-0.5 text-text-mutedLight dark:text-text-mutedDark items-center">
               <Globe className="w-3.5 h-3.5" />
             </span>
             <button
               type="button"
               onClick={() => setLangMode('roman')}
-              className={`h-7 px-3 rounded-full text-xs font-bold flex items-center justify-center transition-all ${
+              className={`flex-1 sm:flex-none h-7 px-2.5 sm:px-3 rounded-full text-[11px] sm:text-xs font-bold flex items-center justify-center whitespace-nowrap transition-all ${
                 langMode === 'roman'
                   ? 'bg-brand-green text-white shadow-xs'
                   : 'text-text-mutedLight dark:text-text-mutedDark hover:text-text-light dark:hover:text-text-dark hover:bg-black/5 dark:hover:bg-white/5'
@@ -122,7 +122,7 @@ export const IkhtilafDetail: React.FC = () => {
             <button
               type="button"
               onClick={() => setLangMode('en')}
-              className={`h-7 px-3 rounded-full text-xs font-bold flex items-center justify-center transition-all ${
+              className={`flex-1 sm:flex-none h-7 px-2.5 sm:px-3 rounded-full text-[11px] sm:text-xs font-bold flex items-center justify-center whitespace-nowrap transition-all ${
                 langMode === 'en'
                   ? 'bg-brand-green text-white shadow-xs'
                   : 'text-text-mutedLight dark:text-text-mutedDark hover:text-text-light dark:hover:text-text-dark hover:bg-black/5 dark:hover:bg-white/5'
@@ -133,7 +133,7 @@ export const IkhtilafDetail: React.FC = () => {
             <button
               type="button"
               onClick={() => setLangMode('ur')}
-              className={`h-7 px-3.5 rounded-full text-xs font-bold flex items-center justify-center transition-all ${
+              className={`flex-1 sm:flex-none h-7 px-3 sm:px-3.5 rounded-full text-[11px] sm:text-xs font-bold flex items-center justify-center whitespace-nowrap transition-all ${
                 langMode === 'ur'
                   ? 'bg-brand-green text-white shadow-xs'
                   : 'text-text-mutedLight dark:text-text-mutedDark hover:text-text-light dark:hover:text-text-dark hover:bg-black/5 dark:hover:bg-white/5'
@@ -146,7 +146,7 @@ export const IkhtilafDetail: React.FC = () => {
       </div>
 
       {/* Hero Title Card */}
-      <div className="rounded-3xl border border-border-light dark:border-border-dark sepia:border-border-sepia bg-surface-light dark:bg-surface-dark sepia:bg-surface-sepia p-6 sm:p-8 shadow-sm space-y-3">
+      <div className="rounded-2xl sm:rounded-3xl border border-border-light dark:border-border-dark sepia:border-border-sepia bg-surface-light dark:bg-surface-dark sepia:bg-surface-sepia p-4 sm:p-8 shadow-sm space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-gold/15 text-amber-800 dark:text-amber-300 text-xs font-bold">
             <Scale className="w-3.5 h-3.5" />
@@ -177,9 +177,9 @@ export const IkhtilafDetail: React.FC = () => {
         </p>
       </div>
 
-      {/* Interactive 5-Step Progress Bar */}
+      {/* Interactive 5-Step Progress Bar (Horizontal Swipe on Mobile, 5-Col Grid on Desktop) */}
       {!viewAll && (
-        <div className="grid grid-cols-2 sm:grid-cols-5 gap-2">
+        <div className="flex overflow-x-auto pb-1.5 gap-2 snap-x sm:grid sm:grid-cols-5 sm:overflow-visible sm:pb-0">
           {STEPS.map((s) => {
             const isActive = activeStep === s.num;
             const isDone = activeStep > s.num;
@@ -188,7 +188,7 @@ export const IkhtilafDetail: React.FC = () => {
                 key={s.num}
                 type="button"
                 onClick={() => setActiveStep(s.num)}
-                className={`text-left p-3 rounded-2xl border transition-all ${
+                className={`min-w-[138px] sm:min-w-0 shrink-0 snap-start text-left p-3 rounded-2xl border transition-all ${
                   isActive
                     ? 'bg-brand-green text-white border-brand-green shadow-md'
                     : isDone
@@ -210,16 +210,16 @@ export const IkhtilafDetail: React.FC = () => {
 
       {/* ================= STEP 1: WHAT IS IT & WHO PRACTICES IT ================= */}
       {showStep(1) && (
-        <section className="rounded-3xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark p-6 sm:p-8 space-y-6 shadow-sm">
+        <section className="rounded-2xl sm:rounded-3xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark p-4 sm:p-8 space-y-5 sm:space-y-6 shadow-sm">
           <div className="flex items-center gap-3 pb-3 border-b border-border-light dark:border-border-dark">
-            <div className="w-9 h-9 rounded-xl bg-brand-green/15 text-brand-green dark:text-emerald-400 flex items-center justify-center font-bold text-sm">
+            <div className="w-9 h-9 rounded-xl bg-brand-green/15 text-brand-green dark:text-emerald-400 flex items-center justify-center font-bold text-sm shrink-0">
               1
             </div>
             <div>
-              <h2 className="text-lg sm:text-xl font-bold text-text-light dark:text-text-dark">
+              <h2 className="text-base sm:text-xl font-bold text-text-light dark:text-text-dark">
                 {langMode === 'en'
-                  ? 'What is Rafa-ul-Yadain & Who Practices It?'
-                  : 'Rafa-ul-Yadain Kya Hai aur Kaun Karta Hai?'}
+                  ? 'What Is This Issue & Who Practices It?'
+                  : 'Masla Kya Hai aur Kaun Karta Hai?'}
               </h2>
               <p className="text-xs text-text-mutedLight dark:text-text-mutedDark">
                 Step 1 — Definition &amp; Schools of Thought
@@ -228,7 +228,7 @@ export const IkhtilafDetail: React.FC = () => {
           </div>
 
           {/* Definition */}
-          <div className="rounded-2xl bg-surfaceElevated-light dark:bg-surfaceElevated-dark p-5 border border-border-light/60 dark:border-border-dark/60 space-y-3">
+          <div className="rounded-2xl bg-surfaceElevated-light dark:bg-surfaceElevated-dark p-4 sm:p-5 border border-border-light/60 dark:border-border-dark/60 space-y-3">
             <p
               className={`text-sm sm:text-base text-text-light dark:text-text-dark leading-relaxed ${
                 langMode === 'ur' ? 'font-urdu text-right text-lg leading-loose' : ''
@@ -244,8 +244,8 @@ export const IkhtilafDetail: React.FC = () => {
 
             <div className="pt-2">
               <div className="text-xs font-bold uppercase tracking-wider text-brand-green dark:text-emerald-400 mb-2 flex items-center gap-1.5">
-                <ListChecks className="w-4 h-4" />
-                <span>4 Positions in Salah (Namaz ke 4 Maqamat):</span>
+                <ListChecks className="w-4 h-4 shrink-0" />
+                <span>Key Points (Aham Nukat):</span>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                 {topic.step1.whenPerformed.map((item, idx) => (
@@ -276,7 +276,7 @@ export const IkhtilafDetail: React.FC = () => {
                   key={g.group}
                   className="rounded-2xl border border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark p-4 space-y-2"
                 >
-                  <div className="flex items-start justify-between gap-2">
+                  <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-2">
                     <div>
                       <div className="text-sm font-bold text-text-light dark:text-text-dark">
                         {g.group}
@@ -286,7 +286,7 @@ export const IkhtilafDetail: React.FC = () => {
                       </div>
                     </div>
                     <span
-                      className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-bold shrink-0 ${
+                      className={`self-start inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-bold shrink-0 ${
                         g.status === 'practice'
                           ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300'
                           : g.status === 'omit'
@@ -325,13 +325,13 @@ export const IkhtilafDetail: React.FC = () => {
 
       {/* ================= STEP 2: BOTH SIDES' ARGUMENTS ================= */}
       {showStep(2) && (
-        <section className="rounded-3xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark p-6 sm:p-8 space-y-6 shadow-sm">
+        <section className="rounded-2xl sm:rounded-3xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark p-4 sm:p-8 space-y-5 sm:space-y-6 shadow-sm">
           <div className="flex items-center gap-3 pb-3 border-b border-border-light dark:border-border-dark">
-            <div className="w-9 h-9 rounded-xl bg-blue-500/15 text-blue-600 dark:text-blue-400 flex items-center justify-center font-bold text-sm">
+            <div className="w-9 h-9 rounded-xl bg-blue-500/15 text-blue-600 dark:text-blue-400 flex items-center justify-center font-bold text-sm shrink-0">
               2
             </div>
             <div>
-              <h2 className="text-lg sm:text-xl font-bold text-text-light dark:text-text-dark">
+              <h2 className="text-base sm:text-xl font-bold text-text-light dark:text-text-dark">
                 {langMode === 'en'
                   ? 'Why Do Some Omit It & Why Do Others Practice It?'
                   : 'Log Kyun Nahi Karte aur Jo Karte Hain Woh Kyun Karte Hain?'}
@@ -432,13 +432,13 @@ export const IkhtilafDetail: React.FC = () => {
 
       {/* ================= STEP 3: YOUTUBE VIDEO CLIPS ================= */}
       {showStep(3) && (
-        <section className="rounded-3xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark p-6 sm:p-8 space-y-6 shadow-sm">
+        <section className="rounded-2xl sm:rounded-3xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark p-4 sm:p-8 space-y-5 sm:space-y-6 shadow-sm">
           <div className="flex items-center gap-3 pb-3 border-b border-border-light dark:border-border-dark">
-            <div className="w-9 h-9 rounded-xl bg-rose-500/15 text-rose-600 dark:text-rose-400 flex items-center justify-center font-bold text-sm">
+            <div className="w-9 h-9 rounded-xl bg-rose-500/15 text-rose-600 dark:text-rose-400 flex items-center justify-center font-bold text-sm shrink-0">
               3
             </div>
             <div>
-              <h2 className="text-lg sm:text-xl font-bold text-text-light dark:text-text-dark">
+              <h2 className="text-base sm:text-xl font-bold text-text-light dark:text-text-dark">
                 {langMode === 'en'
                   ? 'Scholarly Video Explanations (YouTube)'
                   : 'Ulama ke Video Clips & Bayanat (YouTube)'}
@@ -453,8 +453,28 @@ export const IkhtilafDetail: React.FC = () => {
             {langMode === 'en' ? topic.step3.introEn : topic.step3.introRomanUr}
           </p>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-            {topic.step3.videos.map((vid) => (
+          {topic.step3.videos.length === 0 ? (
+            <div className="rounded-2xl border border-dashed border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark p-6 text-center space-y-3">
+              <Youtube className="w-8 h-8 text-rose-500/50 mx-auto" />
+              <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark">
+                {langMode === 'en'
+                  ? 'No video clip is attached for this topic yet. Proceed directly to Step 4 for full Sahih Hadith proofs.'
+                  : 'Is topic ke liye filhaal video clip attach nahi hai — seedha Step 4 mein mukammal Sahih Ahadees ke dalail parhein.'}
+              </p>
+              {!viewAll && (
+                <button
+                  type="button"
+                  onClick={() => setActiveStep(4)}
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-green text-white text-xs font-bold"
+                >
+                  <span>Go to Step 4 (Quran &amp; Hadith)</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </button>
+              )}
+            </div>
+          ) : (
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              {topic.step3.videos.map((vid) => (
               <a
                 key={vid.id}
                 href={vid.youtubeUrl}
@@ -506,18 +526,19 @@ export const IkhtilafDetail: React.FC = () => {
               </a>
             ))}
           </div>
+          )}
         </section>
       )}
 
       {/* ================= STEP 4: QURAN & SAHIH HADITH VERIFICATION ================= */}
       {showStep(4) && (
-        <section className="rounded-3xl border border-brand-green/30 bg-surface-light dark:bg-surface-dark p-6 sm:p-8 space-y-6 shadow-sm">
+        <section className="rounded-2xl sm:rounded-3xl border border-brand-green/30 bg-surface-light dark:bg-surface-dark p-4 sm:p-8 space-y-5 sm:space-y-6 shadow-sm">
           <div className="flex items-center gap-3 pb-3 border-b border-border-light dark:border-border-dark">
-            <div className="w-9 h-9 rounded-xl bg-brand-green text-white flex items-center justify-center font-bold text-sm">
+            <div className="w-9 h-9 rounded-xl bg-brand-green text-white flex items-center justify-center font-bold text-sm shrink-0">
               4
             </div>
             <div>
-              <h2 className="text-lg sm:text-xl font-bold text-text-light dark:text-text-dark">
+              <h2 className="text-base sm:text-xl font-bold text-text-light dark:text-text-dark">
                 {langMode === 'en'
                   ? 'Verified Stance from Quran & Sahih Hadith'
                   : 'Quran aur Sahih Hadith Se Saboot (Hamara Mauqaf)'}
@@ -651,13 +672,13 @@ export const IkhtilafDetail: React.FC = () => {
 
       {/* ================= STEP 5: SUMMARY & MAJOR SCHOLARS ================= */}
       {showStep(5) && (
-        <section className="rounded-3xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark p-6 sm:p-8 space-y-6 shadow-sm">
+        <section className="rounded-2xl sm:rounded-3xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark p-4 sm:p-8 space-y-5 sm:space-y-6 shadow-sm">
           <div className="flex items-center gap-3 pb-3 border-b border-border-light dark:border-border-dark">
-            <div className="w-9 h-9 rounded-xl bg-brand-gold/20 text-amber-800 dark:text-amber-300 flex items-center justify-center font-bold text-sm">
+            <div className="w-9 h-9 rounded-xl bg-brand-gold/20 text-amber-800 dark:text-amber-300 flex items-center justify-center font-bold text-sm shrink-0">
               5
             </div>
             <div>
-              <h2 className="text-lg sm:text-xl font-bold text-text-light dark:text-text-dark">
+              <h2 className="text-base sm:text-xl font-bold text-text-light dark:text-text-dark">
                 {langMode === 'en'
                   ? 'Final Summary & What Major Scholars Said'
                   : 'Aakhri Summary & Bare Ulama ne Kya Farmaya'}

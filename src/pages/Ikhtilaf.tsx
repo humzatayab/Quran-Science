@@ -11,26 +11,26 @@ export const Ikhtilaf: React.FC = () => {
   );
 
   return (
-    <div className="max-w-5xl mx-auto space-y-8 pb-12">
+    <div className="max-w-7xl mx-auto space-y-6 sm:space-y-8 pb-12">
       {/* Header Banner */}
-      <div className="relative overflow-hidden rounded-3xl border border-border-light dark:border-border-dark sepia:border-border-sepia bg-surface-light dark:bg-surface-dark sepia:bg-surface-sepia p-6 sm:p-10 shadow-sm">
+      <div className="relative overflow-hidden rounded-2xl sm:rounded-3xl border border-border-light dark:border-border-dark sepia:border-border-sepia bg-surface-light dark:bg-surface-dark sepia:bg-surface-sepia p-4 sm:p-10 shadow-sm">
         <div className="absolute -top-24 -right-24 w-64 h-64 bg-brand-green/10 rounded-full blur-3xl pointer-events-none" />
         <div className="relative space-y-4">
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-green/10 dark:bg-emerald-500/15 text-brand-green dark:text-emerald-400 text-xs font-bold border border-brand-green/20">
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+            <span className="self-start inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-green/10 dark:bg-emerald-500/15 text-brand-green dark:text-emerald-400 text-xs font-bold border border-brand-green/20">
               <Scale className="w-3.5 h-3.5" />
               <span>Ikhtilafi Masail &amp; Tahqeeq</span>
             </span>
 
             {/* Quick Script View Switcher */}
-            <div className="inline-flex items-center gap-1 rounded-full border border-border-light dark:border-border-dark bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm p-1 shadow-xs">
-              <span className="pl-2.5 pr-1 text-text-mutedLight dark:text-text-mutedDark flex items-center">
+            <div className="w-full sm:w-auto inline-flex items-center justify-between sm:justify-start gap-1 rounded-full border border-border-light dark:border-border-dark bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm p-1 shadow-xs">
+              <span className="hidden xs:flex pl-2 pr-1 text-text-mutedLight dark:text-text-mutedDark items-center">
                 <Globe className="w-3.5 h-3.5" />
               </span>
               <button
                 type="button"
                 onClick={() => setSelectedLangView('roman')}
-                className={`h-8 px-3.5 rounded-full text-xs font-bold flex items-center justify-center transition-all ${
+                className={`flex-1 sm:flex-none h-8 px-2.5 sm:px-3.5 rounded-full text-[11px] sm:text-xs font-bold flex items-center justify-center whitespace-nowrap transition-all ${
                   selectedLangView === 'roman'
                     ? 'bg-brand-green text-white shadow-sm'
                     : 'text-text-mutedLight dark:text-text-mutedDark hover:text-text-light dark:hover:text-text-dark hover:bg-black/5 dark:hover:bg-white/5'
@@ -41,7 +41,7 @@ export const Ikhtilaf: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setSelectedLangView('en')}
-                className={`h-8 px-3.5 rounded-full text-xs font-bold flex items-center justify-center transition-all ${
+                className={`flex-1 sm:flex-none h-8 px-2.5 sm:px-3.5 rounded-full text-[11px] sm:text-xs font-bold flex items-center justify-center whitespace-nowrap transition-all ${
                   selectedLangView === 'en'
                     ? 'bg-brand-green text-white shadow-sm'
                     : 'text-text-mutedLight dark:text-text-mutedDark hover:text-text-light dark:hover:text-text-dark hover:bg-black/5 dark:hover:bg-white/5'
@@ -52,7 +52,7 @@ export const Ikhtilaf: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setSelectedLangView('ur')}
-                className={`h-8 px-4 rounded-full text-xs font-bold flex items-center justify-center transition-all ${
+                className={`flex-1 sm:flex-none h-8 px-3 sm:px-4 rounded-full text-[11px] sm:text-xs font-bold flex items-center justify-center whitespace-nowrap transition-all ${
                   selectedLangView === 'ur'
                     ? 'bg-brand-green text-white shadow-sm'
                     : 'text-text-mutedLight dark:text-text-mutedDark hover:text-text-light dark:hover:text-text-dark hover:bg-black/5 dark:hover:bg-white/5'
@@ -89,27 +89,27 @@ export const Ikhtilaf: React.FC = () => {
           </div>
 
           {/* 5-Step Flow Preview Pills */}
-          <div className="flex flex-wrap items-center gap-2 pt-2 text-[11px] font-semibold text-text-mutedLight dark:text-text-mutedDark">
+          <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 pt-2 text-[11px] font-semibold text-text-mutedLight dark:text-text-mutedDark">
             <span className="px-2.5 py-1 rounded-lg bg-black/5 dark:bg-white/5">1. Ta'aruf &amp; Masalik</span>
-            <span>→</span>
+            <span className="hidden sm:inline">→</span>
             <span className="px-2.5 py-1 rounded-lg bg-black/5 dark:bg-white/5">2. Dono Taraf Ke Dalail</span>
-            <span>→</span>
+            <span className="hidden sm:inline">→</span>
             <span className="px-2.5 py-1 rounded-lg bg-black/5 dark:bg-white/5">3. Video Clips</span>
-            <span>→</span>
+            <span className="hidden sm:inline">→</span>
             <span className="px-2.5 py-1 rounded-lg bg-black/5 dark:bg-white/5">4. Quran &amp; Sahih Hadith</span>
-            <span>→</span>
+            <span className="hidden sm:inline">→</span>
             <span className="px-2.5 py-1 rounded-lg bg-brand-green/10 text-brand-green dark:text-emerald-400">5. Summary &amp; Ulama Verdict</span>
           </div>
         </div>
       </div>
 
-      {/* Topic Cards Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+      {/* Topic Cards Grid (3 Cards Per Row on Desktop) */}
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
         {IKHTILAF_TOPICS.map((topic) => (
           <Link
             key={topic.slug}
             to={`/ikhtilaf/${topic.slug}`}
-            className="group relative flex flex-col justify-between rounded-3xl border border-border-light dark:border-border-dark sepia:border-border-sepia bg-surface-light dark:bg-surface-dark sepia:bg-surface-sepia p-6 sm:p-7 hover:border-brand-green/50 dark:hover:border-emerald-500/50 hover:shadow-xl transition-all duration-200"
+            className="group relative flex flex-col justify-between rounded-2xl sm:rounded-3xl border border-border-light dark:border-border-dark sepia:border-border-sepia bg-surface-light dark:bg-surface-dark sepia:bg-surface-sepia p-5 sm:p-6 hover:border-brand-green/50 dark:hover:border-emerald-500/50 hover:shadow-xl transition-all duration-200"
           >
             <div className="space-y-4">
               <div className="flex items-center justify-between gap-2">
@@ -168,19 +168,26 @@ export const Ikhtilaf: React.FC = () => {
             </div>
           </Link>
         ))}
+      </div>
 
-        {/* Coming Soon Card */}
-        <div className="rounded-3xl border border-dashed border-border-light dark:border-border-dark bg-surfaceElevated-light/40 dark:bg-surfaceElevated-dark/40 p-6 sm:p-7 flex flex-col justify-center items-center text-center space-y-3 min-h-[260px]">
-          <div className="w-12 h-12 rounded-2xl bg-brand-green/10 text-brand-green dark:text-emerald-400 flex items-center justify-center">
-            <Sparkles className="w-6 h-6" />
+      {/* Coming Soon Footer Strip */}
+      <div className="rounded-2xl border border-dashed border-border-light dark:border-border-dark bg-surfaceElevated-light/40 dark:bg-surfaceElevated-dark/40 p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="flex items-center gap-3">
+          <div className="w-10 h-10 rounded-xl bg-brand-green/10 text-brand-green dark:text-emerald-400 flex items-center justify-center shrink-0">
+            <Sparkles className="w-5 h-5" />
           </div>
-          <h3 className="text-lg font-bold text-text-light dark:text-text-dark">
-            Mazeed Topics Jald Aa Rahe Hain
-          </h3>
-          <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark max-w-xs leading-relaxed">
-            Ameen bil-Jahr, Qira’at Khalaf al-Imam, Taraweeh ki Rakaat, aur deegar fiqhi masail jald is section mein shamil kiye jayenge.
-          </p>
+          <div>
+            <h3 className="text-sm font-bold text-text-light dark:text-text-dark">
+              Mazeed Ikhtilafi Masail Jald Add Honge
+            </h3>
+            <p className="text-xs text-text-mutedLight dark:text-text-mutedDark">
+              Agar aap kisi aur maslay par 5-step tahqeeq chahte hain to humein batayein — woh bhi isi tarah Quran o Sahih Hadith se shamil kiya jayega.
+            </p>
+          </div>
         </div>
+        <span className="text-xs font-mono font-bold px-3 py-1 rounded-full bg-brand-green/10 text-brand-green dark:text-emerald-400 shrink-0">
+          {IKHTILAF_TOPICS.length} Active Studies
+        </span>
       </div>
     </div>
   );
