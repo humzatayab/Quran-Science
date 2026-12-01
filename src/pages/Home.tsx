@@ -23,8 +23,10 @@ import {
   Dna,
   TreePine,
   Scale,
+  Calendar,
+  HeartHandshake,
 } from 'lucide-react';
-import { getAllTopics, getCategories, getLearningPaths } from '../lib/dataLoader';
+import { getAllTopics, getCategories, getLearningPaths, getAllDuas } from '../lib/dataLoader';
 import { TopicCard } from '../components/TopicCard';
 import { getCategoryImage } from '../lib/categoryImages';
 
@@ -153,11 +155,26 @@ const defaultTheme: CategoryTheme = {
 export const Home: React.FC = () => {
   const navigate = useNavigate();
   const allTopics = getAllTopics();
+  const allDuas = getAllDuas();
   const categories = getCategories();
   const learningPaths = getLearningPaths();
 
-  // Pick an explicit topic for Topic of the Day (e.g. expanding-universe or embryo-development-stages)
-  const topicOfTheDay = allTopics.find((t) => t.slug === 'expanding-universe') || allTopics[0];
+  // Deterministic daily rotation based on local calendar date (updates every 24 hours)
+  const now = new Date();
+  const dayIndex = Math.floor(
+    new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime() / 86400000
+  );
+  const todayLabel = now.toLocaleDateString('en-US', {
+    month: 'short',
+    day: 'numeric',
+    year: 'numeric',
+  });
+
+  const topicOfTheDay = allTopics.length > 0 ? allTopics[dayIndex % allTopics.length] : undefined;
+  const dailyAyahTopic =
+    allTopics.length > 0 ? allTopics[(dayIndex + 7) % allTopics.length] : undefined;
+  const dailyAyah = dailyAyahTopic?.ayat?.[0];
+  const dailyDua = allDuas.length > 0 ? allDuas[(dayIndex * 3) % allDuas.length] : undefined;
   const featuredTopics = allTopics.slice(0, 4);
 
   const getCategoryIcon = (id: string) => {
@@ -291,64 +308,179 @@ export const Home: React.FC = () => {
         </div>
       </section>
 
-      {/* Topic of the Day Spotlight */}
+      {/* Today on Aafaq — Daily Rotating Bento Digest */}
       {topicOfTheDay && (
-        <section className="relative overflow-hidden p-6 sm:p-8 rounded-3xl border border-brand-gold/40 bg-[#09120F] shadow-md hover:shadow-xl transition-all duration-300 group">
-          <img
-            src={`/images/topics/${topicOfTheDay.slug}.png`}
-            alt=""
-            aria-hidden="true"
-            className="absolute inset-0 w-full h-full object-cover object-right opacity-55 group-hover:scale-105 transition-transform duration-700 pointer-events-none"
-          />
-          <div
-            aria-hidden="true"
-            className="absolute inset-0 bg-gradient-to-r from-[#070D0B]/95 via-[#070D0B]/80 to-[#070D0B]/35 pointer-events-none"
-          />
+        <section className="space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="flex items-center gap-2">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-gold/15 text-amber-700 dark:text-brand-gold border border-brand-gold/30 text-xs font-bold uppercase tracking-wider">
+                <Calendar className="w-3.5 h-3.5" />
+                <span>Aaj Ka Paigham • Daily Digest</span>
+              </span>
+              <span className="text-xs font-mono text-text-mutedLight dark:text-text-mutedDark">
+                {todayLabel}
+              </span>
+            </div>
+            <span className="text-[11px] font-semibold text-emerald-700 dark:text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-full">
+              Updates Automatically Every 24h
+            </span>
+          </div>
 
-          <div className="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
-            <div className="space-y-3.5 max-w-2xl">
-              <div className="flex items-center gap-2 flex-wrap">
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-gold/20 text-brand-gold border border-brand-gold/30 text-xs font-bold uppercase tracking-wider">
-                  <Sparkles className="w-3.5 h-3.5" />
-                  <span>Topic of the Day</span>
-                </span>
-                <span className="text-xs px-3 py-1 rounded-full bg-emerald-950/75 text-emerald-300 font-bold capitalize border border-emerald-400/30">
-                  {topicOfTheDay.interpretationStrength} Correlation
-                </span>
-              </div>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+            {/* Left 7 Cols: Topic of the Day Spotlight */}
+            <div className="lg:col-span-7 relative overflow-hidden p-6 sm:p-8 rounded-3xl border border-brand-gold/40 bg-[#09120F] shadow-md hover:shadow-xl transition-all duration-300 group flex flex-col justify-between min-h-[290px]">
+              <img
+                src={`/images/topics/${topicOfTheDay.slug}.png`}
+                alt=""
+                aria-hidden="true"
+                className="absolute inset-0 w-full h-full object-cover object-right opacity-55 group-hover:scale-105 transition-transform duration-700 pointer-events-none"
+              />
+              <div
+                aria-hidden="true"
+                className="absolute inset-0 bg-gradient-to-r from-[#070D0B]/95 via-[#070D0B]/80 to-[#070D0B]/35 pointer-events-none"
+              />
 
-              <div>
-                <h2 className="text-xl sm:text-3xl font-extrabold text-white tracking-tight">
-                  {topicOfTheDay.title.en}
-                </h2>
-                <p className="font-urdu text-lg sm:text-2xl text-emerald-300 mt-1 leading-[2.2]" dir="rtl">
-                  {topicOfTheDay.title.ur}
+              <div className="relative z-10 space-y-4">
+                <div className="flex items-center gap-2 flex-wrap">
+                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-gold/20 text-brand-gold border border-brand-gold/30 text-xs font-bold uppercase tracking-wider">
+                    <Sparkles className="w-3.5 h-3.5" />
+                    <span>Topic of the Day</span>
+                  </span>
+                  <span className="text-xs px-3 py-1 rounded-full bg-emerald-950/75 text-emerald-300 font-bold capitalize border border-emerald-400/30">
+                    {topicOfTheDay.interpretationStrength} Correlation
+                  </span>
+                </div>
+
+                <div>
+                  <h2 className="text-xl sm:text-3xl font-extrabold text-white tracking-tight">
+                    {topicOfTheDay.title.en}
+                  </h2>
+                  <p className="font-urdu text-lg sm:text-2xl text-emerald-300 mt-1 leading-[2.2]" dir="rtl">
+                    {topicOfTheDay.title.ur}
+                  </p>
+                </div>
+
+                <p className="text-xs sm:text-sm text-white/80 leading-relaxed max-w-xl">
+                  {topicOfTheDay.summary.en}
                 </p>
               </div>
 
-              <p className="text-xs sm:text-sm text-white/80 leading-relaxed">
-                {topicOfTheDay.summary.en}
-              </p>
+              <div className="relative z-10 pt-5 flex flex-wrap items-center justify-between gap-4">
+                <div className="flex items-center gap-2.5 text-xs font-medium text-emerald-300 flex-wrap">
+                  <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-500/15 border border-emerald-400/30 font-mono text-[11px] font-bold">
+                    <BookOpen className="w-3.5 h-3.5" />
+                    <span>{topicOfTheDay.ayat.length} Verified {topicOfTheDay.ayat.length === 1 ? 'Ayah' : 'Ayat'}</span>
+                  </span>
+                  <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white/10 border border-white/15 text-white/85 font-medium text-[11px]">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
+                    <span>Peer-Reviewed</span>
+                  </span>
+                </div>
 
-              <div className="flex items-center gap-4 text-xs font-medium text-emerald-300 flex-wrap pt-1">
-                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-500/15 border border-emerald-400/30 font-mono text-[11px] font-bold">
-                  <BookOpen className="w-3.5 h-3.5" />
-                  <span>{topicOfTheDay.ayat.length} Verified {topicOfTheDay.ayat.length === 1 ? 'Ayah' : 'Ayat'}</span>
-                </span>
-                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white/10 border border-white/15 text-white/85 font-medium text-[11px]">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
-                  <span>Peer-Reviewed Citations</span>
-                </span>
+                <Link
+                  to={`/topics/${topicOfTheDay.slug}`}
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-gradient-to-r from-brand-green to-brand-greenHover hover:brightness-110 text-white font-bold text-xs sm:text-sm shadow-md hover:shadow-lg transition-all duration-200 shrink-0 group/btn"
+                >
+                  <span>Explore Full Study</span>
+                  <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
+                </Link>
               </div>
             </div>
 
-            <Link
-              to={`/topics/${topicOfTheDay.slug}`}
-              className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-brand-green to-brand-greenHover hover:brightness-110 text-white font-bold text-xs sm:text-sm shadow-md hover:shadow-lg transition-all duration-200 shrink-0 group"
-            >
-              <span>Explore Full Study</span>
-              <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-            </Link>
+            {/* Right 5 Cols: Daily Ayah + Daily Dua Stacked Cards */}
+            <div className="lg:col-span-5 flex flex-col gap-5">
+              {/* Daily Ayah Reflection */}
+              {dailyAyah && (
+                <Link
+                  to={`/quran/${dailyAyah.surah}/${dailyAyah.ayah}`}
+                  className="relative overflow-hidden p-5 rounded-3xl border border-emerald-500/30 bg-[#09120F] shadow-sm hover:shadow-xl hover:border-emerald-400/60 transition-all duration-300 group flex-1 flex flex-col justify-between"
+                >
+                  <img
+                    src="/images/characters/open-quran-glow.png"
+                    alt=""
+                    aria-hidden="true"
+                    className="absolute inset-0 w-full h-full object-cover opacity-25 group-hover:scale-105 transition-transform duration-700 pointer-events-none"
+                  />
+                  <div
+                    aria-hidden="true"
+                    className="absolute inset-0 bg-gradient-to-br from-[#070D0B]/95 via-[#070D0B]/85 to-[#070D0B]/60 pointer-events-none"
+                  />
+
+                  <div className="relative z-10 space-y-2.5">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 text-[10px] font-bold uppercase tracking-wider">
+                        <BookOpen className="w-3 h-3" />
+                        <span>Ayah of the Day</span>
+                      </span>
+                      <span className="text-[11px] font-mono font-bold text-brand-gold">
+                        {dailyAyah.surahNameEnglish} {dailyAyah.surah}:{dailyAyah.ayah}
+                      </span>
+                    </div>
+
+                    <p className="font-arabic text-base sm:text-lg text-white leading-[2.2] line-clamp-2 text-right" dir="rtl">
+                      {dailyAyah.arabic}
+                    </p>
+                    <p className="text-xs text-white/75 line-clamp-2 leading-relaxed">
+                      "{dailyAyah.translationEn}"
+                    </p>
+                  </div>
+
+                  <div className="relative z-10 pt-3 mt-2 border-t border-white/10 flex items-center justify-between text-xs font-bold text-emerald-300">
+                    <span>Read Ayah in Context</span>
+                    <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+                  </div>
+                </Link>
+              )}
+
+              {/* Daily Masnoon Dua */}
+              {dailyDua && (
+                <Link
+                  to={`/duas/${dailyDua.slug}`}
+                  className="relative overflow-hidden p-5 rounded-3xl border border-brand-gold/30 bg-[#09120F] shadow-sm hover:shadow-xl hover:border-brand-gold/60 transition-all duration-300 group flex-1 flex flex-col justify-between"
+                >
+                  <img
+                    src={`/images/duas/${dailyDua.category}.png`}
+                    alt=""
+                    aria-hidden="true"
+                    className="absolute inset-0 w-full h-full object-cover opacity-35 group-hover:scale-105 transition-transform duration-700 pointer-events-none"
+                  />
+                  <div
+                    aria-hidden="true"
+                    className="absolute inset-0 bg-gradient-to-br from-[#070D0B]/95 via-[#070D0B]/85 to-[#070D0B]/55 pointer-events-none"
+                  />
+
+                  <div className="relative z-10 space-y-2">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-brand-gold/20 text-amber-300 border border-brand-gold/30 text-[10px] font-bold uppercase tracking-wider">
+                        <HeartHandshake className="w-3 h-3" />
+                        <span>Dua of the Day</span>
+                      </span>
+                      <span className="text-[10px] uppercase font-bold text-emerald-300 bg-emerald-950/70 px-2 py-0.5 rounded-md border border-emerald-400/25">
+                        {dailyDua.category}
+                      </span>
+                    </div>
+
+                    <div>
+                      <h3 className="text-sm sm:text-base font-bold text-white line-clamp-1 group-hover:text-amber-300 transition-colors">
+                        {dailyDua.title.en}
+                      </h3>
+                      <p className="text-[11px] text-amber-300/90 italic truncate">
+                        {dailyDua.title.romanUr}
+                      </p>
+                    </div>
+
+                    <p className="font-arabic text-sm sm:text-base text-white/95 leading-[2.2] line-clamp-1 text-right" dir="rtl">
+                      {dailyDua.arabic}
+                    </p>
+                  </div>
+
+                  <div className="relative z-10 pt-3 mt-2 border-t border-white/10 flex items-center justify-between text-xs font-bold text-amber-300">
+                    <span>Recite &amp; Save Dua</span>
+                    <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+                  </div>
+                </Link>
+              )}
+            </div>
           </div>
         </section>
       )}
