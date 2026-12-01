@@ -19,6 +19,7 @@ import {
   Library,
 } from 'lucide-react';
 import { getIkhtilafTopicBySlug } from '../data/ikhtilafTopics';
+import { IkhtilafAudioPlayer } from '../components/IkhtilafAudioPlayer';
 import { useSettings } from '../hooks/useSettings';
 
 const STEPS = [
@@ -186,6 +187,14 @@ export const IkhtilafDetail: React.FC = () => {
           </p>
         </div>
       </div>
+
+      {/* Full Audio Explanation Player */}
+      <IkhtilafAudioPlayer
+        slug={topic.slug}
+        titleRomanUr={topic.titleRomanUr}
+        titleUr={topic.titleUr}
+        variant="full"
+      />
 
       {/* Interactive 5-Step Progress Bar (Horizontal Swipe on Mobile, 5-Col Grid on Desktop) */}
       {!viewAll && (

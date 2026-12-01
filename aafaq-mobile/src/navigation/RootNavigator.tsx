@@ -13,6 +13,9 @@ import { PathDetailScreen } from '../screens/PathDetailScreen';
 import { SearchModalScreen } from '../screens/SearchModalScreen';
 import { DuasScreen } from '../screens/DuasScreen';
 import { DuaDetailScreen } from '../screens/DuaDetailScreen';
+import { IkhtilafScreen } from '../screens/IkhtilafScreen';
+import { IkhtilafDetailScreen } from '../screens/IkhtilafDetailScreen';
+import { RoadmapScreen } from '../screens/RoadmapScreen';
 
 const Stack = createNativeStackNavigator<RootStackParamList>();
 
@@ -29,6 +32,9 @@ export const RootNavigator: React.FC = () => {
       <Stack.Screen name="SurahReader" component={SurahReaderScreen} />
       <Stack.Screen name="Duas" component={DuasScreen} />
       <Stack.Screen name="DuaDetail" component={DuaDetailScreen} />
+      <Stack.Screen name="Ikhtilaf" component={IkhtilafScreen} />
+      <Stack.Screen name="IkhtilafDetail" component={IkhtilafDetailScreen} />
+      <Stack.Screen name="Roadmap" component={RoadmapScreen} />
       <Stack.Screen name="Settings" component={SettingsScreen} />
       <Stack.Screen name="About" component={AboutScreen} />
       <Stack.Screen name="Methodology" component={MethodologyScreen} />

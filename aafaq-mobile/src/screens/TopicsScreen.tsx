@@ -21,6 +21,8 @@ import categoriesData from '../data/categories.json';
 import { getRawTopics } from '../lib/dataLoader';
 import { Topic, CategoryMeta, CategoryId, InterpretationStrength, ScienceStatus } from '../types';
 import { TopicCard } from '../components/TopicCard';
+import { ScreenHeroBanner } from '../components/ScreenHeroBanner';
+import { BANNER_IMAGES } from '../lib/imageAssets';
 import { Search, X, SlidersHorizontal, Sparkles } from 'lucide-react-native';
 
 const categories = categoriesData as CategoryMeta[];
@@ -327,6 +329,18 @@ export const TopicsScreen: React.FC = () => {
         contentContainerStyle={styles.listContent}
         initialNumToRender={10}
         maxToRenderPerBatch={12}
+        ListHeaderComponent={
+          <ScreenHeroBanner
+            imageSource={BANNER_IMAGES['topics-banner']}
+            badgeText={`${allTopics.length} Peer-Reviewed Studies`}
+            title={language === 'ur' ? 'سائنسی و قرآنی موضوعات' : 'Science & Quran Studies'}
+            subtitle={
+              language === 'ur'
+                ? 'قرآنی آیات اور مستند احادیث کا جدید سائنسی حقائق کے ساتھ تحقیقی مطالعہ۔'
+                : 'Verified Quranic ayat and authentic Hadith correlated with empirical science.'
+            }
+          />
+        }
         ListEmptyComponent={
           <View style={styles.emptyContainer}>
             <Text style={[styles.emptyText, { color: activeTheme.textMuted }]}>

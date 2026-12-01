@@ -22,6 +22,8 @@ import { AyahCard } from '../components/AyahCard';
 import { QuizView } from '../components/QuizView';
 import { TopicAudioPlayer } from '../components/TopicAudioPlayer';
 import { UrduExplanationDropdown } from '../components/UrduExplanationDropdown';
+import { ScreenHeroBanner } from '../components/ScreenHeroBanner';
+import { TOPIC_IMAGES } from '../lib/imageAssets';
 import {
   ArrowLeft,
   ArrowRight,
@@ -144,6 +146,14 @@ export const TopicDetailScreen: React.FC = () => {
         contentContainerStyle={[styles.contentContainer, { paddingBottom: Math.max(insets.bottom, 24) + 60 }]}
         showsVerticalScrollIndicator={false}
       >
+        {/* Topic Artwork Banner */}
+        <ScreenHeroBanner
+          imageSource={TOPIC_IMAGES[topic.slug]}
+          badgeText={topic.category.replace('-', ' ').toUpperCase()}
+          title={topic.title.en}
+          urduTitle={topic.title.ur}
+        />
+
         {/* Badges & Category Header */}
         <View style={[styles.badgesRow, { flexDirection: isRTL ? 'row-reverse' : 'row' }]}>
           {/* Category Pill */}

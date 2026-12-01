@@ -6,8 +6,11 @@ import {
   FlatList,
   TouchableOpacity,
   TextInput,
+  Image,
   useColorScheme,
 } from 'react-native';
+import { ScreenHeroBanner } from '../components/ScreenHeroBanner';
+import { BANNER_IMAGES, DUA_IMAGES } from '../lib/imageAssets';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useNavigation } from '@react-navigation/native';
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
@@ -79,10 +82,18 @@ export const DuasScreen: React.FC = () => {
 
     return (
       <TouchableOpacity
-        style={[styles.card, { backgroundColor: activeTheme.surface, borderColor: activeTheme.border }]}
+        style={[styles.card, { backgroundColor: activeTheme.surface, borderColor: activeTheme.border, overflow: 'hidden', padding: 0 }]}
         activeOpacity={0.7}
         onPress={() => navigation.navigate('DuaDetail', { slug: item.slug })}
       >
+        {DUA_IMAGES[item.category] && (
+          <Image
+            source={DUA_IMAGES[item.category]}
+            style={{ width: '100%', height: 112, backgroundColor: '#09120F' }}
+            resizeMode="cover"
+          />
+        )}
+        <View style={{ padding: 16 }}>
         {/* Card Header */}
         <View style={styles.cardHeader}>
           <View style={styles.badgeRow}>
@@ -147,6 +158,7 @@ export const DuasScreen: React.FC = () => {
             <Text style={[styles.readMoreText, { color: activeTheme.brandGreen }]}>View Dua</Text>
             <ChevronRight size={14} color={activeTheme.brandGreen} />
           </View>
+        </View>
         </View>
       </TouchableOpacity>
     );
@@ -243,6 +255,15 @@ export const DuasScreen: React.FC = () => {
         renderItem={renderDuaCard}
         contentContainerStyle={styles.listContent}
         showsVerticalScrollIndicator={false}
+        ListHeaderComponent={
+          <ScreenHeroBanner
+            imageSource={BANNER_IMAGES['duas-banner']}
+            badgeText={`${allDuas.length} Authentic Supplications`}
+            title="Authentic Islamic Duas"
+            urduTitle="مسنون اور قرآنی دعائیں"
+            subtitle="Verified daily supplications with Arabic, Roman Urdu, Urdu & English translations."
+          />
+        }
         ListEmptyComponent={
           <View style={styles.emptyBox}>
             <Text style={[styles.emptyTitle, { color: activeTheme.text }]}>No Duas Found</Text>

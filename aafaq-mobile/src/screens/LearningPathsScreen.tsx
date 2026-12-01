@@ -9,6 +9,8 @@ import { LIGHT_THEME, DARK_THEME, SEPIA_THEME, ThemeColors } from '../theme/colo
 import { getStrings, isRTLLanguage } from '../i18n';
 import { FONTS, getUrduTextStyle } from '../theme/typography';
 import { getLearningPaths } from '../lib/dataLoader';
+import { BANNER_IMAGES } from '../lib/imageAssets';
+import { ScreenHeroBanner } from '../components/ScreenHeroBanner';
 import { LearningPath } from '../types';
 import {
   Compass,
@@ -103,18 +105,20 @@ export const LearningPathsScreen: React.FC = () => {
         keyExtractor={(item) => item.id}
         contentContainerStyle={styles.listContent}
         ListHeaderComponent={
-          <View style={styles.introHeader}>
-            <Text
-              style={[
-                styles.introSubtitle,
-                { color: activeTheme.textMuted, textAlign: isRTL ? 'right' : 'left' },
-              ]}
-            >
-              {language === 'ur'
+          <ScreenHeroBanner
+            imageSource={BANNER_IMAGES['paths-banner']}
+            badgeText={`${paths.length} Curated Tracks`}
+            title={
+              language === 'ur'
+                ? 'سیکھنے کے راستے'
+                : 'Curated Learning Paths'
+            }
+            subtitle={
+              language === 'ur'
                 ? 'قرآن، سنت اور سائنسی و تاریخی حقائق کو موضوعاتی اور مرحلہ وار ٹریکس میں دریافت کریں۔'
-                : 'Explore Quranic ayat, authentic Hadith, and modern discoveries through sequential thematic tracks.'}
-            </Text>
-          </View>
+                : 'Explore Quranic ayat, authentic Hadith, and modern discoveries through sequential thematic tracks.'
+            }
+          />
         }
         renderItem={({ item, index }) => {
           const IconComponent = PATH_ICONS[item.id] || Compass;

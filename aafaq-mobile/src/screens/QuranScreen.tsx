@@ -24,6 +24,8 @@ import { SurahCard } from '../components/SurahCard';
 import { BadgeGuideSheet } from '../components/BadgeGuideSheet';
 import { BadgePopoverSheet } from '../components/BadgePopoverSheet';
 import { QuickJumpModal } from '../components/QuickJumpModal';
+import { ScreenHeroBanner } from '../components/ScreenHeroBanner';
+import { BANNER_IMAGES } from '../lib/imageAssets';
 import { getSurahAnnotations, ANNOTATION_CONFIGS } from '../lib/linkIndex';
 import { Search, X, HelpCircle, Compass, Sparkles } from 'lucide-react-native';
 
@@ -278,6 +280,15 @@ export const QuranScreen: React.FC = () => {
         maxToRenderPerBatch={15}
         windowSize={7}
         removeClippedSubviews={true}
+        ListHeaderComponent={
+          <ScreenHeroBanner
+            imageSource={BANNER_IMAGES['quran-banner']}
+            badgeText="114 Surahs • 6,236 Ayat"
+            title="Quranic Surah Explorer"
+            urduTitle="القرآن الکریم — 114 سورتیں"
+            subtitle="Verified Uthmani script with Urdu & English translations, badges, and instant Ayah jump."
+          />
+        }
         ListEmptyComponent={
           <View style={styles.emptyContainer}>
             <Text style={[styles.emptyText, { color: activeTheme.textMuted }]}>

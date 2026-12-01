@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Scale, ArrowRight, BookOpen, Youtube, CheckCircle2, Clock, Globe } from 'lucide-react';
 import { IKHTILAF_TOPICS } from '../data/ikhtilafTopics';
 import { PageHeroBanner } from '../components/PageHeroBanner';
+import { IkhtilafAudioPlayer } from '../components/IkhtilafAudioPlayer';
 import { useSettings } from '../hooks/useSettings';
 
 export const Ikhtilaf: React.FC = () => {
@@ -156,7 +157,15 @@ export const Ikhtilaf: React.FC = () => {
               </div>
             </div>
 
-            <div className="mt-6 pt-4 border-t border-border-light dark:border-border-dark flex items-center justify-between text-sm font-bold text-brand-green dark:text-emerald-400">
+            {/* Inline Compact Audio Player (Play directly without opening detail page) */}
+            <IkhtilafAudioPlayer
+              slug={topic.slug}
+              titleRomanUr={topic.titleRomanUr}
+              titleUr={topic.titleUr}
+              variant="compact"
+            />
+
+            <div className="mt-4 pt-4 border-t border-border-light dark:border-border-dark flex items-center justify-between text-sm font-bold text-brand-green dark:text-emerald-400">
               <span>{selectedLangView === 'en' ? 'Read Step-by-Step Study' : 'Step-by-Step Tahqeeq Parhein'}</span>
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </div>

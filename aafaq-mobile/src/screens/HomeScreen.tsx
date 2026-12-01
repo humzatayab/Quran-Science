@@ -23,7 +23,8 @@ import {
   CityLocation,
   PrayerTimeItem,
 } from '../lib/prayerTimes';
-import { getAllDuas } from '../lib/dataLoader';
+import { getAllDuas, getAllTopics, getAyah, getSurah } from '../lib/dataLoader';
+import { BANNER_IMAGES, TOPIC_IMAGES, DUA_IMAGES, CHARACTER_IMAGES } from '../lib/imageAssets';
 import { LIGHT_THEME, DARK_THEME, SEPIA_THEME, ThemeColors } from '../theme/colors';
 import { getStrings, isRTLLanguage } from '../i18n';
 import { FONTS, getUrduTextStyle } from '../theme/typography';
@@ -41,6 +42,9 @@ import {
   BookmarkCheck,
   ChevronDown,
   Volume2,
+  Calendar,
+  Scale,
+  Map as MapIcon,
 } from 'lucide-react-native';
 
 export const HomeScreen: React.FC = () => {
@@ -92,7 +96,38 @@ export const HomeScreen: React.FC = () => {
   }, [prayerTimes]);
 
   const allDuas = useMemo(() => getAllDuas(), []);
-  const featuredDua = allDuas[0] || null;
+  const allTopics = useMemo(() => getAllTopics(), []);
+
+  // Deterministic daily rotation based on local calendar date (updates every 24 hours)
+  const dayIndex = Math.floor(
+    new Date(
+      currentTime.getFullYear(),
+      currentTime.getMonth(),
+      currentTime.getDate()
+    ).getTime() / 86400000
+  );
+  const todayLabel = currentTime.toLocaleDateString('en-US', {
+    month: 'short',
+    day: 'numeric',
+    year: 'numeric',
+  });
+
+  const dailyTopic = allTopics.length > 0 ? allTopics[dayIndex % allTopics.length] : null;
+  const dailyAyah = useMemo(() => {
+    if (!allTopics.length) return null;
+    const t = allTopics[(dayIndex + 7) % allTopics.length];
+    const ref = t?.ayat?.[0];
+    if (!ref) return null;
+    const data = getAyah(ref.surah, ref.ayah);
+    const meta = getSurah(ref.surah);
+    return data
+      ? {
+          ...data,
+          surahName: meta?.nameEnglish || `Surah ${ref.surah}`,
+        }
+      : null;
+  }, [allTopics, dayIndex]);
+  const dailyDua = allDuas.length > 0 ? allDuas[(dayIndex * 3) % allDuas.length] : null;
 
   const handleToggleNotifications = async () => {
     const nextState = !notificationsEnabled;
@@ -170,6 +205,37 @@ export const HomeScreen: React.FC = () => {
             </TouchableOpacity>
           </View>
         </View>
+
+        {/* Home Hero Banner */}
+        <TouchableOpacity
+          activeOpacity={0.9}
+          style={styles.heroBannerCard}
+          onPress={() => navigation.navigate('SearchModal', { mode: 'global' })}
+        >
+          <Image
+            source={BANNER_IMAGES['home-hero-banner']}
+            style={styles.heroBannerImg}
+            resizeMode="cover"
+          />
+          <View style={styles.heroBannerScrim} />
+          <View style={styles.heroBannerContent}>
+            <View style={styles.heroPill}>
+              <Sparkles size={11} color="#6EE7B7" />
+              <Text style={styles.heroPillText}>Tanzil.net Verified • 100% Offline</Text>
+            </View>
+            <Text style={styles.heroBannerTitle}>
+              {language === 'ur'
+                ? 'قرآنی بصیرت اور جدید سائنسی حقائق'
+                : 'Where Quranic Wisdom Meets Modern Science'}
+            </Text>
+            <View style={styles.heroSearchFake}>
+              <Search size={14} color="#9CA3AF" />
+              <Text style={styles.heroSearchText}>
+                Search topic, ayah (e.g. 51:47), or dua...
+              </Text>
+            </View>
+          </View>
+        </TouchableOpacity>
 
         {/* Advanced Namaz Reminder & Prayer Times Widget */}
         <View
@@ -458,112 +524,158 @@ export const HomeScreen: React.FC = () => {
               7 {language === 'ur' ? 'منظم نصاب' : 'Curricula'}
             </Text>
           </TouchableOpacity>
+
+          {/* Ikhtilafi Masail */}
+          <TouchableOpacity
+            style={[
+              styles.gridCard,
+              { backgroundColor: activeTheme.surface, borderColor: activeTheme.border },
+            ]}
+            onPress={() => navigation.navigate('Ikhtilaf')}
+          >
+            <View style={[styles.gridIconCircle, { backgroundColor: 'rgba(245, 158, 11, 0.15)' }]}>
+              <Scale size={22} color="#F59E0B" />
+            </View>
+            <Text style={[styles.gridTitle, { color: activeTheme.text }]} numberOfLines={1}>
+              {language === 'ur' ? 'اختلافی مسائل' : 'Ikhtilafi Masail'}
+            </Text>
+            <Text style={[styles.gridCount, { color: activeTheme.textMuted }]} numberOfLines={1}>
+              12 {language === 'ur' ? 'تحقیقی موضوعات' : '5-Step Studies'}
+            </Text>
+          </TouchableOpacity>
+
+          {/* Deen Roadmap */}
+          <TouchableOpacity
+            style={[
+              styles.gridCard,
+              { backgroundColor: activeTheme.surface, borderColor: activeTheme.border },
+            ]}
+            onPress={() => navigation.navigate('Roadmap')}
+          >
+            <View style={[styles.gridIconCircle, { backgroundColor: 'rgba(139, 92, 246, 0.15)' }]}>
+              <MapIcon size={22} color="#8B5CF6" />
+            </View>
+            <Text style={[styles.gridTitle, { color: activeTheme.text }]} numberOfLines={1}>
+              {language === 'ur' ? 'دینی روڈ میپ' : 'Deen Roadmap'}
+            </Text>
+            <Text style={[styles.gridCount, { color: activeTheme.textMuted }]} numberOfLines={1}>
+              5 {language === 'ur' ? 'آسان مراحل' : 'Guided Steps'}
+            </Text>
+          </TouchableOpacity>
         </View>
 
-        {/* Featured Dua Spotlight */}
-        {featuredDua && (
-          <View
-            style={[
-              styles.featuredDuaCard,
-              {
-                backgroundColor: activeTheme.surface,
-                borderColor: activeTheme.border,
-              },
-            ]}
+        {/* Aaj Ka Paigham • Daily Digest Bento Grid (Updates Every 24h) */}
+        <View style={styles.dailyHeaderRow}>
+          <View style={styles.dailyHeaderBadge}>
+            <Calendar size={12} color="#C9A95C" />
+            <Text style={styles.dailyHeaderBadgeText}>AAJ KA PAIGHAM • {todayLabel}</Text>
+          </View>
+          <Text style={[styles.dailyAutoTag, { color: activeTheme.brandGreen }]}>
+            Updates Every 24h
+          </Text>
+        </View>
+
+        {dailyTopic && (
+          <TouchableOpacity
+            activeOpacity={0.85}
+            style={styles.dailyTopicCard}
+            onPress={() => navigation.navigate('TopicDetail', { slug: dailyTopic.slug })}
           >
-            <View style={[styles.badgeRow, { flexDirection: isRTL ? 'row-reverse' : 'row' }]}>
-              <View style={[styles.pill, { backgroundColor: activeTheme.brandGreenMuted }]}>
-                <HeartHandshake size={13} color={activeTheme.brandGreen} />
-                <Text style={[styles.pillText, { color: activeTheme.brandGreen }]}>
-                  {language === 'ur' ? 'روزانہ کی مسنون دعا' : 'Daily Dua Spotlight'}
-                </Text>
+            {TOPIC_IMAGES[dailyTopic.slug] && (
+              <Image
+                source={TOPIC_IMAGES[dailyTopic.slug]}
+                style={styles.dailyBgImg}
+                resizeMode="cover"
+              />
+            )}
+            <View style={styles.dailyBgScrim} />
+            <View style={styles.dailyTopicBody}>
+              <View style={styles.dailyTopPills}>
+                <View style={styles.goldChip}>
+                  <Sparkles size={11} color="#FCD34D" />
+                  <Text style={styles.goldChipText}>TOPIC OF THE DAY</Text>
+                </View>
+                <View style={styles.emeraldChip}>
+                  <Text style={styles.emeraldChipText}>{dailyTopic.interpretationStrength}</Text>
+                </View>
+              </View>
+
+              <Text style={styles.dailyTopicTitle}>{dailyTopic.title.en}</Text>
+              <Text style={styles.dailyTopicUr}>{dailyTopic.title.ur}</Text>
+              <Text style={styles.dailyTopicDesc} numberOfLines={2}>
+                {dailyTopic.summary.en}
+              </Text>
+
+              <View style={styles.dailyTopicCta}>
+                <Text style={styles.dailyTopicCtaText}>Explore Full Study</Text>
+                <ChevronRight size={15} color="#FFFFFF" />
               </View>
             </View>
-
-            <Text
-              style={[
-                styles.duaSourceRef,
-                { color: activeTheme.textMuted, textAlign: isRTL ? 'right' : 'left' },
-              ]}
-              numberOfLines={2}
-            >
-              {featuredDua.source.reference}
-            </Text>
-
-            <Text style={[styles.featuredDuaTitle, { color: activeTheme.text }]} numberOfLines={1}>
-              {featuredDua.title.en}
-            </Text>
-            {featuredDua.title.romanUr && (
-              <Text style={[styles.featuredDuaRoman, { color: activeTheme.brandGold }]} numberOfLines={1}>
-                {featuredDua.title.romanUr}
-              </Text>
-            )}
-
-            <Text style={[styles.featuredDuaArabic, { color: activeTheme.text }]} numberOfLines={2}>
-              {featuredDua.arabic}
-            </Text>
-
-            <Text style={[styles.featuredDuaTranslation, { color: activeTheme.textMuted }]} numberOfLines={2}>
-              "{featuredDua.translation.en}"
-            </Text>
-
-            <TouchableOpacity
-              style={[styles.readDuaBtn, { backgroundColor: activeTheme.brandGreen }]}
-              onPress={() => navigation.navigate('DuaDetail', { slug: featuredDua.slug })}
-            >
-              <Text style={styles.readDuaBtnText}>
-                {language === 'ur' ? 'مکمل دعا، فضائل و حکمت پڑھیں ←' : 'Read Full Dua & Hikmat →'}
-              </Text>
-            </TouchableOpacity>
-          </View>
+          </TouchableOpacity>
         )}
 
-        {/* Featured Scientific Discovery Card */}
-        <View
-          style={[
-            styles.featuredCard,
-            { backgroundColor: activeTheme.surface, borderColor: activeTheme.border },
-          ]}
-        >
-          <View style={[styles.badgeRow, { flexDirection: isRTL ? 'row-reverse' : 'row' }]}>
-            <View style={[styles.pill, { backgroundColor: activeTheme.brandGoldMuted }]}>
-              <Sparkles size={14} color={activeTheme.brandGold} />
-              <Text style={[styles.pillText, { color: activeTheme.brandGold }]}>
-                {t.scientificExplanation}
-              </Text>
-            </View>
-          </View>
+        {/* 2-Column Daily Bento Row: Ayah of the Day + Dua of the Day */}
+        <View style={styles.dailyBentoRow}>
+          {dailyAyah && (
+            <TouchableOpacity
+              activeOpacity={0.85}
+              style={styles.dailyMiniCard}
+              onPress={() =>
+                navigation.navigate('SurahReader', {
+                  surah: dailyAyah.surah,
+                  initialAyah: dailyAyah.ayah,
+                })
+              }
+            >
+              <Image
+                source={CHARACTER_IMAGES['open-quran-glow']}
+                style={styles.dailyMiniImg}
+                resizeMode="cover"
+              />
+              <View style={styles.dailyMiniScrim} />
+              <View style={styles.dailyMiniBody}>
+                <Text style={styles.miniBadgeEmerald}>AYAH OF THE DAY</Text>
+                <Text style={styles.miniRef}>
+                  {dailyAyah.surahName} {dailyAyah.surah}:{dailyAyah.ayah}
+                </Text>
+                <Text style={styles.miniArabic} numberOfLines={2}>
+                  {dailyAyah.arabic}
+                </Text>
+                <Text style={styles.miniTrans} numberOfLines={2}>
+                  "{dailyAyah.translationEn}"
+                </Text>
+              </View>
+            </TouchableOpacity>
+          )}
 
-          <Text
-            style={[
-              styles.featuredTitle,
-              { color: activeTheme.text, textAlign: isRTL ? 'right' : 'left' },
-            ]}
-          >
-            {language === 'ur'
-              ? 'کائنات کا مسلسل پھیلاؤ اور قرآنی بصیرت'
-              : 'Cosmic Metric Expansion & Quranic Insight'}
-          </Text>
-
-          <Text
-            style={[
-              styles.featuredDesc,
-              { color: activeTheme.textMuted, textAlign: isRTL ? 'right' : 'left' },
-              language === 'ur' ? getUrduTextStyle(urduFont, 14) : undefined,
-            ]}
-          >
-            {language === 'ur'
-              ? 'سورۂ الذاریات (51:47) میں کائنات کی مستقل وسعت اور ایڈون ہبل کی فلکیاتی مشاہدات کا تقابلی و تحقیقی جائزہ۔'
-              : 'Empirical astronomical cosmology demonstrating metric universe expansion correlated with Surah Adh-Dhariyat 51:47.'}
-          </Text>
-
-          <TouchableOpacity
-            style={[styles.actionBtn, { backgroundColor: activeTheme.brandGreen }]}
-            onPress={() => navigation.navigate('TopicDetail', { slug: 'expanding-universe' })}
-          >
-            <Text style={styles.actionBtnText}>{t.readTopic}</Text>
-            <ChevronRight size={16} color="#FFFFFF" />
-          </TouchableOpacity>
+          {dailyDua && (
+            <TouchableOpacity
+              activeOpacity={0.85}
+              style={styles.dailyMiniCard}
+              onPress={() => navigation.navigate('DuaDetail', { slug: dailyDua.slug })}
+            >
+              {DUA_IMAGES[dailyDua.category] && (
+                <Image
+                  source={DUA_IMAGES[dailyDua.category]}
+                  style={styles.dailyMiniImg}
+                  resizeMode="cover"
+                />
+              )}
+              <View style={styles.dailyMiniScrim} />
+              <View style={styles.dailyMiniBody}>
+                <Text style={styles.miniBadgeGold}>DUA OF THE DAY</Text>
+                <Text style={styles.miniTitle} numberOfLines={1}>
+                  {dailyDua.title.en}
+                </Text>
+                <Text style={styles.miniArabic} numberOfLines={2}>
+                  {dailyDua.arabic}
+                </Text>
+                <Text style={styles.miniTrans} numberOfLines={2}>
+                  {dailyDua.title.romanUr}
+                </Text>
+              </View>
+            </TouchableOpacity>
+          )}
         </View>
 
         {/* Explore Hub Banner */}
@@ -1019,5 +1131,269 @@ const styles = StyleSheet.create({
     paddingVertical: 10,
     borderRadius: 8,
     borderWidth: 1,
+  },
+  heroBannerCard: {
+    borderRadius: 20,
+    overflow: 'hidden',
+    minHeight: 165,
+    backgroundColor: '#09120F',
+    borderWidth: 1,
+    borderColor: 'rgba(52, 211, 153, 0.25)',
+    marginBottom: 14,
+    justifyContent: 'flex-end',
+  },
+  heroBannerImg: {
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    right: 0,
+    bottom: 0,
+    width: '100%',
+    height: '100%',
+    opacity: 0.78,
+  },
+  heroBannerScrim: {
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    right: 0,
+    bottom: 0,
+    backgroundColor: 'rgba(7, 13, 11, 0.56)',
+  },
+  heroBannerContent: {
+    padding: 16,
+    gap: 8,
+  },
+  heroPill: {
+    alignSelf: 'flex-start',
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 5,
+    paddingHorizontal: 9,
+    paddingVertical: 3,
+    borderRadius: 999,
+    backgroundColor: 'rgba(16, 185, 129, 0.22)',
+    borderWidth: 1,
+    borderColor: 'rgba(52, 211, 153, 0.35)',
+  },
+  heroPillText: {
+    color: '#6EE7B7',
+    fontSize: 10,
+    fontFamily: FONTS.sansBold,
+  },
+  heroBannerTitle: {
+    color: '#FFFFFF',
+    fontSize: 18,
+    fontFamily: FONTS.sansBold,
+    lineHeight: 23,
+  },
+  heroSearchFake: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 8,
+    backgroundColor: 'rgba(15, 23, 20, 0.85)',
+    borderWidth: 1,
+    borderColor: 'rgba(255, 255, 255, 0.14)',
+    borderRadius: 12,
+    paddingHorizontal: 12,
+    paddingVertical: 9,
+    marginTop: 2,
+  },
+  heroSearchText: {
+    color: '#9CA3AF',
+    fontSize: 12,
+    fontFamily: FONTS.sansRegular,
+  },
+  dailyHeaderRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    marginTop: 6,
+    marginBottom: 8,
+  },
+  dailyHeaderBadge: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+    paddingHorizontal: 10,
+    paddingVertical: 4,
+    borderRadius: 999,
+    backgroundColor: 'rgba(201, 169, 92, 0.14)',
+  },
+  dailyHeaderBadgeText: {
+    color: '#C9A95C',
+    fontSize: 10,
+    fontFamily: FONTS.sansBold,
+  },
+  dailyAutoTag: {
+    fontSize: 10,
+    fontFamily: FONTS.sansBold,
+  },
+  dailyTopicCard: {
+    borderRadius: 20,
+    overflow: 'hidden',
+    backgroundColor: '#09120F',
+    borderWidth: 1,
+    borderColor: 'rgba(201, 169, 92, 0.4)',
+    marginBottom: 12,
+  },
+  dailyBgImg: {
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    right: 0,
+    bottom: 0,
+    width: '100%',
+    height: '100%',
+    opacity: 0.48,
+  },
+  dailyBgScrim: {
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    right: 0,
+    bottom: 0,
+    backgroundColor: 'rgba(7, 13, 11, 0.72)',
+  },
+  dailyTopicBody: {
+    padding: 16,
+    gap: 6,
+  },
+  dailyTopPills: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+    flexWrap: 'wrap',
+  },
+  goldChip: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 4,
+    paddingHorizontal: 9,
+    paddingVertical: 3,
+    borderRadius: 999,
+    backgroundColor: 'rgba(201, 169, 92, 0.22)',
+  },
+  goldChipText: {
+    color: '#FCD34D',
+    fontSize: 10,
+    fontFamily: FONTS.sansBold,
+  },
+  emeraldChip: {
+    paddingHorizontal: 9,
+    paddingVertical: 3,
+    borderRadius: 999,
+    backgroundColor: 'rgba(16, 185, 129, 0.22)',
+  },
+  emeraldChipText: {
+    color: '#6EE7B7',
+    fontSize: 10,
+    fontFamily: FONTS.sansBold,
+    textTransform: 'capitalize',
+  },
+  dailyTopicTitle: {
+    color: '#FFFFFF',
+    fontSize: 19,
+    fontFamily: FONTS.sansBold,
+  },
+  dailyTopicUr: {
+    color: '#6EE7B7',
+    fontSize: 15,
+    fontFamily: FONTS.urduNastaliq,
+    textAlign: 'right',
+    lineHeight: 28,
+  },
+  dailyTopicDesc: {
+    color: 'rgba(255,255,255,0.8)',
+    fontSize: 12,
+    fontFamily: FONTS.sansRegular,
+    lineHeight: 18,
+  },
+  dailyTopicCta: {
+    marginTop: 6,
+    alignSelf: 'flex-start',
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+    paddingHorizontal: 14,
+    paddingVertical: 8,
+    borderRadius: 12,
+    backgroundColor: '#1F5C4D',
+  },
+  dailyTopicCtaText: {
+    color: '#FFFFFF',
+    fontSize: 12,
+    fontFamily: FONTS.sansBold,
+  },
+  dailyBentoRow: {
+    flexDirection: 'row',
+    gap: 10,
+    marginBottom: 14,
+  },
+  dailyMiniCard: {
+    flex: 1,
+    borderRadius: 18,
+    overflow: 'hidden',
+    backgroundColor: '#09120F',
+    borderWidth: 1,
+    borderColor: 'rgba(255,255,255,0.12)',
+    minHeight: 155,
+  },
+  dailyMiniImg: {
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    right: 0,
+    bottom: 0,
+    width: '100%',
+    height: '100%',
+    opacity: 0.35,
+  },
+  dailyMiniScrim: {
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    right: 0,
+    bottom: 0,
+    backgroundColor: 'rgba(7, 13, 11, 0.72)',
+  },
+  dailyMiniBody: {
+    padding: 12,
+    gap: 4,
+    flex: 1,
+    justifyContent: 'space-between',
+  },
+  miniBadgeEmerald: {
+    color: '#6EE7B7',
+    fontSize: 9,
+    fontFamily: FONTS.sansBold,
+  },
+  miniBadgeGold: {
+    color: '#FCD34D',
+    fontSize: 9,
+    fontFamily: FONTS.sansBold,
+  },
+  miniRef: {
+    color: '#C9A95C',
+    fontSize: 11,
+    fontFamily: FONTS.sansBold,
+  },
+  miniTitle: {
+    color: '#FFFFFF',
+    fontSize: 12,
+    fontFamily: FONTS.sansBold,
+  },
+  miniArabic: {
+    color: '#FFFFFF',
+    fontFamily: FONTS.arabicHafs,
+    fontSize: 13,
+    textAlign: 'right',
+    lineHeight: 24,
+  },
+  miniTrans: {
+    color: 'rgba(255,255,255,0.75)',
+    fontSize: 10,
+    fontFamily: FONTS.sansRegular,
+    lineHeight: 14,
   },
 });

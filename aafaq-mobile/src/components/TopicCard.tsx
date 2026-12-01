@@ -1,6 +1,7 @@
 import React from 'react';
-import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
+import { View, Text, StyleSheet, TouchableOpacity, Image } from 'react-native';
 import { Topic, CategoryMeta } from '../types';
+import { TOPIC_IMAGES } from '../lib/imageAssets';
 import { useSettings } from '../store/useSettings';
 import { LIGHT_THEME, DARK_THEME, SEPIA_THEME, ThemeColors } from '../theme/colors';
 import { getStrings, isRTLLanguage } from '../i18n';
@@ -92,6 +93,14 @@ export const TopicCard: React.FC<TopicCardProps> = ({ topic, categoryMeta, onPre
       ]}
       onPress={onPress}
     >
+      {TOPIC_IMAGES[topic.slug] && (
+        <Image
+          source={TOPIC_IMAGES[topic.slug]}
+          style={styles.topicThumb}
+          resizeMode="cover"
+        />
+      )}
+      <View style={styles.cardInner}>
       {/* Top Header Row: Category Tag, Evidence Type, and Badges */}
       <View style={[styles.headerRow, { flexDirection: isRTL ? 'row-reverse' : 'row' }]}>
         <View style={[styles.tagsContainer, { flexDirection: isRTL ? 'row-reverse' : 'row' }]}>
@@ -266,6 +275,7 @@ export const TopicCard: React.FC<TopicCardProps> = ({ topic, categoryMeta, onPre
           )}
         </View>
       </View>
+      </View>
     </TouchableOpacity>
   );
 };
@@ -274,8 +284,16 @@ const styles = StyleSheet.create({
   card: {
     borderRadius: 16,
     borderWidth: 1,
-    padding: 16,
+    overflow: 'hidden',
     marginBottom: 12,
+  },
+  topicThumb: {
+    width: '100%',
+    height: 132,
+    backgroundColor: '#09120F',
+  },
+  cardInner: {
+    padding: 16,
   },
   headerRow: {
     justifyContent: 'space-between',

@@ -14,19 +14,19 @@ if (!fs.existsSync(sourceLogo)) {
   process.exit(1);
 }
 
-const BRAND_BG = '#1F5C4D'; // Forest Emerald from DESIGN.md
+const BRAND_BG = '#0C2319'; // Exact deep emerald background matching source/logo.png
 
 async function generateAllIcons() {
   console.log('Generating mobile brand assets from source logo...');
 
-  // 1. App Store / Standard Icon: 1024x1024 with brand background
+  // 1. App Store / Standard Icon: 1024x1024 with unified brand background & zoomed emblem
   await sharp(sourceLogo)
-    .resize(860, 860, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } })
+    .resize(960, 960, { fit: 'contain', background: BRAND_BG })
     .extend({
-      top: 82,
-      bottom: 82,
-      left: 82,
-      right: 82,
+      top: 32,
+      bottom: 32,
+      left: 32,
+      right: 32,
       background: BRAND_BG,
     })
     .png()
@@ -46,8 +46,8 @@ async function generateAllIcons() {
     .toFile(path.join(assetsDir, 'android-icon-background.png'));
   console.log('  ✓ Generated assets/android-icon-background.png (1024x1024)');
 
-  // 3. Android Adaptive Icon Foreground: 1024x1024 with logo strictly inside 66% safe zone (675x675)
-  const safeSize = 650;
+  // 3. Android Adaptive Icon Foreground: 1024x1024 zoomed emblem on unified BRAND_BG
+  const safeSize = 860;
   const pad = Math.floor((1024 - safeSize) / 2);
   await sharp(sourceLogo)
     .resize(safeSize, safeSize, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } })
@@ -60,7 +60,7 @@ async function generateAllIcons() {
     })
     .png()
     .toFile(path.join(assetsDir, 'android-icon-foreground.png'));
-  console.log('  ✓ Generated assets/android-icon-foreground.png (1024x1024, 66% safe zone)');
+  console.log('  ✓ Generated assets/android-icon-foreground.png (1024x1024, zoomed)');
 
   // 4. Android 13+ Themed / Monochrome Icon: 1024x1024 flat white silhouette
   await sharp(sourceLogo)
