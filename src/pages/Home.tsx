@@ -178,54 +178,115 @@ export const Home: React.FC = () => {
 
   return (
     <div className="space-y-12 sm:space-y-16 animate-in fade-in duration-300">
-      {/* Hero Section */}
-      <section className="text-center max-w-3xl mx-auto space-y-4 pt-3 sm:pt-8 px-2">
-        <div className="flex justify-center mb-1">
-          <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-3xl overflow-hidden border-2 border-brand-gold/40 shadow-lg p-0.5 bg-brand-green/10 hover:scale-105 transition-transform duration-300">
-            <img src="/logo-app.png" alt="Aafaq Logo" className="w-full h-full object-cover rounded-[22px]" />
+      {/* Full-Width Edge-to-Edge Curved Hero Banner Section */}
+      <section className="relative w-screen left-1/2 -ml-[50vw] -mt-6 overflow-hidden min-h-[370px] sm:min-h-[430px] lg:min-h-[470px] flex items-center bg-[#09120F]">
+        {/* Animated Background Artwork (Ken Burns Slow Breathing) */}
+        <img
+          src="/images/banners/home-hero-banner.png"
+          alt=""
+          aria-hidden="true"
+          className="absolute inset-0 w-full h-full object-cover object-right select-none pointer-events-none animate-hero-kenburns"
+        />
+
+        {/* Subtle Left Scrim for Crisp Text Contrast */}
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 bg-gradient-to-r from-[#070D0B]/95 via-[#070D0B]/75 sm:via-[#070D0B]/55 to-[#070D0B]/15"
+        />
+
+        {/* Floating Golden Light Motes */}
+        <div aria-hidden="true" className="absolute inset-0 pointer-events-none overflow-hidden">
+          <span className="absolute top-[22%] right-[24%] w-1.5 h-1.5 rounded-full bg-amber-300/60 blur-[1px] animate-hero-mote-1" />
+          <span className="absolute top-[36%] right-[14%] w-2 h-2 rounded-full bg-emerald-300/40 blur-[1.5px] animate-hero-mote-2" />
+          <span className="absolute top-[52%] right-[28%] w-1 h-1 rounded-full bg-amber-200/70 animate-hero-mote-3" />
+          <span className="hidden sm:block absolute top-[18%] right-[35%] w-1.5 h-1.5 rounded-full bg-amber-200/50 blur-[1px] animate-hero-mote-2" />
+          <span className="hidden sm:block absolute top-[44%] right-[8%] w-1.5 h-1.5 rounded-full bg-amber-300/50 animate-hero-mote-1" />
+        </div>
+
+        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-16 sm:pt-12 sm:pb-20">
+          <div className="max-w-2xl space-y-3.5 text-left">
+            <div className="flex items-center gap-3 animate-hero-fade-up" style={{ animationDelay: '0ms' }}>
+              <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl overflow-hidden border border-brand-gold/40 shadow-md bg-brand-green/20 shrink-0">
+                <img src="/logo-app.png" alt="Aafaq Logo" className="w-full h-full object-cover" />
+              </div>
+              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-[11px] font-semibold border border-emerald-400/30">
+                <ShieldCheck className="w-3.5 h-3.5" />
+                <span>Tanzil.net Verified Quran &amp; Authentic Hadith</span>
+              </div>
+            </div>
+
+            <h1
+              className="text-xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white leading-snug animate-hero-fade-up"
+              style={{ animationDelay: '90ms' }}
+            >
+              Where Quranic Wisdom Meets Modern Scientific Discovery
+            </h1>
+
+            <p
+              className="font-urdu text-base sm:text-xl text-emerald-300 font-bold leading-relaxed animate-hero-fade-up"
+              style={{ animationDelay: '160ms' }}
+              dir="rtl"
+            >
+              قرآنی آیات، مستند احادیث اور جدید سائنسی حقائق کا ایک مکمل اور تصدیق شدہ مجموعہ
+            </p>
+
+            <p
+              className="text-xs sm:text-sm text-white/80 font-sans leading-relaxed max-w-xl animate-hero-fade-up"
+              style={{ animationDelay: '220ms' }}
+            >
+              Explore objective scientific discoveries—from cosmological expansion to human embryogenesis—faithfully cross-referenced with verified scripture and authentic Hadith.
+            </p>
+
+            {/* Search Bar Input */}
+            <div className="pt-1 max-w-lg animate-hero-fade-up" style={{ animationDelay: '280ms' }}>
+              <div
+                onClick={() => navigate('/search')}
+                role="button"
+                tabIndex={0}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    navigate('/search');
+                  }
+                }}
+                aria-label="Universal Search (Ctrl+K)"
+                className="flex items-center gap-3 w-full px-4 py-3 rounded-2xl border border-white/15 bg-black/45 backdrop-blur-md shadow-sm hover:border-emerald-400/70 hover:shadow-[0_0_24px_rgba(31,92,77,0.45)] cursor-pointer transition-all duration-300 select-none group"
+              >
+                <Search className="w-4 h-4 text-emerald-400 shrink-0 group-hover:scale-110 transition-transform" />
+                <span className="text-xs sm:text-sm text-white/75 flex-1 text-left truncate">
+                  Search topic, ayah (e.g. 51:47), or keyword...
+                </span>
+                <kbd className="hidden sm:inline-block px-2.5 py-1 text-[10px] font-mono font-medium text-white/75 bg-white/10 rounded-lg border border-white/10 group-hover:text-emerald-300 transition-colors">
+                  Ctrl+K
+                </kbd>
+              </div>
+            </div>
           </div>
         </div>
 
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 text-xs font-semibold tracking-wide border border-brand-green/20 shadow-xs">
-          <ShieldCheck className="w-4 h-4" />
-          <span>Tanzil.net Verified Uthmani Quran &amp; Authentic Hadith</span>
-        </div>
-
-        <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-text-light dark:text-text-dark leading-tight">
-          Where Quranic Wisdom Meets Modern Scientific Discovery
-        </h1>
-
-        <p className="font-urdu text-xl sm:text-2xl text-brand-green dark:text-emerald-400 py-1" dir="rtl">
-          قرآنی آیات، مستند احادیث اور جدید سائنسی حقائق کا ایک مکمل اور تصدیق شدہ مجموعہ
-        </p>
-
-        <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark max-w-2xl mx-auto font-sans leading-relaxed">
-          Explore objective scientific discoveries—from cosmological expansion to human embryogenesis—faithfully cross-referenced with verified scripture and authentic Hadith.
-        </p>
-
-        {/* Search Bar Input */}
-        <div className="pt-2 max-w-xl mx-auto">
-          <div
-            onClick={() => navigate('/search')}
-            role="button"
-            tabIndex={0}
-            onKeyDown={(e) => {
-              if (e.key === 'Enter' || e.key === ' ') {
-                e.preventDefault();
-                navigate('/search');
-              }
-            }}
-            aria-label="Universal Search (Ctrl+K)"
-            className="flex items-center gap-3 w-full px-4 py-3.5 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark shadow-sm hover:border-brand-green dark:hover:border-emerald-500 hover:shadow-md cursor-pointer transition-all duration-200 select-none group"
+        {/* Smooth Organic Curved Bottom SVG Divider */}
+        <div
+          aria-hidden="true"
+          className="absolute bottom-0 left-0 right-0 w-full overflow-hidden leading-none pointer-events-none z-20"
+        >
+          <svg
+            viewBox="0 0 1440 84"
+            preserveAspectRatio="none"
+            className="relative block w-full h-10 sm:h-14 lg:h-16"
           >
-            <Search className="w-4 h-4 text-brand-green dark:text-emerald-400 shrink-0 group-hover:scale-110 transition-transform" />
-            <span className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark flex-1 text-left">
-              Search by science topic, ayah (e.g. 51:47), scientist, or keyword...
-            </span>
-            <kbd className="hidden sm:inline-block px-2.5 py-1 text-[10px] font-mono font-medium text-text-mutedLight dark:text-text-mutedDark bg-black/5 dark:bg-white/10 rounded-lg border border-black/5 dark:border-white/10 group-hover:border-brand-green/30 group-hover:text-brand-green transition-colors">
-              Ctrl+K
-            </kbd>
-          </div>
+            {/* Subtle Glowing Emerald/Gold Accent Curve */}
+            <path
+              d="M0,48 C360,92 1080,0 1440,48"
+              fill="none"
+              stroke="rgba(52, 211, 153, 0.28)"
+              strokeWidth="2.5"
+            />
+            {/* Seamless Page Background Fill Curve */}
+            <path
+              d="M0,50 C360,94 1080,2 1440,50 L1440,84 L0,84 Z"
+              style={{ fill: 'var(--color-bg)' }}
+            />
+          </svg>
         </div>
       </section>
 

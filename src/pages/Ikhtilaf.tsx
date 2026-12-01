@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Scale, ArrowRight, BookOpen, Youtube, CheckCircle2, Sparkles, Clock, Globe } from 'lucide-react';
+import { Scale, ArrowRight, BookOpen, Youtube, CheckCircle2, Clock, Globe } from 'lucide-react';
 import { IKHTILAF_TOPICS } from '../data/ikhtilafTopics';
+import { PageHeroBanner } from '../components/PageHeroBanner';
 import { useSettings } from '../hooks/useSettings';
 
 export const Ikhtilaf: React.FC = () => {
@@ -12,96 +13,78 @@ export const Ikhtilaf: React.FC = () => {
 
   return (
     <div className="max-w-7xl mx-auto space-y-6 sm:space-y-8 pb-12">
-      {/* Header Banner */}
-      <div className="relative overflow-hidden rounded-2xl sm:rounded-3xl border border-border-light dark:border-border-dark sepia:border-border-sepia bg-surface-light dark:bg-surface-dark sepia:bg-surface-sepia p-4 sm:p-10 shadow-sm">
-        <div className="absolute -top-24 -right-24 w-64 h-64 bg-brand-green/10 rounded-full blur-3xl pointer-events-none" />
-        <div className="relative space-y-4">
-          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
-            <span className="self-start inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-green/10 dark:bg-emerald-500/15 text-brand-green dark:text-emerald-400 text-xs font-bold border border-brand-green/20">
-              <Scale className="w-3.5 h-3.5" />
-              <span>Ikhtilafi Masail &amp; Tahqeeq</span>
+      {/* Full-Width Hero Banner */}
+      <PageHeroBanner
+        imageSrc="/images/banners/ikhtilaf-banner.png"
+        badge={
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-200 text-[11px] font-bold border border-amber-400/30">
+            <Scale className="w-3 h-3" />
+            <span>Ikhtilafi Masail &amp; Tahqeeq • {IKHTILAF_TOPICS.length} Studies</span>
+          </span>
+        }
+        title={
+          selectedLangView === 'ur' ? (
+            <span className="font-urdu leading-relaxed" dir="rtl">
+              اختلافی مسائل اور قرآن و حدیث کی روشنی میں تحقیق
             </span>
-
-            {/* Quick Script View Switcher */}
-            <div className="w-full sm:w-auto inline-flex items-center justify-between sm:justify-start gap-1 rounded-full border border-border-light dark:border-border-dark bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm p-1 shadow-xs">
-              <span className="hidden xs:flex pl-2 pr-1 text-text-mutedLight dark:text-text-mutedDark items-center">
-                <Globe className="w-3.5 h-3.5" />
-              </span>
-              <button
-                type="button"
-                onClick={() => setSelectedLangView('roman')}
-                className={`flex-1 sm:flex-none h-8 px-2.5 sm:px-3.5 rounded-full text-[11px] sm:text-xs font-bold flex items-center justify-center whitespace-nowrap transition-all ${
-                  selectedLangView === 'roman'
-                    ? 'bg-brand-green text-white shadow-sm'
-                    : 'text-text-mutedLight dark:text-text-mutedDark hover:text-text-light dark:hover:text-text-dark hover:bg-black/5 dark:hover:bg-white/5'
-                }`}
-              >
-                Roman Urdu
-              </button>
-              <button
-                type="button"
-                onClick={() => setSelectedLangView('en')}
-                className={`flex-1 sm:flex-none h-8 px-2.5 sm:px-3.5 rounded-full text-[11px] sm:text-xs font-bold flex items-center justify-center whitespace-nowrap transition-all ${
-                  selectedLangView === 'en'
-                    ? 'bg-brand-green text-white shadow-sm'
-                    : 'text-text-mutedLight dark:text-text-mutedDark hover:text-text-light dark:hover:text-text-dark hover:bg-black/5 dark:hover:bg-white/5'
-                }`}
-              >
-                English
-              </button>
-              <button
-                type="button"
-                onClick={() => setSelectedLangView('ur')}
-                className={`flex-1 sm:flex-none h-8 px-3 sm:px-4 rounded-full text-[11px] sm:text-xs font-bold flex items-center justify-center whitespace-nowrap transition-all ${
-                  selectedLangView === 'ur'
-                    ? 'bg-brand-green text-white shadow-sm'
-                    : 'text-text-mutedLight dark:text-text-mutedDark hover:text-text-light dark:hover:text-text-dark hover:bg-black/5 dark:hover:bg-white/5'
-                }`}
-              >
-                <span className="font-urdu leading-none pb-0.5">اردو</span>
-              </button>
-            </div>
-          </div>
-
-          <div className="space-y-2">
-            <h1 className="text-2xl sm:text-4xl font-bold text-text-light dark:text-text-dark tracking-tight">
-              {selectedLangView === 'ur' ? (
-                <span className="font-urdu leading-relaxed" dir="rtl">
-                  اختلافی مسائل اور قرآن و حدیث کی روشنی میں تحقیق
-                </span>
-              ) : selectedLangView === 'roman' ? (
-                'Ikhtilafi Masail — Quran & Sahih Hadith ki Roshni Mein'
-              ) : (
-                'Fiqhi Ikhtilaf & Evidence-Based Tahqeeq'
-              )}
-            </h1>
-            <p className="text-sm sm:text-base text-text-mutedLight dark:text-text-mutedDark max-w-3xl leading-relaxed">
-              {selectedLangView === 'ur' ? (
-                <span className="font-urdu block text-right leading-loose" dir="rtl">
-                  امتِ مسلمہ میں جن فقہی مسائل پر اختلاف پایا جاتا ہے، ان کا غیر جانبدارانہ، باادب اور مرحلہ وار جائزہ — دونوں اطراف کے دلائل، علماء کے ویڈیو بیانات اور صحیح بخاری و مسلم کی روشنی میں حتمی خلاصہ۔
-                </span>
-              ) : selectedLangView === 'roman' ? (
-                'Jis masail mein masalik ke darmiyan ikhtilaf hai, un ko step-by-step aasan zuban mein samjhein: masla kya hai, kaun karta hai aur kaun nahi, dono taraf ke dalail, YouTube video clips, aur aakhir mein Quran o Sahih Hadith se verified khulasa.'
-              ) : (
-                'An objective, respectful, step-by-step guide to juristic differences (Ikhtilaf) within the Ummah — presenting what each school practices, their evidences, verified scholar lectures, and conclusions grounded in the Quran and Sahih Hadith.'
-              )}
-            </p>
-          </div>
-
-          {/* 5-Step Flow Preview Pills */}
-          <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 pt-2 text-[11px] font-semibold text-text-mutedLight dark:text-text-mutedDark">
-            <span className="px-2.5 py-1 rounded-lg bg-black/5 dark:bg-white/5">1. Ta'aruf &amp; Masalik</span>
-            <span className="hidden sm:inline">→</span>
-            <span className="px-2.5 py-1 rounded-lg bg-black/5 dark:bg-white/5">2. Dono Taraf Ke Dalail</span>
-            <span className="hidden sm:inline">→</span>
-            <span className="px-2.5 py-1 rounded-lg bg-black/5 dark:bg-white/5">3. Video Clips</span>
-            <span className="hidden sm:inline">→</span>
-            <span className="px-2.5 py-1 rounded-lg bg-black/5 dark:bg-white/5">4. Quran &amp; Sahih Hadith</span>
-            <span className="hidden sm:inline">→</span>
-            <span className="px-2.5 py-1 rounded-lg bg-brand-green/10 text-brand-green dark:text-emerald-400">5. Summary &amp; Ulama Verdict</span>
-          </div>
+          ) : selectedLangView === 'roman' ? (
+            'Ikhtilafi Masail — Quran & Sahih Hadith'
+          ) : (
+            'Fiqhi Ikhtilaf & Evidence-Based Tahqeeq'
+          )
+        }
+        subtitle={
+          selectedLangView === 'ur' ? (
+            <span className="font-urdu block text-right leading-loose" dir="rtl">
+              امتِ مسلمہ کے فقہی مسائل کا غیر جانبدارانہ، باادب اور 5 مرحلہ وار جائزہ۔
+            </span>
+          ) : selectedLangView === 'roman' ? (
+            'Masalik ke darmiyan ikhtilafi masail ko 5 aasan steps mein samjhein — dono taraf ke dalail, YouTube clips aur Sahih Hadith se khulasa.'
+          ) : (
+            'An objective, respectful 5-step guide to juristic differences within the Ummah grounded in the Quran and Sahih Hadith.'
+          )
+        }
+      >
+        {/* Quick Script View Switcher */}
+        <div className="w-full sm:w-auto inline-flex items-center justify-between sm:justify-start gap-1 rounded-full border border-white/15 bg-black/40 backdrop-blur-md p-1">
+          <span className="hidden sm:flex pl-2 pr-1 text-white/70 items-center">
+            <Globe className="w-3.5 h-3.5" />
+          </span>
+          <button
+            type="button"
+            onClick={() => setSelectedLangView('roman')}
+            className={`flex-1 sm:flex-none h-7 px-2.5 sm:px-3 rounded-full text-[11px] font-bold flex items-center justify-center whitespace-nowrap transition-all ${
+              selectedLangView === 'roman'
+                ? 'bg-brand-green text-white shadow-sm'
+                : 'text-white/75 hover:text-white hover:bg-white/10'
+            }`}
+          >
+            Roman Urdu
+          </button>
+          <button
+            type="button"
+            onClick={() => setSelectedLangView('en')}
+            className={`flex-1 sm:flex-none h-7 px-2.5 sm:px-3 rounded-full text-[11px] font-bold flex items-center justify-center whitespace-nowrap transition-all ${
+              selectedLangView === 'en'
+                ? 'bg-brand-green text-white shadow-sm'
+                : 'text-white/75 hover:text-white hover:bg-white/10'
+            }`}
+          >
+            English
+          </button>
+          <button
+            type="button"
+            onClick={() => setSelectedLangView('ur')}
+            className={`flex-1 sm:flex-none h-7 px-3 rounded-full text-[11px] font-bold flex items-center justify-center whitespace-nowrap transition-all ${
+              selectedLangView === 'ur'
+                ? 'bg-brand-green text-white shadow-sm'
+                : 'text-white/75 hover:text-white hover:bg-white/10'
+            }`}
+          >
+            <span className="font-urdu leading-none pb-0.5">اردو</span>
+          </button>
         </div>
-      </div>
+      </PageHeroBanner>
 
       {/* Topic Cards Grid (3 Cards Per Row on Desktop) */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
@@ -170,12 +153,14 @@ export const Ikhtilaf: React.FC = () => {
         ))}
       </div>
 
-      {/* Coming Soon Footer Strip */}
-      <div className="rounded-2xl border border-dashed border-border-light dark:border-border-dark bg-surfaceElevated-light/40 dark:bg-surfaceElevated-dark/40 p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
-        <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-brand-green/10 text-brand-green dark:text-emerald-400 flex items-center justify-center shrink-0">
-            <Sparkles className="w-5 h-5" />
-          </div>
+      {/* Coming Soon Footer Strip with Spot Art */}
+      <div className="rounded-2xl border border-dashed border-border-light dark:border-border-dark bg-surfaceElevated-light/40 dark:bg-surfaceElevated-dark/40 p-4 sm:p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="flex items-center gap-3.5">
+          <img
+            src="/images/characters/muslim-praying-salah.png"
+            alt="Salah Adab"
+            className="w-12 h-12 rounded-xl object-cover shrink-0 border border-brand-green/20"
+          />
           <div>
             <h3 className="text-sm font-bold text-text-light dark:text-text-dark">
               Mazeed Ikhtilafi Masail Jald Add Honge

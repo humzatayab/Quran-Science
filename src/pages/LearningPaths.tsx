@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 import { getLearningPaths } from '../lib/dataLoader';
 import { usePathProgress } from '../hooks/usePathProgress';
+import { PageHeroBanner } from '../components/PageHeroBanner';
 
 const PATH_ICONS: Record<string, React.ReactNode> = {
   Orbit: <Orbit className="w-6 h-6" />,
@@ -34,27 +35,19 @@ export const LearningPaths: React.FC = () => {
 
   return (
     <div className="space-y-8 animate-in fade-in duration-200">
-      {/* Page Header */}
-      <div className="space-y-3 border-b border-border-light dark:border-border-dark pb-6">
-        <div className="flex items-center gap-2 text-brand-green dark:text-emerald-400 font-bold text-xs uppercase tracking-wider">
-          <Map className="w-4 h-4" />
-          <span>Curated Knowledge Journeys</span>
-        </div>
-
-        <h1 className="text-2xl sm:text-4xl font-extrabold text-text-light dark:text-text-dark tracking-tight">
-          Learning Paths
-        </h1>
-
-        <p className="text-sm sm:text-base text-text-mutedLight dark:text-text-mutedDark max-w-2xl leading-relaxed">
-          Follow structured thematic curricula bridging empirical discoveries and Quranic verses step by step. Track your progress offline.
-        </p>
-
-        <div className="pt-1" dir="rtl">
-          <p className="font-urdu text-base sm:text-lg text-brand-green dark:text-emerald-400 font-bold leading-[2.6]">
-            سفرِ علم — کائنات، انسانی تخلیق اور مظاہرِ قدرت کا منظم و مربوط سائنسی و قرآنی مطالعہ
-          </p>
-        </div>
-      </div>
+      {/* Full-Width Hero Banner */}
+      <PageHeroBanner
+        imageSrc="/images/banners/paths-banner.png"
+        title="Learning Paths"
+        urduTitle="سفرِ علم — منظم و مربوط سائنسی و قرآنی مطالعہ"
+        subtitle="Follow structured thematic curricula bridging empirical discoveries and Quranic verses step by step. Track your progress offline."
+        badge={
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-[11px] font-bold border border-emerald-400/30">
+            <Map className="w-3 h-3" />
+            <span>{paths.length} Curated Knowledge Journeys</span>
+          </span>
+        }
+      />
 
       {/* Grid of Learning Paths */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

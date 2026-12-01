@@ -16,6 +16,7 @@ import { DuaItem } from '../types';
 import { ShareCardModal } from '../components/ShareCardModal';
 import { ShareCardAyah } from '../lib/shareCard';
 import { useBookmarks } from '../hooks/useBookmarks';
+import { PageHeroBanner } from '../components/PageHeroBanner';
 
 const CATEGORY_TABS = [
   { id: 'all', label: { en: 'All Duas', ur: 'تمام دعائیں', romanUr: 'Tamam Duain' } },
@@ -114,25 +115,19 @@ export const Duas: React.FC = () => {
 
   return (
     <div className="max-w-7xl mx-auto space-y-8 sm:space-y-10 animate-in fade-in duration-200">
-      {/* Header Banner */}
-      <section className="text-center max-w-3xl mx-auto space-y-3 pt-2">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 text-xs font-semibold tracking-wide border border-brand-green/20">
-          <ShieldCheck className="w-4 h-4 text-brand-green dark:text-emerald-400" />
-          <span>Authentic Masnoon &amp; Quranic Supplications • 100% Verified</span>
-        </div>
-
-        <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-text-light dark:text-text-dark leading-tight">
-          Authentic Islamic Duas
-        </h1>
-
-        <p className="font-urdu text-xl sm:text-2xl text-brand-green dark:text-emerald-400 py-0.5" dir="rtl">
-          مسنون اور قرآنی دعائیں مع مکمل ترجمہ، فضائل، اور حکمت و مقصد
-        </p>
-
-        <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark max-w-2xl mx-auto font-sans leading-relaxed">
-          Comprehensive collection of verified daily supplications. Every Dua includes full vocalized Arabic, Roman Urdu, Urdu &amp; English translations, authentic Hadith/Quran citations, and the profound spiritual reasons and benefits taught by Allah and His Messenger ﷺ.
-        </p>
-      </section>
+      {/* Full-Width Hero Banner */}
+      <PageHeroBanner
+        imageSrc="/images/banners/duas-banner.png"
+        title="Authentic Islamic Duas"
+        urduTitle="مسنون اور قرآنی دعائیں مع مکمل ترجمہ، فضائل، اور حکمت و مقصد"
+        subtitle="Verified daily supplications with full vocalized Arabic, Roman Urdu, Urdu & English translations, and authentic Hadith/Quran citations."
+        badge={
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-[11px] font-bold border border-emerald-400/30">
+            <ShieldCheck className="w-3.5 h-3.5" />
+            <span>{allDuas.length} Authentic Supplications</span>
+          </span>
+        }
+      />
 
       {/* Search & Filter Controls: Slider Removed, Wrapped Clean Buttons */}
       <section className="space-y-4 max-w-5xl mx-auto">
@@ -328,6 +323,28 @@ export const Duas: React.FC = () => {
             })}
           </div>
         )}
+      </section>
+
+      {/* Spiritual Callout Strip with Spot Art */}
+      <section className="rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark p-4 sm:p-5 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-xs">
+        <div className="flex items-center gap-3.5">
+          <img
+            src="/images/characters/muslim-man-dua.png"
+            alt="Supplication"
+            className="w-12 h-12 sm:w-14 sm:h-14 rounded-xl object-cover shrink-0 border border-brand-green/20"
+          />
+          <div>
+            <h3 className="text-sm font-bold text-text-light dark:text-text-dark">
+              Dua is the Essence of Worship
+            </h3>
+            <p className="text-xs text-text-mutedLight dark:text-text-mutedDark">
+              Every Dua includes verified Arabic, Roman Urdu, Urdu &amp; English translations with authentic Hadith citations.
+            </p>
+          </div>
+        </div>
+        <span className="text-xs font-mono font-bold px-3 py-1 rounded-full bg-brand-green/10 text-brand-green dark:text-emerald-400 shrink-0">
+          100% Authentic
+        </span>
       </section>
 
       {/* Share Image Card Modal */}

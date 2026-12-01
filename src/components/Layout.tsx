@@ -37,7 +37,7 @@ export const Layout: React.FC = () => {
 
   return (
     <div
-      className="min-h-screen flex flex-col bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark transition-colors duration-200"
+      className="min-h-screen flex flex-col overflow-x-hidden bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark transition-colors duration-200"
       dir={isRtl ? 'rtl' : 'ltr'}
     >
       <Header />

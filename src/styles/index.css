@@ -170,3 +170,56 @@
     box-shadow: none !important;
   }
 }
+
+/* Home Hero Cinematic Animations */
+@keyframes heroKenBurns {
+  0%, 100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.055) translate3d(-0.6%, -0.4%, 0);
+  }
+}
+
+@keyframes heroFloatMote {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translateY(-14px) translateX(6px);
+    opacity: 0.75;
+  }
+}
+
+@keyframes heroFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-kenburns {
+  animation: heroKenBurns 24s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-hero-mote-1 {
+  animation: heroFloatMote 6s ease-in-out infinite;
+}
+
+.animate-hero-mote-2 {
+  animation: heroFloatMote 8.5s ease-in-out 1.2s infinite;
+}
+
+.animate-hero-mote-3 {
+  animation: heroFloatMote 7.2s ease-in-out 2.5s infinite;
+}
+
+.animate-hero-fade-up {
+  animation: heroFadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}

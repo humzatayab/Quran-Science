@@ -26,6 +26,7 @@ const QuranSearchResults = lazy(() => import('./pages/QuranSearchResults').then(
 const Explore = lazy(() => import('./pages/Explore').then((m) => ({ default: m.Explore })));
 const Ikhtilaf = lazy(() => import('./pages/Ikhtilaf').then((m) => ({ default: m.Ikhtilaf })));
 const IkhtilafDetail = lazy(() => import('./pages/IkhtilafDetail').then((m) => ({ default: m.IkhtilafDetail })));
+const Roadmap = lazy(() => import('./pages/Roadmap').then((m) => ({ default: m.Roadmap })));
 const Methodology = lazy(() => import('./pages/Methodology').then((m) => ({ default: m.Methodology })));
 const About = lazy(() => import('./pages/About').then((m) => ({ default: m.About })));
 const Settings = lazy(() => import('./pages/Settings').then((m) => ({ default: m.Settings })));
@@ -90,6 +91,7 @@ export const App: React.FC = () => {
         import('./pages/Bookmarks');
         import('./pages/Duas');
         import('./pages/Ikhtilaf');
+        import('./pages/Roadmap');
         import('./pages/Settings');
         import('./pages/LearningPaths');
         import('./pages/Methodology');
@@ -250,6 +252,14 @@ export const App: React.FC = () => {
             element={
               <Suspense fallback={<PageSkeleton />}>
                 <IkhtilafDetail />
+              </Suspense>
+            }
+          />
+          <Route
+            path="roadmap"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <Roadmap />
               </Suspense>
             }
           />

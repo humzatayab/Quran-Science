@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Filter, Layers } from 'lucide-react';
 import { getAllTopics, getCategories } from '../lib/dataLoader';
 import { TopicCard } from '../components/TopicCard';
+import { PageHeroBanner } from '../components/PageHeroBanner';
 import { useSettings } from '../hooks/useSettings';
 
 export const Topics: React.FC = () => {
@@ -34,22 +35,19 @@ export const Topics: React.FC = () => {
 
   return (
     <div className="space-y-6 sm:space-y-8 animate-in fade-in duration-200">
-      {/* Title & Description */}
-      <div className="space-y-2 pb-4 border-b border-border-light dark:border-border-dark">
-        <div className="flex items-center justify-between gap-3 flex-wrap">
-          <h1 className="text-2xl sm:text-3xl font-extrabold text-text-light dark:text-text-dark tracking-tight">
-            {title}
-          </h1>
-          {language !== 'ur' && (
-            <span className="font-urdu text-xl text-brand-green dark:text-emerald-400 font-bold" dir="rtl">
-              علمی موضوعات
-            </span>
-          )}
-        </div>
-        <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark">
-          {subtitle}
-        </p>
-      </div>
+      {/* Full-Width Hero Banner */}
+      <PageHeroBanner
+        imageSrc="/images/banners/topics-banner.png"
+        title={title}
+        urduTitle={language !== 'ur' ? 'علمی موضوعات' : undefined}
+        subtitle={subtitle}
+        badge={
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-[11px] font-bold border border-emerald-400/30">
+            <Layers className="w-3 h-3" />
+            <span>{allTopics.length} Verified Investigations</span>
+          </span>
+        }
+      />
 
       {/* Filter Bar with Smooth Horizontal Scrolling */}
       <div className="space-y-3">

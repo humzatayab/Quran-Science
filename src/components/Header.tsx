@@ -17,6 +17,7 @@ import {
   Smartphone,
   Download,
   Scale,
+  GraduationCap,
 } from 'lucide-react';
 import { ThemeToggle } from './ThemeToggle';
 import { ExploreMegaMenu } from './ExploreMegaMenu';
@@ -76,7 +77,8 @@ export const Header: React.FC = () => {
     location.pathname.startsWith('/paths') ||
     location.pathname.startsWith('/quran') ||
     location.pathname.startsWith('/bookmarks') ||
-    location.pathname.startsWith('/ikhtilaf');
+    location.pathname.startsWith('/ikhtilaf') ||
+    location.pathname.startsWith('/roadmap');
 
   return (
     <header
@@ -314,6 +316,14 @@ export const Header: React.FC = () => {
             >
               <Scale className="w-4 h-4 text-amber-500" />
               <span>Ikhtilafi Masail</span>
+            </Link>
+            <Link
+              to="/roadmap"
+              onClick={() => setMobileMenuOpen(false)}
+              className="p-2.5 rounded-xl text-xs sm:text-sm font-medium flex items-center gap-2 hover:bg-black/5 dark:hover:bg-white/5"
+            >
+              <GraduationCap className="w-4 h-4 text-brand-green" />
+              <span>Deen Roadmap</span>
             </Link>
             <Link
               to="/methodology"
