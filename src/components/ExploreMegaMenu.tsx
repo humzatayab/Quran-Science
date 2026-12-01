@@ -9,7 +9,7 @@ import {
   Sparkles,
   Bookmark,
   HeartHandshake,
-  Settings as SettingsIcon,
+  Scale,
   ArrowRight,
   ShieldCheck,
   Instagram,
@@ -17,6 +17,7 @@ import {
 } from 'lucide-react';
 import { APP_CONFIG } from '../config';
 import { getAllTopics, getLearningPaths } from '../lib/dataLoader';
+import { IKHTILAF_TOPICS } from '../data/ikhtilafTopics';
 
 interface ExploreMegaMenuProps {
   isOpen: boolean;
@@ -280,19 +281,24 @@ export const ExploreMegaMenu: React.FC<ExploreMegaMenuProps> = ({
                 </Link>
 
                 <Link
-                  to="/settings"
+                  to="/ikhtilaf"
                   onClick={onClose}
                   className="group flex items-start gap-3 p-3 rounded-2xl hover:bg-black/5 dark:hover:bg-white/5 transition-all border border-transparent hover:border-border-light dark:hover:border-border-dark"
                 >
-                  <div className="w-9 h-9 rounded-xl bg-gray-500/10 text-gray-600 dark:text-gray-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
-                    <SettingsIcon className="w-4 h-4" />
+                  <div className="w-9 h-9 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                    <Scale className="w-4 h-4" />
                   </div>
                   <div className="min-w-0 flex-1">
-                    <span className="text-xs font-bold text-text-light dark:text-text-dark group-hover:text-brand-green dark:group-hover:text-emerald-400 transition-colors">
-                      Preferences &amp; Typography
-                    </span>
+                    <div className="flex items-center justify-between gap-1">
+                      <span className="text-xs font-bold text-text-light dark:text-text-dark group-hover:text-brand-green dark:group-hover:text-emerald-400 transition-colors">
+                        Ikhtilafi Masail &amp; Tahqeeq
+                      </span>
+                      <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-amber-500/10 text-amber-700 dark:text-amber-300">
+                        {IKHTILAF_TOPICS.length} Topic
+                      </span>
+                    </div>
                     <p className="text-[11px] text-text-mutedLight dark:text-text-mutedDark line-clamp-2 mt-0.5">
-                      Adjust script size (28-40px), choose Screen Nastaliq or Jameel, and toggle dark mode.
+                      Step-by-step scholarly analysis of juristic differences (e.g. Rafa-ul-Yadain) via Quran &amp; Sahih Hadith.
                     </p>
                   </div>
                 </Link>

@@ -16,6 +16,7 @@ import {
   Bookmark,
   Smartphone,
   Download,
+  Scale,
 } from 'lucide-react';
 import { ThemeToggle } from './ThemeToggle';
 import { ExploreMegaMenu } from './ExploreMegaMenu';
@@ -74,7 +75,8 @@ export const Header: React.FC = () => {
     location.pathname.startsWith('/topics') ||
     location.pathname.startsWith('/paths') ||
     location.pathname.startsWith('/quran') ||
-    location.pathname.startsWith('/bookmarks');
+    location.pathname.startsWith('/bookmarks') ||
+    location.pathname.startsWith('/ikhtilaf');
 
   return (
     <header
@@ -304,6 +306,14 @@ export const Header: React.FC = () => {
             >
               <Bookmark className="w-4 h-4 text-emerald-500" />
               <span>Bookmarks</span>
+            </Link>
+            <Link
+              to="/ikhtilaf"
+              onClick={() => setMobileMenuOpen(false)}
+              className="p-2.5 rounded-xl text-xs sm:text-sm font-medium flex items-center gap-2 hover:bg-black/5 dark:hover:bg-white/5"
+            >
+              <Scale className="w-4 h-4 text-amber-500" />
+              <span>Ikhtilafi Masail</span>
             </Link>
             <Link
               to="/methodology"

@@ -24,6 +24,8 @@ const DuaDetail = lazy(() => import('./pages/DuaDetail').then((m) => ({ default:
 const QuranBrowser = lazy(() => import('./pages/QuranBrowser').then((m) => ({ default: m.QuranBrowser })));
 const QuranSearchResults = lazy(() => import('./pages/QuranSearchResults').then((m) => ({ default: m.QuranSearchResults })));
 const Explore = lazy(() => import('./pages/Explore').then((m) => ({ default: m.Explore })));
+const Ikhtilaf = lazy(() => import('./pages/Ikhtilaf').then((m) => ({ default: m.Ikhtilaf })));
+const IkhtilafDetail = lazy(() => import('./pages/IkhtilafDetail').then((m) => ({ default: m.IkhtilafDetail })));
 const Methodology = lazy(() => import('./pages/Methodology').then((m) => ({ default: m.Methodology })));
 const About = lazy(() => import('./pages/About').then((m) => ({ default: m.About })));
 const Settings = lazy(() => import('./pages/Settings').then((m) => ({ default: m.Settings })));
@@ -87,6 +89,7 @@ export const App: React.FC = () => {
         import('./pages/Search');
         import('./pages/Bookmarks');
         import('./pages/Duas');
+        import('./pages/Ikhtilaf');
         import('./pages/Settings');
         import('./pages/LearningPaths');
         import('./pages/Methodology');
@@ -231,6 +234,22 @@ export const App: React.FC = () => {
             element={
               <Suspense fallback={<PageSkeleton />}>
                 <Explore />
+              </Suspense>
+            }
+          />
+          <Route
+            path="ikhtilaf"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <Ikhtilaf />
+              </Suspense>
+            }
+          />
+          <Route
+            path="ikhtilaf/:slug"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <IkhtilafDetail />
               </Suspense>
             }
           />
