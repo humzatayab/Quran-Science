@@ -308,6 +308,116 @@ export const Home: React.FC = () => {
         </div>
       </section>
 
+      {/* Circular 3D Clay Quick-Access Dock (Mega Menu Shortcuts) */}
+      <section aria-label="Quick Explore Shortcuts" className="-mt-5 sm:-mt-7 relative z-20">
+        <div className="rounded-3xl border border-border-light/80 dark:border-white/10 bg-surface-light/80 dark:bg-[#0B1411]/85 backdrop-blur-xl px-3 py-5 sm:px-6 sm:py-6 shadow-lg">
+          <div className="grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-9 gap-3.5 sm:gap-4 justify-items-center">
+            {[
+              {
+                to: '/topics',
+                label: 'Science Topics',
+                badge: `${allTopics.length}`,
+                image: '/images/shortcuts/science-topics.png',
+                ring: 'from-emerald-400/50 via-teal-500/20 to-emerald-900/40 group-hover:shadow-emerald-500/25',
+                pill: 'bg-emerald-950/90 text-emerald-300 border-emerald-400/40',
+              },
+              {
+                to: '/quran',
+                label: 'Noble Quran',
+                badge: '114',
+                image: '/images/shortcuts/noble-quran.png',
+                ring: 'from-amber-400/55 via-yellow-500/20 to-amber-900/40 group-hover:shadow-amber-500/25',
+                pill: 'bg-amber-950/90 text-amber-300 border-amber-400/40',
+              },
+              {
+                to: '/duas',
+                label: 'Masnoon Duas',
+                badge: `${allDuas.length}`,
+                image: '/images/shortcuts/masnoon-duas.png',
+                ring: 'from-teal-400/50 via-emerald-500/20 to-teal-900/40 group-hover:shadow-teal-500/25',
+                pill: 'bg-teal-950/90 text-teal-300 border-teal-400/40',
+              },
+              {
+                to: '/ikhtilaf',
+                label: 'Ikhtilafi Masail',
+                badge: '12',
+                image: '/images/shortcuts/ikhtilafi-masail.png',
+                ring: 'from-orange-400/50 via-amber-500/20 to-orange-900/40 group-hover:shadow-orange-500/25',
+                pill: 'bg-orange-950/90 text-orange-300 border-orange-400/40',
+              },
+              {
+                to: '/paths',
+                label: 'Learning Paths',
+                badge: `${learningPaths.length}`,
+                image: '/images/shortcuts/learning-paths.png',
+                ring: 'from-sky-400/50 via-blue-500/20 to-indigo-900/40 group-hover:shadow-sky-500/25',
+                pill: 'bg-sky-950/90 text-sky-300 border-sky-400/40',
+              },
+              {
+                to: '/roadmap',
+                label: 'Deen Roadmap',
+                badge: '5 Steps',
+                image: '/images/shortcuts/deen-roadmap.png',
+                ring: 'from-green-400/50 via-emerald-500/20 to-green-900/40 group-hover:shadow-green-500/25',
+                pill: 'bg-green-950/90 text-green-300 border-green-400/40',
+              },
+              {
+                to: '/explore',
+                label: 'Surah Badges',
+                badge: '180+',
+                image: '/images/shortcuts/surah-badges.png',
+                ring: 'from-purple-400/50 via-violet-500/20 to-purple-900/40 group-hover:shadow-purple-500/25',
+                pill: 'bg-purple-950/90 text-purple-300 border-purple-400/40',
+              },
+              {
+                to: '/search',
+                label: 'Verse Search',
+                badge: 'Jump',
+                image: '/images/shortcuts/verse-search.png',
+                ring: 'from-rose-400/50 via-pink-500/20 to-rose-900/40 group-hover:shadow-rose-500/25',
+                pill: 'bg-rose-950/90 text-rose-300 border-rose-400/40',
+              },
+              {
+                to: '/bookmarks',
+                label: 'Bookmarks',
+                badge: 'Saved',
+                image: '/images/shortcuts/bookmarks.png',
+                ring: 'from-cyan-400/50 via-sky-500/20 to-cyan-900/40 group-hover:shadow-cyan-500/25',
+                pill: 'bg-cyan-950/90 text-cyan-300 border-cyan-400/40',
+              },
+            ].map((item) => (
+              <Link
+                key={item.to}
+                to={item.to}
+                className="group flex flex-col items-center gap-2 text-center w-full max-w-[106px] py-1"
+              >
+                <div className="relative">
+                  <div
+                    className={`w-16 h-16 sm:w-[74px] sm:h-[74px] rounded-full p-[2px] bg-gradient-to-br shadow-md group-hover:shadow-xl group-hover:-translate-y-1.5 group-hover:scale-105 transition-all duration-300 ${item.ring}`}
+                  >
+                    <div className="w-full h-full rounded-full overflow-hidden bg-[#09120F] ring-1 ring-inset ring-white/10">
+                      <img
+                        src={item.image}
+                        alt={item.label}
+                        className="w-full h-full object-cover scale-110 group-hover:scale-125 transition-transform duration-500"
+                      />
+                    </div>
+                  </div>
+                  <span
+                    className={`absolute -top-1 -right-1.5 px-1.5 py-0.5 rounded-full text-[9px] font-mono font-bold border shadow-sm backdrop-blur-md ${item.pill}`}
+                  >
+                    {item.badge}
+                  </span>
+                </div>
+                <span className="text-[11px] sm:text-xs font-bold text-text-light dark:text-text-dark group-hover:text-brand-green dark:group-hover:text-emerald-400 transition-colors leading-tight">
+                  {item.label}
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Today on Aafaq — Daily Rotating Bento Digest */}
       {topicOfTheDay && (
         <section className="space-y-4">

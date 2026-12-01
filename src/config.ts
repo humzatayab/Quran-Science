@@ -26,7 +26,7 @@ export const APP_CONFIG = {
   version: '2.0.0',
   license: 'MIT',
   githubUrl: 'https://github.com/humzatayab/Quran-Science',
-  apkDownloadUrl: 'https://github.com/humzatayab/Quran-Science/releases/latest/download/aafaq.apk',
+  apkDownloadUrl: 'https://expo.dev/artifacts/eas/Gv7qp6-Hq2fPazdYxepJadGHICoZjz_KXtlU_WN7eCo.apk',
   apkReleaseUrl: 'https://github.com/humzatayab/Quran-Science/releases',
 };
 

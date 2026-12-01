@@ -101,7 +101,7 @@ export const IkhtilafDetail: React.FC = () => {
             }`}
           >
             <Layers className="w-3.5 h-3.5" />
-            <span>{viewAll ? 'Step-by-Step Mode' : 'View All Steps'}</span>
+            <span>{viewAll ? 'Step-by-Step Mode' : 'View All Steps (Ek Sath)'}</span>
           </button>
 
           {/* Language Mode Switcher */}
@@ -148,14 +148,21 @@ export const IkhtilafDetail: React.FC = () => {
 
       {/* Hero Title Card */}
       <div className="overflow-hidden rounded-2xl sm:rounded-3xl border border-border-light dark:border-border-dark sepia:border-border-sepia bg-surface-light dark:bg-surface-dark sepia:bg-surface-sepia shadow-sm">
-        <div className="relative h-48 sm:h-56 w-full overflow-hidden bg-[#09120F]">
+        <div className="relative h-48 sm:h-56 w-full overflow-hidden bg-gradient-to-br from-[#0B2018] via-[#133829] to-[#1D2D24]">
+          <Scale className="absolute right-6 top-6 w-24 h-24 text-amber-400/10 pointer-events-none" />
           <img
             src={`/images/ikhtilaf/${topic.slug}.png`}
             alt={topic.titleEn}
-            className="w-full h-full object-cover"
+            onError={(e) => {
+              if (!e.currentTarget.dataset.fallbackApplied) {
+                e.currentTarget.dataset.fallbackApplied = '1';
+                e.currentTarget.src = '/images/banners/ikhtilaf-banner.png';
+              }
+            }}
+            className="relative z-10 w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
-          <div className="absolute bottom-3.5 left-4 right-4 sm:left-6 sm:right-6 flex flex-wrap items-center justify-between gap-2">
+          <div className="absolute inset-0 z-10 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
+          <div className="absolute z-20 bottom-3.5 left-4 right-4 sm:left-6 sm:right-6 flex flex-wrap items-center justify-between gap-2">
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-950/75 backdrop-blur-md text-amber-300 text-xs font-bold border border-amber-400/30">
               <Scale className="w-3.5 h-3.5" />
               <span>{topic.category}</span>
@@ -473,23 +480,105 @@ export const IkhtilafDetail: React.FC = () => {
           </p>
 
           {topic.step3.videos.length === 0 ? (
-            <div className="rounded-2xl border border-dashed border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark p-6 text-center space-y-3">
-              <Youtube className="w-8 h-8 text-rose-500/50 mx-auto" />
-              <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark">
-                {langMode === 'en'
-                  ? 'No video clip is attached for this topic yet. Proceed directly to Step 4 for full Sahih Hadith proofs.'
-                  : 'Is topic ke liye filhaal video clip attach nahi hai — seedha Step 4 mein mukammal Sahih Ahadees ke dalail parhein.'}
-              </p>
-              {!viewAll && (
-                <button
-                  type="button"
-                  onClick={() => setActiveStep(4)}
-                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-green text-white text-xs font-bold"
-                >
-                  <span>Go to Step 4 (Quran &amp; Hadith)</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
-                </button>
-              )}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {[
+                {
+                  speaker: 'Engineer Muhammad Ali Mirza',
+                  perspective: 'Research / Sahih Hadith' as const,
+                  perspectiveColor: 'emerald' as const,
+                  fallbackThumb: '/images/characters/open-quran-glow.png',
+                  descRoman: `${topic.titleRomanUr} par Quran o Sahih Hadith ki roshni mein ilmi o tehqeeqi lecture.`,
+                  descEn: `Evidence-based Quran and Sahih Hadith lecture on ${topic.titleEn}.`,
+                },
+                {
+                  speaker: 'Mufti Tariq Masood',
+                  perspective: 'Hanafi / Deobandi' as const,
+                  perspectiveColor: 'blue' as const,
+                  fallbackThumb: '/images/characters/muslim-scholar-student.png',
+                  descRoman: `Hanafi maslak ke dalail aur is maslay par fiqhi wazahat.`,
+                  descEn: `Hanafi juristic explanation and perspective on ${topic.titleEn}.`,
+                },
+                {
+                  speaker: 'Mufti Muhammad Akmal',
+                  perspective: 'Sunni / Barelvi' as const,
+                  perspectiveColor: 'amber' as const,
+                  fallbackThumb: '/images/characters/muslim-praying-salah.png',
+                  descRoman: `Sunni Hanafi nuqta-e-nazar se sharai hukm aur sawal-o-jawab.`,
+                  descEn: `Sunni Hanafi perspective and Q&A on ${topic.titleEn}.`,
+                },
+                {
+                  speaker: 'Dr. Zakir Naik / Sheikh Assim Al Hakeem',
+                  perspective: 'Ahl-e-Hadith' as const,
+                  perspectiveColor: 'purple' as const,
+                  fallbackThumb: '/images/characters/muslim-man-dua.png',
+                  descRoman: `Sahih Bukhari o Muslim ke hawalon ke sath mukhtasar aur wazeh jawab.`,
+                  descEn: `Concise Sahih Hadith Q&A on ${topic.titleEn}.`,
+                },
+              ].map((item, idx) => {
+                const searchUrl = `https://www.youtube.com/results?search_query=${encodeURIComponent(
+                  `${topic.titleRomanUr} ${item.speaker}`
+                )}`;
+                return (
+                  <a
+                    key={idx}
+                    href={searchUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group rounded-2xl border border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark overflow-hidden hover:border-rose-500/50 hover:shadow-lg transition-all flex flex-col"
+                  >
+                    {/* Thumbnail Preview (Matches Original Video Cards) */}
+                    <div className="relative aspect-video w-full bg-[#09120F] overflow-hidden">
+                      <img
+                        src={`/images/ikhtilaf/${topic.slug}.png`}
+                        alt={item.speaker}
+                        loading="lazy"
+                        onError={(e) => {
+                          if (!e.currentTarget.dataset.fallbackApplied) {
+                            e.currentTarget.dataset.fallbackApplied = '1';
+                            e.currentTarget.src = item.fallbackThumb;
+                          }
+                        }}
+                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                      />
+                      <div className="absolute inset-0 bg-black/35 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+                        <div className="w-12 h-12 rounded-full bg-rose-600 text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+                          <Youtube className="w-6 h-6" />
+                        </div>
+                      </div>
+                      <span
+                        className={`absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full text-[10px] font-bold border backdrop-blur-md bg-white/90 dark:bg-black/80 ${perspectiveBadgeClass(
+                          item.perspectiveColor
+                        )}`}
+                      >
+                        {item.perspective}
+                      </span>
+                      <span className="absolute bottom-2.5 right-2.5 px-2 py-0.5 rounded-md bg-black/75 text-white text-[10px] font-semibold">
+                        YouTube Lecture
+                      </span>
+                    </div>
+
+                    {/* Video Info */}
+                    <div className="p-4 flex-1 flex flex-col justify-between space-y-2">
+                      <div className="space-y-1">
+                        <div className="text-xs font-bold text-brand-green dark:text-emerald-400">
+                          {item.speaker}
+                        </div>
+                        <h3 className="text-sm font-bold text-text-light dark:text-text-dark line-clamp-2 group-hover:text-rose-600 dark:group-hover:text-rose-400 transition-colors">
+                          {topic.titleRomanUr} — {item.speaker}
+                        </h3>
+                        <p className="text-xs text-text-mutedLight dark:text-text-mutedDark line-clamp-2">
+                          {langMode === 'en' ? item.descEn : item.descRoman}
+                        </p>
+                      </div>
+
+                      <div className="pt-2 flex items-center gap-1.5 text-xs font-bold text-rose-600 dark:text-rose-400">
+                        <span>YouTube par Dekhein</span>
+                        <ExternalLink className="w-3.5 h-3.5" />
+                      </div>
+                    </div>
+                  </a>
+                );
+              })}
             </div>
           ) : (
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
@@ -657,8 +746,8 @@ export const IkhtilafDetail: React.FC = () => {
 
               <p className="text-xs text-text-mutedLight dark:text-text-mutedDark leading-relaxed">
                 {langMode === 'en'
-                  ? 'Besides the main Hadith above, Rafa-ul-Yadain is explicitly recorded in these exact Hadith numbers across all 6 canonical Hadith books:'
-                  : 'Ooper di gayi sab se mashhoor ahadees ke ilawa, in tamaam exact Hadith numbers mein bhi Rafa-ul-Yadain ka zikr maujood hai (khusoosan Sahih Bukhari 735–739):'}
+                  ? `Besides the main proofs above, ${topic.titleEn} is also recorded in these exact references across canonical Hadith and Quranic sources:`
+                  : `Ooper di gayi sab se mashhoor ahadees ke ilawa, in tamaam exact Hadith aur Quranic references mein bhi ${topic.titleRomanUr} ka zikr maujood hai:`}
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">

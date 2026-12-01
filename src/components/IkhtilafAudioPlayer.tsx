@@ -15,6 +15,7 @@ import {
   Copy,
 } from 'lucide-react';
 import ikhtilafScriptsData from '../data/ikhtilaf-audio-scripts.json';
+import ikhtilafScriptsBatch2 from '../data/ikhtilaf-audio-scripts-batch2.json';
 
 export const IKHTILAF_AUDIO_MAP: Record<string, string> = {
   'rafa-ul-yadain': 'audio/ikhtilaf/rafa-ul-yadain.wav',
@@ -66,15 +67,18 @@ export const IkhtilafAudioPlayer: React.FC<IkhtilafAudioPlayerProps> = ({
   const [audioError, setAudioError] = useState<boolean>(false);
 
   const audioPath = useMemo(() => {
-    const rel = IKHTILAF_AUDIO_MAP[slug];
-    if (!rel) return null;
+    const rel = IKHTILAF_AUDIO_MAP[slug] || `audio/ikhtilaf/${slug}.wav`;
     const base = import.meta.env.BASE_URL || '/';
     const cleanBase = base.endsWith('/') ? base : `${base}/`;
     return `${cleanBase}${rel}`;
   }, [slug]);
 
   const scriptData = useMemo(() => {
-    return ikhtilafScriptsData.topics.find((t) => t.slug === slug) || null;
+    return (
+      ikhtilafScriptsData.topics.find((t) => t.slug === slug) ||
+      ikhtilafScriptsBatch2.topics.find((t) => t.slug === slug) ||
+      null
+    );
   }, [slug]);
 
   // Pause this player if another Ikhtilaf player starts playing
@@ -294,8 +298,8 @@ export const IkhtilafAudioPlayer: React.FC<IkhtilafAudioPlayerProps> = ({
         </div>
 
         {audioError && (
-          <p className="text-[10px] text-rose-500 dark:text-rose-400 mt-1.5 font-medium">
-            Audio load nahi ho saki.
+          <p className="text-[10px] text-text-mutedLight dark:text-text-mutedDark mt-1.5 font-medium">
+            Audio jald add hogi • Andar Roman Urdu script tayyar hai
           </p>
         )}
       </div>

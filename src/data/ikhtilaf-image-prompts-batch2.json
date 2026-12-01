@@ -1,0 +1,463 @@
+{
+  "metadata": {
+    "project": "Aafaq (Quran & Science)",
+    "title": "Ikhtilafi Masail Batch 2 — 50 Image Generation Prompts",
+    "description": "Atmospheric, respectful Islamic-themed artwork prompts for the 50 new Ikhtilaf cards, matching the deep emerald and warm golden sunlight aesthetic.",
+    "totalImages": 50,
+    "imageSaveFolder": "public/images/ikhtilaf/",
+    "recommendedFormat": ".png (16:9 or 3:2 aspect ratio)",
+    "styleGuide": "Cinematic, serene Islamic architecture/objects, deep emerald (#09120F / #1F5C4D) & warm amber-gold (#B8964B) lighting, no text or watermarks."
+  },
+  "images": [
+    {
+      "order": 1,
+      "slug": "tashahhud-ungli-hilana",
+      "category": "Salah & Fiqh",
+      "titleEn": "Moving the Index Finger in Tashahhud",
+      "imageFileName": "tashahhud-ungli-hilana.png",
+      "savePath": "public/images/ikhtilaf/tashahhud-ungli-hilana.png",
+      "prompt": "Minimalist serene close-up of a Muslim worshipper sitting in Tashahhud inside a dimly lit historic mosque, warm golden sunbeams illuminating the prayer mat, peaceful Islamic atmosphere, dark emerald and amber tones, cinematic, no text."
+    },
+    {
+      "order": 2,
+      "slug": "sajde-mein-haath-ya-ghutne",
+      "category": "Salah & Fiqh",
+      "titleEn": "Going into Sujood: Hands First or Knees First?",
+      "imageFileName": "sajde-mein-haath-ya-ghutne.png",
+      "savePath": "public/images/ikhtilaf/sajde-mein-haath-ya-ghutne.png",
+      "prompt": "Artistic overhead angle of a worshipper bowing toward sujood on a woven emerald prayer rug inside a quiet stone mosque, golden light rays from arched windows, atmospheric, no text."
+    },
+    {
+      "order": 3,
+      "slug": "jalsa-e-istirahat",
+      "category": "Salah & Fiqh",
+      "titleEn": "Jalsa-e-Istirahat (Brief Sitting Before Standing)",
+      "imageFileName": "jalsa-e-istirahat.png",
+      "savePath": "public/images/ikhtilaf/jalsa-e-istirahat.png",
+      "prompt": "Serene view of a Muslim man sitting calmly on a prayer mat in a quiet traditional mosque, warm golden rays of light, deep emerald shadows, realistic, no text."
+    },
+    {
+      "order": 4,
+      "slug": "qawmah-mein-haath-bandhna",
+      "category": "Salah & Fiqh",
+      "titleEn": "Hand Position After Rising from Ruku (Qawmah)",
+      "imageFileName": "qawmah-mein-haath-bandhna.png",
+      "savePath": "public/images/ikhtilaf/qawmah-mein-haath-bandhna.png",
+      "prompt": "A Muslim worshipper standing upright in calm devotion after Ruku inside an atmospheric mosque with golden sunlight filtering through geometric lattice windows, dark green palette, no text."
+    },
+    {
+      "order": 5,
+      "slug": "qaza-e-umri",
+      "category": "Salah & Fiqh",
+      "titleEn": "Making Up Years of Missed Prayers (Qaza-e-Umri)",
+      "imageFileName": "qaza-e-umri.png",
+      "savePath": "public/images/ikhtilaf/qaza-e-umri.png",
+      "prompt": "A peaceful Muslim praying alone late at night in a quiet mosque illuminated by soft amber lantern light, reflective mood of repentance, emerald and gold hues, no text."
+    },
+    {
+      "order": 6,
+      "slug": "imam-ke-saath-salam",
+      "category": "Salah & Fiqh",
+      "titleEn": "When Should the Follower Say Salam With the Imam?",
+      "imageFileName": "imam-ke-saath-salam.png",
+      "savePath": "public/images/ikhtilaf/imam-ke-saath-salam.png",
+      "prompt": "Side view of worshippers in a tidy mosque row turning their faces gently to the right for Salam, soft warm golden light, calm spiritual atmosphere, no text."
+    },
+    {
+      "order": 7,
+      "slug": "asr-aur-fajr-ka-waqt",
+      "category": "Salah & Fiqh",
+      "titleEn": "Timing of Asr (1 Shadow vs 2 Shadows) and Fajr Prayer",
+      "imageFileName": "asr-aur-fajr-ka-waqt.png",
+      "savePath": "public/images/ikhtilaf/asr-aur-fajr-ka-waqt.png",
+      "prompt": "Sundial and warm afternoon shadows stretching across a tranquil mosque courtyard at Asr time, golden hour sunlight, emerald arches, realistic architectural photography, no text."
+    },
+    {
+      "order": 8,
+      "slug": "safon-mein-paon-milana",
+      "category": "Salah & Fiqh",
+      "titleEn": "Joining Feet and Shoulders in Prayer Rows (Saf)",
+      "imageFileName": "safon-mein-paon-milana.png",
+      "savePath": "public/images/ikhtilaf/safon-mein-paon-milana.png",
+      "prompt": "Neat parallel rows of worshippers standing shoulder-to-shoulder on an emerald patterned mosque carpet, warm soft light, harmony and unity, no text."
+    },
+    {
+      "order": 9,
+      "slug": "sutra-ka-hukm",
+      "category": "Salah & Fiqh",
+      "titleEn": "The Ruling on Sutra (Barrier in Front of the Praying Person)",
+      "imageFileName": "sutra-ka-hukm.png",
+      "savePath": "public/images/ikhtilaf/sutra-ka-hukm.png",
+      "prompt": "A carved wooden barrier or stone pillar inside an ancient quiet mosque with a worshipper praying peacefully behind it, warm golden shafts of light, emerald shadows, no text."
+    },
+    {
+      "order": 10,
+      "slug": "janazah-mein-surah-fatiha",
+      "category": "Salah & Fiqh",
+      "titleEn": "Reciting Surah Al-Fatiha in Funeral Prayer (Janazah)",
+      "imageFileName": "janazah-mein-surah-fatiha.png",
+      "savePath": "public/images/ikhtilaf/janazah-mein-surah-fatiha.png",
+      "prompt": "Dignified rows of worshippers standing outdoors in prayer for a funeral service under soft overcast morning light, serene and respectful, dark emerald tones, no text."
+    },
+    {
+      "order": 11,
+      "slug": "janazah-mein-haath-uthana",
+      "category": "Salah & Fiqh",
+      "titleEn": "Raising Hands on All Four Takbeers of Janazah",
+      "imageFileName": "janazah-mein-haath-uthana.png",
+      "savePath": "public/images/ikhtilaf/janazah-mein-haath-uthana.png",
+      "prompt": "Worshippers standing in solemn prayer rows in a sunlit courtyard, hands folded in quiet supplication, dignified emerald and amber atmosphere, no text."
+    },
+    {
+      "order": 12,
+      "slug": "qunoot-e-nazila",
+      "category": "Salah & Fiqh",
+      "titleEn": "Dua-e-Qunoot-e-Nazila in Obligatory Prayers",
+      "imageFileName": "qunoot-e-nazila.png",
+      "savePath": "public/images/ikhtilaf/qunoot-e-nazila.png",
+      "prompt": "Hands raised in heartfelt supplication after Ruku inside a dimly lit mosque, golden light streaming from high windows, serene spiritual mood, no text."
+    },
+    {
+      "order": 13,
+      "slug": "khutba-jumuah-tahiyyatul-masjid",
+      "category": "Salah & Fiqh",
+      "titleEn": "Praying Tahiyyatul Masjid During the Friday Khutbah",
+      "imageFileName": "khutba-jumuah-tahiyyatul-masjid.png",
+      "savePath": "public/images/ikhtilaf/khutba-jumuah-tahiyyatul-masjid.png",
+      "prompt": "A worshipper quietly praying two rakahs near the entrance of a sunlit Friday mosque while others sit attentively, warm golden rays, emerald carpet, no text."
+    },
+    {
+      "order": 14,
+      "slug": "jumuah-ki-azaan-aur-sunnatein",
+      "category": "Salah & Fiqh",
+      "titleEn": "Two Adhans on Friday & Sunnah Prayers Before Khutbah",
+      "imageFileName": "jumuah-ki-azaan-aur-sunnatein.png",
+      "savePath": "public/images/ikhtilaf/jumuah-ki-azaan-aur-sunnatein.png",
+      "prompt": "Sunlight pouring from a mosque minaret dome on Friday afternoon, warm golden sky, architectural Islamic elegance, emerald accents, no text."
+    },
+    {
+      "order": 15,
+      "slug": "safar-mein-qasr-ki-had",
+      "category": "Salah & Fiqh",
+      "titleEn": "Distance and Duration Limits for Qasr (Traveler’s Prayer)",
+      "imageFileName": "safar-mein-qasr-ki-had.png",
+      "savePath": "public/images/ikhtilaf/safar-mein-qasr-ki-had.png",
+      "prompt": "A peaceful desert highway at golden sunset leading toward distant mountains, a lone traveler resting on a prayer rug beside the road, serene emerald and amber tones, no text."
+    },
+    {
+      "order": 16,
+      "slug": "aurat-ko-chhoone-se-wudu",
+      "category": "Taharah & Fiqh",
+      "titleEn": "Does Touching a Woman Break Wudu?",
+      "imageFileName": "aurat-ko-chhoone-se-wudu.png",
+      "savePath": "public/images/ikhtilaf/aurat-ko-chhoone-se-wudu.png",
+      "prompt": "Soft sunlight reflecting over calm clear water in a stone courtyard ablution fountain, serene mosque architecture, deep emerald and gold aesthetic, no text."
+    },
+    {
+      "order": 17,
+      "slug": "khoon-ya-qay-se-wudu",
+      "category": "Taharah & Fiqh",
+      "titleEn": "Does Bleeding or Vomiting Break Wudu?",
+      "imageFileName": "khoon-ya-qay-se-wudu.png",
+      "savePath": "public/images/ikhtilaf/khoon-ya-qay-se-wudu.png",
+      "prompt": "A gentle stream of clear water flowing from a traditional brass spout into a marble ablution basin, peaceful mosque courtyard lighting, emerald and gold palette, no text."
+    },
+    {
+      "order": 18,
+      "slug": "oont-ka-gosht-aur-wudu",
+      "category": "Taharah & Fiqh",
+      "titleEn": "Does Eating Camel Meat Break Wudu?",
+      "imageFileName": "oont-ka-gosht-aur-wudu.png",
+      "savePath": "public/images/ikhtilaf/oont-ka-gosht-aur-wudu.png",
+      "prompt": "Camels walking peacefully across golden Arabian desert dunes at sunset near a traditional oasis, rich warm light, deep emerald shadows, no text."
+    },
+    {
+      "order": 19,
+      "slug": "mard-ke-satr-ki-had",
+      "category": "Taharah & Fiqh",
+      "titleEn": "Awrah (Satr) of a Man: Is the Thigh Included?",
+      "imageFileName": "mard-ke-satr-ki-had.png",
+      "savePath": "public/images/ikhtilaf/mard-ke-satr-ki-had.png",
+      "prompt": "Modest traditional Islamic attire hanging cleanly in a serene room with warm golden light and geometric wood lattice shadows, dignified aesthetic, no text."
+    },
+    {
+      "order": 20,
+      "slug": "napaak-kapda-paak-karna",
+      "category": "Taharah & Fiqh",
+      "titleEn": "Purifying Impure Clothes & Dealing With Doubts (Waswasa)",
+      "imageFileName": "napaak-kapda-paak-karna.png",
+      "savePath": "public/images/ikhtilaf/napaak-kapda-paak-karna.png",
+      "prompt": "Crystal clear water droplets falling gently onto clean white woven linen cloth in soft sunlit courtyard, feeling of purity and peace, emerald hues, no text."
+    },
+    {
+      "order": 21,
+      "slug": "sar-ke-masah-ki-miqdar",
+      "category": "Taharah & Fiqh",
+      "titleEn": "How Much of the Head Must Be Wiped (Masah) in Wudu?",
+      "imageFileName": "sar-ke-masah-ki-miqdar.png",
+      "savePath": "public/images/ikhtilaf/sar-ke-masah-ki-miqdar.png",
+      "prompt": "Peaceful mosque courtyard ablution scene with clear water and serene architectural arches in background, soft warm daylight, emerald and gold aesthetic, no text."
+    },
+    {
+      "order": 22,
+      "slug": "wudu-mein-gardan-ka-masah",
+      "category": "Taharah & Fiqh",
+      "titleEn": "Wiping the Neck (Masah of Gardan) & Looking Up After Wudu",
+      "imageFileName": "wudu-mein-gardan-ka-masah.png",
+      "savePath": "public/images/ikhtilaf/wudu-mein-gardan-ka-masah.png",
+      "prompt": "Serene sunlit mosque courtyard with water gently shimmering in an ornate stone basin, peaceful geometric Islamic archway, emerald and gold hues, no text."
+    },
+    {
+      "order": 23,
+      "slug": "sehri-ka-aakhri-waqt",
+      "category": "Ramadan & Fiqh",
+      "titleEn": "Last Moment for Suhoor (Sehri): 10-Min Caution vs Fajr Adhan",
+      "imageFileName": "sehri-ka-aakhri-waqt.png",
+      "savePath": "public/images/ikhtilaf/sehri-ka-aakhri-waqt.png",
+      "prompt": "Warm golden lantern glowing beside dates and a glass of water on a wooden table before dawn, dark blue sky outside an arched window, peaceful Ramadan atmosphere, no text."
+    },
+    {
+      "order": 24,
+      "slug": "roze-mein-inhaler-aur-injection",
+      "category": "Ramadan & Fiqh",
+      "titleEn": "Asthma Inhaler, Injections & Eye Drops During Fasting",
+      "imageFileName": "roze-mein-inhaler-aur-injection.png",
+      "savePath": "public/images/ikhtilaf/roze-mein-inhaler-aur-injection.png",
+      "prompt": "Minimalist medical stethoscope and clean amber glass dropper resting calmly beside a wooden table in soft morning light, clean emerald tones, no text."
+    },
+    {
+      "order": 25,
+      "slug": "bhool-kar-khana-farz-vs-nafl",
+      "category": "Ramadan & Fiqh",
+      "titleEn": "Eating Forgetfully While Fasting: Obligatory vs Voluntary Fast",
+      "imageFileName": "bhool-kar-khana-farz-vs-nafl.png",
+      "savePath": "public/images/ikhtilaf/bhool-kar-khana-farz-vs-nafl.png",
+      "prompt": "A glass of cool water and fresh dates on a wooden table in soft afternoon sunlight, calm contemplative mood, emerald shadows, no text."
+    },
+    {
+      "order": 26,
+      "slug": "itikaf-ki-muddat-aur-jagah",
+      "category": "Ramadan & Fiqh",
+      "titleEn": "Duration and Location of Itikaf (Men & Women)",
+      "imageFileName": "itikaf-ki-muddat-aur-jagah.png",
+      "savePath": "public/images/ikhtilaf/itikaf-ki-muddat-aur-jagah.png",
+      "prompt": "Soft lantern light inside a peaceful curtained corner of a grand mosque during the last ten nights of Ramadan, quiet spiritual solitude, emerald and gold, no text."
+    },
+    {
+      "order": 27,
+      "slug": "shab-e-barat-15-shaban",
+      "category": "Ramadan & Fiqh",
+      "titleEn": "Significance and Worship on 15th Shaban (Shab-e-Barat)",
+      "imageFileName": "shab-e-barat-15-shaban.png",
+      "savePath": "public/images/ikhtilaf/shab-e-barat-15-shaban.png",
+      "prompt": "Full luminous silver moon rising calmly above a dark silent mosque silhouette in the night sky, peaceful contemplation without any crowds, deep emerald and night blue, no text."
+    },
+    {
+      "order": 28,
+      "slug": "eid-ki-namaz-mein-takbeerat",
+      "category": "Ramadan & Fiqh",
+      "titleEn": "Extra Takbeers in Eid Prayer: 6 vs 12",
+      "imageFileName": "eid-ki-namaz-mein-takbeerat.png",
+      "savePath": "public/images/ikhtilaf/eid-ki-namaz-mein-takbeerat.png",
+      "prompt": "Festive Eid morning congregation gathered outdoors on lush prayer mats under golden sunrise light, joyful serene atmosphere, emerald and gold accents, no text."
+    },
+    {
+      "order": 29,
+      "slug": "ruet-e-hilal-chaand-dekhna",
+      "category": "Ramadan & Fiqh",
+      "titleEn": "Moon Sighting (Ruet-e-Hilal): Local Sighting vs Global/Astronomy",
+      "imageFileName": "ruet-e-hilal-chaand-dekhna.png",
+      "savePath": "public/images/ikhtilaf/ruet-e-hilal-chaand-dekhna.png",
+      "prompt": "A delicate glowing crescent moon appearing just above the horizon at twilight over mosque domes, atmospheric deep indigo and warm gold sky, no text."
+    },
+    {
+      "order": 30,
+      "slug": "fitrana-cash-ya-anaj",
+      "category": "Zakat & Finance",
+      "titleEn": "Paying Zakat-ul-Fitr (Fitrana): Cash vs Food Grains",
+      "imageFileName": "fitrana-cash-ya-anaj.png",
+      "savePath": "public/images/ikhtilaf/fitrana-cash-ya-anaj.png",
+      "prompt": "Woven baskets overflowing with golden wheat grains and dates beside neatly folded charity envelopes on a wooden table, warm Ramadan light, emerald accents, no text."
+    },
+    {
+      "order": 31,
+      "slug": "istemal-shuda-sona-par-zakat",
+      "category": "Zakat & Finance",
+      "titleEn": "Zakat on Worn Gold and Silver Jewelry",
+      "imageFileName": "istemal-shuda-sona-par-zakat.png",
+      "savePath": "public/images/ikhtilaf/istemal-shuda-sona-par-zakat.png",
+      "prompt": "Delicate traditional gold bangles resting on a dark emerald velvet cloth beside a classic brass scale in soft warm light, dignified, no text."
+    },
+    {
+      "order": 32,
+      "slug": "bank-interest-aur-islamic-banking",
+      "category": "Zakat & Finance",
+      "titleEn": "Conventional Bank Interest vs Modern Islamic Banking",
+      "imageFileName": "bank-interest-aur-islamic-banking.png",
+      "savePath": "public/images/ikhtilaf/bank-interest-aur-islamic-banking.png",
+      "prompt": "Minimalist wooden desk with vintage brass balance scale, leather ledger, and golden coin resting in quiet emerald light, symbolic of ethical Islamic finance, no text."
+    },
+    {
+      "order": 33,
+      "slug": "qurbani-wajib-ya-sunnat",
+      "category": "Zakat & Finance",
+      "titleEn": "Is Udhiyah (Qurbani) Obligatory (Wajib) or Sunnah Muakkadah?",
+      "imageFileName": "qurbani-wajib-ya-sunnat.png",
+      "savePath": "public/images/ikhtilaf/qurbani-wajib-ya-sunnat.png",
+      "prompt": "Serene rural meadow at golden morning light on Eid-ul-Adha with healthy white sheep grazing peacefully under olive trees, warm emerald tones, no text."
+    },
+    {
+      "order": 34,
+      "slug": "hissay-wali-qurbani-aur-aqiqah",
+      "category": "Zakat & Finance",
+      "titleEn": "7 Shares in Cattle, Combining Aqiqah, and Qurbani for the Deceased",
+      "imageFileName": "hissay-wali-qurbani-aur-aqiqah.png",
+      "savePath": "public/images/ikhtilaf/hissay-wali-qurbani-aur-aqiqah.png",
+      "prompt": "Lush green farm pasture at sunrise with healthy cattle grazing peacefully, warm golden sunlight, serene Islamic aesthetic, no text."
+    },
+    {
+      "order": 35,
+      "slug": "wali-ke-baghair-nikah",
+      "category": "Family & Fiqh",
+      "titleEn": "Marriage Without the Guardian’s (Wali) Permission",
+      "imageFileName": "wali-ke-baghair-nikah.png",
+      "savePath": "public/images/ikhtilaf/wali-ke-baghair-nikah.png",
+      "prompt": "Two classic ornate gold rings resting beside a traditional carved wooden box and a white rose on an emerald velvet cloth, warm soft lighting, dignified, no text."
+    },
+    {
+      "order": 36,
+      "slug": "razaat-doodh-shareek-ki-had",
+      "category": "Family & Fiqh",
+      "titleEn": "Milk Kinship (Raza’at): One Drop vs Five Feedings",
+      "imageFileName": "razaat-doodh-shareek-ki-had.png",
+      "savePath": "public/images/ikhtilaf/razaat-doodh-shareek-ki-had.png",
+      "prompt": "A peaceful warm cradle beside a sunlit window with soft white linen and delicate olive leaves, calm family atmosphere, emerald and cream palette, no text."
+    },
+    {
+      "order": 37,
+      "slug": "gussay-aur-nashay-mein-talaq",
+      "category": "Family & Fiqh",
+      "titleEn": "Divorce Pronounced in Extreme Anger or Intoxication",
+      "imageFileName": "gussay-aur-nashay-mein-talaq.png",
+      "savePath": "public/images/ikhtilaf/gussay-aur-nashay-mein-talaq.png",
+      "prompt": "Calm stormy dark clouds parting to reveal serene golden sunlight over a tranquil river, symbolizing self-control and peace after anger, emerald tones, no text."
+    },
+    {
+      "order": 38,
+      "slug": "khula-aur-iddat-ki-muddat",
+      "category": "Family & Fiqh",
+      "titleEn": "Khula (Wife-Initiated Separation) & Its Waiting Period (Iddat)",
+      "imageFileName": "khula-aur-iddat-ki-muddat.png",
+      "savePath": "public/images/ikhtilaf/khula-aur-iddat-ki-muddat.png",
+      "prompt": "A peaceful olive branch beside an open classical parchment scroll on a calm wooden table, subtle golden morning light, dignity and fairness, no text."
+    },
+    {
+      "order": 39,
+      "slug": "mehar-aur-rukhsati-se-pehle-talaq",
+      "category": "Family & Fiqh",
+      "titleEn": "Mahr-e-Fatimi, Minimum Mahr, and Divorce Before Consummation",
+      "imageFileName": "mehar-aur-rukhsati-se-pehle-talaq.png",
+      "savePath": "public/images/ikhtilaf/mehar-aur-rukhsati-se-pehle-talaq.png",
+      "prompt": "A pair of silver wedding bands beside a small leather pouch on a quiet wooden table in warm soft light, simple and dignified Islamic aesthetic, no text."
+    },
+    {
+      "order": 40,
+      "slug": "na-mahram-se-parda-niqab",
+      "category": "Family & Fiqh",
+      "titleEn": "Hijab and Niqab: Is Covering the Face Obligatory or Recommended?",
+      "imageFileName": "na-mahram-se-parda-niqab.png",
+      "savePath": "public/images/ikhtilaf/na-mahram-se-parda-niqab.png",
+      "prompt": "Soft flowing dark emerald silk fabric gently draped beside an arched lattice window with warm golden light beams, modest Islamic elegance, no text."
+    },
+    {
+      "order": 41,
+      "slug": "quran-khwani-aur-isal-e-sawab",
+      "category": "Aqeedah & Sunnah",
+      "titleEn": "Isal-e-Sawab, Quran Khwani, Teeja, and Chaliswan",
+      "imageFileName": "quran-khwani-aur-isal-e-sawab.png",
+      "savePath": "public/images/ikhtilaf/quran-khwani-aur-isal-e-sawab.png",
+      "prompt": "A serene stone water well beside flourishing green olive trees in warm golden afternoon light, symbolizing Sadqah Jariyah and lasting good deeds, no text."
+    },
+    {
+      "order": 42,
+      "slug": "qabar-par-azaan-aur-phool",
+      "category": "Aqeedah & Sunnah",
+      "titleEn": "Giving Adhan at the Grave & Placing Flowers/Sheets",
+      "imageFileName": "qabar-par-azaan-aur-phool.png",
+      "savePath": "public/images/ikhtilaf/qabar-par-azaan-aur-phool.png",
+      "prompt": "Simple natural earthen mound graves in a peaceful green garden under soft warm sunlight with cypress trees, tranquil and respectful, no ornate coverings, no text."
+    },
+    {
+      "order": 43,
+      "slug": "milad-un-nabi-12-rabi-ul-awwal",
+      "category": "Aqeedah & Sunnah",
+      "titleEn": "Celebrating 12th Rabi-ul-Awwal (Eid Milad-un-Nabi)",
+      "imageFileName": "milad-un-nabi-12-rabi-ul-awwal.png",
+      "savePath": "public/images/ikhtilaf/milad-un-nabi-12-rabi-ul-awwal.png",
+      "prompt": "Open green leather-bound Seerah book beside brass prayer beads and warm amber lantern light in a peaceful mosque library, deep emerald tones, no text."
+    },
+    {
+      "order": 44,
+      "slug": "noor-o-bashar-aur-ilm-e-ghaib",
+      "category": "Aqeedah & Sunnah",
+      "titleEn": "Status of Prophet Muhammad ﷺ: Bashariyat, Noor, and Ilm-e-Ghaib",
+      "imageFileName": "noor-o-bashar-aur-ilm-e-ghaib.png",
+      "savePath": "public/images/ikhtilaf/noor-o-bashar-aur-ilm-e-ghaib.png",
+      "prompt": "Radiant golden sunbeams piercing through dark clouds onto a calm green valley, symbolizing divine revelation and guidance, serene and majestic, no text."
+    },
+    {
+      "order": 45,
+      "slug": "darhi-ki-had",
+      "category": "Aqeedah & Sunnah",
+      "titleEn": "Length of the Beard: Fist-Length (One Musht) vs Leaving Completely",
+      "imageFileName": "darhi-ki-had.png",
+      "savePath": "public/images/ikhtilaf/darhi-ki-had.png",
+      "prompt": "Traditional wooden comb and natural siwak twig resting neatly beside a woven cap on an oak shelf in warm sunlit room, Islamic grooming aesthetic, no text."
+    },
+    {
+      "order": 46,
+      "slug": "takhnon-se-neeche-kapda-isbal",
+      "category": "Aqeedah & Sunnah",
+      "titleEn": "Garments Below the Ankles (Isbal-e-Izar)",
+      "imageFileName": "takhnon-se-neeche-kapda-isbal.png",
+      "savePath": "public/images/ikhtilaf/takhnon-se-neeche-kapda-isbal.png",
+      "prompt": "Minimalist close-up of traditional white cotton ankle-length trouser hem above clean leather sandals on a woven mosque mat, soft golden light, no text."
+    },
+    {
+      "order": 47,
+      "slug": "tasveer-aur-digital-photography",
+      "category": "Aqeedah & Sunnah",
+      "titleEn": "Islamic Ruling on Digital Photography and Video Lectures",
+      "imageFileName": "tasveer-aur-digital-photography.png",
+      "savePath": "public/images/ikhtilaf/tasveer-aur-digital-photography.png",
+      "prompt": "A subtle vintage brass camera lens resting on an antique wooden table beside a glowing Islamic geometric lamp, warm amber reflections, no people, no text."
+    },
+    {
+      "order": 48,
+      "slug": "mauseeqi-aur-duff-ka-hukm",
+      "category": "Aqeedah & Sunnah",
+      "titleEn": "Islamic Ruling on Music, Instruments, and the Duff",
+      "imageFileName": "mauseeqi-aur-duff-ka-hukm.png",
+      "savePath": "public/images/ikhtilaf/mauseeqi-aur-duff-ka-hukm.png",
+      "prompt": "A simple traditional wooden frame drum (Duff) resting beside a classic Quran stand on a serene woven carpet in warm sunset light, peaceful atmosphere, no text."
+    },
+    {
+      "order": 49,
+      "slug": "ahl-e-kitab-aur-machine-zibah",
+      "category": "Aqeedah & Sunnah",
+      "titleEn": "Meat of Ahl-e-Kitab & Mechanical/Machine Slaughter",
+      "imageFileName": "ahl-e-kitab-aur-machine-zibah.png",
+      "savePath": "public/images/ikhtilaf/ahl-e-kitab-aur-machine-zibah.png",
+      "prompt": "Fresh green herbs, olive oil bottle, and clean wooden cutting board in a bright traditional kitchen with warm sunlight, symbolizing pure Halal Tayyib food, no meat, no text."
+    },
+    {
+      "order": 50,
+      "slug": "aurat-ka-masjid-aur-qabristan-jana",
+      "category": "Aqeedah & Sunnah",
+      "titleEn": "Women Visiting Mosques and Graveyards",
+      "imageFileName": "aurat-ka-masjid-aur-qabristan-jana.png",
+      "savePath": "public/images/ikhtilaf/aurat-ka-masjid-aur-qabristan-jana.png",
+      "prompt": "A peaceful secluded prayer balcony inside a sunlit grand mosque with delicate wooden mashrabiya lattice screens, warm golden light, serene emerald tones, no text."
+    }
+  ]
+}

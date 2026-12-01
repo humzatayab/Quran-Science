@@ -1,3 +1,5 @@
+import { IKHTILAF_TOPICS_BATCH2 } from './ikhtilafTopicsBatch2';
+
 export interface IkhtilafGroupPosition {
   group: string;
   groupUr: string;
@@ -2390,6 +2392,7 @@ export const IKHTILAF_TOPICS: IkhtilafTopic[] = [
       ],
     },
   },
+  ...IKHTILAF_TOPICS_BATCH2,
 ];
 
 export function getIkhtilafTopicBySlug(slug: string): IkhtilafTopic | undefined {

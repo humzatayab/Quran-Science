@@ -7,7 +7,6 @@ dist/
 build/
 *.apk
 *.aab
-!public/aafaq.apk
 
 # Mobile build caches & SDKs
 aafaq-mobile/.gradle/

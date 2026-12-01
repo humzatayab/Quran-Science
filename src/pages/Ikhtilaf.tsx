@@ -1,15 +1,42 @@
-import React, { useState } from 'react';
+import React, { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { Scale, ArrowRight, BookOpen, Youtube, CheckCircle2, Clock, Globe } from 'lucide-react';
+import { Scale, ArrowRight, BookOpen, Youtube, CheckCircle2, Clock, Globe, Filter } from 'lucide-react';
 import { IKHTILAF_TOPICS } from '../data/ikhtilafTopics';
 import { PageHeroBanner } from '../components/PageHeroBanner';
 import { IkhtilafAudioPlayer } from '../components/IkhtilafAudioPlayer';
 import { useSettings } from '../hooks/useSettings';
 
+const CATEGORY_FILTERS = [
+  { id: 'all', labelEn: 'All Studies', labelRoman: 'Sabhi Masail', labelUr: 'تمام مسائل' },
+  { id: 'Salah', labelEn: 'Salah & Jamaat', labelRoman: 'Namaz (Salah)', labelUr: 'نماز اور جماعت' },
+  { id: 'Taharah', labelEn: 'Taharah & Wudu', labelRoman: 'Taharah & Wudu', labelUr: 'طہارت و وضو' },
+  { id: 'Ramadan', labelEn: 'Ramadan & Eid', labelRoman: 'Roza & Eid', labelUr: 'روزہ، رمضان و عید' },
+  { id: 'Zakat', labelEn: 'Zakat & Finance', labelRoman: 'Zakat & Qurbani', labelUr: 'زکوٰۃ و مالی مسائل' },
+  { id: 'Family', labelEn: 'Nikah & Family', labelRoman: 'Nikah & Talaq', labelUr: 'نکاح و طلاق' },
+  { id: 'Aqeedah', labelEn: 'Aqeedah & Sunnah', labelRoman: 'Aqeedah & Adab', labelUr: 'عقیدہ و آداب' },
+];
+
+function matchesFilter(category: string, filterId: string): boolean {
+  if (filterId === 'all') return true;
+  if (filterId === 'Salah') return category.startsWith('Salah');
+  if (filterId === 'Taharah') return category.startsWith('Taharah');
+  if (filterId === 'Ramadan') return category.startsWith('Ramadan');
+  if (filterId === 'Zakat') return category.startsWith('Zakat');
+  if (filterId === 'Family') return category.startsWith('Family');
+  if (filterId === 'Aqeedah') return category.startsWith('Aqeedah');
+  return category === filterId;
+}
+
 export const Ikhtilaf: React.FC = () => {
   const { language } = useSettings();
   const [selectedLangView, setSelectedLangView] = useState<'roman' | 'en' | 'ur'>(
     language === 'ur' ? 'ur' : 'roman'
+  );
+  const [activeCategory, setActiveCategory] = useState<string>('all');
+
+  const filteredTopics = useMemo(
+    () => IKHTILAF_TOPICS.filter((t) => matchesFilter(t.category, activeCategory)),
+    [activeCategory]
   );
 
   return (
@@ -87,24 +114,72 @@ export const Ikhtilaf: React.FC = () => {
         </div>
       </PageHeroBanner>
 
+      {/* Category Filter Bar */}
+      <div className="flex flex-wrap items-center gap-2">
+        <span className="inline-flex items-center gap-1.5 text-xs font-bold text-text-mutedLight dark:text-text-mutedDark mr-1">
+          <Filter className="w-3.5 h-3.5 text-brand-green dark:text-emerald-400" />
+          <span className="hidden sm:inline">Category:</span>
+        </span>
+        {CATEGORY_FILTERS.map((cat) => {
+          const count = IKHTILAF_TOPICS.filter((t) => matchesFilter(t.category, cat.id)).length;
+          const isActive = activeCategory === cat.id;
+          return (
+            <button
+              key={cat.id}
+              type="button"
+              onClick={() => setActiveCategory(cat.id)}
+              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold border transition-all ${
+                isActive
+                  ? 'bg-brand-green text-white border-brand-green shadow-sm'
+                  : 'bg-surface-light dark:bg-surface-dark border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:border-brand-green/40 hover:text-text-light dark:hover:text-text-dark'
+              }`}
+            >
+              <span className={selectedLangView === 'ur' ? 'font-urdu text-sm leading-none' : ''}>
+                {selectedLangView === 'ur'
+                  ? cat.labelUr
+                  : selectedLangView === 'en'
+                  ? cat.labelEn
+                  : cat.labelRoman}
+              </span>
+              <span
+                className={`px-1.5 py-0.5 rounded-full text-[10px] font-mono ${
+                  isActive
+                    ? 'bg-white/20 text-white'
+                    : 'bg-black/5 dark:bg-white/10 text-text-mutedLight dark:text-text-mutedDark'
+                }`}
+              >
+                {count}
+              </span>
+            </button>
+          );
+        })}
+      </div>
+
       {/* Topic Cards Grid (3 Cards Per Row on Desktop) */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
-        {IKHTILAF_TOPICS.map((topic) => (
+        {filteredTopics.map((topic) => (
           <Link
             key={topic.slug}
             to={`/ikhtilaf/${topic.slug}`}
             className="group relative overflow-hidden flex flex-col justify-between rounded-2xl sm:rounded-3xl border border-border-light dark:border-border-dark sepia:border-border-sepia bg-surface-light dark:bg-surface-dark sepia:bg-surface-sepia hover:border-brand-green/50 dark:hover:border-emerald-500/50 hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
           >
             {/* Topic Artwork Header */}
-            <div className="relative h-36 sm:h-40 w-full overflow-hidden bg-[#09120F]">
+            <div className="relative h-36 sm:h-40 w-full overflow-hidden bg-gradient-to-br from-[#0B2018] via-[#133829] to-[#1D2D24]">
+              <Scale className="absolute right-4 top-4 w-16 h-16 text-amber-400/10 pointer-events-none" />
               <img
                 src={`/images/ikhtilaf/${topic.slug}.png`}
                 alt={topic.titleEn}
                 loading="lazy"
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                onError={(e) => {
+                  if (!e.currentTarget.dataset.fallbackApplied) {
+                    e.currentTarget.dataset.fallbackApplied = '1';
+                    e.currentTarget.src = '/images/banners/ikhtilaf-banner.png';
+                  }
+                }}
+                className="relative z-10 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
-              <div className="absolute bottom-2.5 left-3.5 right-3.5 flex items-center justify-between gap-2">
+              <div className="absolute inset-0 z-10 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
+              <div className="absolute z-20 bottom-2.5 left-3.5 right-3.5 flex items-center justify-between gap-2">
                 <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-950/75 backdrop-blur-md text-amber-300 text-[11px] font-bold border border-amber-400/30">
                   <Scale className="w-3 h-3" />
                   <span>{topic.category}</span>
