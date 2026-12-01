@@ -157,27 +157,35 @@ export const TopicDetail: React.FC = () => {
         <HealthDisclaimer />
       )}
 
-      {/* Header and Title Block */}
-      <header className="space-y-4 pb-6 border-b border-border-light dark:border-border-dark">
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-md bg-brand-green/10 text-brand-green dark:text-emerald-400">
-            {topic.category.replace('-', ' ')}
-          </span>
-          {topic.evidenceType && (
-            <span className="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-md bg-blue-500/10 text-blue-600 dark:text-blue-400 border border-blue-500/20">
-              {topic.evidenceType.replace('-', ' ')}
+      {/* Header and Title Block with Atmospheric Artwork */}
+      <header className="space-y-5 pb-6 border-b border-border-light dark:border-border-dark">
+        <div className="relative h-44 sm:h-60 w-full rounded-2xl sm:rounded-3xl overflow-hidden border border-border-light/40 dark:border-white/10 shadow-md bg-[#09120F]">
+          <img
+            src={`/images/topics/${topic.slug}.png`}
+            alt={topic.title.en}
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#070D0B]/90 via-[#070D0B]/25 to-transparent" />
+          <div className="absolute bottom-4 left-4 right-4 flex flex-wrap items-center gap-2">
+            <span className="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-black/55 backdrop-blur-md text-emerald-300 border border-emerald-400/30">
+              {topic.category.replace('-', ' ')}
             </span>
-          )}
-          <StatusBadge status={topic.scienceStatus || 'established'} />
-          <span
-            className={`text-xs font-bold px-3 py-1 rounded-full capitalize ${
-              topic.interpretationStrength === 'explicit'
-                ? 'bg-emerald-100 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300'
-                : 'bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300'
-            }`}
-          >
-            {topic.interpretationStrength} Correlation
-          </span>
+            {topic.evidenceType && (
+              <span className="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-blue-950/70 backdrop-blur-md text-blue-300 border border-blue-400/30">
+                {topic.evidenceType.replace('-', ' ')}
+              </span>
+            )}
+            <StatusBadge status={topic.scienceStatus || 'established'} />
+            <span
+              className={`text-[11px] font-bold px-3 py-1 rounded-full capitalize backdrop-blur-md border ${
+                topic.interpretationStrength === 'explicit'
+                  ? 'bg-emerald-950/75 text-emerald-300 border-emerald-400/30'
+                  : 'bg-amber-950/75 text-amber-300 border-amber-400/30'
+              }`}
+            >
+              {topic.interpretationStrength} Correlation
+            </span>
+          </div>
         </div>
 
         <div className="space-y-4">

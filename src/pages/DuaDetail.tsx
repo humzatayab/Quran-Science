@@ -149,23 +149,33 @@ export const DuaDetail: React.FC = () => {
       </div>
 
       {/* Main Dua Card */}
-      <div className="rounded-3xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark p-6 sm:p-8 space-y-6 sm:space-y-8 shadow-sm">
-        {/* Title Header */}
-        <div className="space-y-2 pb-4 border-b border-border-light dark:border-border-dark">
-          <div className="flex items-center gap-2 flex-wrap">
-            <span className="text-[10px] uppercase font-bold tracking-wider px-2.5 py-0.5 rounded-md bg-brand-green/10 text-brand-green dark:text-emerald-400 border border-brand-green/20">
+      <div className="overflow-hidden rounded-3xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark shadow-sm">
+        {/* Category Artwork Banner */}
+        <div className="relative h-44 sm:h-52 w-full overflow-hidden bg-[#09120F]">
+          <img
+            src={`/images/duas/${dua.category}.png`}
+            alt={dua.title.en}
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
+          <div className="absolute bottom-3.5 left-5 right-5 flex items-center gap-2 flex-wrap">
+            <span className="text-[10px] uppercase font-bold tracking-wider px-2.5 py-0.5 rounded-md bg-black/55 backdrop-blur-md text-emerald-300 border border-emerald-400/30">
               {dua.category}
             </span>
-            <span className="text-[10px] font-bold px-2.5 py-0.5 rounded-md bg-brand-gold/10 text-brand-gold border border-brand-gold/20">
+            <span className="text-[10px] font-bold px-2.5 py-0.5 rounded-md bg-amber-950/75 backdrop-blur-md text-amber-300 border border-amber-400/30">
               {dua.source.type === 'quran' ? 'Quranic Supplication' : 'Authentic Hadith Masnoon'}
             </span>
             {dua.source.grade && (
-              <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-black/5 dark:bg-white/5 text-text-mutedLight dark:text-text-mutedDark border border-border-light dark:border-border-dark">
+              <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-black/55 backdrop-blur-md text-white/85 border border-white/15">
                 {dua.source.grade}
               </span>
             )}
           </div>
+        </div>
 
+        <div className="p-6 sm:p-8 space-y-6 sm:space-y-8">
+        {/* Title Header */}
+        <div className="space-y-2 pb-4 border-b border-border-light dark:border-border-dark">
           <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-text-light dark:text-text-dark tracking-tight leading-tight">
             {dua.title.en}
           </h1>
@@ -436,6 +446,7 @@ export const DuaDetail: React.FC = () => {
               </>
             )}
           </button>
+        </div>
         </div>
       </div>
 

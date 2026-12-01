@@ -748,6 +748,31 @@ export const QuranBrowser: React.FC = () => {
               );
             })}
           </div>
+
+          {/* Quranic Scripture Verification Strip with Spot Art */}
+          <div className="rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark p-4 sm:p-5 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-xs">
+            <div className="flex items-center gap-3.5">
+              <img
+                src="/images/characters/open-quran-glow.png"
+                alt="The Noble Quran"
+                className="w-12 h-12 sm:w-14 sm:h-14 rounded-xl object-cover shrink-0 border border-brand-green/20"
+              />
+              <div>
+                <h3 className="text-sm font-bold text-text-light dark:text-text-dark">
+                  Verified Tanzil.net Uthmani Text
+                </h3>
+                <p className="text-xs text-text-mutedLight dark:text-text-mutedDark">
+                  100% offline-first script with Urdu &amp; English translations, cross-referenced badges, and instant verse jump.
+                </p>
+              </div>
+            </div>
+            <Link
+              to="/explore"
+              className="text-xs font-bold px-3.5 py-2 rounded-xl bg-brand-green/10 text-brand-green dark:text-emerald-400 hover:bg-brand-green hover:text-white transition-all shrink-0"
+            >
+              Explore Thematic Index
+            </Link>
+          </div>
         </div>
       )}
 

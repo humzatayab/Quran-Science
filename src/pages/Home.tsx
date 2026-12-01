@@ -26,6 +26,7 @@ import {
 } from 'lucide-react';
 import { getAllTopics, getCategories, getLearningPaths } from '../lib/dataLoader';
 import { TopicCard } from '../components/TopicCard';
+import { getCategoryImage } from '../lib/categoryImages';
 
 interface CategoryTheme {
   gradient: string;
@@ -292,9 +293,18 @@ export const Home: React.FC = () => {
 
       {/* Topic of the Day Spotlight */}
       {topicOfTheDay && (
-        <section className="relative overflow-hidden p-6 sm:p-8 rounded-3xl border border-brand-gold/40 bg-gradient-to-br from-brand-gold/15 via-surface-light to-surfaceElevated-light dark:from-brand-gold/10 dark:via-surface-dark dark:to-surfaceElevated-dark shadow-md hover:shadow-xl transition-all duration-300">
-          <div className="absolute top-0 right-0 w-80 h-80 bg-brand-gold/10 rounded-full blur-3xl pointer-events-none -mr-20 -mt-20" />
-          
+        <section className="relative overflow-hidden p-6 sm:p-8 rounded-3xl border border-brand-gold/40 bg-[#09120F] shadow-md hover:shadow-xl transition-all duration-300 group">
+          <img
+            src={`/images/topics/${topicOfTheDay.slug}.png`}
+            alt=""
+            aria-hidden="true"
+            className="absolute inset-0 w-full h-full object-cover object-right opacity-55 group-hover:scale-105 transition-transform duration-700 pointer-events-none"
+          />
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 bg-gradient-to-r from-[#070D0B]/95 via-[#070D0B]/80 to-[#070D0B]/35 pointer-events-none"
+          />
+
           <div className="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
             <div className="space-y-3.5 max-w-2xl">
               <div className="flex items-center gap-2 flex-wrap">
@@ -302,31 +312,31 @@ export const Home: React.FC = () => {
                   <Sparkles className="w-3.5 h-3.5" />
                   <span>Topic of the Day</span>
                 </span>
-                <span className="text-xs px-3 py-1 rounded-full bg-emerald-500/10 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 font-bold capitalize border border-emerald-500/30">
+                <span className="text-xs px-3 py-1 rounded-full bg-emerald-950/75 text-emerald-300 font-bold capitalize border border-emerald-400/30">
                   {topicOfTheDay.interpretationStrength} Correlation
                 </span>
               </div>
 
               <div>
-                <h2 className="text-xl sm:text-3xl font-extrabold text-text-light dark:text-text-dark tracking-tight">
+                <h2 className="text-xl sm:text-3xl font-extrabold text-white tracking-tight">
                   {topicOfTheDay.title.en}
                 </h2>
-                <p className="font-urdu text-lg sm:text-2xl text-brand-green dark:text-emerald-400 mt-1 leading-[2.2]" dir="rtl">
+                <p className="font-urdu text-lg sm:text-2xl text-emerald-300 mt-1 leading-[2.2]" dir="rtl">
                   {topicOfTheDay.title.ur}
                 </p>
               </div>
 
-              <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark leading-relaxed">
+              <p className="text-xs sm:text-sm text-white/80 leading-relaxed">
                 {topicOfTheDay.summary.en}
               </p>
 
-              <div className="flex items-center gap-4 text-xs font-medium text-brand-green dark:text-emerald-400 flex-wrap pt-1">
-                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-brand-green/10 dark:bg-brand-green/20 border border-brand-green/20 font-mono text-[11px] font-bold">
+              <div className="flex items-center gap-4 text-xs font-medium text-emerald-300 flex-wrap pt-1">
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-500/15 border border-emerald-400/30 font-mono text-[11px] font-bold">
                   <BookOpen className="w-3.5 h-3.5" />
                   <span>{topicOfTheDay.ayat.length} Verified {topicOfTheDay.ayat.length === 1 ? 'Ayah' : 'Ayat'}</span>
                 </span>
-                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-black/5 dark:bg-white/5 border border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark font-medium text-[11px]">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-brand-green dark:text-emerald-400" />
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white/10 border border-white/15 text-white/85 font-medium text-[11px]">
+                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
                   <span>Peer-Reviewed Citations</span>
                 </span>
               </div>
@@ -377,23 +387,30 @@ export const Home: React.FC = () => {
               <Link
                 key={cat.id}
                 to={`/category/${cat.id}`}
-                className={`group relative overflow-hidden p-5 rounded-3xl border border-border-light dark:border-border-dark bg-gradient-to-b ${theme.gradient} ${theme.glowBorder} shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between`}
+                className={`group relative overflow-hidden rounded-3xl border border-border-light dark:border-border-dark bg-gradient-to-b ${theme.gradient} ${theme.glowBorder} shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between`}
               >
-                {/* Top subtle highlight glow */}
-                <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-current to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-
-                <div>
-                  {/* Top Bar: Icon Container & Count Pill */}
-                  <div className="flex items-center justify-between gap-2 mb-3.5">
-                    <div className={`w-11 h-11 rounded-2xl ${theme.iconBg} ${theme.iconColor} flex items-center justify-center border shadow-xs group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300`}>
+                {/* Category Artwork Header */}
+                <div className="relative h-24 w-full overflow-hidden bg-[#09120F]">
+                  <img
+                    src={getCategoryImage(cat.id)}
+                    alt={cat.title.en}
+                    loading="lazy"
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent" />
+                  <div className="absolute bottom-2 left-3 right-3 flex items-center justify-between gap-2">
+                    <div className={`w-8 h-8 rounded-xl bg-black/60 backdrop-blur-md ${theme.iconColor} flex items-center justify-center border border-white/15`}>
                       {getCategoryIcon(cat.id)}
                     </div>
-                    <span className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[10px] font-bold border ${theme.badge}`}>
+                    <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold border bg-black/60 backdrop-blur-md text-white border-white/15">
                       <span className={`w-1.5 h-1.5 rounded-full ${theme.dot}`} />
                       <span>{count} {count === 1 ? 'Study' : 'Studies'}</span>
                     </span>
                   </div>
+                </div>
 
+                <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between">
+                <div>
                   {/* Titles */}
                   <div className="space-y-1">
                     <h3 className={`text-sm sm:text-base font-bold text-text-light dark:text-text-dark ${theme.hoverText} transition-colors leading-snug`}>
@@ -406,11 +423,12 @@ export const Home: React.FC = () => {
                 </div>
 
                 {/* Footer Micro-Action */}
-                <div className="mt-4 pt-3.5 border-t border-border-light/60 dark:border-border-dark/60 flex items-center justify-between text-xs font-semibold text-text-mutedLight dark:text-text-mutedDark group-hover:text-text-light dark:group-hover:text-text-dark transition-colors">
+                <div className="mt-4 pt-3 border-t border-border-light/60 dark:border-border-dark/60 flex items-center justify-between text-xs font-semibold text-text-mutedLight dark:text-text-mutedDark group-hover:text-text-light dark:group-hover:text-text-dark transition-colors">
                   <span>Explore Domain</span>
                   <div className="w-6 h-6 rounded-full bg-black/5 dark:bg-white/5 flex items-center justify-center group-hover:bg-brand-green group-hover:text-white transition-colors">
                     <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
                   </div>
+                </div>
                 </div>
               </Link>
             );

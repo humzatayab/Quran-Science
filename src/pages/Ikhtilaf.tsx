@@ -92,20 +92,31 @@ export const Ikhtilaf: React.FC = () => {
           <Link
             key={topic.slug}
             to={`/ikhtilaf/${topic.slug}`}
-            className="group relative flex flex-col justify-between rounded-2xl sm:rounded-3xl border border-border-light dark:border-border-dark sepia:border-border-sepia bg-surface-light dark:bg-surface-dark sepia:bg-surface-sepia p-5 sm:p-6 hover:border-brand-green/50 dark:hover:border-emerald-500/50 hover:shadow-xl transition-all duration-200"
+            className="group relative overflow-hidden flex flex-col justify-between rounded-2xl sm:rounded-3xl border border-border-light dark:border-border-dark sepia:border-border-sepia bg-surface-light dark:bg-surface-dark sepia:bg-surface-sepia hover:border-brand-green/50 dark:hover:border-emerald-500/50 hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
           >
-            <div className="space-y-4">
-              <div className="flex items-center justify-between gap-2">
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-gold/15 text-amber-800 dark:text-amber-300 text-xs font-bold">
-                  <Scale className="w-3.5 h-3.5" />
+            {/* Topic Artwork Header */}
+            <div className="relative h-36 sm:h-40 w-full overflow-hidden bg-[#09120F]">
+              <img
+                src={`/images/ikhtilaf/${topic.slug}.png`}
+                alt={topic.titleEn}
+                loading="lazy"
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
+              <div className="absolute bottom-2.5 left-3.5 right-3.5 flex items-center justify-between gap-2">
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-950/75 backdrop-blur-md text-amber-300 text-[11px] font-bold border border-amber-400/30">
+                  <Scale className="w-3 h-3" />
                   <span>{topic.category}</span>
                 </span>
-                <span className="inline-flex items-center gap-1 text-xs text-text-mutedLight dark:text-text-mutedDark font-medium">
-                  <Clock className="w-3.5 h-3.5" />
+                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-black/55 backdrop-blur-md text-[11px] text-white/85 font-medium border border-white/15">
+                  <Clock className="w-3 h-3" />
                   {topic.readTime}
                 </span>
               </div>
+            </div>
 
+            <div className="p-5 sm:p-6 flex flex-col justify-between flex-1">
+            <div className="space-y-4">
               <div className="space-y-1.5">
                 <h2 className="text-xl sm:text-2xl font-bold text-text-light dark:text-text-dark group-hover:text-brand-green dark:group-hover:text-emerald-400 transition-colors">
                   {selectedLangView === 'en' ? topic.titleEn : topic.titleRomanUr}
@@ -148,6 +159,7 @@ export const Ikhtilaf: React.FC = () => {
             <div className="mt-6 pt-4 border-t border-border-light dark:border-border-dark flex items-center justify-between text-sm font-bold text-brand-green dark:text-emerald-400">
               <span>{selectedLangView === 'en' ? 'Read Step-by-Step Study' : 'Step-by-Step Tahqeeq Parhein'}</span>
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+            </div>
             </div>
           </Link>
         ))}

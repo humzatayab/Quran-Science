@@ -3,6 +3,8 @@ import { useParams, Link } from 'react-router-dom';
 import { ArrowLeft, Compass, ChevronRight } from 'lucide-react';
 import { getTopicsByCategory, getCategory, getCategories } from '../lib/dataLoader';
 import { TopicCard } from '../components/TopicCard';
+import { PageHeroBanner } from '../components/PageHeroBanner';
+import { getCategoryImage } from '../lib/categoryImages';
 import { CategoryId } from '../types';
 
 export const Category: React.FC = () => {
@@ -25,28 +27,21 @@ export const Category: React.FC = () => {
         </Link>
       </div>
 
-      {/* Category Header */}
-      <div className="pb-4 border-b border-border-light dark:border-border-dark space-y-2">
-        <div className="flex items-center justify-between gap-2 flex-wrap">
-          <h1 className="text-2xl sm:text-3xl font-extrabold capitalize text-text-light dark:text-text-dark">
-            {category ? category.title.en : id?.replace('-', ' ')}
-          </h1>
-          <span className="text-xs font-mono font-semibold px-2.5 py-1 rounded-lg bg-brand-green/10 text-brand-green dark:text-emerald-400">
-            {topics.length} {topics.length === 1 ? 'Topic' : 'Topics'}
+      {/* Category Header Banner */}
+      <PageHeroBanner
+        imageSrc={getCategoryImage(categoryId)}
+        title={category ? category.title.en : id?.replace('-', ' ') || 'Category'}
+        urduTitle={category?.title.ur}
+        subtitle={category?.description.en}
+        badge={
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-[11px] font-bold border border-emerald-400/30">
+            <Compass className="w-3 h-3" />
+            <span>
+              {topics.length} {topics.length === 1 ? 'Topic' : 'Topics'}
+            </span>
           </span>
-        </div>
-
-        {category && (
-          <div>
-            <p className="font-urdu text-base sm:text-lg text-brand-green dark:text-emerald-400" dir="rtl">
-              {category.title.ur}
-            </p>
-            <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark mt-1">
-              {category.description.en}
-            </p>
-          </div>
-        )}
-      </div>
+        }
+      />
 
       {/* Topics Grid */}
       {topics.length > 0 ? (

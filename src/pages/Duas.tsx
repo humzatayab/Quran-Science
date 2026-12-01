@@ -212,65 +212,72 @@ export const Duas: React.FC = () => {
                 <Link
                   key={dua.id}
                   to={`/duas/${dua.slug}`}
-                  className="group relative overflow-hidden p-5 sm:p-6 rounded-3xl border border-border-light dark:border-border-dark bg-gradient-to-b from-surface-light to-surfaceElevated-light dark:from-surface-dark dark:to-surfaceElevated-dark hover:border-brand-green/60 dark:hover:border-emerald-400/60 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between"
+                  className="group relative overflow-hidden rounded-3xl border border-border-light dark:border-border-dark bg-gradient-to-b from-surface-light to-surfaceElevated-light dark:from-surface-dark dark:to-surfaceElevated-dark hover:border-brand-green/60 dark:hover:border-emerald-400/60 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between"
                 >
-                  {/* Subtle top glow line */}
-                  <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-brand-green/40 dark:via-emerald-400/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-
-                  <div className="space-y-3.5">
-                    {/* Top Meta Bar */}
-                    <div className="flex items-center justify-between gap-2 flex-wrap">
-                      <span className="text-[10px] uppercase font-bold tracking-wider px-2.5 py-0.5 rounded-lg bg-brand-green/10 text-brand-green dark:text-emerald-400 border border-brand-green/20">
+                  {/* Dua Category Artwork Header */}
+                  <div className="relative h-32 sm:h-36 w-full overflow-hidden bg-[#09120F]">
+                    <img
+                      src={`/images/duas/${dua.category}.png`}
+                      alt={dua.title.en}
+                      loading="lazy"
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
+                    <div className="absolute bottom-2.5 left-3.5 right-3.5 flex items-center justify-between gap-2 flex-wrap">
+                      <span className="text-[10px] uppercase font-bold tracking-wider px-2.5 py-0.5 rounded-lg bg-black/55 backdrop-blur-md text-emerald-300 border border-emerald-400/30">
                         {dua.category}
                       </span>
 
                       <div className="flex items-center gap-1.5">
                         <span
-                          className={`text-[10px] font-bold px-2 py-0.5 rounded-md border ${
+                          className={`text-[10px] font-bold px-2 py-0.5 rounded-md border backdrop-blur-md ${
                             isQuranic
-                              ? 'bg-amber-500/10 text-amber-700 dark:text-amber-300 border-amber-500/20'
-                              : 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border-emerald-500/20'
+                              ? 'bg-amber-950/75 text-amber-300 border-amber-400/30'
+                              : 'bg-emerald-950/75 text-emerald-300 border-emerald-400/30'
                           }`}
                         >
                           {isQuranic ? 'Quranic Dua' : 'Hadith Masnoon'}
                         </span>
 
-                        <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-black/5 dark:bg-white/5 text-text-mutedLight dark:text-text-mutedDark border border-border-light dark:border-border-dark">
+                        <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-black/55 backdrop-blur-md text-white/85 border border-white/15">
                           {dua.source.grade || 'Sahih'}
                         </span>
                       </div>
                     </div>
-
-                    {/* Titles */}
-                    <div>
-                      <h2 className="text-base sm:text-lg font-bold text-text-light dark:text-text-dark group-hover:text-brand-green dark:group-hover:text-emerald-400 transition-colors leading-snug line-clamp-1">
-                        {dua.title.en}
-                      </h2>
-                      <p className="font-urdu text-sm sm:text-base text-brand-green dark:text-emerald-400 font-medium leading-[2.2] mt-0.5 truncate" dir="rtl">
-                        {dua.title.ur}
-                      </p>
-                      <p className="text-[11px] font-medium text-brand-gold italic truncate mt-0.5">
-                        {dua.title.romanUr}
-                      </p>
-                    </div>
-
-                    {/* Arabic Text Snippet */}
-                    <div className="p-3.5 rounded-2xl bg-surfaceElevated-light dark:bg-surfaceElevated-dark border border-border-light/60 dark:border-border-dark/60 text-center" dir="rtl">
-                      <p className="font-arabic text-base sm:text-lg text-text-light dark:text-text-dark leading-[2.4] line-clamp-2">
-                        {dua.arabic}
-                      </p>
-                    </div>
-
-                    {/* Roman Urdu Translation preview */}
-                    <div className="space-y-1 text-xs text-text-mutedLight dark:text-text-mutedDark">
-                      <p className="line-clamp-2 leading-relaxed">
-                        <strong className="text-text-light dark:text-text-dark font-sans">Roman Urdu:</strong> "{dua.translation.romanUr}"
-                      </p>
-                    </div>
                   </div>
 
-                  {/* Card Footer Actions */}
-                  <div className="mt-5 pt-3.5 border-t border-border-light dark:border-border-dark flex items-center justify-between gap-2 text-xs">
+                  <div className="p-5 sm:p-6 flex flex-col justify-between flex-1">
+                    <div className="space-y-3.5">
+                      {/* Titles */}
+                      <div>
+                        <h2 className="text-base sm:text-lg font-bold text-text-light dark:text-text-dark group-hover:text-brand-green dark:group-hover:text-emerald-400 transition-colors leading-snug line-clamp-1">
+                          {dua.title.en}
+                        </h2>
+                        <p className="font-urdu text-sm sm:text-base text-brand-green dark:text-emerald-400 font-medium leading-[2.2] mt-0.5 truncate" dir="rtl">
+                          {dua.title.ur}
+                        </p>
+                        <p className="text-[11px] font-medium text-brand-gold italic truncate mt-0.5">
+                          {dua.title.romanUr}
+                        </p>
+                      </div>
+
+                      {/* Arabic Text Snippet */}
+                      <div className="p-3.5 rounded-2xl bg-surfaceElevated-light dark:bg-surfaceElevated-dark border border-border-light/60 dark:border-border-dark/60 text-center" dir="rtl">
+                        <p className="font-arabic text-base sm:text-lg text-text-light dark:text-text-dark leading-[2.4] line-clamp-2">
+                          {dua.arabic}
+                        </p>
+                      </div>
+
+                      {/* Roman Urdu Translation preview */}
+                      <div className="space-y-1 text-xs text-text-mutedLight dark:text-text-mutedDark">
+                        <p className="line-clamp-2 leading-relaxed">
+                          <strong className="text-text-light dark:text-text-dark font-sans">Roman Urdu:</strong> "{dua.translation.romanUr}"
+                        </p>
+                      </div>
+                    </div>
+
+                    {/* Card Footer Actions */}
+                    <div className="mt-5 pt-3.5 border-t border-border-light dark:border-border-dark flex items-center justify-between gap-2 text-xs">
                     <span className="text-[11px] font-semibold text-text-mutedLight dark:text-text-mutedDark truncate max-w-[130px]">
                       {dua.source.reference}
                     </span>
@@ -317,6 +324,7 @@ export const Duas: React.FC = () => {
                         <ArrowRight className="w-3.5 h-3.5" />
                       </span>
                     </div>
+                  </div>
                   </div>
                 </Link>
               );

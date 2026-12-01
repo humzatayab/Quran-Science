@@ -146,35 +146,45 @@ export const IkhtilafDetail: React.FC = () => {
       </div>
 
       {/* Hero Title Card */}
-      <div className="rounded-2xl sm:rounded-3xl border border-border-light dark:border-border-dark sepia:border-border-sepia bg-surface-light dark:bg-surface-dark sepia:bg-surface-sepia p-4 sm:p-8 shadow-sm space-y-3">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-gold/15 text-amber-800 dark:text-amber-300 text-xs font-bold">
-            <Scale className="w-3.5 h-3.5" />
-            <span>{topic.category}</span>
-          </span>
-          <span className="text-xs font-semibold text-text-mutedLight dark:text-text-mutedDark">
-            {topic.readTime} • 5-Step Guided Study
-          </span>
+      <div className="overflow-hidden rounded-2xl sm:rounded-3xl border border-border-light dark:border-border-dark sepia:border-border-sepia bg-surface-light dark:bg-surface-dark sepia:bg-surface-sepia shadow-sm">
+        <div className="relative h-48 sm:h-56 w-full overflow-hidden bg-[#09120F]">
+          <img
+            src={`/images/ikhtilaf/${topic.slug}.png`}
+            alt={topic.titleEn}
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
+          <div className="absolute bottom-3.5 left-4 right-4 sm:left-6 sm:right-6 flex flex-wrap items-center justify-between gap-2">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-950/75 backdrop-blur-md text-amber-300 text-xs font-bold border border-amber-400/30">
+              <Scale className="w-3.5 h-3.5" />
+              <span>{topic.category}</span>
+            </span>
+            <span className="px-2.5 py-1 rounded-full bg-black/55 backdrop-blur-md text-xs font-semibold text-white/90 border border-white/15">
+              {topic.readTime} • 5-Step Guided Study
+            </span>
+          </div>
         </div>
 
-        <h1 className="text-2xl sm:text-3xl font-bold text-text-light dark:text-text-dark">
-          {langMode === 'en' ? topic.titleEn : topic.titleRomanUr}
-        </h1>
-        <p className="font-urdu text-xl text-brand-green dark:text-emerald-400 font-bold" dir="rtl">
-          {topic.titleUr}
-        </p>
-        <p
-          className={`text-sm text-text-mutedLight dark:text-text-mutedDark leading-relaxed ${
-            langMode === 'ur' ? 'font-urdu text-right text-base leading-loose' : ''
-          }`}
-          dir={langMode === 'ur' ? 'rtl' : 'ltr'}
-        >
-          {langMode === 'ur'
-            ? topic.taglineUr
-            : langMode === 'roman'
-            ? topic.taglineRomanUr
-            : topic.taglineEn}
-        </p>
+        <div className="p-4 sm:p-8 space-y-3">
+          <h1 className="text-2xl sm:text-3xl font-bold text-text-light dark:text-text-dark">
+            {langMode === 'en' ? topic.titleEn : topic.titleRomanUr}
+          </h1>
+          <p className="font-urdu text-xl text-brand-green dark:text-emerald-400 font-bold" dir="rtl">
+            {topic.titleUr}
+          </p>
+          <p
+            className={`text-sm text-text-mutedLight dark:text-text-mutedDark leading-relaxed ${
+              langMode === 'ur' ? 'font-urdu text-right text-base leading-loose' : ''
+            }`}
+            dir={langMode === 'ur' ? 'rtl' : 'ltr'}
+          >
+            {langMode === 'ur'
+              ? topic.taglineUr
+              : langMode === 'roman'
+              ? topic.taglineRomanUr
+              : topic.taglineEn}
+          </p>
+        </div>
       </div>
 
       {/* Interactive 5-Step Progress Bar (Horizontal Swipe on Mobile, 5-Col Grid on Desktop) */}

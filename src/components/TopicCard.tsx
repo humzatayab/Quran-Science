@@ -25,32 +25,39 @@ export const TopicCard: React.FC<TopicCardProps> = ({ topic }) => {
   return (
     <Link
       to={`/topics/${topic.slug}`}
-      className="relative overflow-hidden p-5 sm:p-6 rounded-3xl border border-border-light dark:border-border-dark bg-gradient-to-b from-surface-light to-surfaceElevated-light dark:from-surface-dark dark:to-surfaceElevated-dark hover:border-brand-green/60 dark:hover:border-emerald-400/60 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group flex flex-col justify-between"
+      className="relative overflow-hidden rounded-3xl border border-border-light dark:border-border-dark bg-gradient-to-b from-surface-light to-surfaceElevated-light dark:from-surface-dark dark:to-surfaceElevated-dark hover:border-brand-green/60 dark:hover:border-emerald-400/60 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group flex flex-col justify-between"
     >
-      {/* Top subtle highlight glow */}
-      <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-brand-green/40 dark:via-emerald-400/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-
-      <div className="space-y-3.5 z-10">
-        {/* Category Pill & Correlation Badge */}
-        <div className="flex items-center justify-between gap-2 flex-wrap">
-          <div className="flex items-center gap-1.5 flex-wrap">
-            <span className="inline-flex items-center gap-1 text-[11px] uppercase font-bold tracking-wider px-2.5 py-1 rounded-lg bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 border border-brand-green/20">
-              <span className="w-1.5 h-1.5 rounded-full bg-brand-green dark:bg-emerald-400" />
-              <span>{topic.category.replace('-', ' ')}</span>
-            </span>
-
-            <StatusBadge status={topic.scienceStatus || 'established'} showTooltip={false} />
-          </div>
-
+      {/* Topic Atmospheric Artwork Thumbnail */}
+      <div className="relative h-40 sm:h-44 w-full overflow-hidden bg-[#09120F]">
+        <img
+          src={`/images/topics/${topic.slug}.png`}
+          alt={topic.title.en}
+          loading="lazy"
+          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-transparent" />
+        <div className="absolute bottom-2.5 left-3.5 right-3.5 flex items-center justify-between gap-2">
+          <span className="inline-flex items-center gap-1 text-[10px] uppercase font-bold tracking-wider px-2.5 py-1 rounded-lg bg-black/55 backdrop-blur-md text-emerald-300 border border-emerald-400/30">
+            <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
+            <span>{topic.category.replace('-', ' ')}</span>
+          </span>
           <span
-            className={`text-[10px] sm:text-[11px] font-bold px-2.5 py-0.5 rounded-full capitalize border ${
+            className={`text-[10px] font-bold px-2.5 py-0.5 rounded-full capitalize border backdrop-blur-md ${
               topic.interpretationStrength === 'explicit'
-                ? 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border-emerald-500/30'
-                : 'bg-amber-500/10 text-amber-700 dark:text-amber-300 border-amber-500/30'
+                ? 'bg-emerald-950/75 text-emerald-300 border-emerald-400/30'
+                : 'bg-amber-950/75 text-amber-300 border-amber-400/30'
             }`}
           >
-            {topic.interpretationStrength} Correlation
+            {topic.interpretationStrength}
           </span>
+        </div>
+      </div>
+
+      <div className="p-5 sm:p-6 flex-1 flex flex-col justify-between">
+      <div className="space-y-3 z-10">
+        {/* Status Badge */}
+        <div className="flex items-center justify-between gap-2 flex-wrap">
+          <StatusBadge status={topic.scienceStatus || 'established'} showTooltip={false} />
         </div>
 
         {/* Titles */}
@@ -103,6 +110,7 @@ export const TopicCard: React.FC<TopicCardProps> = ({ topic }) => {
             <ArrowRight className="w-3.5 h-3.5" />
           </div>
         </span>
+      </div>
       </div>
     </Link>
   );
