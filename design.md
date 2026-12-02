@@ -10,7 +10,9 @@ This document specifies the visual identity, typography rules, color tokens, lay
 * **Curved Full-Width Hero (`Home.tsx`)**: Edge-to-edge atmospheric hero (`home-hero-banner.png`) with slow Ken Burns motion, subtle dark gradient scrim, floating light motes, and an organic curved SVG divider.
 * **3D Clay Circular Dock**: 9 frosted-glass circular medallions (`public/images/shortcuts/*.png`, `256px` optimized) mirroring all Explore Mega Menu hubs.
 * **Reusable `PageHeroBanner`**: Consistent full-width banner header across Topics, Quran Browser, Learning Paths, Duas, Ikhtilaf, Roadmap, and Category pages.
-* **Image Optimization Standard**: All web PNGs in `public/images/` are quantized and resized via `scripts/optimize-web-images.mjs` (~90% smaller) for instant loading.
+* **Image Optimization Standard**: All web PNGs in `public/images/` (94 images, `12.72 MB` total) are quantized and resized via Sharp (`1280px` max banners, `880px` max cards) with `loading="lazy"` and `decoding="async"` for instant, lag-free rendering.
+* **3-Column Card Grids & Aligned Audio Bars**: Topics, Ikhtilaf, Learning Paths, and Home Curated Tracks use a balanced 3-column desktop grid (`lg:grid-cols-3`) with `mt-auto` bottom-aligned inline audio players and card footers.
+* **Focused Home Showcase**: Home page highlights 7 core domains + Complete Research Index (8 cards), 3 Featured Topics, Ayah/Dua of the Day, and 3 Featured Learning Paths.
 
 ### Brand Philosophy
 Aafaq bridges divine scripture and empirical observation. The design balances classical Islamic dignity with modern, distraction-free digital design.

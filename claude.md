@@ -51,26 +51,28 @@ This document is the authoritative instruction manual for any AI coding agent (C
 | Subsystem | File / Directory | Purpose |
 |---|---|---|
 | **Scripture Datasets** | `src/data/quran/` | `quran-arabic.json` (Tanzil), `quran-en.json`, `quran-ur.json`, `surahs.json` |
-| **Scientific Topics** | `src/data/topics/` | 28 Topic definitions + `index.json` |
+| **Scientific & Life Topics** | `src/data/topics/` | 48 Topic definitions across 15 categories + `index.json` |
 | **Authentic Duas** | `src/data/duas.json` | 54 Authentic Islamic supplications with Hadith citations & hikmat |
-| **Ikhtilafi Masail** | `src/data/ikhtilafTopics.ts` | 5-step evidence-based juristic studies in Roman Urdu, Urdu & English |
+| **Ikhtilafi Masail** | `src/data/ikhtilafTopics.ts` | 12 5-step evidence-based juristic studies in Roman Urdu, Urdu & English |
 | **Thematic Annotations**| `src/data/annotations/` | 11 Annotation files (Prophets, Events, Duas, Sajdah, Laws, etc.) + `index.json` |
-| **Learning Paths** | `src/data/paths/` | 7 Curated tracks (Cosmos, Human Body, Earth/Oceans, Nature, etc.) + `index.json` |
-| **Compressed Visuals** | `public/images/` | 74 compressed PNGs (banners, topics, duas, ikhtilaf, categories, 3D clay shortcuts) |
-| **Image Optimizer** | `scripts/optimize-web-images.mjs` | Compresses all web PNGs via Sharp (90% size reduction) |
-| **Mobile Companion** | `aafaq-mobile/` | Expo / React Native offline Android app (`v3.0.0`, EAS Cloud APK) |
+| **Learning Paths** | `src/data/paths/` | 11 Curated & Guided tracks (incl. 58-step Master Curriculum) + `index.json` |
+| **Compressed Visuals** | `public/images/` | 94 compressed PNGs (12.72 MB total: banners, topics, duas, ikhtilaf, shortcuts) |
+| **Image Optimizer** | `scripts/optimize-web-images.mjs` | Compresses all web PNGs via Sharp |
+| **Mobile Companion** | `aafaq-mobile/` | Expo / React Native offline Android app (`v3.1.0`, `105.23 MB` standalone APK) |
 | **Data Hydrator** | `src/lib/dataLoader.ts` | Pure functions hydrating topics, ayat, and authentic duas from disk |
-| **Unified Link Index** | `src/lib/linkIndex.ts` | Multi-type indexing connecting surahs/ayat to all annotations |
+| **Unified Link Index** | `src/lib/linkIndex.ts` | Multi-type indexing connecting surahs/ayat to all 48 topics & annotations |
 | **Reference Parser** | `src/lib/parseReference.ts` | Universal reference parser (`12:56`, `۱۲:۵۶`, `yusuf 56`, etc.) |
 | **Quran Search Engine** | `src/lib/quranSearch.ts` | Full-text multilingual search with diacritic normalization |
-| **Universal Search** | `src/pages/Search.tsx` | Site-wide search across Quran, Duas & Science (Global Ctrl+K) |
+| **Universal Search** | `src/pages/Search.tsx` | Exact title-first search across Quran, Duas & 48 Topics with word highlighting (`Ctrl+K`) |
+| **Contextual Navigation**| `src/lib/useReturnNavigation.ts` | Preserves origin route/label for Back buttons across Quran, Duas, Topics & Ikhtilaf |
+| **Path Progress** | `src/hooks/usePathProgress.ts` | Step completion checkboxes, `Last Seen` tracking & backup integration |
 | **Arabic Normalizer** | `src/lib/arabicNormalize.ts`| Strips tashkeel, waqf, unifies Alif/Yaa/Taa-Marbuta |
-| **Bookmark Folders** | `src/hooks/useBookmarks.ts` | Persistent folder-based bookmark store for topics, ayat, and duas |
+| **Bookmark Folders** | `src/hooks/useBookmarks.ts` | Persistent folder-based bookmark store + JSON import/export (incl. path progress) |
 | **Folder Selection Modal**| `src/components/AyahFolderModal.tsx` | Modal popup to select or create folders when saving verses |
 | **Reading Tracker** | `src/hooks/useLastRead.ts` | Persistent Quran reading position tracker (`quran_last_read_v1`) |
 | **Canvas Share Engine** | `src/lib/shareCard.ts` | Two-pass auto-scaling canvas card renderer (1:1 and 9:16) |
 | **Typography & Styles** | `src/styles/` | `fonts.css` (@font-face) and `index.css` (Tailwind, themes) |
-| **Validation Suite** | `scripts/verify-quran.mjs` | Automated 5,500+ assertion scripture & schema integrity checker |
+| **Validation Suite** | `scripts/verify-quran.mjs` | Automated 8,000+ assertion scripture & schema integrity checker |
 | **Unit Test Suite** | `scripts/test-unit.mjs` | Standalone unit tests for parser, normalizer, and canvas budget |
 
 ---

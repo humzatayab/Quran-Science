@@ -9,7 +9,11 @@ export type CategoryId =
   | 'environment'
   | 'health-lifestyle'
   | 'math-time'
-  | 'technology';
+  | 'technology'
+  | 'real-life'
+  | 'marriage-family'
+  | 'hadith-studies'
+  | 'study-ilm';
 
 export type EvidenceType =
   | 'scientific'
@@ -64,6 +68,29 @@ export interface QuizQuestion {
   explanation: LocalizedString;
 }
 
+export type LearningStepType = 'quran' | 'dua' | 'topic' | 'ikhtilaf';
+
+export interface LearningPathStep {
+  id: string;
+  type: LearningStepType;
+  ref: string;
+  phase: {
+    en: string;
+    ur: string;
+    romanUr?: string;
+  };
+  title: {
+    en: string;
+    ur: string;
+    romanUr?: string;
+  };
+  guidance: {
+    en: string;
+    ur: string;
+    romanUr?: string;
+  };
+}
+
 export interface LearningPath {
   id: string;
   slug: string;
@@ -71,6 +98,7 @@ export interface LearningPath {
   description: LocalizedString;
   icon: string;
   topicIds: string[];
+  steps?: LearningPathStep[];
 }
 
 export interface DiscoveryItem {

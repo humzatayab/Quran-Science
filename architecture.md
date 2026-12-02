@@ -22,17 +22,20 @@ graph TD
 
     subgraph State_Layer [Reactive State Layer]
         ZustandSettings[useSettings: Theme, Language, Typography]
-        ZustandBookmarks[useBookmarks: Folders & Persistent LocalStorage]
+        ZustandBookmarks[useBookmarks: Folders, Backup Import/Export & Path Sync]
         ZustandLastRead[useLastRead: Quran Reading Position Tracking]
+        PathProgress[usePathProgress: Step Checkboxes & Last Seen Tracking]
         Components --> ZustandSettings
         Components --> ZustandBookmarks
         Components --> ZustandLastRead
+        Components --> PathProgress
     end
 
     subgraph Core_Engines [Client-Side Computational Engines]
         LinkIndex[Unified Link Index / linkIndex.ts]
-        SearchEngine[Universal Scripture, Dua & Science Search / quranSearch.ts & searchIndex.ts]
+        SearchEngine[Exact Title-First Search & Highlighting / quranSearch.ts & searchIndex.ts]
         RefParser[Reference Parser / parseReference.ts]
+        ReturnNav[Contextual Back Navigation / useReturnNavigation.ts]
         CanvasEngine[Share Card Canvas Generator / shareCard.ts]
         KeyboardShortcuts[Global Shortcut Handler: Ctrl+K / Cmd+K]
     end
@@ -40,8 +43,8 @@ graph TD
     subgraph Data_Tier [100% Bundled Scripture & Content Tier]
         TanzilQuran[Verified Tanzil.net 6,236 Ayat: AR, EN, UR]
         AnnotationsData[180 Thematic Annotations: 11 Categories]
-        TopicsData[28 Scientific Topics with Peer Citations]
-        PathsData[7 Curated Learning Paths]
+        TopicsData[48 Topics across 15 Categories with Peer Citations & Audio]
+        PathsData[11 Curated & Guided Learning Paths: Quran, Duas, Topics & Ikhtilaf]
         DuasData[54 Authentic Islamic Duas with Citations & Hikmat]
         HadithData[Authentic Hadith Records: Sahih / Hasan]
     end
@@ -65,7 +68,7 @@ aafaq/
 ├── public/
 │   ├── favicon.svg              # Minimal star/horizon logo
 │   ├── og-image.png             # Social sharing preview
-│   ├── images/                  # 74 compressed PNG artworks (banners, topics, duas, ikhtilaf, shortcuts)
+│   ├── images/                  # 94 compressed PNG artworks (12.72 MB total)
 │   ├── fonts/                   # Bundled WOFF2 fonts
 │   │   ├── uthmanic-hafs.woff2  # Official Quran.com King Fahd Complex font
 │   │   ├── indopak-quran.woff2  # IndoPak Quran font

@@ -1,0 +1,278 @@
+{
+  "id": "real-life-akhlaq-marriage",
+  "slug": "real-life-akhlaq-marriage",
+  "title": {
+    "en": "Real Life, Akhlaq & Family Mastery",
+    "ur": "عملی زندگی، اخلاق اور خاندانی نظام",
+    "ar": "الحياة الواقعية والأخلاق والأسرة"
+  },
+  "description": {
+    "en": "A practical roadmap from Quranic verses & Duas to mastering anger, honesty, guarding the tongue, marriage harmony, and raising righteous children.",
+    "ur": "قرآنی آیات اور دعاؤں سے شروع کر کے غصے پر قابو، سچائی، زبان کی حفاظت، نکاح اور تربیتِ اولاد کا عملی کورس۔"
+  },
+  "icon": "HeartPulse",
+  "topicIds": [
+    "sabr-patience-resilience",
+    "anger-management-islam",
+    "shukr-gratitude-mental-peace",
+    "honesty-amanat-character",
+    "guarding-tongue-avoiding-backbiting",
+    "nikah-sakoon-mawaddah-rahmah",
+    "mutual-rights-respect-spouses",
+    "choosing-righteous-partner-nikah",
+    "raising-children-prophetic-tarbiyat",
+    "rights-of-parents-birr-walidayn"
+  ],
+  "steps": [
+    {
+      "id": "quran:1:1",
+      "type": "quran",
+      "ref": "1:1",
+      "phase": {
+        "en": "Step 1: Quranic Anchor",
+        "ur": "قدم 1: قرآنی بنیاد",
+        "romanUr": "Step 1: Pehle Quran se shuru karein"
+      },
+      "title": {
+        "en": "Surah Al-Fatiha (The Opening Prayer & Core Creed)",
+        "ur": "سورۃ الفاتحہ: قرآن کا خلاصہ اور روزانہ کی دعا",
+        "romanUr": "Surah Al-Fatiha: Quran ka khulasa aur rozana ki dua"
+      },
+      "guidance": {
+        "en": "Start here: Read Surah Al-Fatiha with translation & Tafsir before anything else.",
+        "ur": "سب سے پہلے سورۃ الفاتحہ کو ترجمے اور فہم کے ساتھ پڑھیں — یہی پورے دین کی بنیاد ہے۔",
+        "romanUr": "Step 1: Sab se pehle Surah Al-Fatiha tarjume ke sath parhein."
+      }
+    },
+    {
+      "id": "dua:ghussa-qaboo-karne-ki-dua",
+      "type": "dua",
+      "ref": "ghussa-qaboo-karne-ki-dua",
+      "phase": {
+        "en": "Step 2: Prophetic Duas",
+        "ur": "قدم 2: مسنون دعائیں",
+        "romanUr": "Step 2: Phir yeh Duas yaad karein"
+      },
+      "title": {
+        "en": "Dua for Extinguishing Anger & Irritation",
+        "ur": "غصہ اور اشتعال ختم کرنے کی مسنون دعا",
+        "romanUr": "Ghussa Qaboo Karne Ki Masnoon Dua"
+      },
+      "guidance": {
+        "en": "Memorize this Dua for moments of anger before studying the psychology & Hadith below.",
+        "ur": "غصے کے وقت کے لیے یہ دعا یاد کریں اور پھر نیچے دیے گئے اسباق پڑھیں۔",
+        "romanUr": "Ghusse ke waqt ki yeh dua yaad karein aur phir topics parhein."
+      }
+    },
+    {
+      "id": "dua:nek-aulad-aur-sharik-e-hayat-ki-dua",
+      "type": "dua",
+      "ref": "nek-aulad-aur-sharik-e-hayat-ki-dua",
+      "phase": {
+        "en": "Step 2: Prophetic Duas",
+        "ur": "قدم 2: مسنون دعائیں",
+        "romanUr": "Step 2: Phir yeh Duas yaad karein"
+      },
+      "title": {
+        "en": "Dua for Righteous Family, Spouse & Children",
+        "ur": "نیک شریکِ حیات اور آنکھوں کی ٹھنڈک بننے والی اولاد کی دعا",
+        "romanUr": "Nek Aulad aur Sharik-e-Hayat ki Dua (Qurrata A'yun)"
+      },
+      "guidance": {
+        "en": "Read this Quranic Dua for a righteous spouse and children.",
+        "ur": "نیک شریکِ حیات اور صالح اولاد کے لیے یہ قرآنی دعا پڑھیں۔",
+        "romanUr": "Nek sharik-e-hayat aur aulad ke liye yeh dua parhein."
+      }
+    },
+    {
+      "id": "topic:sabr-patience-resilience",
+      "type": "topic",
+      "ref": "sabr-patience-resilience",
+      "phase": {
+        "en": "Step 3: Personal Akhlaq",
+        "ur": "قدم 3: ذاتی اخلاق و کردار",
+        "romanUr": "Step 3: Apne akhlaq aur aadat ko behtar banayein"
+      },
+      "title": {
+        "en": "Sabr: Strategic Resilience, Impulse Control & Divine Law",
+        "ur": "صبر: ذہنی مضبوطی، جذبات پر قابو اور الٰہی قانون"
+      },
+      "guidance": {
+        "en": "Study the causes, sins/warnings, and Prophetic solutions.",
+        "ur": "اس موضوع کے اسباب، وعیدیں اور نبوی حل پڑھیں۔",
+        "romanUr": "Is topic ke asbab, gunah/saza aur nabawi hal parhein."
+      }
+    },
+    {
+      "id": "topic:anger-management-islam",
+      "type": "topic",
+      "ref": "anger-management-islam",
+      "phase": {
+        "en": "Step 3: Personal Akhlaq",
+        "ur": "قدم 3: ذاتی اخلاق و کردار",
+        "romanUr": "Step 3: Apne akhlaq aur aadat ko behtar banayein"
+      },
+      "title": {
+        "en": "Controlling Anger: Neurological Hijack & Prophetic Discipline",
+        "ur": "غصے پر قابو: دماغی کنٹرول اور نبوی نظم و ضبط"
+      },
+      "guidance": {
+        "en": "Study the causes, sins/warnings, and Prophetic solutions.",
+        "ur": "اس موضوع کے اسباب، وعیدیں اور نبوی حل پڑھیں۔",
+        "romanUr": "Is topic ke asbab, gunah/saza aur nabawi hal parhein."
+      }
+    },
+    {
+      "id": "topic:shukr-gratitude-mental-peace",
+      "type": "topic",
+      "ref": "shukr-gratitude-mental-peace",
+      "phase": {
+        "en": "Step 3: Personal Akhlaq",
+        "ur": "قدم 3: ذاتی اخلاق و کردار",
+        "romanUr": "Step 3: Apne akhlaq aur aadat ko behtar banayein"
+      },
+      "title": {
+        "en": "Shukr: The Psychology of Abundance vs. The Sin of Kufran-e-Nemat",
+        "ur": "شکر گزاری کی نفسیات اور کفرانِ نعمت کا انجام"
+      },
+      "guidance": {
+        "en": "Study the causes, sins/warnings, and Prophetic solutions.",
+        "ur": "اس موضوع کے اسباب، وعیدیں اور نبوی حل پڑھیں۔",
+        "romanUr": "Is topic ke asbab, gunah/saza aur nabawi hal parhein."
+      }
+    },
+    {
+      "id": "topic:honesty-amanat-character",
+      "type": "topic",
+      "ref": "honesty-amanat-character",
+      "phase": {
+        "en": "Step 3: Personal Akhlaq",
+        "ur": "قدم 3: ذاتی اخلاق و کردار",
+        "romanUr": "Step 3: Apne akhlaq aur aadat ko behtar banayein"
+      },
+      "title": {
+        "en": "Sidq & Amanah: Why Dishonesty Collapses Societies & Iman",
+        "ur": "سچائی اور امانت: بددیانتی کیوں ایمان اور معاشرے کو تباہ کرتی ہے"
+      },
+      "guidance": {
+        "en": "Study the causes, sins/warnings, and Prophetic solutions.",
+        "ur": "اس موضوع کے اسباب، وعیدیں اور نبوی حل پڑھیں۔",
+        "romanUr": "Is topic ke asbab, gunah/saza aur nabawi hal parhein."
+      }
+    },
+    {
+      "id": "topic:guarding-tongue-avoiding-backbiting",
+      "type": "topic",
+      "ref": "guarding-tongue-avoiding-backbiting",
+      "phase": {
+        "en": "Step 3: Personal Akhlaq",
+        "ur": "قدم 3: ذاتی اخلاق و کردار",
+        "romanUr": "Step 3: Apne akhlaq aur aadat ko behtar banayein"
+      },
+      "title": {
+        "en": "Guarding the Tongue: How Gossip Burns Your Good Deeds",
+        "ur": "زبان کی حفاظت: غیبت کیسے تمام نیکیاں جلا دیتی ہے"
+      },
+      "guidance": {
+        "en": "Study the causes, sins/warnings, and Prophetic solutions.",
+        "ur": "اس موضوع کے اسباب، وعیدیں اور نبوی حل پڑھیں۔",
+        "romanUr": "Is topic ke asbab, gunah/saza aur nabawi hal parhein."
+      }
+    },
+    {
+      "id": "topic:nikah-sakoon-mawaddah-rahmah",
+      "type": "topic",
+      "ref": "nikah-sakoon-mawaddah-rahmah",
+      "phase": {
+        "en": "Step 4: Family & Tarbiyat",
+        "ur": "قدم 4: نکاح اور تربیت",
+        "romanUr": "Step 4: Ghar aur khandan ki islah karein"
+      },
+      "title": {
+        "en": "Nikah: The Architecture of Sakoon, Mawaddah & Rahmah",
+        "ur": "نکاح کا اصل نظام: سکون، محبت اور رحمت کی حکمت"
+      },
+      "guidance": {
+        "en": "Apply Islamic principles of Mawaddah, Rahmah, and parental respect.",
+        "ur": "گھریلو زندگی میں محبت، رحمت اور والدین کے حقوق نافذ کریں۔",
+        "romanUr": "Gharelu zindagi mein mawaddah, rahmah aur walidain ke huqooq samjhein."
+      }
+    },
+    {
+      "id": "topic:mutual-rights-respect-spouses",
+      "type": "topic",
+      "ref": "mutual-rights-respect-spouses",
+      "phase": {
+        "en": "Step 4: Family & Tarbiyat",
+        "ur": "قدم 4: نکاح اور تربیت",
+        "romanUr": "Step 4: Ghar aur khandan ki islah karein"
+      },
+      "title": {
+        "en": "Spousal Rights: Justice, Qiwamah & Emotional Accountability",
+        "ur": "میاں بیوی کے حقوق: قوامیت، عدل اور جذباتی ذمہ داری"
+      },
+      "guidance": {
+        "en": "Apply Islamic principles of Mawaddah, Rahmah, and parental respect.",
+        "ur": "گھریلو زندگی میں محبت، رحمت اور والدین کے حقوق نافذ کریں۔",
+        "romanUr": "Gharelu zindagi mein mawaddah, rahmah aur walidain ke huqooq samjhein."
+      }
+    },
+    {
+      "id": "topic:choosing-righteous-partner-nikah",
+      "type": "topic",
+      "ref": "choosing-righteous-partner-nikah",
+      "phase": {
+        "en": "Step 4: Family & Tarbiyat",
+        "ur": "قدم 4: نکاح اور تربیت",
+        "romanUr": "Step 4: Ghar aur khandan ki islah karein"
+      },
+      "title": {
+        "en": "Marriage Criteria: Character Over Status & Ending Dowry Culture",
+        "ur": "انتخابِ شریکِ حیات: کردار بمقابلہ دولت اور جہیز کی لعنت"
+      },
+      "guidance": {
+        "en": "Apply Islamic principles of Mawaddah, Rahmah, and parental respect.",
+        "ur": "گھریلو زندگی میں محبت، رحمت اور والدین کے حقوق نافذ کریں۔",
+        "romanUr": "Gharelu zindagi mein mawaddah, rahmah aur walidain ke huqooq samjhein."
+      }
+    },
+    {
+      "id": "topic:raising-children-prophetic-tarbiyat",
+      "type": "topic",
+      "ref": "raising-children-prophetic-tarbiyat",
+      "phase": {
+        "en": "Step 4: Family & Tarbiyat",
+        "ur": "قدم 4: نکاح اور تربیت",
+        "romanUr": "Step 4: Ghar aur khandan ki islah karein"
+      },
+      "title": {
+        "en": "Child Tarbiyat: Building Critical Thinkers & God-Conscious Youth",
+        "ur": "اولاد کی تربیت: ذہنی نشوونما اور خدا ترس نسل کی تیاری"
+      },
+      "guidance": {
+        "en": "Apply Islamic principles of Mawaddah, Rahmah, and parental respect.",
+        "ur": "گھریلو زندگی میں محبت، رحمت اور والدین کے حقوق نافذ کریں۔",
+        "romanUr": "Gharelu zindagi mein mawaddah, rahmah aur walidain ke huqooq samjhein."
+      }
+    },
+    {
+      "id": "topic:rights-of-parents-birr-walidayn",
+      "type": "topic",
+      "ref": "rights-of-parents-birr-walidayn",
+      "phase": {
+        "en": "Step 4: Family & Tarbiyat",
+        "ur": "قدم 4: نکاح اور تربیت",
+        "romanUr": "Step 4: Ghar aur khandan ki islah karein"
+      },
+      "title": {
+        "en": "Birr al-Walidayn: Why Disrespecting Parents Ruins Both Worlds",
+        "ur": "والدین کی نافرمانی کیوں دنیا و آخرت دونوں تباہ کرتی ہے"
+      },
+      "guidance": {
+        "en": "Apply Islamic principles of Mawaddah, Rahmah, and parental respect.",
+        "ur": "گھریلو زندگی میں محبت، رحمت اور والدین کے حقوق نافذ کریں۔",
+        "romanUr": "Gharelu zindagi mein mawaddah, rahmah aur walidain ke huqooq samjhein."
+      }
+    }
+  ]
+}

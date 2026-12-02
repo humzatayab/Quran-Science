@@ -2,6 +2,10 @@
 import { LearningPath } from '../../types';
 
 export const ALL_PATH_IDS: string[] = [
+  "complete-aafaq-master-journey",
+  "real-life-akhlaq-marriage",
+  "ikhtilaf-salah-fiqh",
+  "hadith-ilm-duas",
   "cosmos",
   "human-body",
   "earth-oceans",
@@ -12,6 +16,10 @@ export const ALL_PATH_IDS: string[] = [
 ];
 
 export const PATHS_MAP: Record<string, () => LearningPath> = {
+  'complete-aafaq-master-journey': () => require('./complete-aafaq-master-journey.json'),
+  'real-life-akhlaq-marriage': () => require('./real-life-akhlaq-marriage.json'),
+  'ikhtilaf-salah-fiqh': () => require('./ikhtilaf-salah-fiqh.json'),
+  'hadith-ilm-duas': () => require('./hadith-ilm-duas.json'),
   'cosmos': () => require('./cosmos.json'),
   'human-body': () => require('./human-body.json'),
   'earth-oceans': () => require('./earth-oceans.json'),

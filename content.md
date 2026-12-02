@@ -71,6 +71,9 @@ export interface Topic {
 }
 ```
 
+* **48 Total Topics across 15 Categories**: Spanning Science & Cosmos (28 topics) plus Real Life & Akhlaq (5), Marriage & Family (5), Hadith Studies (5), and Study & Ilm (5), each with Urdu/Roman Urdu audio narration (`public/audio/`), artwork (`public/images/topics/`), and 3+ quiz questions.
+* **11 Curated & Guided Learning Paths (`src/data/paths/`)**: Including the 58-step **Complete Aafaq Master Curriculum** (8 sequential phases covering Quran Foundations, Masnoon Duas, Real Life, Marriage, Study/Ilm, Hadith, all 12 Ikhtilaf studies, and Empirical Science), plus dedicated tracks for Life & Marriage, Salah & Ikhtilaf, Hadith & Duas, and 7 Science domains.
+
 ### 3.2 Categorical Annotation Schema
 ```typescript
 export interface Annotation {

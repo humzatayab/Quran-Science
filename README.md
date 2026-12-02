@@ -9,9 +9,9 @@
 [![Quran Ayat](https://img.shields.io/badge/Verified%20Ayat-6%2C236-B8964B?style=for-the-badge)](https://aafaq-qs.vercel.app/#/quran)
 [![Science Topics](https://img.shields.io/badge/Science%20Studies-28-1F5C4D?style=for-the-badge)](https://aafaq-qs.vercel.app/#/topics)
 [![Authentic Duas](https://img.shields.io/badge/Masnoon%20Duas-54-B8964B?style=for-the-badge)](https://aafaq-qs.vercel.app/#/duas)
-[![Android APK](https://img.shields.io/badge/Android%20APK-v3.0.0-1F5C4D?style=for-the-badge&logo=android)](https://github.com/humzatayab/Quran-Science/releases/latest/download/aafaq.apk)
+[![Android APK](https://img.shields.io/badge/Android%20APK-v3.1.0-1F5C4D?style=for-the-badge&logo=android)](https://github.com/humzatayab/Quran-Science/releases/download/v3.1.0/aafaq.apk)
 
-**🌐 Live Web App:** [aafaq-qs.vercel.app](https://aafaq-qs.vercel.app) &nbsp;•&nbsp; **📱 Download Android APK:** [Aafaq v3.0.0](https://github.com/humzatayab/Quran-Science/releases/latest/download/aafaq.apk)
+**🌐 Live Web App:** [aafaq-qs.vercel.app](https://aafaq-qs.vercel.app) &nbsp;•&nbsp; **📱 Download Android APK:** [Aafaq v3.1.0 (105 MB)](https://github.com/humzatayab/Quran-Science/releases/download/v3.1.0/aafaq.apk)
 
 </div>
 
@@ -62,10 +62,12 @@ Inspired by the noble verse:
   * Active green highlight and "Last Read" badge on the last saved verse.
   * Top-level "Resume Recitation / آخری تلاوت" banner with 1-click jump back to the exact Surah and Ayah with a glowing highlight animation.
   * Persisted offline in `localStorage` across browsing sessions.
-* **Website-Wide Universal Search & Global `Ctrl + K` Shortcut**:
-  * Full-text search across 6,236 Quranic Ayat (Arabic, Urdu, English), 114 Surahs, 54 authentic Duas, and 28 scientific studies.
-  * Global keyboard shortcut `Ctrl + K` (and `Cmd + K` on macOS) available on any page for instant search access.
-  * Live URL query synchronization (`/#/search?q=...`) for shareable search links and reload persistence.
+* **Website-Wide Universal Search & Highlighting (`Ctrl + K`)**:
+  * Full-text search across 6,236 Quranic Ayat (Arabic, Urdu, English), 114 Surahs, 54 authentic Duas, and 48 Topics & Studies.
+  * Accurate title-first Urdu/Arabic matching (zero fuzzy false positives) with live **amber/gold matched-term highlighting**.
+  * Global keyboard shortcut `Ctrl + K` (and `Cmd + K` on macOS) and live URL query sync (`/#/search?q=...`).
+* **Contextual Back Navigation**:
+  * Smart return-context tracking (`useReturnNavigation.ts`) across Quran Browser, Duas, Topics, and Ikhtilaf — clicking "Read in Quran" from a Learning Path or Search returns you straight back to that exact Path or Search result.
 * **Canvas Share Card Generator**:
   * Client-side off-screen HTML5 Canvas generator.
   * Formats: Square 1:1 (Instagram feed) and Story 9:16 (Status / Reels / Stories).
@@ -81,10 +83,13 @@ Inspired by the noble verse:
   * Evidence-based, respectful **5-step analysis** of juristic differences within the Ummah (Rafa-ul-Yadain, Ameen bil-Jahr, Qiraat Khalaf al-Imam, Taraweeh, Witr, and more) in Roman Urdu, Urdu, and English with Quran/Sahih Hadith proofs, scholar quotes, and audio summaries.
 * **Deen Learning Roadmap (`/roadmap`)**:
   * Clear 5-stage guided path for newcomers to learn Deen step-by-step on Aafaq, alongside Mission & Vision statements.
-* **74 Optimized Offline Illustrations (`public/images/`)**:
-  * Custom atmospheric artwork for Hero Banners, 28 Science Topics, 11 Domains, 7 Dua Categories, 12+ Ikhtilaf studies, and 9 3D Clay Shortcut medallions — compressed by **90%** (`130.18 MB → 13.51 MB`) for instant loading.
-* **Native Android Companion App (`aafaq-mobile/` — v3.0.0)**:
-  * Full-featured Expo / React Native offline Android app with Prayer Times & Azan notifications, Quran Browser, Daily Digest, Duas, Ikhtilafi Masail, Roadmap, and Share Cards.
+* **11 Guided Learning Paths & `Last Seen` Tracking (`/paths`)**:
+  * Includes the 58-step **Complete Aafaq Master Curriculum (All-in-One)** spanning 8 sequential phases (Quran Foundations -> Masnoon Duas -> Real Life & Akhlaq -> Marriage & Family -> Study & Ilm -> Hadith -> Ikhtilaf -> Science), plus dedicated domain tracks.
+  * Step completion checkboxes, `Last Seen` resume banner, and full backup integration inside Bookmarks JSON Import/Export.
+* **94 Optimized Offline Illustrations (`public/images/`)**:
+  * Custom atmospheric artwork for Hero Banners, 48 Topics, 15 Domains, 7 Dua Categories, 12 Ikhtilaf studies, and 9 3D Clay Shortcut medallions — compressed to **12.72 MB total** for instant, lag-free loading.
+* **Native Android Companion App (`aafaq-mobile/` — v3.1.0, 105 MB APK)**:
+  * Full-featured Expo / React Native offline Android app with Prayer Times & Azan notifications, Quran Browser, Daily Digest, Duas, Ikhtilafi Masail, Guided Learning Paths, and Share Cards.
 * **PWA & Standalone App**: Workbox service worker precaching, install prompts, and offline badge.
 
 ---
@@ -92,7 +97,7 @@ Inspired by the noble verse:
 ## 🛠️ CLI Utilities & Validation
 
 ### Validate Scripture & Topic Integrity
-Runs the comprehensive 1,500+ check verification suite:
+Runs the comprehensive 8,000+ check verification suite:
 ```bash
 npm run validate
 ```
@@ -199,7 +204,7 @@ aafaq/
 │       ├── Methodology.tsx
 │       ├── About.tsx
 │       └── Settings.tsx
-└── aafaq-mobile/             # Expo / React Native offline Android app (v3.0.0)
+└── aafaq-mobile/             # Expo / React Native offline Android app (v3.1.0)
 ```
 
 ---

@@ -23,7 +23,7 @@ import {
   CityLocation,
   PrayerTimeItem,
 } from '../lib/prayerTimes';
-import { getAllDuas, getAllTopics, getAyah, getSurah } from '../lib/dataLoader';
+import { getAllDuas, getAllTopics, getAyah, getSurah, getLearningPaths } from '../lib/dataLoader';
 import { BANNER_IMAGES, TOPIC_IMAGES, DUA_IMAGES, CHARACTER_IMAGES } from '../lib/imageAssets';
 import { LIGHT_THEME, DARK_THEME, SEPIA_THEME, ThemeColors } from '../theme/colors';
 import { getStrings, isRTLLanguage } from '../i18n';
@@ -97,6 +97,7 @@ export const HomeScreen: React.FC = () => {
 
   const allDuas = useMemo(() => getAllDuas(), []);
   const allTopics = useMemo(() => getAllTopics(), []);
+  const allPaths = useMemo(() => getLearningPaths(), []);
 
   // Deterministic daily rotation based on local calendar date (updates every 24 hours)
   const dayIndex = Math.floor(
@@ -499,10 +500,10 @@ export const HomeScreen: React.FC = () => {
               <Sparkles size={22} color="#38BDF8" />
             </View>
             <Text style={[styles.gridTitle, { color: activeTheme.text }]} numberOfLines={1}>
-              {language === 'ur' ? 'سائنسی حقائق' : 'Science Studies'}
+              {language === 'ur' ? 'علمی و سائنسی حقائق' : 'Studies & Topics'}
             </Text>
             <Text style={[styles.gridCount, { color: activeTheme.textMuted }]} numberOfLines={1}>
-              28 {language === 'ur' ? 'علمی موضوعات' : 'Research Topics'}
+              {allTopics.length} {language === 'ur' ? 'علمی موضوعات' : 'Research Topics'}
             </Text>
           </TouchableOpacity>
 
@@ -521,7 +522,7 @@ export const HomeScreen: React.FC = () => {
               {language === 'ur' ? 'تعلیمی راستے' : 'Learning Paths'}
             </Text>
             <Text style={[styles.gridCount, { color: activeTheme.textMuted }]} numberOfLines={1}>
-              7 {language === 'ur' ? 'منظم نصاب' : 'Curricula'}
+              {allPaths.length} {language === 'ur' ? 'منظم نصاب' : 'Curricula'}
             </Text>
           </TouchableOpacity>
 

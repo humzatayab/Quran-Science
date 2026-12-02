@@ -1,6 +1,7 @@
 import { create } from 'zustand';
 import { persist, createJSONStorage } from 'zustand/middleware';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { usePathProgress } from './usePathProgress';
 
 export interface BookmarkedAyah {
   surah: number;
@@ -250,8 +251,9 @@ export const useBookmarks = create<BookmarksState>()(
 
       exportBackup: () => {
         const state = get();
+        const pathState = usePathProgress.getState();
         const backupData = {
-          version: '1.1',
+          version: '1.2',
           appName: 'Aafaq',
           exportedAt: new Date().toISOString(),
           ayat: state.ayat,
@@ -260,6 +262,10 @@ export const useBookmarks = create<BookmarksState>()(
           folders: state.folders,
           notes: state.notes,
           collections: state.collections,
+          pathProgress: {
+            completedIds: pathState.completedIds,
+            lastSeen: pathState.lastSeen,
+          },
         };
         return JSON.stringify(backupData, null, 2);
       },
@@ -267,7 +273,7 @@ export const useBookmarks = create<BookmarksState>()(
       importBackup: (backupJson: string) => {
         try {
           const parsed = JSON.parse(backupJson);
-          if (!parsed || (!parsed.ayat && !parsed.topics && !parsed.notes && !parsed.duas)) {
+          if (!parsed || (!parsed.ayat && !parsed.topics && !parsed.notes && !parsed.duas && !parsed.pathProgress)) {
             return false;
           }
           set({
@@ -278,6 +284,9 @@ export const useBookmarks = create<BookmarksState>()(
             notes: Array.isArray(parsed.notes) ? parsed.notes : [],
             collections: Array.isArray(parsed.collections) ? parsed.collections : [],
           });
+          if (parsed.pathProgress) {
+            usePathProgress.getState().mergeBackup(parsed.pathProgress);
+          }
           return true;
         } catch {
           return false;

@@ -1,0 +1,4 @@
+X:/.c/RelWithDebInfo/2p5h6i42/armeabi-v7a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/foo.dir
+X:/.c/RelWithDebInfo/2p5h6i42/armeabi-v7a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/boo.dir
+X:/.c/RelWithDebInfo/2p5h6i42/armeabi-v7a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/edit_cache.dir
+X:/.c/RelWithDebInfo/2p5h6i42/armeabi-v7a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/rebuild_cache.dir

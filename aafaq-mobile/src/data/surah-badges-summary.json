@@ -17,17 +17,18 @@
     "prophetNames": [
       "Adam (آدم)"
     ],
-    "totalBadges": 10
+    "totalBadges": 13
   },
   {
     "surah": 3,
     "badgeTypes": [
       "event",
       "dua",
-      "nature-sign"
+      "nature-sign",
+      "science"
     ],
     "prophetNames": [],
-    "totalBadges": 3
+    "totalBadges": 4
   },
   {
     "surah": 4,
@@ -36,7 +37,7 @@
       "science"
     ],
     "prophetNames": [],
-    "totalBadges": 4
+    "totalBadges": 8
   },
   {
     "surah": 5,
@@ -78,7 +79,7 @@
       "science"
     ],
     "prophetNames": [],
-    "totalBadges": 3
+    "totalBadges": 4
   },
   {
     "surah": 10,
@@ -97,12 +98,13 @@
   {
     "surah": 12,
     "badgeTypes": [
-      "prophet"
+      "prophet",
+      "science"
     ],
     "prophetNames": [
       "Yusuf (Joseph / يوسف)"
     ],
-    "totalBadges": 1
+    "totalBadges": 2
   },
   {
     "surah": 13,
@@ -116,12 +118,13 @@
   {
     "surah": 14,
     "badgeTypes": [
-      "prophet"
+      "prophet",
+      "science"
     ],
     "prophetNames": [
       "Ibrahim (Abraham / إبراهيم)"
     ],
-    "totalBadges": 1
+    "totalBadges": 2
   },
   {
     "surah": 15,
@@ -145,10 +148,11 @@
     "badgeTypes": [
       "sajdah",
       "event",
-      "dua"
+      "dua",
+      "science"
     ],
     "prophetNames": [],
-    "totalBadges": 3
+    "totalBadges": 5
   },
   {
     "surah": 18,
@@ -190,7 +194,7 @@
       "Dawud & Sulayman (داود وسليمان)",
       "Yunus (Jonah / يونس)"
     ],
-    "totalBadges": 8
+    "totalBadges": 9
   },
   {
     "surah": 22,
@@ -269,15 +273,16 @@
       "science"
     ],
     "prophetNames": [],
-    "totalBadges": 7
+    "totalBadges": 8
   },
   {
     "surah": 31,
     "badgeTypes": [
-      "story"
+      "story",
+      "science"
     ],
     "prophetNames": [],
-    "totalBadges": 1
+    "totalBadges": 3
   },
   {
     "surah": 32,
@@ -390,9 +395,11 @@
   },
   {
     "surah": 47,
-    "badgeTypes": [],
+    "badgeTypes": [
+      "science"
+    ],
     "prophetNames": [],
-    "totalBadges": 0
+    "totalBadges": 1
   },
   {
     "surah": 48,
@@ -404,9 +411,11 @@
   },
   {
     "surah": 49,
-    "badgeTypes": [],
+    "badgeTypes": [
+      "science"
+    ],
     "prophetNames": [],
-    "totalBadges": 0
+    "totalBadges": 2
   },
   {
     "surah": 50,
@@ -517,9 +526,11 @@
   },
   {
     "surah": 66,
-    "badgeTypes": [],
+    "badgeTypes": [
+      "science"
+    ],
     "prophetNames": [],
-    "totalBadges": 0
+    "totalBadges": 1
   },
   {
     "surah": 67,
@@ -631,9 +642,11 @@
   },
   {
     "surah": 83,
-    "badgeTypes": [],
+    "badgeTypes": [
+      "science"
+    ],
     "prophetNames": [],
-    "totalBadges": 0
+    "totalBadges": 1
   },
   {
     "surah": 84,
@@ -716,7 +729,7 @@
       "science"
     ],
     "prophetNames": [],
-    "totalBadges": 3
+    "totalBadges": 4
   },
   {
     "surah": 97,
@@ -726,9 +739,11 @@
   },
   {
     "surah": 98,
-    "badgeTypes": [],
+    "badgeTypes": [
+      "science"
+    ],
     "prophetNames": [],
-    "totalBadges": 0
+    "totalBadges": 1
   },
   {
     "surah": 99,
@@ -756,9 +771,11 @@
   },
   {
     "surah": 103,
-    "badgeTypes": [],
+    "badgeTypes": [
+      "science"
+    ],
     "prophetNames": [],
-    "totalBadges": 0
+    "totalBadges": 1
   },
   {
     "surah": 104,

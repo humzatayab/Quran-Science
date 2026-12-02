@@ -188,21 +188,34 @@ export function searchGlobal(query: string, limit = 40): GlobalSearchResults {
     };
   }
 
-  // 2. Search Topics
+  // 2. Search Topics (accurate title, tag, category & ayahRef matching)
+  const normText = (s: string) =>
+    (s || '')
+      .toLowerCase()
+      .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED]/g, '')
+      .replace(/[أإآٱ]/g, 'ا')
+      .replace(/[يیى]/g, 'ی')
+      .replace(/[كک]/g, 'ک')
+      .replace(/[هہةۀ]/g, 'ه')
+      .trim();
+
+  const normClean = normText(query);
   const allTopics = getRawTopics();
   const matchedTopics = allTopics.filter((t) => {
-    const titleEn = t.title.en.toLowerCase();
-    const titleUr = (t.title.ur || '').toLowerCase();
-    const titleAr = (t.title.ar || '').toLowerCase();
-    const summaryEn = t.summary.en.toLowerCase();
-    const tags = (t.tags || []).join(' ').toLowerCase();
+    const titleEn = normText(t.title.en);
+    const titleUr = normText(t.title.ur || '');
+    const titleAr = normText(t.title.ar || '');
+    const tags = normText((t.tags || []).join(' '));
+    const category = normText(t.category || '');
+    const refs = normText((t.ayat || []).map((a) => `${a.surah}:${a.ayah}`).join(' '));
 
     return (
-      titleEn.includes(clean) ||
-      titleUr.includes(clean) ||
-      titleAr.includes(clean) ||
-      summaryEn.includes(clean) ||
-      tags.includes(clean)
+      titleEn.includes(normClean) ||
+      titleUr.includes(normClean) ||
+      titleAr.includes(normClean) ||
+      tags.includes(normClean) ||
+      category.includes(normClean) ||
+      refs.includes(normClean)
     );
   });
 
