@@ -191,8 +191,8 @@ export const Ikhtilaf: React.FC = () => {
               </div>
             </div>
 
-            <div className="p-5 sm:p-6 flex flex-col justify-between flex-1">
-            <div className="space-y-4">
+            <div className="p-5 sm:p-6 flex flex-col flex-1">
+              <div className="space-y-4">
               <div className="space-y-1.5">
                 <h2 className="text-xl sm:text-2xl font-bold text-text-light dark:text-text-dark group-hover:text-brand-green dark:group-hover:text-emerald-400 transition-colors">
                   {selectedLangView === 'en' ? topic.titleEn : topic.titleRomanUr}
@@ -232,17 +232,20 @@ export const Ikhtilaf: React.FC = () => {
               </div>
             </div>
 
-            {/* Inline Compact Audio Player (Play directly without opening detail page) */}
-            <IkhtilafAudioPlayer
-              slug={topic.slug}
-              titleRomanUr={topic.titleRomanUr}
-              titleUr={topic.titleUr}
-              variant="compact"
-            />
+            {/* Bottom-aligned Audio Player & Footer */}
+            <div className="mt-auto pt-4 space-y-4">
+              {/* Inline Compact Audio Player (Play directly without opening detail page) */}
+              <IkhtilafAudioPlayer
+                slug={topic.slug}
+                titleRomanUr={topic.titleRomanUr}
+                titleUr={topic.titleUr}
+                variant="compact"
+              />
 
-            <div className="mt-4 pt-4 border-t border-border-light dark:border-border-dark flex items-center justify-between text-sm font-bold text-brand-green dark:text-emerald-400">
-              <span>{selectedLangView === 'en' ? 'Read Step-by-Step Study' : 'Step-by-Step Tahqeeq Parhein'}</span>
-              <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              <div className="pt-4 border-t border-border-light dark:border-border-dark flex items-center justify-between text-sm font-bold text-brand-green dark:text-emerald-400">
+                <span>{selectedLangView === 'en' ? 'Read Step-by-Step Study' : 'Step-by-Step Tahqeeq Parhein'}</span>
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </div>
             </div>
             </div>
           </Link>

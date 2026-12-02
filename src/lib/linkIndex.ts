@@ -42,13 +42,13 @@ export interface AnnotationBadgeConfig {
 export const ANNOTATION_CONFIGS: Record<AnnotationType, AnnotationBadgeConfig> = {
   science: {
     type: 'science',
-    label: { en: 'Science', ur: 'سائنسی مطالعہ', ar: 'علمي' },
+    label: { en: 'Science & Topics', ur: 'سائنسی و علمی مطالعہ', ar: 'علمي' },
     badgeClass: 'bg-amber-500/15 text-amber-800 dark:text-amber-300 border-amber-500/30',
     pillColor: '#B8964B',
     iconName: 'Sparkles',
     description: {
-      en: 'Empirical science topics correlated with Quranic descriptions.',
-      ur: 'تجرباتی سائنسی مظاہر جن کا قرآن مجید کی آیات کے ساتھ تقابلی جائزہ پیش کیا گیا ہے۔',
+      en: 'Science, real-life, marriage & family, Hadith, and study topics correlated with Quranic verses.',
+      ur: 'سائنسی، معاشرتی، عائلی اور حدیثی موضوعات جن کا قرآن مجید کی آیات کے ساتھ تفصیلی جائزہ پیش کیا گیا ہے۔',
     },
   },
   prophet: {

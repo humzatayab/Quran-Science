@@ -31,6 +31,74 @@ import { ANNOTATION_CONFIGS } from '../lib/linkIndex';
 
 type SearchTab = 'all' | 'quran' | 'science' | 'duas' | 'surahs';
 
+const HARAKAT_OPT = '[\\u064B-\\u065F\\u0670\\u06D6-\\u06ED]*';
+
+function buildHighlightRegex(rawQuery: string): RegExp | null {
+  const clean = rawQuery.trim();
+  if (clean.length < 2) return null;
+
+  const tokens = clean
+    .split(/\s+/)
+    .map((t) => t.trim())
+    .filter((t) => t.length >= 2)
+    .slice(0, 6);
+
+  if (tokens.length === 0) return null;
+
+  const patterns = tokens.map((token) => {
+    let out = '';
+    for (const ch of token) {
+      if (/[أإآٱا]/.test(ch)) {
+        out += `[أإآٱا]${HARAKAT_OPT}`;
+      } else if (/[يیى]/.test(ch)) {
+        out += `[يیى]${HARAKAT_OPT}`;
+      } else if (/[كک]/.test(ch)) {
+        out += `[كک]${HARAKAT_OPT}`;
+      } else if (/[هہةۀ]/.test(ch)) {
+        out += `[هہةۀ]${HARAKAT_OPT}`;
+      } else if (/[\u0600-\u06FF]/.test(ch)) {
+        if (/[\u064B-\u065F\u0670\u06D6-\u06ED]/.test(ch)) continue;
+        out += `${ch}${HARAKAT_OPT}`;
+      } else {
+        out += ch.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      }
+    }
+    return out;
+  }).filter(Boolean);
+
+  if (patterns.length === 0) return null;
+  try {
+    return new RegExp(`(${patterns.join('|')})`, 'gi');
+  } catch {
+    return null;
+  }
+}
+
+const HighlightText: React.FC<{ text: string; query: string }> = ({ text, query }) => {
+  const regex = useMemo(() => buildHighlightRegex(query), [query]);
+  if (!regex || !text) return <>{text}</>;
+
+  const parts = text.split(regex);
+  if (parts.length === 1) return <>{text}</>;
+
+  return (
+    <>
+      {parts.map((part, i) =>
+        i % 2 === 1 ? (
+          <mark
+            key={i}
+            className="bg-amber-300/45 dark:bg-amber-400/25 text-amber-950 dark:text-amber-200 px-0.5 rounded font-semibold ring-1 ring-amber-400/40"
+          >
+            {part}
+          </mark>
+        ) : (
+          <React.Fragment key={i}>{part}</React.Fragment>
+        )
+      )}
+    </>
+  );
+};
+
 export const Search: React.FC = () => {
   const [searchParams, setSearchParams] = useSearchParams();
 
@@ -280,7 +348,7 @@ export const Search: React.FC = () => {
               }`}
             >
               <Sparkles className="w-3.5 h-3.5 text-brand-gold" />
-              <span>Science Studies ({totalScienceTopics})</span>
+              <span>Topics &amp; Studies ({totalScienceTopics})</span>
             </button>
 
             <button
@@ -413,7 +481,7 @@ export const Search: React.FC = () => {
                   <div className="flex items-center justify-between">
                     <h2 className="text-xs font-bold uppercase tracking-wider text-text-mutedLight dark:text-text-mutedDark flex items-center gap-1.5">
                       <Sparkles className="w-3.5 h-3.5 text-brand-gold" />
-                      <span>Scientific Research Studies ({scienceResults.length})</span>
+                      <span>Topics &amp; Studies ({scienceResults.length})</span>
                     </h2>
                   </div>
 
@@ -438,15 +506,15 @@ export const Search: React.FC = () => {
 
                           <div>
                             <h3 className="text-sm sm:text-base font-bold text-text-light dark:text-text-dark group-hover:text-brand-green transition-colors leading-snug">
-                              {item.titleEn}
+                              <HighlightText text={item.titleEn} query={query} />
                             </h3>
                             <p className="font-urdu text-xs sm:text-sm text-brand-green dark:text-emerald-400 mt-1 leading-[2.2]" dir="rtl">
-                              {item.titleUr}
+                              <HighlightText text={item.titleUr} query={query} />
                             </p>
                           </div>
 
                           <p className="text-xs text-text-mutedLight dark:text-text-mutedDark line-clamp-2 leading-relaxed">
-                            {item.snippetEn}
+                            <HighlightText text={item.snippetEn} query={query} />
                           </p>
                         </div>
 
@@ -529,24 +597,24 @@ export const Search: React.FC = () => {
 
                           <div>
                             <h3 className="text-sm font-bold text-text-light dark:text-text-dark group-hover:text-brand-green transition-colors leading-snug">
-                              {dua.title.en}
+                              <HighlightText text={dua.title.en} query={query} />
                             </h3>
                             <p className="font-urdu text-xs text-brand-green dark:text-emerald-400 mt-1 leading-[2.2]" dir="rtl">
-                              {dua.title.ur}
+                              <HighlightText text={dua.title.ur} query={query} />
                             </p>
                             <p className="text-[11px] font-medium text-brand-gold italic truncate mt-0.5">
-                              {dua.title.romanUr}
+                              <HighlightText text={dua.title.romanUr} query={query} />
                             </p>
                           </div>
 
                           <div className="p-3 rounded-2xl bg-black/5 dark:bg-white/5 text-center" dir="rtl">
                             <p className="font-arabic text-sm text-text-light dark:text-text-dark leading-[2.2] line-clamp-2">
-                              {dua.arabic}
+                              <HighlightText text={dua.arabic} query={query} />
                             </p>
                           </div>
 
                           <p className="text-xs text-text-mutedLight dark:text-text-mutedDark line-clamp-2 italic">
-                            "{dua.translation.romanUr || dua.translation.en}"
+                            "<HighlightText text={dua.translation.romanUr || dua.translation.en} query={query} />"
                           </p>
                         </div>
 
@@ -696,7 +764,7 @@ export const Search: React.FC = () => {
                                 className="font-arabic font-normal text-text-light dark:text-text-dark leading-[2.5]"
                                 style={{ fontSize: `${arabicFontSize || 28}px` }}
                               >
-                                {formattedArabic}
+                                <HighlightText text={formattedArabic} query={query} />
                               </p>
                             </div>
 
@@ -707,7 +775,7 @@ export const Search: React.FC = () => {
                                   className="text-text-mutedLight dark:text-text-mutedDark leading-relaxed font-sans"
                                   style={{ fontSize: `${translationFontSize || 15}px` }}
                                 >
-                                  "{ayah.translationEn}"
+                                  "<HighlightText text={ayah.translationEn} query={query} />"
                                 </p>
                               )}
 
@@ -717,7 +785,7 @@ export const Search: React.FC = () => {
                                   style={{ fontSize: `${(translationFontSize || 15) + 3}px` }}
                                   dir="rtl"
                                 >
-                                  "{ayah.translationUr}"
+                                  "<HighlightText text={ayah.translationUr} query={query} />"
                                 </p>
                               )}
                             </div>

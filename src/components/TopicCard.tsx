@@ -129,7 +129,10 @@ export const TopicCard: React.FC<TopicCardProps> = ({ topic }) => {
         <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark line-clamp-2 leading-relaxed">
           {topic.summary.en}
         </p>
+      </div>
 
+      {/* Bottom Aligned Group: Mini Audio Player + Footer Info */}
+      <div className="mt-auto pt-4 space-y-3.5 z-10">
         {/* Inline Mini Audio Story Player */}
         {audioSrc && (
           <div
@@ -137,7 +140,7 @@ export const TopicCard: React.FC<TopicCardProps> = ({ topic }) => {
               e.preventDefault();
               e.stopPropagation();
             }}
-            className="mt-2 rounded-2xl border border-brand-green/25 dark:border-emerald-500/25 bg-surfaceElevated-light/85 dark:bg-[#0B1511]/90 px-3 py-2 flex items-center gap-2.5"
+            className="rounded-2xl border border-brand-green/25 dark:border-emerald-500/25 bg-surfaceElevated-light/85 dark:bg-[#0B1511]/90 px-3 py-2 flex items-center gap-2.5"
           >
             <audio
               ref={audioRef}
@@ -187,10 +190,9 @@ export const TopicCard: React.FC<TopicCardProps> = ({ topic }) => {
             </div>
           </div>
         )}
-      </div>
 
-      {/* Footer Info */}
-      <div className="mt-5 pt-3.5 border-t border-border-light dark:border-border-dark flex items-center justify-between gap-2 text-xs z-10">
+        {/* Footer Info */}
+        <div className="pt-3.5 border-t border-border-light dark:border-border-dark flex items-center justify-between gap-2 text-xs">
         <div className="flex items-center gap-2 text-brand-gold font-medium truncate">
           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md bg-brand-gold/10 text-brand-gold border border-brand-gold/20 font-mono text-[11px] font-bold">
             <BookOpen className="w-3.5 h-3.5" />
@@ -216,6 +218,7 @@ export const TopicCard: React.FC<TopicCardProps> = ({ topic }) => {
             <ArrowRight className="w-3.5 h-3.5" />
           </div>
         </span>
+        </div>
       </div>
       </div>
     </Link>
