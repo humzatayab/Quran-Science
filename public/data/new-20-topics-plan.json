@@ -1,0 +1,354 @@
+{
+  "version": "2.0",
+  "style": "Deep, logical, intellectual, zero-fluff storytelling (Quran + Sahih Hadith + Real-World Examples + Gunah & Saza + Practical Action)",
+  "totalTopics": 20,
+  "instructions": {
+    "imagesFolder": "public/images/topics/",
+    "imageNaming": "<slug>.png",
+    "audioFolder": "public/audio/",
+    "audioNaming": "<slug>.mp3 (or <slug>.wav)",
+    "note": "Do not create individual topic JSON files yet. Once you generate all 20 images and 20 audio files using the exact paths below, tell the assistant to generate and wire up all 20 full topic pages."
+  },
+  "topics": [
+    {
+      "number": 1,
+      "slug": "sabr-patience-resilience",
+      "category": "real-life",
+      "title": {
+        "en": "Sabr: Strategic Resilience, Impulse Control & Divine Law",
+        "ur": "صبر: ذہنی مضبوطی، جذبات پر قابو اور الٰہی قانون",
+        "romanUr": "Sabr: Sirf Chup Rehna Nahi, Strategic Himmat aur Azaab Se Bachao"
+      },
+      "imagePath": "public/images/topics/sabr-patience-resilience.png",
+      "imagePrompt": "Minimalist atmospheric painting for \"Sabr: Strategic Resilience, Impulse Control & Divine Law\": A lone calm traveler sitting quietly on a dark rocky cliff at dawn as one soft pale shaft of morning light breaks through heavy mist over a dark valley. Minimalist atmospheric oil painting and moody anime background art, single quiet focal subject with generous dark negative space around it, restrained two-tone muted palette (deep emerald-charcoal or midnight blue with one soft muted light beam), soft mist, peaceful contemplative mood, zero clutter, NO neon, NO text, NO letters, NO watermarks.",
+      "audioPath": "public/audio/sabr-patience-resilience.mp3",
+      "gunahAndSaza": "Be-sabri, Allah se shikwa aur mayusi (Qunut) kufr ke qareeb le jati hai (Surah Yusuf 12:87); na-shukri aur jald-bazi insaan ko haram shortcuts aur khudkushi ya zulm tak le jati hai.",
+      "audioScriptRomanUr": "Sabse pehle ek ghalatfehmi door karein: Sabr ka matlab kamzori ya chup chap maar khana bilkul nahi hai! Aaj log sabr ko sirf ek tasalli ka lafz samajhte hain. Haqiqat mein Quran ka lafz 'Sabr' ka matlab hai: jab halat aapke control se bahar hon, tab apne dimagh ko panic aur haram reaction se rok kar sahi strategy par tike rehna. Surah Al-Baqarah ayat 153 mein Allah ne kaha 'Ista'inu bis-sabri was-salah' — kyun? Kyunke jab insaan be-sabra hota hai, uska prefrontal cortex — yaani sochne samajhne wala hissa — band ho jata hai, aur woh jald-bazi mein aisi ghaltiyan karta hai jo uski poori zindagi tabah kar deti hain. Misal ke taur par: ek student fail hota hai ya karobar doobta hai, be-sabra insaan ya to haram kamai ki taraf bhagta hai, ya nashe mein padta hai, ya Allah se shikwa karta hai. Yaad rakhein: Surah Yusuf 12:87 mein Allah ne saaf kaha ke Allah ki rahmat se sirf kafir log hi mayus hote hain! Be-sabri aur mayusi khud ek bada gunah hai jiski saza duniya mein zehni azab aur aakhirat mein ajr ka zaya hona hai — jaisa Sahih Bukhari 1283 mein Nabi Sallallahu Alaihi Wasallam ne farmaya ke asli sabr sadme ke bilkul pehle lamhe par hota hai. Is liye agle crisis mein rone aur shikwa karne ke bajaye, thande dimagh se halat ka muqabla karein — yehi asli mardangi aur iman hai.",
+      "dimensions": "800x600",
+      "aspectRatio": "4:3"
+    },
+    {
+      "number": 2,
+      "slug": "anger-management-islam",
+      "category": "real-life",
+      "title": {
+        "en": "Controlling Anger: Neurological Hijack & Prophetic Discipline",
+        "ur": "غصے پر قابو: دماغی کنٹرول اور نبوی نظم و ضبط",
+        "romanUr": "Ghussa: Ek Second Ka Pagalpan Jo Duniya Aur Aakhirat Dono Jala Deta Hai"
+      },
+      "imagePath": "public/images/topics/anger-management-islam.png",
+      "imagePrompt": "Minimalist atmospheric painting for \"Controlling Anger: Neurological Hijack & Prophetic Discipline\": A completely still, dark mirror-like emerald pool inside a quiet shadowed stone courtyard reflecting one soft beam of pale moonlight. Minimalist atmospheric oil painting and moody anime background art, single quiet focal subject with generous dark negative space around it, restrained two-tone muted palette (deep emerald-charcoal or midnight blue with one soft muted light beam), soft mist, peaceful contemplative mood, zero clutter, NO neon, NO text, NO letters, NO watermarks.",
+      "audioPath": "public/audio/anger-management-islam.mp3",
+      "gunahAndSaza": "Be-qaboo ghussa zulm, gaali-galoch, talaq aur qatal tak le jata hai; Sahih Bukhari (6116) aur Abu Dawud (4782) ke mutabiq jo ghussa peeta hai Allah Qiyamat ke din use pasandida Hoor aur izzat dega, aur jo zulm kare uske liye Jahannum ki aag hai.",
+      "audioScriptRomanUr": "Log ghusse ko apni taqat aur ego samajhte hain, jabke science aur Islam dono ke mutabiq ghussa insaan ki sabse badi kamzori hai! Jab aapko tez ghussa aata hai, aapke dimagh ka amygdala aapke logical brain ko hijack kar leta hai — adrenaline aur cortisol khoon mein daudte hain aur aapki aql 10 second ke liye band ho jati hai. Isi 10 second mein log teen talaq de baithte hain, maa-baap se badtameezi karte hain, ya kisi ka qatal tak kar dete hain — aur phir poori zindagi jail ya pachtawe mein rote hain! Sahih Bukhari 6114 mein Nabi Sallallahu Alaihi Wasallam ne farmaya ke Pehlwan woh nahi jo kisi ko gira de, asli taqatwar woh hai jo ghusse ke waqt apne aap ko control kare. Aur jab ek sahabi ne bar-bar nasihat mangi to aap ne sirf ek jumla kaha: 'La taghdab' — ghussa mat karo (Bukhari 6116). Kyun? Kyunke Sunan Abu Dawud 4784 mein aap ne bataya ke ghussa Shaitan ki taraf se hai aur Shaitan aag se bana hai, is liye jab ghussa aaye to khade ho to baith jao, baithe ho to let jao, aur thande paani se wuzu karo — yaani physical posture aur temperature change kar ke dimagh ka hijack tod do! Jo shakhs ghusse mein kisi par zulm karta hai us par Allah ka ghazab aur Qiyamat ke din hisab hai.",
+      "dimensions": "800x600",
+      "aspectRatio": "4:3"
+    },
+    {
+      "number": 3,
+      "slug": "shukr-gratitude-mental-peace",
+      "category": "real-life",
+      "title": {
+        "en": "Shukr: The Psychology of Abundance vs. The Sin of Kufran-e-Nemat",
+        "ur": "شکر گزاری کی نفسیات اور کفرانِ نعمت کا انجام",
+        "romanUr": "Shukr Nahi Karoge To Kya Chhin Jayega? Kufran-e-Nemat Ka Qanoon"
+      },
+      "imagePath": "public/images/topics/shukr-gratitude-mental-peace.png",
+      "imagePrompt": "Minimalist atmospheric painting for \"Shukr: The Psychology of Abundance vs. The Sin of Kufran-e-Nemat\": One single dark emerald leaf catching a soft drop of morning dew illuminated by a quiet diagonal beam of pale sunlight. Minimalist atmospheric oil painting and moody anime background art, single quiet focal subject with generous dark negative space around it, restrained two-tone muted palette (deep emerald-charcoal or midnight blue with one soft muted light beam), soft mist, peaceful contemplative mood, zero clutter, NO neon, NO text, NO letters, NO watermarks.",
+      "audioPath": "public/audio/shukr-gratitude-mental-peace.mp3",
+      "gunahAndSaza": "Na-shukri (Kufran-e-Nemat) par Surah Ibrahim (14:7) mein sakht waeed hai: 'Inna azabi lashadid' (Beshak Mera azab bada sakht hai); Sahih Bukhari (29) ke mutabiq shauhar ya nematon ki na-shukri Jahannum mein le jane wale bade asbab mein se hai.",
+      "audioScriptRomanUr": "Aksar log samajhte hain ke Shukr ka matlab bas khane ke baad 'Alhamdulillah' bol dena hai. Bilkul nahi! Surah Ibrahim ayat 7 ko poora parhein: Allah ne farmaya 'La-in shakartum la-azidannakum' — agar shukr karoge to badha dunga — lekin aage kya kaha? 'Wa la-in kafartum inna azabi lashadid' — aur agar na-shukri ki to yaad rakhna Mera azab bada sakht hai! Yeh Allah ka direct qanoon hai. Logic samjhein: aapki aankh, aapki sehat, aapke paon, aapka dimagh — agar ek kidney fail ho jaye to lakhon rupay lagte hain, lekin jab tak salamat hai aap uska shukr nahi karte aur ek mehngi gaadi na milne par rote rehte hain! Modern neuroscience kehti hai ke na-shukra dimagh har waqt 'cortisol' aur 'envy' (hasad) mein rehta hai, jis se anxiety aur depression paida hota hai. Aur Sahih Bukhari hadees 29 mein Nabi Sallallahu Alaihi Wasallam ne bataya ke Jahannum mein aksar woh log honge jo na-shukri karte thay — saari umar ehsaan paate rahe aur ek kami dekh kar bol pade ke humne kabhi koi bhalai hi nahi dekhi! Asli shukr yeh hai ke Allah ki di hui sehat, waqt aur rizq ko halal kaam mein lagayein aur apni nazrein apne se neeche walon par rakhein (Sahih Muslim 2963).",
+      "dimensions": "800x600",
+      "aspectRatio": "4:3"
+    },
+    {
+      "number": 4,
+      "slug": "honesty-amanat-character",
+      "category": "real-life",
+      "title": {
+        "en": "Sidq & Amanah: Why Dishonesty Collapses Societies & Iman",
+        "ur": "سچائی اور امانت: بددیانتی کیوں ایمان اور معاشرے کو تباہ کرتی ہے",
+        "romanUr": "Jhoot aur Khayanat: Munafiqat Ki Nishani Aur Muashre Ki Tabahi"
+      },
+      "imagePath": "public/images/topics/honesty-amanat-character.png",
+      "imagePrompt": "Minimalist atmospheric painting for \"Sidq & Amanah: Why Dishonesty Collapses Societies & Iman\": One simple antique brass lantern resting on a dark stone sill in a quiet shadowed alley, casting a single calm beam of warm muted light. Minimalist atmospheric oil painting and moody anime background art, single quiet focal subject with generous dark negative space around it, restrained two-tone muted palette (deep emerald-charcoal or midnight blue with one soft muted light beam), soft mist, peaceful contemplative mood, zero clutter, NO neon, NO text, NO letters, NO watermarks.",
+      "audioPath": "public/audio/honesty-amanat-character.mp3",
+      "gunahAndSaza": "Jhoot bolna aur amanat mein khayanat karna Sahih Bukhari (33) ke mutabiq Munafiq ki pakki nishani hai; Surah An-Nisa (4:145) mein munafiqon ki saza Jahannum ka sabse nichla darja (Darkil-Asfal) bataya gaya hai.",
+      "audioScriptRomanUr": "Aaj hamare mulk aur business mein har koi kehta hai ke 'thoda jhoot aur milawat ke baghair kaam nahi chalta'. Yeh sabse bada dhoka hai! Logic dekhein: jis muashre mein amanat aur sachai khatam ho jaye, wahan trust zero ho jata hai — koi kisi par bharosa nahi karta, har cheez mein fraud hota hai, aur poori economy aur system baith jata hai. Sahih Bukhari hadees 33 mein Nabi Sallallahu Alaihi Wasallam ne saaf kaha ke Munafiq ki teen nishaniyan hain: jab bole jhoot bole, jab waada kare tode, aur jab amanat rakhi jaye to khayanat kare — chahe woh namaz parhe aur roza rakhe! Aur Quran mein Surah An-Nisa 4:145 mein munafiqon ka thikana Jahannum ka sabse nichla hissa bataya gaya hai! Sahih Muslim 2607 mein farmaya ke jhoot insaan ko fujoor (gunahon) aur phir Jahannum mein le jata hai yahan tak ke Allah ke haan woh 'Kazzab' (pakka jhoota) likh diya jata hai. Amanat ka matlab sirf paise nahi: office ka time chori karna, client ko ghalat cheez bechna, kisi ka raaz leak karna — yeh sab khayanat hai. Asli musalman woh hai jis par dushman bhi apni amanat rakh sake, jaise Makkah ke mushrik Nabi Sallallahu Alaihi Wasallam par rakhte thay.",
+      "dimensions": "800x600",
+      "aspectRatio": "4:3"
+    },
+    {
+      "number": 5,
+      "slug": "guarding-tongue-avoiding-backbiting",
+      "category": "real-life",
+      "title": {
+        "en": "Guarding the Tongue: How Gossip Burns Your Good Deeds",
+        "ur": "زبان کی حفاظت: غیبت کیسے تمام نیکیاں جلا دیتی ہے",
+        "romanUr": "Zuban Ka Gunah: Gheebat Karne Se Qiyamat Mein Aap Ki Nekiyan Kaise Udhengi"
+      },
+      "imagePath": "public/images/topics/guarding-tongue-avoiding-backbiting.png",
+      "imagePrompt": "Minimalist atmospheric painting for \"Guarding the Tongue: How Gossip Burns Your Good Deeds\": One closed leather-bound scroll resting quietly on a dark wooden table beside a still glass of water under a soft pale window beam. Minimalist atmospheric oil painting and moody anime background art, single quiet focal subject with generous dark negative space around it, restrained two-tone muted palette (deep emerald-charcoal or midnight blue with one soft muted light beam), soft mist, peaceful contemplative mood, zero clutter, NO neon, NO text, NO letters, NO watermarks.",
+      "audioPath": "public/audio/guarding-tongue-avoiding-backbiting.mp3",
+      "gunahAndSaza": "Surah Al-Hujurat (49:12) mein gheebat ko apne mare hue bhai ka gosht khane jaisa haram qarar diya gaya; Sahih Muslim (2581) 'Muflis' hadees ke mutabiq gheebat aur gaali dene wale ki saari namaz-roze ki nekiyan doosron ko de di jayengi aur woh Jahannum mein jayega.",
+      "audioScriptRomanUr": "Log namaz parhte hain, tahajjud parhte hain, umrah karte hain — lekin chai ki table par ya WhatsApp group mein kisi ki burai karne mein ek second nahi sochte! Aap jaante hain iska anjam kya hai? Sahih Muslim hadees 2581 mein Nabi Sallallahu Alaihi Wasallam ne sahaba se poocha: 'Jaante ho Muflis (kangal) kaun hai?' Phir farmaya: meri ummat ka asli muflis woh hoga jo Qiyamat ke din pahad jitni namazen, roze aur zakat le kar aayega, lekin duniya mein usne kisi ko gaali di hogi, kisi par tohmat lagai hogi, kisi ki gheebat ki hogi — to uski saari nekiyan un logon mein baant di jayengi! Aur jab nekiyan khatam ho jayengi to unke gunah iske sar daal kar ise Jahannum mein phenk diya jayega! Surah Al-Hujurat 49:12 mein Allah ne isay apne mare hue bhai ka gosht khane jaisa ghinauna gunah kaha hai, aur Sahih Bukhari 6474 mein aap ne zuban aur sharmgah ki hifazat par Jannat ki guarantee di. Yaad rakhein: agar kisi ki gair-maujoodgi mein uski aisi sach baat bhi ki jo use buri lage, to wahi gheebat hai — aur agar jhoot ho to woh bohtan hai jo us se bhi bada gunah hai!",
+      "dimensions": "800x600",
+      "aspectRatio": "4:3"
+    },
+    {
+      "number": 6,
+      "slug": "nikah-sakoon-mawaddah-rahmah",
+      "category": "marriage-family",
+      "title": {
+        "en": "Nikah: The Architecture of Sakoon, Mawaddah & Rahmah",
+        "ur": "نکاح کا اصل نظام: سکون، محبت اور رحمت کی حکمت",
+        "romanUr": "Shadi Kyun Fail Ho Rahi Hai? Quran Ka Nikah Formula Samjhein"
+      },
+      "imagePath": "public/images/topics/nikah-sakoon-mawaddah-rahmah.png",
+      "imagePrompt": "Minimalist atmospheric painting for \"Nikah: The Architecture of Sakoon, Mawaddah & Rahmah\": Two simple olive branches resting side by side on a quiet stone bench inside a shadowed Islamic arched courtyard at twilight. Minimalist atmospheric oil painting and moody anime background art, single quiet focal subject with generous dark negative space around it, restrained two-tone muted palette (deep emerald-charcoal or midnight blue with one soft muted light beam), soft mist, peaceful contemplative mood, zero clutter, NO neon, NO text, NO letters, NO watermarks.",
+      "audioPath": "public/audio/nikah-sakoon-mawaddah-rahmah.mp3",
+      "gunahAndSaza": "Nikah ko mushkil bana kar zina ka rasta kholna aur biwi ya shauhar ko jaan-boojh kar zehni azab dena (Izrar) haram hai (Surah Al-Baqarah 2:231); baghair wajah talaq mangna ya ghar todna Sahih Hadith (Abu Dawud 2226) ke mutabiq Jannat ki khushbu se mehroom kar deta hai.",
+      "audioScriptRomanUr": "Aaj shadiyan kyun toot rahi hain? Kyunke humne Nikah ko ek 'business deal' ya 'ego battle' bana diya hai, jabke Quran ne iska poora psychological blueprint Surah Ar-Rum ayat 21 mein diya hai! Allah ne teen lafz istemal kiye: 'Litaskunu ilayha' (Sakoon), 'Mawaddah' (Passion/Mohabbat), aur 'Rahmah' (Mercy/Hamdardi). Logical baat samjhein: pehle din sirf attraction hoti hai, lekin kuch saalon baad jab bimari, zimmedariyan aur differences aate hain, tab rishte ko sirf 'Rahmat' aur 'Sakoon' zinda rakhta hai. Surah Al-Baqarah 2:187 mein Allah ne miyan aur biwi ko ek doosre ka 'Libas' kaha — libas ka kaam hai aib chhupana, sardi-garmi se bachana aur khoobsurti dena, na ke ek doosre ke aib duniya mein uchhalna! Aur jo aurat baghair kisi shara'i majboori ke talaq mange, Sunan Abu Dawud 2226 ke mutabiq us par Jannat ki khushbu haram hai; isi tarah jo mard biwi ko sirf tang karne ke liye rok rakhe (Surah 2:231), woh Allah ke qanoon ka mazaq udata hai aur sakht gunahgar hai.",
+      "dimensions": "800x600",
+      "aspectRatio": "4:3"
+    },
+    {
+      "number": 7,
+      "slug": "mutual-rights-respect-spouses",
+      "category": "marriage-family",
+      "title": {
+        "en": "Spousal Rights: Justice, Qiwamah & Emotional Accountability",
+        "ur": "میاں بیوی کے حقوق: قوامیت، عدل اور جذباتی ذمہ داری",
+        "romanUr": "Miyan Biwi Ke Huqooq: Kaun Kitna Zimmedar Hai Aur Zulm Ki Saza Kya Hai"
+      },
+      "imagePath": "public/images/topics/mutual-rights-respect-spouses.png",
+      "imagePrompt": "Minimalist atmospheric painting for \"Spousal Rights: Justice, Qiwamah & Emotional Accountability\": A quiet shadowed room with one simple wooden table, two plain clay tea cups, and one soft warm beam of evening window light. Minimalist atmospheric oil painting and moody anime background art, single quiet focal subject with generous dark negative space around it, restrained two-tone muted palette (deep emerald-charcoal or midnight blue with one soft muted light beam), soft mist, peaceful contemplative mood, zero clutter, NO neon, NO text, NO letters, NO watermarks.",
+      "audioPath": "public/audio/mutual-rights-respect-spouses.mp3",
+      "gunahAndSaza": "Biwi ka naan-o-nafqah rokna ya us par hath uthana/zulm karna Sahih Muslim (2942) aur Abu Dawud (2142) mein sakht gunah hai; aur biwi ka shauhar ki na-farmani ya nashukri karna (Bukhari 29, 3237) bhi aakhirat mein sakht pakad ka sabab hai.",
+      "audioScriptRomanUr": "Hamare muashre mein mard 'Qiwamah' (Surah An-Nisa 4:34) ka matlab dictatorship samajhte hain, aur kuch log feminism ke naam par khandan ka nizam tod dete hain — dono inteha ghalat hain! Logic samjhein: kisi bhi team ya company mein ek leader hota hai jo poori team ki security aur kharch ka zimmedar hota hai. Islam ne mard ko 'Qawwam' banaya, yaani us par farz kiya ke biwi aur bachon ki financial aur physical hifazat kare — aur agar woh apni zimmedari chhore to Sunan Abu Dawud 1692 ke mutabiq apne ghar walon ko barbad karna aadmi ke gunahgar hone ke liye kaafi hai! Doosri taraf, Surah An-Nisa 4:19 mein hukm hai 'Wa ashrihunna bil-ma'ruf' — biwiyon ke saath izzat se raho; aur Sahih Bukhari 5185 mein aap ne farmaya ke aurat pasli se paida hui hai, agar zabardasti seedha karoge to tod doge — yaani uski emotional nature ko samajh kar narmi se handle karo. Aur biwi par bhi lazim hai ke shauhar ke maal, izzat aur bister ki hifazat kare. Dono jab apne farz pehle ada karein to haq khud mil jata hai.",
+      "dimensions": "800x600",
+      "aspectRatio": "4:3"
+    },
+    {
+      "number": 8,
+      "slug": "choosing-righteous-partner-nikah",
+      "category": "marriage-family",
+      "title": {
+        "en": "Marriage Criteria: Character Over Status & Ending Dowry Culture",
+        "ur": "انتخابِ شریکِ حیات: کردار بمقابلہ دولت اور جہیز کی لعنت",
+        "romanUr": "Rishta Chunte Waqt 90% Log Kya Ghalati Karte Hain Aur Jahez Ka Gunah"
+      },
+      "imagePath": "public/images/topics/choosing-righteous-partner-nikah.png",
+      "imagePrompt": "Minimalist atmospheric painting for \"Marriage Criteria: Character Over Status & Ending Dowry Culture\": One simple plain wooden box and a single brass compass resting quietly on dark olive cloth under a soft muted shaft of light. Minimalist atmospheric oil painting and moody anime background art, single quiet focal subject with generous dark negative space around it, restrained two-tone muted palette (deep emerald-charcoal or midnight blue with one soft muted light beam), soft mist, peaceful contemplative mood, zero clutter, NO neon, NO text, NO letters, NO watermarks.",
+      "audioPath": "public/audio/choosing-righteous-partner-nikah.mp3",
+      "gunahAndSaza": "Sirf daulat, jahez ya status dekh kar nek rishte thukrana muashre mein fitna aur zina phailata hai (Tirmidhi 1084); ladki walon par jahez ka bojh dalna aur zulm se maal lena haram aur aag khane ke barabar hai (Surah 4:29).",
+      "audioScriptRomanUr": "Ek logical sawal poochein: agar aap ek building banana chahte hain to aap uski buniyaad check karenge ya sirf bahar ka paint? Aaj rishte tay karte waqt log bank balance, plot aur jahez (jo Islam mein hai hi nahi!) dekhte hain, lekin akhlaq aur Deen nahi dekhte — aur phir 6 mahine baad courts mein khula aur talaq ke cases chal rahe hote hain! Sahih Bukhari hadees 5090 mein Nabi Sallallahu Alaihi Wasallam ne saaf kaha: Deen aur kirdar wali ko chuno, warna nuksan uthaoge. Aur Sunan at-Tirmidhi 1084 mein ladki walon ko khabardar kiya: agar tumhare paas aise ladke ka rishta aaye jiske Deen aur akhlaq se tum mutmain ho to us se nikah kar do — agar aisa na kiya (yaani daulat aur biradari ke chakkar mein inkar kiya) to zameen mein bada fitna aur fasad phail jayega! Aur aaj wahi fitna hum dekh rahe hain ke 30-35 saal tak shadiyan nahi hotin aur haram relationships aam ho gaye hain. Jahez mangna ya iska dabao dalna doosre ka maal na-haq khana hai jo Surah An-Nisa 4:29 mein sarasar haram hai!",
+      "dimensions": "800x600",
+      "aspectRatio": "4:3"
+    },
+    {
+      "number": 9,
+      "slug": "raising-children-prophetic-tarbiyat",
+      "category": "marriage-family",
+      "title": {
+        "en": "Child Tarbiyat: Building Critical Thinkers & God-Conscious Youth",
+        "ur": "اولاد کی تربیت: ذہنی نشوونما اور خدا ترس نسل کی تیاری",
+        "romanUr": "Bacche Baghi Kyun Ho Rahe Hain? Walidain Ki 3 Badi Ghalatiyan"
+      },
+      "imagePath": "public/images/topics/raising-children-prophetic-tarbiyat.png",
+      "imagePrompt": "Minimalist atmospheric painting for \"Child Tarbiyat: Building Critical Thinkers & God-Conscious Youth\": One tall ancient olive tree sheltering a single small young sapling in a quiet misty clearing under one pale morning sunbeam. Minimalist atmospheric oil painting and moody anime background art, single quiet focal subject with generous dark negative space around it, restrained two-tone muted palette (deep emerald-charcoal or midnight blue with one soft muted light beam), soft mist, peaceful contemplative mood, zero clutter, NO neon, NO text, NO letters, NO watermarks.",
+      "audioPath": "public/audio/raising-children-prophetic-tarbiyat.mp3",
+      "gunahAndSaza": "Aulad ki deeni o akhlaqi tarbiyat se ghaflat barantna aur unhein sirf dunyawi machine banana khayanat hai; Sahih Bukhari (893) ke mutabiq har sarparast se Qiyamat ke din uski raiyat (aulad) ke baare mein sakht sawal hoga.",
+      "audioScriptRomanUr": "Aaj walidain shikayat karte hain ke hamare bacche hamari baat nahi maante, mobile mein doobe rehte hain ya Deen se door ho rahe hain. Lekin kabhi khud se poocha ke aapne unhein diya kya? Aapne unhein English medium school diya, iPhone diya, lekin kya aapne unke saath baith kar Surah Luqman ki tarah zindagi ka maqsad samjhaya? Sahih Bukhari hadees 893 mein Nabi Sallallahu Alaihi Wasallam ne har baap aur maa ko khabardar kiya: 'Kullukum ra'in wa kullukum mas'ulun an ra'iyyatih' — tum mein se har ek nigehban hai aur Qiyamat ke din tum se apni aulad ki tarbiyat ka hisab liya jayega! Agar aap khud jhoot bolte hain aur bacche se kehte hain sach bolo, to baccha aapki baat nahi aapka amal copy karega. Luqman Alaihis-Salam ne apne bete ko pehle Shirk se roka, phir Namaz, phir Sabr aur Takabbur se bachne ki taleem di — bina maare, logical reasoning se! Sunan Abu Dawud 495 ke mutabiq 7 saal se pyar se namaz sikhayein, unke sawalon ka logic se jawab dein, aur unka sabse achha dost banein.",
+      "dimensions": "800x600",
+      "aspectRatio": "4:3"
+    },
+    {
+      "number": 10,
+      "slug": "rights-of-parents-birr-walidayn",
+      "category": "marriage-family",
+      "title": {
+        "en": "Birr al-Walidayn: Why Disrespecting Parents Ruins Both Worlds",
+        "ur": "والدین کی نافرمانی کیوں دنیا و آخرت دونوں تباہ کرتی ہے",
+        "romanUr": "Maa-Baap Ki Nafarmani: Sabse Bada Gunah Jiski Saza Duniya Mein Hi Milti Hai"
+      },
+      "imagePath": "public/images/topics/rights-of-parents-birr-walidayn.png",
+      "imagePrompt": "Minimalist atmospheric painting for \"Birr al-Walidayn: Why Disrespecting Parents Ruins Both Worlds\": One quiet stone pathway leading to a humble warmly lit doorway beneath a calm dark twilight sky with gentle mist. Minimalist atmospheric oil painting and moody anime background art, single quiet focal subject with generous dark negative space around it, restrained two-tone muted palette (deep emerald-charcoal or midnight blue with one soft muted light beam), soft mist, peaceful contemplative mood, zero clutter, NO neon, NO text, NO letters, NO watermarks.",
+      "audioPath": "public/audio/rights-of-parents-birr-walidayn.mp3",
+      "gunahAndSaza": "Walidain ki nafarmani (Uquq al-Walidayn) Sahih Bukhari (2654) mein Shirk ke baad sabse bada Kabeerah gunah hai; Sunan at-Tirmidhi (1900) aur Mustadrak ke mutabiq iski saza insaan ko aakhirat se pehle duniya mein hi mil jati hai aur Jannat haram ho jati hai.",
+      "audioScriptRomanUr": "Insaan ke andar ek ajeeb be-hissi aa jati hai jab woh kamane lagta hai — woh apne doston aur office ke boss ke samne to bada tameezdar rehta hai, lekin ghar mein apne budhe maa-baap par cheekh kar baat karta hai! Surah Al-Isra ayat 23 mein Allah ne apni Tauheed ke bilkul saath walidain ke saath ehsaan ko joda aur kaha: 'Fala taqul lahuma uffin' — unke samne 'Uff' tak mat kehna! Sahih Bukhari 2654 mein Nabi Sallallahu Alaihi Wasallam ne farmaya ke Kabeerah gunahon mein sabse bade gunah Shirk aur uske fauran baad walidain ki nafarmani hai! Aur is gunah ki ek khas baat yeh hai ke Allah baqi gunahon ki saza Qiyamat par chhor sakta hai, lekin walidain ki nafarmani karne wale ko duniya mein hi zaleel aur pareshan kar ke saza dikhata hai — aur jab uski apni aulad badi hoti hai to uske saath bhi wahi hota hai! Sahih Muslim 2551 mein farmaya ke woh shakhs barbad ho gaya jisne budhe maa-baap ko paya aur unki khidmat kar ke Jannat na kamayi. Agar woh zinda hain to aaj hi unke paon chhu kar maafi mangein — warna jab woh chale jayenge to sirf pachtawa bachega.",
+      "dimensions": "800x600",
+      "aspectRatio": "4:3"
+    },
+    {
+      "number": 11,
+      "slug": "power-of-niyyah-sincere-intention",
+      "category": "hadith-studies",
+      "title": {
+        "en": "Niyyah & Riya: The Hidden Shirk That Destroys Good Deeds",
+        "ur": "نیت اور ریاکاری: وہ پوشیدہ شرک جو نیکیوں کو راکھ کر دیتا ہے",
+        "romanUr": "Riyakari (Show-Off): Kaise Dikhawe Ki Wajah Se Aapke Aamal Barbad Ho Jate Hain"
+      },
+      "imagePath": "public/images/topics/power-of-niyyah-sincere-intention.png",
+      "imagePrompt": "Minimalist atmospheric painting for \"Niyyah & Riya: The Hidden Shirk That Destroys Good Deeds\": One solitary closed oyster shell resting on dark wet stone beneath a single thin beam of pale underwater light. Minimalist atmospheric oil painting and moody anime background art, single quiet focal subject with generous dark negative space around it, restrained two-tone muted palette (deep emerald-charcoal or midnight blue with one soft muted light beam), soft mist, peaceful contemplative mood, zero clutter, NO neon, NO text, NO letters, NO watermarks.",
+      "audioPath": "public/audio/power-of-niyyah-sincere-intention.mp3",
+      "gunahAndSaza": "Riyakari (logon ko dikhane ke liye ibadat ya sadqa) ko Hadith mein 'Shirk-e-Asghar' (chhota shirk) kaha gaya (Musnad Ahmad 23630); Sahih Muslim (1905) ke mutabiq Qiyamat ke din sabse pehle Jahannum mein woh aalim, shahid aur sakhi dale jayenge jinhone dikhawe ke liye kaam kiya.",
+      "audioScriptRomanUr": "Kya aapko pata hai ke Qiyamat ke din Jahannum ki aag sabse pehle chori ya sharab peene walon se nahi, balke teen aise logon se bhadkayi jayegi jo duniya mein bade naik samjhe jate thay? Sahih Muslim hadees 1905 parhein — aapke rongte khade ho jayenge! Ek shahid, ek bada aalim-e-deen, aur ek bada sakhi jo karodon rupay sadqa karta tha — Allah unse kahega tumne yeh sab is liye kiya ke log tumhein bahadur, aalim aur sakhi kahein, aur duniya mein tumhein woh tareef mil chuki; ab inhein ulte munh Jahannum mein ghaseet kar phenk do! Yeh hai 'Riyakari' yaani show-off ka anjam, jise Nabi Sallallahu Alaihi Wasallam ne Shirk-e-Asghar kaha! Aaj social media par har sadqa, har umrah, har naiki ki selfie aur reel upload hoti hai. Sahih Bukhari ki pehli hadees 'Innamal a'malu bin-niyyat' hamein yehi sikhati hai ke amal ki qadr uske size se nahi, uski niyat ke khalis hone se hoti hai. Apni sabse behtareen nekiyan logon se chhupa kar sirf Allah ke liye karein.",
+      "dimensions": "800x600",
+      "aspectRatio": "4:3"
+    },
+    {
+      "number": 12,
+      "slug": "silah-rahmi-ties-of-kinship",
+      "category": "hadith-studies",
+      "title": {
+        "en": "Silah Rahmi: Why Breaking Family Ties Blocks Jannah & Rizq",
+        "ur": "صلہ رحمی اور قطع رحمی: رشتے توڑنے کی وعید اور رزق کا راز",
+        "romanUr": "Rishtedari Todne Ki Saza: Jannat Se Mehroomi Aur Rizq Ki Tangi"
+      },
+      "imagePath": "public/images/topics/silah-rahmi-ties-of-kinship.png",
+      "imagePrompt": "Minimalist atmospheric painting for \"Silah Rahmi: Why Breaking Family Ties Blocks Jannah & Rizq\": Two distant dark cypress trees standing calmly on a misty ridge with their roots gently meeting across dark earth under soft twilight. Minimalist atmospheric oil painting and moody anime background art, single quiet focal subject with generous dark negative space around it, restrained two-tone muted palette (deep emerald-charcoal or midnight blue with one soft muted light beam), soft mist, peaceful contemplative mood, zero clutter, NO neon, NO text, NO letters, NO watermarks.",
+      "audioPath": "public/audio/silah-rahmi-ties-of-kinship.mp3",
+      "gunahAndSaza": "Rishtedari todna (Qat' al-Rahm) Kabeerah gunah hai; Sahih Bukhari (5984) mein saaf farmaya gaya ke 'La yadkhulul-Jannata qati'un' — rishta todne wala Jannat mein dakhil nahi hoga; Surah Muhammad (47:22-23) mein aise logon par Allah ki la'nat aur behre-andhe hone ki waeed hai.",
+      "audioScriptRomanUr": "Log poochte hain ke itna kamane ke bawajood ghar mein barkat kyun nahi, bimariyan aur be-sukooni kyun hai? Sahih Bukhari hadees 5986 mein iska seedha ilaj hai: Nabi Sallallahu Alaihi Wasallam ne farmaya ke jo chahta hai uske rizq mein barkat aur umar mein izafa ho, woh Silah Rahmi kare! Lekin doosri taraf Sahih Bukhari 5984 mein itna sakht faisla sunaya ke sun kar dil kaanp jaye: 'La yadkhulul-Jannata qati'un' — rishtedari todne wala Jannat mein nahi jayega! Aur Surah Muhammad 47:22-23 mein Allah ne kaha ke jo rishte todte hain un par Allah ki la'nat hai! Aaj hamare gharon mein jaidad ke ek marle par, ya shadi ki kisi chhoti baat par bhai-bhai aur behnon se 10-10 saal bol-chal band hoti hai. Sahih Bukhari 5991 mein aap ne farmaya ke asli silah rahmi woh nahi ke koi tumse mile to tum bhi milo (yeh to hisab barabar karna hai), asli silah rahmi yeh hai ke koi tumse rishta tode aur tum phir bhi jodo — aur Sahih Muslim 2558 ke mutabiq jab aap unke zulm ke bawajood talluq rakhte hain, to Allah ki taraf se ek farishta har waqt aapki madad karta rehta hai.",
+      "dimensions": "800x600",
+      "aspectRatio": "4:3"
+    },
+    {
+      "number": 13,
+      "slug": "helping-others-sadaqah-jariyah",
+      "category": "hadith-studies",
+      "title": {
+        "en": "Sadaqah & Khidmat: Economic Circulation & Eternal ROI",
+        "ur": "صدقہ، خدمتِ خلق اور صدقہ جاریہ کا ابدی نظام",
+        "romanUr": "Zakat Aur Sadqa Kyun Zaroori Hai? Maal Rokne Walon Ki Saza"
+      },
+      "imagePath": "public/images/topics/helping-others-sadaqah-jariyah.png",
+      "imagePrompt": "Minimalist atmospheric painting for \"Sadaqah & Khidmat: Economic Circulation & Eternal ROI\": One simple clay water pitcher pouring a thin stream of clear water onto dark soil where a single green sprout emerges in soft light. Minimalist atmospheric oil painting and moody anime background art, single quiet focal subject with generous dark negative space around it, restrained two-tone muted palette (deep emerald-charcoal or midnight blue with one soft muted light beam), soft mist, peaceful contemplative mood, zero clutter, NO neon, NO text, NO letters, NO watermarks.",
+      "audioPath": "public/audio/helping-others-sadaqah-jariyah.mp3",
+      "gunahAndSaza": "Zakat na dena aur maal jama kar ke gareebon ka haq marna Surah At-Tawbah (9:34-35) ke mutabiq Jahannum ki aag mein tapaye hue sone-chandi se daagh lagne ki saza ka sabab hai; Sahih Bukhari (1403) mein woh maal zahreela saanp ban kar gale mein lipat jayega.",
+      "audioScriptRomanUr": "Capitalism mein log sochte hain ke paisa bank mein jama karne se daulat badhti hai, jabke Islam ki economics kehti hai ke paisa ghoomne (circulation) aur kharch karne se badhta hai! Surah At-Tawbah ayat 34-35 mein Allah ne un logon ko khabardar kiya jo sona-chandi aur daulat jama kar ke rakhte hain aur Allah ke raste mein kharch nahi karte: Qiyamat ke din wahi maal Jahannum ki aag mein garam kar ke unki peshani, pehlu aur peeth par daagha jayega! Aur Sahih Bukhari 1403 mein farmaya ke jis maal ki zakat nahi di gayi, woh qabr aur Qiyamat mein ek ganja zahreela saanp ban kar uske gale mein lipat jayega aur kahega: main tera khazana hoon! Doosri taraf Sahih Muslim 2699 mein farmaya ke jab tak aap kisi zarooratmand ki madad karte hain, Allah aapke kaam banata rehta hai. Aur marne ke baad bhi agar aap apni kamai se kisi ko hunar sikha dein, paani lagwa dein, ya kisi yateem ki parhai ka kharch utha lein — to woh Sadaqah-e-Jariya (Muslim 1631) aapki qabr ko Qiyamat tak roshan rakhega.",
+      "dimensions": "800x600",
+      "aspectRatio": "4:3"
+    },
+    {
+      "number": 14,
+      "slug": "mercy-to-creation-rahmah",
+      "category": "hadith-studies",
+      "title": {
+        "en": "Rahmah vs. Zulm: Why Cruelty to Any Creature Invites Allah's Wrath",
+        "ur": "رحم دلی بمقابلہ ظلم: مخلوق پر ظلم کی سخت سزا",
+        "romanUr": "Zulm Aur Be-Rahmi Ki Saza: Billi, Kutta Aur Mazdooron Ke Huqooq"
+      },
+      "imagePath": "public/images/topics/mercy-to-creation-rahmah.png",
+      "imagePrompt": "Minimalist atmospheric painting for \"Rahmah vs. Zulm: Why Cruelty to Any Creature Invites Allah's Wrath\": One small quiet bird drinking from a plain clay bowl of water on a dark stone ledge in a calm shadowed courtyard. Minimalist atmospheric oil painting and moody anime background art, single quiet focal subject with generous dark negative space around it, restrained two-tone muted palette (deep emerald-charcoal or midnight blue with one soft muted light beam), soft mist, peaceful contemplative mood, zero clutter, NO neon, NO text, NO letters, NO watermarks.",
+      "audioPath": "public/audio/mercy-to-creation-rahmah.mp3",
+      "gunahAndSaza": "Kisi bezuban janwar ko bhooka maarna ya kisi kamzor insaan/mazdoor par zulm karna seedha Jahannum mein le jata hai (Sahih Bukhari 3318, 2227); Sahih Muslim (2586) ke mutabiq Qiyamat ke din mazloom ki bad-dua aur Allah ke darmiyan koi parda nahi hota.",
+      "audioScriptRomanUr": "Bahut se log samajhte hain ke bas masjid mein namaz parh lena hi deendari hai, chahe bahar aakar apne ghar ke mulazim ko gaali dein, mazdoor ki mazdoori dabayein, ya bezuban janwaron ko pathar marein! Sahih Bukhari ki do hadisen sunein: Hadees 3318 mein ek aurat sirf is liye Jahannum mein gayi ke usne ek billi ko bandh kar rakha, na khana diya aur na chhora ke khud kha le! Aur Hadees 3321 mein ek gunahgar shakhs sirf ek pyase kutte ko kuwen se paani pilane par bakhsh diya gaya! Sochiye jab ek billi par zulm karne se Jahannum mil sakti hai, to jo log apne gharon mein kaam karne wale gareeb bachon ya mulazimon par zulm karte hain, ya mazdoor ka paseena sookhne ke baad bhi uski ujrat nahi dete (Ibn Majah 2443), unka Qiyamat mein kya haal hoga? Sahih Bukhari 2447 mein farmaya ke mazloom ki bad-dua seedhi Allah tak pahunchti hai — uske aur Allah ke darmiyan koi parda nahi hota! Jami at-Tirmidhi 1924 ke mutabiq zameen walon par raham karo tabhi aasman wala tum par raham karega.",
+      "dimensions": "800x600",
+      "aspectRatio": "4:3"
+    },
+    {
+      "number": 15,
+      "slug": "moderation-balanced-worship",
+      "category": "hadith-studies",
+      "title": {
+        "en": "Wasatiyyah: Burnout, Extremism & The Sunnah of Consistency",
+        "ur": "اعتدال پسندی: انتہا پسندی سے بچاؤ اور عمل میں تسلسل",
+        "romanUr": "Jazbati Deendari Kyun Fail Hoti Hai? Islam Ka Tawazun Aur Consistency"
+      },
+      "imagePath": "public/images/topics/moderation-balanced-worship.png",
+      "imagePrompt": "Minimalist atmospheric painting for \"Wasatiyyah: Burnout, Extremism & The Sunnah of Consistency\": One simple antique brass balance scale standing perfectly level on a dark wooden desk in a quiet shadowed room. Minimalist atmospheric oil painting and moody anime background art, single quiet focal subject with generous dark negative space around it, restrained two-tone muted palette (deep emerald-charcoal or midnight blue with one soft muted light beam), soft mist, peaceful contemplative mood, zero clutter, NO neon, NO text, NO letters, NO watermarks.",
+      "audioPath": "public/audio/moderation-balanced-worship.mp3",
+      "gunahAndSaza": "Deen mein ghulu (intiha pasandi) aur apne nafs ya ghar walon ke huqooq barbad karna Islam mein mana hai (Sahih Bukhari 5063, 1968); Nabi Sallallahu Alaihi Wasallam ne farmaya jo meri sunnat (tawazun) se munh mode uska mujh se koi talluq nahi.",
+      "audioScriptRomanUr": "Aapne dekha hoga ke Ramzan aate hi ya kisi bayan ko sun kar kuch log ekdam jazbati ho jate hain — raat bhar jagna, rozana ghanton wazife, aur duniya kaam-kaaj aur biwi-bachon ko bilkul ignore kar dena — aur 15 din baad burnout ho kar namaz bhi chhor dete hain! Sahih Bukhari hadees 5063 mein teen log Nabi Sallallahu Alaihi Wasallam ke ghar aaye aur kaha ke hum hamesha raat bhar namaz parhenge, hamesha roza rakhenge aur shadi nahi karenge. Aap ne sakhti se roka aur farmaya: main sabse zyada Allah se darta hoon, lekin main namaz bhi parhta hoon aur sota bhi hoon, roza rakhta hoon aur chhorta bhi hoon, aur shadi bhi ki hai — jo meri is Sunnat se munh mode uska mujh se koi talluq nahi! Aur Sahih Bukhari 1968 mein Salman Farsi ne Abu Darda se kaha ke tum par tumhare Rabb ka haq hai, tumhari jaan ka haq hai, aur tumhari biwi ka haq hai — har kisi ko uska haq do! Allah ko woh chhota amal pasand hai jo consistency se hamesha kiya jaye (Bukhari 6464), na ke ek din ka jazbati tufan.",
+      "dimensions": "800x600",
+      "aspectRatio": "4:3"
+    },
+    {
+      "number": 16,
+      "slug": "seeking-knowledge-talab-al-ilm",
+      "category": "study-ilm",
+      "title": {
+        "en": "Talab al-Ilm: Why Ignorance (Jahl) Is a Spiritual & Civilizational Crisis",
+        "ur": "طلبِ علم: جہالت کیوں ایک دینی اور تہذیبی بحران ہے",
+        "romanUr": "Jahalat Ek Gunah Hai: Ummat Kyun Peechhe Reh Gayi Aur Ilm Ka Asal Maqsad"
+      },
+      "imagePath": "public/images/topics/seeking-knowledge-talab-al-ilm.png",
+      "imagePrompt": "Minimalist atmospheric painting for \"Talab al-Ilm: Why Ignorance (Jahl) Is a Spiritual & Civilizational Crisis\": One open book resting on a simple dark wooden reading stand beside a single small candle in a vast quiet shadowed library. Minimalist atmospheric oil painting and moody anime background art, single quiet focal subject with generous dark negative space around it, restrained two-tone muted palette (deep emerald-charcoal or midnight blue with one soft muted light beam), soft mist, peaceful contemplative mood, zero clutter, NO neon, NO text, NO letters, NO watermarks.",
+      "audioPath": "public/audio/seeking-knowledge-talab-al-ilm.mp3",
+      "gunahAndSaza": "Zaroori deeni o dunyawi ilm se jaan-boojh kar door rehna aur baghair ilm ke fatwa ya rai dena haram hai (Surah Al-Isra 17:36, Sahih Bukhari 100); jahalat ummat ko ghulami aur gumrahi mein dhakel deti hai.",
+      "audioScriptRomanUr": "Ek baat ghaur se sochein: Quran ki sabse pehli wahi 'Namaz parho' nahi thi, 'Iqra' — Parho aur Research karo thi! Lekin aaj hamari ummat parhne aur research karne se sabse zyada ghabrati hai, aur isi jahalat ka natija hai ke hum har cheez mein doosron ke mohtaj hain! Sunan Ibn Majah 224 mein Nabi Sallallahu Alaihi Wasallam ne farmaya ke Ilm hasil karna har musalman mard aur aurat par farz hai. Aur Surah Al-Isra 17:36 mein Allah ne mana kiya ke jis cheez ka tumhein ilm na ho uske peechhe mat pado — kyunki kaan, aankh aur dil sab se Qiyamat mein sawal hoga! Sahih Bukhari 100 mein aata hai ke jab ilm uth jayega to jahil log leader ban jayenge, bina ilm ke fatwe denge, khud bhi gumrah honge aur logon ko bhi gumrah karenge! Ilm ka matlab sirf degree ya ratta lagana nahi, balke Quran, Science, History aur Technology ko gehrai se samajhna hai — jaise Al-Khwarizmi, Ibn al-Haytham aur Al-Biruni ne samjha aur duniya ki qayadat ki.",
+      "dimensions": "800x600",
+      "aspectRatio": "4:3"
+    },
+    {
+      "number": 17,
+      "slug": "value-of-time-barakah-fajr",
+      "category": "study-ilm",
+      "title": {
+        "en": "Barakah in Time: Surah Al-Asr, Fajr Biology & Screen Addiction",
+        "ur": "وقت کی قدر، فجر کی حیاتیاتی برکت اور سکرین کی لت",
+        "romanUr": "Surah Al-Asr Ka Warning: Mobile Scrolling Kaise Aapki Zindagi Chura Rahi Hai"
+      },
+      "imagePath": "public/images/topics/value-of-time-barakah-fajr.png",
+      "imagePrompt": "Minimalist atmospheric painting for \"Barakah in Time: Surah Al-Asr, Fajr Biology & Screen Addiction\": One simple antique hourglass resting on dark stone near a quiet window as the first pale light of Fajr dawn enters. Minimalist atmospheric oil painting and moody anime background art, single quiet focal subject with generous dark negative space around it, restrained two-tone muted palette (deep emerald-charcoal or midnight blue with one soft muted light beam), soft mist, peaceful contemplative mood, zero clutter, NO neon, NO text, NO letters, NO watermarks.",
+      "audioPath": "public/audio/value-of-time-barakah-fajr.mp3",
+      "gunahAndSaza": "Zindagi aur jawani ko bekar lahw-o-la'ab mein barbad karne par Qiyamat ke din 5 sawalon mein se 2 sawal sirf umar aur jawani ke baare mein honge (Tirmidhi 2416); Fajr qaza kar ke sote rehna Shaitan ke kaan mein peshab karne ki nishani bataya gaya (Bukhari 1144).",
+      "audioScriptRomanUr": "Imam Shafi'i ne farmaya tha ke agar log sirf Surah Al-Asr par hi ghaur kar lein to unki hidayat ke liye kaafi hai! Kyun? Kyunke Allah ne waqt ki qasam kha kar kaha: 'Innal insana lafi khusr' — har insaan ghaate mein hai! Aaj hamari jawani ke rozana 4 se 6 ghante Instagram Reels aur TikTok scroll karne mein barbad ho rahe hain, aur raat 2 baje sone ki wajah se Fajr qaza hoti hai. Jami at-Tirmidhi 2416 mein Nabi Sallallahu Alaihi Wasallam ne farmaya ke Qiyamat ke din kisi ke qadam nahi hilenge jab tak 5 sawal na pooche jayein — un mein pehle do sawal hain: apni poori umar kahan kharch ki, aur apni jawani kahan galayi! Aur jo shakhs Fajr ke waqt sota rehta hai, Sahih Bukhari 1144 mein farmaya gaya ke Shaitan uske kaan mein peshab kar deta hai! Subah Fajr ke baad ke 2 ghante aapke dimagh ke sabse sharp ghante hote hain — is waqt parhein, seekhein aur kaam karein, kyunki Nabi ne subah ke waqt mein khas barkat ki dua di hai (Abu Dawud 2606).",
+      "dimensions": "800x600",
+      "aspectRatio": "4:3"
+    },
+    {
+      "number": 18,
+      "slug": "tabayyun-critical-thinking-verification",
+      "category": "study-ilm",
+      "title": {
+        "en": "Tabayyun: Fact-Checking, Fake News & Intellectual Honesty",
+        "ur": "تبیّن: فیک نیوز، اندھی تقلید اور تحقیقی شعور",
+        "romanUr": "Bina Tehqeeq Forward Karna Gunah Hai: Quran Ka Tabayyun Law"
+      },
+      "imagePath": "public/images/topics/tabayyun-critical-thinking-verification.png",
+      "imagePrompt": "Minimalist atmospheric painting for \"Tabayyun: Fact-Checking, Fake News & Intellectual Honesty\": One plain brass magnifying glass resting quietly on an unrolled parchment scroll on a dark desk under one soft window beam. Minimalist atmospheric oil painting and moody anime background art, single quiet focal subject with generous dark negative space around it, restrained two-tone muted palette (deep emerald-charcoal or midnight blue with one soft muted light beam), soft mist, peaceful contemplative mood, zero clutter, NO neon, NO text, NO letters, NO watermarks.",
+      "audioPath": "public/audio/tabayyun-critical-thinking-verification.mp3",
+      "gunahAndSaza": "Bina tasdeeq kiye jhooti khabar ya zaeef hadees aage phailana Sahih Muslim (Introduction, Hadith 5) ke mutabiq insaan ko jhoota sabit karne ke liye kaafi hai; aur Nabi ﷺ ke naam par jhooti baat phailane ka thikana seedha Jahannum hai (Sahih Bukhari 110).",
+      "audioScriptRomanUr": "WhatsApp par ek message aata hai '10 logon ko forward karo warna buri khabar milegi' ya kisi ke khilaf ek fake video clip aati hai, aur log bina soche share daba dete hain! Kya aapko pata hai ke Islam mein isay kya kehte hain? Surah Al-Hujurat ayat 6 mein Allah ne hukm diya: 'Fatabayyanu' — pehle tehqeeq aur tasdeeq karo, kahin aisa na ho ke jahanat mein kisi be-gunah ko nuqsan pohncha kar pachtana pade! Aur Sahih Muslim ke Muqaddame mein Hadees 5 hai: 'Kafa bil-mar'i kadhiban an yuhadditha bikulli ma sami'a' — kisi insaan ke jhoota hone ke liye itna hi kaafi hai ke jo sune bina check kiye aage bol de! Aur agar aapne Nabi Sallallahu Alaihi Wasallam ki taraf koi ghalat ya zaeef baat mansoob kar ke aage bhej di, to Sahih Bukhari 110 ke mutabiq jaan-boojh kar Nabi par jhoot bandhne wale ka thikana Jahannum hai! Is liye har khabar, har video, har hadees ka hawala check karna farz hai — yehi Tabayyun aur asli tehqeeq hai.",
+      "dimensions": "800x600",
+      "aspectRatio": "4:3"
+    },
+    {
+      "number": 19,
+      "slug": "itqan-excellence-halal-work-ethic",
+      "category": "study-ilm",
+      "title": {
+        "en": "Itqan & Halal Rizq: Why Mediocrity & Cheating Destroy Barakah",
+        "ur": "اتقان اور رزقِ حلال: کام چوری اور حرام کمائی کا انجام",
+        "romanUr": "Kaam Chori Aur Haram Kamai: Dua Kyun Qubool Nahi Hoti?"
+      },
+      "imagePath": "public/images/topics/itqan-excellence-halal-work-ethic.png",
+      "imagePrompt": "Minimalist atmospheric painting for \"Itqan & Halal Rizq: Why Mediocrity & Cheating Destroy Barakah\": One simple wooden carpenter workbench in deep shadow with one finished carved wooden bowl resting in a soft beam of light. Minimalist atmospheric oil painting and moody anime background art, single quiet focal subject with generous dark negative space around it, restrained two-tone muted palette (deep emerald-charcoal or midnight blue with one soft muted light beam), soft mist, peaceful contemplative mood, zero clutter, NO neon, NO text, NO letters, NO watermarks.",
+      "audioPath": "public/audio/itqan-excellence-halal-work-ethic.mp3",
+      "gunahAndSaza": "Haram kamai, rishwat, kaam chori aur naap-tol mein kami (Surah Al-Mutaffifin 83:1-3) par 'Wail' (Jahannum ki wadi) ki waeed hai; Sahih Muslim (1015) ke mutabiq haram khane wale ki dua kabhi qubool nahi hoti.",
+      "audioScriptRomanUr": "Aksar log kehte hain hum itni duain mangte hain phir bhi qubool kyun nahi hotin? Sahih Muslim hadees 1015 mein Nabi Sallallahu Alaihi Wasallam ne ek aise musafir ka zikr kiya jo lambe safar se aaya, baal bikhre hain, aasman ki taraf haath utha kar 'Ya Rabb, Ya Rabb' pukar raha hai — lekin aap ne farmaya ke uska khana haram, peena haram, libas haram, uski dua kaise qubool ho sakti hai! Aur Surah Al-Mutaffifin ayat 1 se 3 mein Allah ne un logon ke liye 'Wail' yaani tabahi aur Jahannum likha jo doosron se poora haq lete hain lekin jab dene ki baari aaye to kami karte hain — chahe woh dukan ka tarazu ho, office mein 8 ghante ki bajaye 4 ghante kaam karna ho, ya client ko ghatiya quality dena ho! Sahih hadees (Bayhaqi / Abu Ya'la 4386) mein farmaya ke Allah pasand karta hai jab tum koi kaam karo to use 'Itqan' yaani perfection aur excellence ke saath karo. Jab aap halal rizq mein apna 100% best dete hain, tab aapka kaam ibadat aur aapki kamai mein barkat aati hai.",
+      "dimensions": "800x600",
+      "aspectRatio": "4:3"
+    },
+    {
+      "number": 20,
+      "slug": "humility-adab-in-learning",
+      "category": "study-ilm",
+      "title": {
+        "en": "Adab vs. Kibr: Why Arrogance Locks the Heart & Leads to Hellfire",
+        "ur": "عاجزی بمقابلہ تکبر: تکبر کیسے دل پر تالا لگاتا ہے",
+        "romanUr": "Takabbur (Ego): Ek Rai Barabar Guroor Bhi Jannat Se Kyun Rok Deta Hai?"
+      },
+      "imagePath": "public/images/topics/humility-adab-in-learning.png",
+      "imagePrompt": "Minimalist atmospheric painting for \"Adab vs. Kibr: Why Arrogance Locks the Heart & Leads to Hellfire\": A single ripe stalk of wheat bending gently downward in a quiet dark olive field bathed in soft muted twilight. Minimalist atmospheric oil painting and moody anime background art, single quiet focal subject with generous dark negative space around it, restrained two-tone muted palette (deep emerald-charcoal or midnight blue with one soft muted light beam), soft mist, peaceful contemplative mood, zero clutter, NO neon, NO text, NO letters, NO watermarks.",
+      "audioPath": "public/audio/humility-adab-in-learning.mp3",
+      "gunahAndSaza": "Takabbur (Kibr) — yaani haq baat ko thukrana aur doosron ko haqeer samajhna — par Sahih Muslim (91) mein saaf waeed hai ke jis ke dil mein rai ke dane barabar bhi takabbur hoga woh Jannat mein dakhil nahi hoga.",
+      "audioScriptRomanUr": "Iblees ke paas ilm bhi tha aur ibadat bhi — lekin sirf ek cheez ne use hamesha ke liye mardood bana diya: Takabbur (Ego)! Jab Allah ne hukm diya to usne kaha 'Ana khairum-minhu' — main is se behtar hoon! Sahih Muslim hadees 91 mein Nabi Sallallahu Alaihi Wasallam ne ek khaufnak sach bataya: 'La yadkhulul-Jannata man kana fi qalbihi mithqalu dharrah min kibr' — jis ke dil mein ek zarra ya rai ke dane barabar bhi takabbur hoga woh Jannat mein nahi jayega! Phir aap ne takabbur ki tareef bhi batai ke iska matlab sirf achhe kapde pehanna nahi, balke takabbur yeh hai ke aap 'Haq baat ko thukra dein' (Batarul-Haq) aur 'Logon ko kamtar samjhein' (Ghamtun-Nas)! Aaj jab koi thoda sa ilm ya degree ya paisa paa leta hai to apne ustadon, walidain aur kamzor logon ko haqeer samajhta hai aur apni ghalti manne ko tayar nahi hota. Surah Luqman 31:18 mein Allah ne akad kar chalne aur guroor karne ko sakht na-pasand kiya. Asli aalim aur aqalmand woh hai jo jitna seekhta hai utna hi aajiz ho jata hai.",
+      "dimensions": "800x600",
+      "aspectRatio": "4:3"
+    }
+  ]
+}

@@ -1,9 +1,17 @@
-import React from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { BookOpen, Calendar, ArrowRight } from 'lucide-react';
+import { BookOpen, Calendar, ArrowRight, Play, Pause, Headphones } from 'lucide-react';
 import { ResolvedTopic } from '../types';
 import { StatusBadge } from './StatusBadge';
 import { useSettings } from '../hooks/useSettings';
+import { TOPIC_AUDIO_MAP } from './TopicAudioPlayer';
+
+const formatMiniTime = (sec: number): string => {
+  if (!sec || isNaN(sec)) return '0:00';
+  const m = Math.floor(sec / 60);
+  const s = Math.floor(sec % 60);
+  return `${m}:${s.toString().padStart(2, '0')}`;
+};
 
 interface TopicCardProps {
   topic: ResolvedTopic;
@@ -14,6 +22,46 @@ export const TopicCard: React.FC<TopicCardProps> = ({ topic }) => {
   const primaryDiscovery = topic.discovery?.[0];
   const ayahCount = topic.ayat?.length || 0;
   const hadithCount = topic.hadith?.length || 0;
+
+  const audioRel = TOPIC_AUDIO_MAP[topic.id] || TOPIC_AUDIO_MAP[topic.slug];
+  const audioSrc = audioRel
+    ? `${(import.meta.env.BASE_URL || '/').replace(/\/?$/, '/')}${audioRel}`
+    : null;
+
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+  const [isPlaying, setIsPlaying] = useState(false);
+  const [currentTime, setCurrentTime] = useState(0);
+  const [duration, setDuration] = useState(0);
+
+  useEffect(() => {
+    const onOtherPlay = (e: Event) => {
+      const custom = e as CustomEvent<{ id: string }>;
+      if (custom.detail?.id !== `card-${topic.id}` && audioRef.current && !audioRef.current.paused) {
+        audioRef.current.pause();
+        setIsPlaying(false);
+      }
+    };
+    window.addEventListener('aafaq-audio-play', onOtherPlay);
+    return () => window.removeEventListener('aafaq-audio-play', onOtherPlay);
+  }, [topic.id]);
+
+  const handleToggleAudio = (e: React.MouseEvent) => {
+    e.preventDefault();
+    e.stopPropagation();
+    if (!audioRef.current || !audioSrc) return;
+    if (isPlaying) {
+      audioRef.current.pause();
+      setIsPlaying(false);
+    } else {
+      window.dispatchEvent(new CustomEvent('aafaq-audio-play', { detail: { id: `card-${topic.id}` } }));
+      audioRef.current
+        .play()
+        .then(() => setIsPlaying(true))
+        .catch(() => setIsPlaying(false));
+    }
+  };
+
+  const progressPct = duration > 0 ? Math.min(100, (currentTime / duration) * 100) : 0;
 
   const readTopicLabel =
     language === 'ur'
@@ -81,6 +129,64 @@ export const TopicCard: React.FC<TopicCardProps> = ({ topic }) => {
         <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark line-clamp-2 leading-relaxed">
           {topic.summary.en}
         </p>
+
+        {/* Inline Mini Audio Story Player */}
+        {audioSrc && (
+          <div
+            onClick={(e) => {
+              e.preventDefault();
+              e.stopPropagation();
+            }}
+            className="mt-2 rounded-2xl border border-brand-green/25 dark:border-emerald-500/25 bg-surfaceElevated-light/85 dark:bg-[#0B1511]/90 px-3 py-2 flex items-center gap-2.5"
+          >
+            <audio
+              ref={audioRef}
+              src={audioSrc}
+              preload="none"
+              onTimeUpdate={() => {
+                if (audioRef.current) setCurrentTime(audioRef.current.currentTime);
+              }}
+              onLoadedMetadata={() => {
+                if (audioRef.current) setDuration(audioRef.current.duration);
+              }}
+              onEnded={() => {
+                setIsPlaying(false);
+                setCurrentTime(0);
+              }}
+            />
+
+            <button
+              type="button"
+              onClick={handleToggleAudio}
+              aria-label={isPlaying ? 'Pause audio story' : 'Play audio story'}
+              className="w-8 h-8 rounded-full bg-gradient-to-br from-emerald-500 to-brand-green text-white flex items-center justify-center shrink-0 shadow-sm hover:scale-105 active:scale-95 transition-transform"
+            >
+              {isPlaying ? (
+                <Pause className="w-3.5 h-3.5 fill-current" />
+              ) : (
+                <Play className="w-3.5 h-3.5 fill-current ml-0.5" />
+              )}
+            </button>
+
+            <div className="flex-1 min-w-0 space-y-1">
+              <div className="flex items-center justify-between gap-2 text-[10px]">
+                <span className="inline-flex items-center gap-1 font-bold text-brand-green dark:text-emerald-400 truncate">
+                  <Headphones className="w-3 h-3 shrink-0" />
+                  <span>{isPlaying ? 'Playing Story...' : 'Listen Urdu Audio'}</span>
+                </span>
+                <span className="font-mono text-text-mutedLight dark:text-text-mutedDark shrink-0">
+                  {duration > 0 ? `${formatMiniTime(currentTime)} / ${formatMiniTime(duration)}` : 'کہانی سنیں'}
+                </span>
+              </div>
+              <div className="h-1.5 w-full rounded-full bg-black/10 dark:bg-white/10 overflow-hidden">
+                <div
+                  className="h-full rounded-full bg-gradient-to-r from-emerald-400 to-amber-400 transition-all duration-150"
+                  style={{ width: `${progressPct}%` }}
+                />
+              </div>
+            </div>
+          </div>
+        )}
       </div>
 
       {/* Footer Info */}

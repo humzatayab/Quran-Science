@@ -45,6 +45,26 @@ export const TOPIC_AUDIO_MAP: Record<string, string> = {
   'inheritance-mathematical-fractions': 'audio/inheritance-mathematical-fractions.wav',
   'ecological-balance-mizan': 'audio/ecological-balance-mizan.wav',
   'cumulonimbus-layers-clouds': 'audio/cumulonimbus-layers-clouds.wav',
+  'sabr-patience-resilience': 'audio/sabr-patience-resilience.wav',
+  'anger-management-islam': 'audio/anger-management-islam.wav',
+  'shukr-gratitude-mental-peace': 'audio/shukr-gratitude-mental-peace.wav',
+  'honesty-amanat-character': 'audio/honesty-amanat-character.wav',
+  'guarding-tongue-avoiding-backbiting': 'audio/guarding-tongue-avoiding-backbiting.wav',
+  'nikah-sakoon-mawaddah-rahmah': 'audio/nikah-sakoon-mawaddah-rahmah.wav',
+  'mutual-rights-respect-spouses': 'audio/mutual-rights-respect-spouses.wav',
+  'choosing-righteous-partner-nikah': 'audio/choosing-righteous-partner-nikah.wav',
+  'raising-children-prophetic-tarbiyat': 'audio/raising-children-prophetic-tarbiyat.wav',
+  'rights-of-parents-birr-walidayn': 'audio/rights-of-parents-birr-walidayn.wav',
+  'power-of-niyyah-sincere-intention': 'audio/power-of-niyyah-sincere-intention.wav',
+  'silah-rahmi-ties-of-kinship': 'audio/silah-rahmi-ties-of-kinship.wav',
+  'helping-others-sadaqah-jariyah': 'audio/helping-others-sadaqah-jariyah.wav',
+  'mercy-to-creation-rahmah': 'audio/mercy-to-creation-rahmah.wav',
+  'moderation-balanced-worship': 'audio/moderation-balanced-worship.wav',
+  'seeking-knowledge-talab-al-ilm': 'audio/seeking-knowledge-talab-al-ilm.wav',
+  'value-of-time-barakah-fajr': 'audio/value-of-time-barakah-fajr.wav',
+  'tabayyun-critical-thinking-verification': 'audio/tabayyun-critical-thinking-verification.wav',
+  'itqan-excellence-halal-work-ethic': 'audio/itqan-excellence-halal-work-ethic.wav',
+  'humility-adab-in-learning': 'audio/humility-adab-in-learning.wav',
 };
 
 interface TopicAudioPlayerProps {
@@ -110,6 +130,7 @@ export const TopicAudioPlayer: React.FC<TopicAudioPlayerProps> = ({
       audioRef.current.pause();
       setIsPlaying(false);
     } else {
+      window.dispatchEvent(new CustomEvent('aafaq-audio-play', { detail: { id: `detail-${topicId}` } }));
       audioRef.current
         .play()
         .then(() => {
@@ -123,6 +144,18 @@ export const TopicAudioPlayer: React.FC<TopicAudioPlayerProps> = ({
         });
     }
   };
+
+  useEffect(() => {
+    const onOtherPlay = (e: Event) => {
+      const custom = e as CustomEvent<{ id: string }>;
+      if (custom.detail?.id !== `detail-${topicId}` && audioRef.current && !audioRef.current.paused) {
+        audioRef.current.pause();
+        setIsPlaying(false);
+      }
+    };
+    window.addEventListener('aafaq-audio-play', onOtherPlay);
+    return () => window.removeEventListener('aafaq-audio-play', onOtherPlay);
+  }, [topicId]);
 
   const handleSeek = (e: React.ChangeEvent<HTMLInputElement>) => {
     const newTime = parseFloat(e.target.value);
@@ -181,13 +214,16 @@ export const TopicAudioPlayer: React.FC<TopicAudioPlayerProps> = ({
     return null;
   }
 
+  const progressPct = duration > 0 ? Math.min(100, (currentTime / duration) * 100) : 0;
+
   return (
     <section
       aria-label="Audio Story Player"
-      className="rounded-3xl border border-brand-green/30 dark:border-emerald-500/30 bg-gradient-to-br from-emerald-50/70 via-surface-light to-amber-50/30 dark:from-emerald-950/20 dark:via-surface-dark dark:to-amber-950/10 p-5 sm:p-7 shadow-md relative overflow-hidden transition-all duration-300"
+      className="rounded-3xl border border-brand-gold/30 dark:border-brand-gold/35 bg-gradient-to-br from-[#0B1713] via-[#10221B] to-[#0B1612] text-white p-5 sm:p-7 shadow-xl relative overflow-hidden transition-all duration-300"
     >
-      {/* Decorative background glow */}
-      <div className="absolute top-0 right-0 w-64 h-64 bg-brand-green/5 dark:bg-emerald-500/5 rounded-full blur-3xl pointer-events-none -mr-20 -mt-20"></div>
+      {/* Decorative Ambient Glows */}
+      <div className="absolute top-0 right-0 w-72 h-72 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none -mr-20 -mt-20" />
+      <div className="absolute bottom-0 left-0 w-56 h-56 bg-amber-500/10 rounded-full blur-3xl pointer-events-none -ml-16 -mb-16" />
 
       {/* Hidden Native Audio Element */}
       <audio
@@ -214,25 +250,25 @@ export const TopicAudioPlayer: React.FC<TopicAudioPlayerProps> = ({
       />
 
       {/* Header Info Bar */}
-      <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-black/5 dark:border-white/5 relative z-10">
-        <div className="flex items-center gap-2.5">
-          <div className="w-9 h-9 rounded-xl bg-brand-green/10 dark:bg-emerald-500/20 flex items-center justify-center text-brand-green dark:text-emerald-400">
+      <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-white/10 relative z-10">
+        <div className="flex items-center gap-3">
+          <div className="w-11 h-11 rounded-2xl bg-gradient-to-br from-emerald-500/25 to-amber-500/15 border border-emerald-400/30 flex items-center justify-center text-emerald-300 shadow-inner">
             <Headphones className="w-5 h-5" />
           </div>
           <div>
-            <div className="flex items-center gap-2">
-              <span className="text-xs font-bold uppercase tracking-wider text-brand-green dark:text-emerald-400">
+            <div className="flex items-center gap-2 flex-wrap">
+              <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-300">
                 Audio Story Narration
               </span>
-              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-semibold bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/20">
+              <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-amber-500/15 text-amber-300 border border-amber-400/30">
                 <Sparkles className="w-2.5 h-2.5" />
                 <span>کہانی سنیں</span>
               </span>
             </div>
-            <p className="text-xs text-text-mutedLight dark:text-text-mutedDark">
+            <p className="text-xs text-white/75 mt-0.5">
               <span>{topicTitleEn || 'Complete Storytelling Explanation'}</span>
               {topicTitleUr && (
-                <span className="font-urdu mr-1.5 text-xs text-brand-green dark:text-emerald-400 opacity-90 font-medium">
+                <span className="font-urdu mr-1.5 text-xs text-emerald-300 font-medium">
                   {' '}• {topicTitleUr}
                 </span>
               )}
@@ -240,31 +276,41 @@ export const TopicAudioPlayer: React.FC<TopicAudioPlayerProps> = ({
           </div>
         </div>
 
-        {/* Sound Wave Animation when Playing */}
-        {isPlaying && (
-          <div className="flex items-end gap-1 h-5 px-3 py-1 rounded-full bg-brand-green/10 dark:bg-emerald-500/20" title="Playing...">
-            <span className="w-1 bg-brand-green dark:bg-emerald-400 rounded-full animate-bounce [animation-delay:0ms] h-3"></span>
-            <span className="w-1 bg-brand-green dark:bg-emerald-400 rounded-full animate-bounce [animation-delay:150ms] h-5"></span>
-            <span className="w-1 bg-brand-green dark:bg-emerald-400 rounded-full animate-bounce [animation-delay:300ms] h-2"></span>
-            <span className="w-1 bg-brand-green dark:bg-emerald-400 rounded-full animate-bounce [animation-delay:450ms] h-4"></span>
-          </div>
-        )}
+        {/* Equalizer Wave Animation */}
+        <div
+          className={`flex items-end gap-1 h-7 px-3 py-1.5 rounded-full border transition-all ${
+            isPlaying
+              ? 'bg-emerald-500/15 border-emerald-400/30'
+              : 'bg-white/5 border-white/10 opacity-60'
+          }`}
+          title={isPlaying ? 'Playing...' : 'Ready to play'}
+        >
+          <span className={`w-1 rounded-full bg-emerald-400 ${isPlaying ? 'animate-bounce h-3 [animation-delay:0ms]' : 'h-1.5'}`} />
+          <span className={`w-1 rounded-full bg-amber-300 ${isPlaying ? 'animate-bounce h-4 [animation-delay:120ms]' : 'h-2.5'}`} />
+          <span className={`w-1 rounded-full bg-emerald-300 ${isPlaying ? 'animate-bounce h-2.5 [animation-delay:240ms]' : 'h-2'}`} />
+          <span className={`w-1 rounded-full bg-amber-400 ${isPlaying ? 'animate-bounce h-4 [animation-delay:360ms]' : 'h-3'}`} />
+          <span className={`w-1 rounded-full bg-emerald-400 ${isPlaying ? 'animate-bounce h-3 [animation-delay:480ms]' : 'h-1.5'}`} />
+        </div>
       </div>
 
       {/* Audio Hook Quote (if available) */}
       {scriptData?.audioHook && (
-        <div className="pt-3 pb-1" dir="rtl">
-          <p className="font-urdu text-sm sm:text-base text-text-light dark:text-text-dark font-medium leading-[2.4] opacity-90 italic">
+        <div className="pt-3.5 pb-1 relative z-10" dir="rtl">
+          <p className="font-urdu text-sm sm:text-base text-amber-100/90 font-medium leading-[2.4] italic">
             "{scriptData.audioHook}"
           </p>
         </div>
       )}
 
       {/* Main Player Controls & Timeline */}
-      <div className="pt-4 space-y-3 relative z-10">
-        {/* Scrubber Progress Bar */}
-        <div className="space-y-1">
-          <div className="relative flex items-center group">
+      <div className="pt-4 space-y-3.5 relative z-10">
+        {/* Custom Gradient Progress Bar + Scrubber */}
+        <div className="space-y-1.5">
+          <div className="relative h-2.5 w-full rounded-full bg-white/10 overflow-hidden">
+            <div
+              className="absolute inset-y-0 left-0 rounded-full bg-gradient-to-r from-emerald-400 via-teal-300 to-amber-300 transition-all duration-150"
+              style={{ width: `${progressPct}%` }}
+            />
             <input
               type="range"
               min={0}
@@ -272,34 +318,36 @@ export const TopicAudioPlayer: React.FC<TopicAudioPlayerProps> = ({
               step={0.1}
               value={currentTime}
               onChange={handleSeek}
-              className="w-full h-2 bg-black/10 dark:bg-white/10 rounded-lg appearance-none cursor-pointer accent-brand-green dark:accent-emerald-400 transition-all focus:outline-none"
+              className="absolute inset-0 w-full h-full opacity-0 cursor-pointer"
               aria-label="Audio timeline progress"
             />
           </div>
 
           {/* Time Labels */}
-          <div className="flex justify-between items-center text-[11px] font-mono text-text-mutedLight dark:text-text-mutedDark font-medium px-0.5">
+          <div className="flex justify-between items-center text-[11px] font-mono text-white/65 font-medium px-0.5">
             <span>{formatTime(currentTime)}</span>
             <span>{formatTime(duration)}</span>
           </div>
         </div>
 
-        {/* Buttons Control Row */}
-        <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
+        {/* Buttons Control Row (True Mathematical Centering via 3-Column Grid) */}
+        <div className="grid grid-cols-3 items-center gap-2 pt-1">
           {/* Left: Speed Controller */}
-          <button
-            onClick={cycleSpeed}
-            className="px-2.5 py-1.5 rounded-xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-xs font-bold text-text-light dark:text-text-dark hover:border-brand-green transition-all"
-            title="Change playback speed"
-          >
-            {playbackRate}x
-          </button>
+          <div className="justify-self-start">
+            <button
+              onClick={cycleSpeed}
+              className="px-3 py-1.5 rounded-xl border border-white/15 bg-white/5 hover:bg-white/10 text-xs font-bold text-white hover:border-emerald-400/50 transition-all"
+              title="Change playback speed"
+            >
+              {playbackRate}x
+            </button>
+          </div>
 
-          {/* Center: Rewind, Big Play/Pause, Forward */}
-          <div className="flex items-center gap-3">
+          {/* Center: Rewind, Glowing Play/Pause, Forward */}
+          <div className="justify-self-center flex items-center gap-2 sm:gap-3.5">
             <button
               onClick={handleRewind10}
-              className="p-2 rounded-full text-text-mutedLight dark:text-text-mutedDark hover:text-brand-green dark:hover:text-emerald-400 hover:bg-black/5 dark:hover:bg-white/5 transition-colors"
+              className="p-2 sm:p-2.5 rounded-full text-white/75 hover:text-emerald-300 hover:bg-white/10 transition-colors"
               title="Rewind 10 seconds"
               aria-label="Rewind 10 seconds"
             >
@@ -308,16 +356,16 @@ export const TopicAudioPlayer: React.FC<TopicAudioPlayerProps> = ({
 
             <button
               onClick={togglePlay}
-              className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-brand-green to-emerald-600 hover:from-emerald-700 hover:to-emerald-500 text-white flex items-center justify-center shadow-lg shadow-brand-green/20 hover:scale-105 active:scale-95 transition-all"
+              className="w-14 h-14 rounded-full bg-gradient-to-br from-emerald-400 via-brand-green to-teal-600 hover:brightness-110 text-white flex items-center justify-center shadow-lg shadow-emerald-500/30 ring-4 ring-emerald-400/15 hover:scale-105 active:scale-95 transition-all"
               title={isPlaying ? 'Pause' : 'Play audio story'}
               aria-label={isPlaying ? 'Pause' : 'Play'}
             >
-              {isPlaying ? <Pause className="w-5 h-5 fill-current" /> : <Play className="w-5 h-5 fill-current ml-0.5" />}
+              {isPlaying ? <Pause className="w-6 h-6 fill-current" /> : <Play className="w-6 h-6 fill-current ml-0.5" />}
             </button>
 
             <button
               onClick={handleForward10}
-              className="p-2 rounded-full text-text-mutedLight dark:text-text-mutedDark hover:text-brand-green dark:hover:text-emerald-400 hover:bg-black/5 dark:hover:bg-white/5 transition-colors"
+              className="p-2 sm:p-2.5 rounded-full text-white/75 hover:text-emerald-300 hover:bg-white/10 transition-colors"
               title="Forward 10 seconds"
               aria-label="Forward 10 seconds"
             >
@@ -326,10 +374,10 @@ export const TopicAudioPlayer: React.FC<TopicAudioPlayerProps> = ({
           </div>
 
           {/* Right: Volume & Read Script Drawer Toggle */}
-          <div className="flex items-center gap-2">
+          <div className="justify-self-end flex items-center gap-1.5 sm:gap-2">
             <button
               onClick={toggleMute}
-              className="p-2 rounded-xl text-text-mutedLight dark:text-text-mutedDark hover:text-brand-green dark:hover:text-emerald-400 hover:bg-black/5 dark:hover:bg-white/5 transition-colors"
+              className="p-2 rounded-xl text-white/75 hover:text-emerald-300 hover:bg-white/10 transition-colors"
               title={isMuted ? 'Unmute' : 'Mute'}
               aria-label="Toggle mute"
             >

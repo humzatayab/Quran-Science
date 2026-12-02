@@ -163,5 +163,65 @@
     },
     "iconName": "Cpu",
     "color": "indigo"
+  },
+  {
+    "id": "real-life",
+    "slug": "real-life",
+    "title": {
+      "en": "Real Life & Akhlaq",
+      "ur": "روزمرہ زندگی اور اخلاقیات",
+      "ar": "الحياة اليومية والأخلاق"
+    },
+    "description": {
+      "en": "Practical Islamic guidance for daily challenges, patience, gratitude, character building, and social ethics.",
+      "ur": "روزمرہ زندگی کے مسائل، صبر، شکر، اخلاقیات اور معاشرتی آداب پر قرآنی و نبوی رہنمائی۔"
+    },
+    "iconName": "HeartHandshake",
+    "color": "emerald"
+  },
+  {
+    "id": "marriage-family",
+    "slug": "marriage-family",
+    "title": {
+      "en": "Marriage & Family (Nikah)",
+      "ur": "شادی، نکاح اور عائلی زندگی",
+      "ar": "الزواج والأسرة"
+    },
+    "description": {
+      "en": "Quranic wisdom and Sunnah principles for Nikah, spouse rights, harmony, parenting, and peaceful homes.",
+      "ur": "نکاح، میاں بیوی کے حقوق، گھر کا سکون، اور اولاد کی تربیت کے قرآنی و مسنون اصول۔"
+    },
+    "iconName": "Users",
+    "color": "amber"
+  },
+  {
+    "id": "hadith-studies",
+    "slug": "hadith-studies",
+    "title": {
+      "en": "Hadith & Sunnah Studies",
+      "ur": "حدیث و سنت کا مطالعہ",
+      "ar": "دراسات الحديث والسنة"
+    },
+    "description": {
+      "en": "Deep thematic studies of authentic Sahih and Hasan Ahadith, prophetic wisdom, and practical Sunnah.",
+      "ur": "صحیح و حسن احادیثِ مبارکہ کی روشنی میں حکمتِ نبوی ﷺ اور عملی سنت کا تحقیقی مطالعہ۔"
+    },
+    "iconName": "BookOpen",
+    "color": "teal"
+  },
+  {
+    "id": "study-ilm",
+    "slug": "study-ilm",
+    "title": {
+      "en": "Study, Ilm & Growth",
+      "ur": "تعلیم، علم اور کردار سازی",
+      "ar": "العلم والتعلم والتزكية"
+    },
+    "description": {
+      "en": "Seeking knowledge (Ilm), focus, discipline, time management, and intellectual excellence in Islam.",
+      "ur": "حصولِ علم، ذہنی یکسوئی، وقت کی قدر اور تعلیمی و فکری ترقی کے اسلامی اصول۔"
+    },
+    "iconName": "GraduationCap",
+    "color": "blue"
   }
 ]

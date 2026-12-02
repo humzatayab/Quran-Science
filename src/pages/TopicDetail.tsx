@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { useParams, useNavigate, Link, useSearchParams } from 'react-router-dom';
 import {
   ArrowLeft,
@@ -8,6 +8,7 @@ import {
   BookOpen,
   FileText,
   ExternalLink,
+  ChevronLeft,
   ChevronRight,
   ShieldCheck,
   Bookmark,
@@ -16,6 +17,7 @@ import {
   Map,
   ArrowRight,
   UserCheck,
+  Layers,
 } from 'lucide-react';
 import { getTopicBySlug as getTopic, getLearningPath } from '../lib/dataLoader';
 import { AyahCard } from '../components/AyahCard';
@@ -31,11 +33,28 @@ import { TopicAudioPlayer } from '../components/TopicAudioPlayer';
 import { useBookmarks } from '../hooks/useBookmarks';
 import { APP_CONFIG } from '../config';
 
+const TOPIC_STEPS = [
+  { num: 1, title: 'Audio & Overview', subtitle: 'کہانی اور خلاصہ' },
+  { num: 2, title: 'Science & History', subtitle: 'سائنسی پس منظر' },
+  { num: 3, title: 'Quran & Hadith', subtitle: 'آیات و احادیث' },
+  { num: 4, title: 'Tafsir & Objections', subtitle: 'تفسیر اور سوالات' },
+  { num: 5, title: 'Quiz & Related', subtitle: 'کوئز اور حوالہ جات' },
+];
+
 export const TopicDetail: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
   const navigate = useNavigate();
   const { isTopicBookmarked, toggleTopicBookmark } = useBookmarks();
   const [searchParams] = useSearchParams();
+
+  const [activeStep, setActiveStep] = useState<number>(1);
+  const [viewAll, setViewAll] = useState<boolean>(false);
+
+  useEffect(() => {
+    setActiveStep(1);
+  }, [slug]);
+
+  const showStep = (stepNum: number) => viewAll || activeStep === stepNum;
 
   const currentPathId = searchParams.get('path');
   const currentPath = currentPathId ? getLearningPath(currentPathId) : undefined;
@@ -107,7 +126,20 @@ export const TopicDetail: React.FC = () => {
           <span>Back to Topics</span>
         </button>
 
-        <div className="flex items-center gap-1.5">
+        <div className="flex items-center gap-1.5 flex-wrap">
+          <button
+            type="button"
+            onClick={() => setViewAll(!viewAll)}
+            className={`h-9 inline-flex items-center gap-1.5 px-3.5 rounded-xl text-xs font-bold border transition-all ${
+              viewAll
+                ? 'bg-brand-green/15 text-brand-green dark:text-emerald-400 border-brand-green/30 shadow-xs'
+                : 'bg-surface-light dark:bg-surface-dark border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:border-brand-green/40 hover:text-text-light dark:hover:text-text-dark'
+            }`}
+          >
+            <Layers className="w-3.5 h-3.5" />
+            <span>{viewAll ? 'Step-by-Step Mode' : 'View All Layers'}</span>
+          </button>
+
           <button
             onClick={() => {
               if (topic) {
@@ -221,141 +253,254 @@ export const TopicDetail: React.FC = () => {
         </p>
       </header>
 
-      {/* Interactive Story Audio Player */}
-      <TopicAudioPlayer
-        topicId={topic.id}
-        topicTitleEn={topic.title.en}
-        topicTitleUr={topic.title.ur}
-      />
-
-      {/* Scientific Explanation Section */}
-      <section className="p-5 sm:p-7 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark space-y-5 shadow-sm">
-        <div className="flex items-center gap-2 text-brand-green dark:text-emerald-400">
-          <Compass className="w-5 h-5" />
-          <h2 className="text-base sm:text-lg font-bold text-text-light dark:text-text-dark">
-            Scientific Background &amp; Empirical Mechanism
-          </h2>
-        </div>
-
-        {/* English Explanation */}
-        <p className="text-xs sm:text-sm text-text-light dark:text-text-dark leading-relaxed font-sans">
-          {topic.scienceExplanation.en}
-        </p>
-
-        {/* Dedicated Urdu Explanation Box with generous line spacing & high legibility */}
-        {topic.scienceExplanation.ur && (
-          <div className="pt-2 space-y-3">
-            <div
-              className="p-5 sm:p-7 rounded-2xl bg-surfaceElevated-light dark:bg-surfaceElevated-dark border border-border-light dark:border-border-dark space-y-3 shadow-xs"
-              dir="rtl"
-            >
-              <div className="flex items-center justify-between gap-2 pb-2 border-b border-black/5 dark:border-white/5">
-                <div className="flex items-center gap-2 text-brand-green dark:text-emerald-400 text-xs font-bold">
-                  <span className="w-2 h-2 rounded-full bg-brand-green dark:bg-emerald-400"></span>
-                  <span>سائنسی تشریح و پس منظر (Urdu Scientific Summary)</span>
+      {/* Interactive 5-Layer Step Progress Bar */}
+      {!viewAll && (
+        <div className="flex overflow-x-auto pb-1.5 gap-2 snap-x sm:grid sm:grid-cols-5 sm:overflow-visible sm:pb-0 no-print">
+          {TOPIC_STEPS.map((s) => {
+            const isActive = activeStep === s.num;
+            const isDone = activeStep > s.num;
+            return (
+              <button
+                key={s.num}
+                type="button"
+                onClick={() => setActiveStep(s.num)}
+                className={`min-w-[138px] sm:min-w-0 shrink-0 snap-start text-left p-3 rounded-2xl border transition-all ${
+                  isActive
+                    ? 'bg-brand-green text-white border-brand-green shadow-md'
+                    : isDone
+                    ? 'bg-brand-green/10 dark:bg-emerald-500/15 border-brand-green/30 text-brand-green dark:text-emerald-400'
+                    : 'bg-surface-light dark:bg-surface-dark border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:border-brand-green/40'
+                }`}
+              >
+                <div className="text-[10px] font-mono font-bold uppercase opacity-80">
+                  Step {s.num}
                 </div>
-                <span className="text-[10px] text-text-mutedLight dark:text-text-mutedDark">
-                  تحقیق و تفصیل
-                </span>
-              </div>
+                <div className="text-xs font-bold mt-0.5 truncate">{s.title}</div>
+                <div className="font-urdu text-[11px] opacity-85 truncate" dir="rtl">
+                  {s.subtitle}
+                </div>
+              </button>
+            );
+          })}
+        </div>
+      )}
 
-              <p className="font-urdu text-sm sm:text-base text-text-light dark:text-text-dark font-medium select-text leading-[2.9] sm:leading-[3.2] py-2 overflow-visible">
-                {topic.scienceExplanation.ur}
-              </p>
-            </div>
+      {/* ================= STEP 1: AUDIO STORY & OVERVIEW ================= */}
+      {showStep(1) && (
+        <div className="space-y-6">
+          {/* Interactive Story Audio Player */}
+          <TopicAudioPlayer
+            topicId={topic.id}
+            topicTitleEn={topic.title.en}
+            topicTitleUr={topic.title.ur}
+          />
 
-            {/* Collapsed by default: Easy Explanation Dropdown with Roman Urdu, Easy Urdu & English tabs */}
+          {/* Easy Explanation Dropdown (Roman Urdu, Easy Urdu & English) */}
+          {topic.urduExplainer && (
             <UrduExplanationDropdown
               explainer={topic.urduExplainer}
               topicSlug={topic.slug}
             />
-          </div>
-        )}
-      </section>
-
-      {/* Scientific Discovery Milestones */}
-      {topic.discovery.length > 0 && (
-        <DiscoveryTimeline discoveries={topic.discovery} />
-      )}
-
-      {/* Confidence Notes & Scope Boundaries (if present) */}
-      {topic.confidenceNotes && (
-        <div className="p-4 sm:p-5 rounded-2xl border border-border-light dark:border-border-dark bg-surfaceElevated-light dark:bg-surfaceElevated-dark space-y-2 shadow-xs">
-          <div className="text-xs font-bold uppercase tracking-wider text-text-light dark:text-text-dark flex items-center gap-1.5">
-            <AlertCircle className="w-4 h-4 text-brand-gold" />
-            <span>Scope &amp; Scientific Boundaries (تحقیقی حدود و وسعت)</span>
-          </div>
-          <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark leading-relaxed">
-            {topic.confidenceNotes.en}
-          </p>
-          {topic.confidenceNotes.ur && (
-            <p className="font-urdu text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark leading-[2.6] pt-1" dir="rtl">
-              {topic.confidenceNotes.ur}
-            </p>
           )}
         </div>
       )}
 
-      {/* Relevant Quranic Ayat Cards (Hydrated from verified Tanzil database) */}
-      {topic.ayat && topic.ayat.length > 0 && (
-        <section className="space-y-4">
-          <div className="flex items-center justify-between pb-1 border-b border-border-light dark:border-border-dark">
-            <div className="flex items-center gap-2">
-              <BookOpen className="w-5 h-5 text-brand-green dark:text-emerald-400" />
+      {/* ================= STEP 2: SCIENTIFIC BACKGROUND & DISCOVERY ================= */}
+      {showStep(2) && (
+        <div className="space-y-6">
+          {/* Scientific Explanation Section */}
+          <section className="p-5 sm:p-7 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark space-y-5 shadow-sm">
+            <div className="flex items-center gap-2 text-brand-green dark:text-emerald-400">
+              <Compass className="w-5 h-5" />
               <h2 className="text-base sm:text-lg font-bold text-text-light dark:text-text-dark">
-                Ayat Related to this Topic ({topic.ayat.length})
+                Scientific Background &amp; Empirical Mechanism
               </h2>
             </div>
 
-            <span className="text-[11px] font-semibold text-brand-gold flex items-center gap-1">
-              <ShieldCheck className="w-3.5 h-3.5" />
-              <span>Tanzil.net Verified Uthmani Script</span>
-            </span>
-          </div>
+            {/* English Explanation */}
+            <p className="text-xs sm:text-sm text-text-light dark:text-text-dark leading-relaxed font-sans">
+              {topic.scienceExplanation.en}
+            </p>
 
-          <div className="space-y-5">
-            {topic.ayat.map((ayah, idx) => (
-              <AyahCard key={idx} ayah={ayah} topicTitle={topic.title.en} topicSlug={topic.slug} />
-            ))}
-          </div>
-        </section>
+            {/* Dedicated Urdu Explanation Box with generous line spacing & high legibility */}
+            {topic.scienceExplanation.ur && (
+              <div className="pt-2 space-y-3">
+                <div
+                  className="p-5 sm:p-7 rounded-2xl bg-surfaceElevated-light dark:bg-surfaceElevated-dark border border-border-light dark:border-border-dark space-y-3 shadow-xs"
+                  dir="rtl"
+                >
+                  <div className="flex items-center justify-between gap-2 pb-2 border-b border-black/5 dark:border-white/5">
+                    <div className="flex items-center gap-2 text-brand-green dark:text-emerald-400 text-xs font-bold">
+                      <span className="w-2 h-2 rounded-full bg-brand-green dark:bg-emerald-400"></span>
+                      <span>سائنسی تشریح و پس منظر (Urdu Scientific Summary)</span>
+                    </div>
+                    <span className="text-[10px] text-text-mutedLight dark:text-text-mutedDark">
+                      تحقیق و تفصیل
+                    </span>
+                  </div>
+
+                  <p className="font-urdu text-sm sm:text-base text-text-light dark:text-text-dark font-medium select-text leading-[2.9] sm:leading-[3.2] py-2 overflow-visible">
+                    {topic.scienceExplanation.ur}
+                  </p>
+                </div>
+              </div>
+            )}
+          </section>
+
+          {/* Scientific Discovery Milestones */}
+          {topic.discovery.length > 0 && (
+            <DiscoveryTimeline discoveries={topic.discovery} />
+          )}
+
+          {/* Confidence Notes & Scope Boundaries (if present) */}
+          {topic.confidenceNotes && (
+            <div className="p-4 sm:p-5 rounded-2xl border border-border-light dark:border-border-dark bg-surfaceElevated-light dark:bg-surfaceElevated-dark space-y-2 shadow-xs">
+              <div className="text-xs font-bold uppercase tracking-wider text-text-light dark:text-text-dark flex items-center gap-1.5">
+                <AlertCircle className="w-4 h-4 text-brand-gold" />
+                <span>Scope &amp; Scientific Boundaries (تحقیقی حدود و وسعت)</span>
+              </div>
+              <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark leading-relaxed">
+                {topic.confidenceNotes.en}
+              </p>
+              {topic.confidenceNotes.ur && (
+                <p className="font-urdu text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark leading-[2.6] pt-1" dir="rtl">
+                  {topic.confidenceNotes.ur}
+                </p>
+              )}
+            </div>
+          )}
+        </div>
       )}
 
-      {/* Relevant Authentic Hadiths */}
-      {topic.hadith.length > 0 && (
-        <section className="space-y-4">
-          <div className="flex items-center justify-between pb-1 border-b border-border-light dark:border-border-dark">
-            <h2 className="text-base sm:text-lg font-bold text-text-light dark:text-text-dark flex items-center gap-2">
-              <BookOpen className="w-5 h-5 text-brand-gold" />
-              <span>Authentic Hadith References ({topic.hadith.length})</span>
-            </h2>
-            <span className="text-[11px] font-semibold text-text-mutedLight dark:text-text-mutedDark">
-              Sahih / Hasan Only
-            </span>
-          </div>
+      {/* ================= STEP 3: QURANIC AYAT & AUTHENTIC HADITH ================= */}
+      {showStep(3) && (
+        <div className="space-y-6">
+          {/* Relevant Quranic Ayat Cards (Hydrated from verified Tanzil database) */}
+          {topic.ayat && topic.ayat.length > 0 && (
+            <section className="space-y-4">
+              <div className="flex items-center justify-between pb-1 border-b border-border-light dark:border-border-dark">
+                <div className="flex items-center gap-2">
+                  <BookOpen className="w-5 h-5 text-brand-green dark:text-emerald-400" />
+                  <h2 className="text-base sm:text-lg font-bold text-text-light dark:text-text-dark">
+                    Ayat Related to this Topic ({topic.ayat.length})
+                  </h2>
+                </div>
 
-          <div className="space-y-4">
-            {topic.hadith.map((h, idx) => (
-              <HadithCard key={idx} hadith={h} />
-            ))}
-          </div>
-        </section>
+                <span className="text-[11px] font-semibold text-brand-gold flex items-center gap-1">
+                  <ShieldCheck className="w-3.5 h-3.5" />
+                  <span>Tanzil.net Verified Uthmani Script</span>
+                </span>
+              </div>
+
+              <div className="space-y-5">
+                {topic.ayat.map((ayah, idx) => (
+                  <AyahCard key={idx} ayah={ayah} topicTitle={topic.title.en} topicSlug={topic.slug} />
+                ))}
+              </div>
+            </section>
+          )}
+
+          {/* Relevant Authentic Hadiths */}
+          {topic.hadith.length > 0 && (
+            <section className="space-y-4">
+              <div className="flex items-center justify-between pb-1 border-b border-border-light dark:border-border-dark">
+                <h2 className="text-base sm:text-lg font-bold text-text-light dark:text-text-dark flex items-center gap-2">
+                  <BookOpen className="w-5 h-5 text-brand-gold" />
+                  <span>Authentic Hadith References ({topic.hadith.length})</span>
+                </h2>
+                <span className="text-[11px] font-semibold text-text-mutedLight dark:text-text-mutedDark">
+                  Sahih / Hasan Only
+                </span>
+              </div>
+
+              <div className="space-y-4">
+                {topic.hadith.map((h, idx) => (
+                  <HadithCard key={idx} hadith={h} />
+                ))}
+              </div>
+            </section>
+          )}
+        </div>
       )}
 
-      {/* Classical Tafsir Exegesis Snippets */}
-      {topic.tafsirSnippets && topic.tafsirSnippets.length > 0 && (
-        <TafsirSnippets snippets={topic.tafsirSnippets} />
+      {/* ================= STEP 4: TAFSIR, OBJECTIONS & CITATIONS ================= */}
+      {showStep(4) && (
+        <div className="space-y-6">
+          {/* Classical Tafsir Exegesis Snippets */}
+          {topic.tafsirSnippets && topic.tafsirSnippets.length > 0 && (
+            <TafsirSnippets snippets={topic.tafsirSnippets} />
+          )}
+
+          {/* Scholarly Exegetical Note */}
+          {topic.scholarlyNote && (
+            <ScholarlyNote note={topic.scholarlyNote} strength={topic.interpretationStrength} />
+          )}
+
+          {/* Counter-Arguments & Scholarly Objections Accordion */}
+          {topic.objections && topic.objections.length > 0 && (
+            <ObjectionsAccordion objections={topic.objections} />
+          )}
+
+          {/* Scientific Literature Citations */}
+          <section className="p-5 sm:p-6 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark space-y-3 shadow-sm">
+            <h3 className="text-sm font-bold text-text-light dark:text-text-dark flex items-center gap-2">
+              <FileText className="w-4 h-4 text-brand-green" />
+              <span>Scientific Citations &amp; Academic Documentation</span>
+            </h3>
+
+            <ul className="space-y-2 text-xs">
+              {topic.discovery.map((disc, idx) => (
+                <li
+                  key={idx}
+                  className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 pb-2 border-b border-border-light dark:border-border-dark last:border-b-0 last:pb-0"
+                >
+                  <div>
+                    <span className="font-semibold text-text-light dark:text-text-dark">
+                      • {disc.scientist} ({disc.year}):
+                    </span>{' '}
+                    <span className="text-text-mutedLight dark:text-text-mutedDark italic">
+                      {disc.sourceTitle}
+                    </span>
+                  </div>
+                  {disc.sourceUrl && (
+                    <a
+                      href={disc.sourceUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-brand-green dark:text-emerald-400 hover:underline flex items-center gap-1 text-[11px] shrink-0"
+                    >
+                      <span>DOI/Link</span>
+                      <ExternalLink className="w-3 h-3" />
+                    </a>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </section>
+
+          {/* Scholarly Reviewer Verification */}
+          {topic.reviewedBy && (
+            <section className="p-4 sm:p-5 rounded-xl border border-emerald-500/30 bg-emerald-500/5 flex items-center gap-3">
+              <div className="w-9 h-9 rounded-full bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
+                <UserCheck className="w-5 h-5" />
+              </div>
+              <div className="text-xs space-y-0.5">
+                <div className="font-bold text-text-light dark:text-text-dark flex items-center gap-1.5">
+                  <span>Academic Peer Review:</span>
+                  <span className="text-emerald-600 dark:text-emerald-400">{topic.reviewedBy.name}</span>
+                </div>
+                <p className="text-text-mutedLight dark:text-text-mutedDark text-[11px]">
+                  {topic.reviewedBy.credential} • Verified {topic.reviewedBy.date}
+                </p>
+              </div>
+            </section>
+          )}
+        </div>
       )}
 
-      {/* Scholarly Exegetical Note */}
-      {topic.scholarlyNote && (
-        <ScholarlyNote note={topic.scholarlyNote} strength={topic.interpretationStrength} />
-      )}
-
-      {/* Counter-Arguments & Scholarly Objections Accordion */}
-      {topic.objections && topic.objections.length > 0 && (
-        <ObjectionsAccordion objections={topic.objections} />
-      )}
+      {/* ================= STEP 5: QUIZ, LEARNING PATH & RELATED ================= */}
+      {showStep(5) && (
+        <div className="space-y-6">
 
       {/* Interactive Quiz Mode CTA */}
       {topic.quiz && topic.quiz.length > 0 && (
@@ -382,61 +527,6 @@ export const TopicDetail: React.FC = () => {
               <span>Start Quiz</span>
               <ChevronRight className="w-4 h-4" />
             </Link>
-          </div>
-        </section>
-      )}
-
-      {/* Scientific Literature Citations (Stored as text for 100% offline access) */}
-      <section className="p-5 sm:p-6 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark space-y-3 shadow-sm">
-        <h3 className="text-sm font-bold text-text-light dark:text-text-dark flex items-center gap-2">
-          <FileText className="w-4 h-4 text-brand-green" />
-          <span>Scientific Citations &amp; Academic Documentation</span>
-        </h3>
-
-        <ul className="space-y-2 text-xs">
-          {topic.discovery.map((disc, idx) => (
-            <li
-              key={idx}
-              className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 pb-2 border-b border-border-light dark:border-border-dark last:border-b-0 last:pb-0"
-            >
-              <div>
-                <span className="font-semibold text-text-light dark:text-text-dark">
-                  • {disc.scientist} ({disc.year}):
-                </span>{' '}
-                <span className="text-text-mutedLight dark:text-text-mutedDark italic">
-                  {disc.sourceTitle}
-                </span>
-              </div>
-              {disc.sourceUrl && (
-                <a
-                  href={disc.sourceUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-brand-green dark:text-emerald-400 hover:underline flex items-center gap-1 text-[11px] shrink-0"
-                >
-                  <span>DOI/Link</span>
-                  <ExternalLink className="w-3 h-3" />
-                </a>
-              )}
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      {/* Scholarly Reviewer Verification (Shown only if present) */}
-      {topic.reviewedBy && (
-        <section className="p-4 sm:p-5 rounded-xl border border-emerald-500/30 bg-emerald-500/5 flex items-center gap-3">
-          <div className="w-9 h-9 rounded-full bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
-            <UserCheck className="w-5 h-5" />
-          </div>
-          <div className="text-xs space-y-0.5">
-            <div className="font-bold text-text-light dark:text-text-dark flex items-center gap-1.5">
-              <span>Academic Peer Review:</span>
-              <span className="text-emerald-600 dark:text-emerald-400">{topic.reviewedBy.name}</span>
-            </div>
-            <p className="text-text-mutedLight dark:text-text-mutedDark text-[11px]">
-              {topic.reviewedBy.credential} • Verified {topic.reviewedBy.date}
-            </p>
           </div>
         </section>
       )}
@@ -537,6 +627,37 @@ export const TopicDetail: React.FC = () => {
             })}
           </div>
         </section>
+      )}
+        </div>
+      )}
+
+      {/* Step-by-Step Bottom Prev / Next Controls */}
+      {!viewAll && (
+        <div className="flex items-center justify-between gap-3 pt-4 border-t border-border-light dark:border-border-dark no-print">
+          <button
+            type="button"
+            disabled={activeStep === 1}
+            onClick={() => setActiveStep((s) => Math.max(1, s - 1))}
+            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-xs font-bold text-text-light dark:text-text-dark disabled:opacity-40 hover:border-brand-green transition-all"
+          >
+            <ChevronLeft className="w-4 h-4" />
+            <span>Previous Step</span>
+          </button>
+
+          <span className="text-xs font-mono text-text-mutedLight dark:text-text-mutedDark">
+            Layer {activeStep} / {TOPIC_STEPS.length}
+          </span>
+
+          <button
+            type="button"
+            disabled={activeStep === TOPIC_STEPS.length}
+            onClick={() => setActiveStep((s) => Math.min(TOPIC_STEPS.length, s + 1))}
+            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-green text-white text-xs font-bold disabled:opacity-40 hover:bg-brand-greenHover transition-all shadow-sm"
+          >
+            <span>Next Step</span>
+            <ChevronRight className="w-4 h-4" />
+          </button>
+        </div>
       )}
     </article>
   );

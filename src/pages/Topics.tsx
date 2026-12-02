@@ -5,18 +5,52 @@ import { TopicCard } from '../components/TopicCard';
 import { PageHeroBanner } from '../components/PageHeroBanner';
 import { useSettings } from '../hooks/useSettings';
 
+const TOPIC_PILLARS: Array<{
+  id: string;
+  label: string;
+  labelUr: string;
+  categories: string[] | null;
+}> = [
+  { id: 'all', label: 'All Topics', labelUr: 'تمام موضوعات', categories: null },
+  {
+    id: 'science',
+    label: 'Science & Cosmos',
+    labelUr: 'سائنس اور کائنات',
+    categories: ['physics', 'astronomy', 'biology', 'earth-science', 'medicine', 'oceanography', 'environment', 'math-time', 'technology'],
+  },
+  {
+    id: 'history-health',
+    label: 'History & Health',
+    labelUr: 'تاریخ اور صحت',
+    categories: ['history', 'health-lifestyle'],
+  },
+  { id: 'real-life', label: 'Real Life & Akhlaq', labelUr: 'روزمرہ زندگی', categories: ['real-life'] },
+  { id: 'marriage-family', label: 'Marriage & Family', labelUr: 'شادی اور خاندان', categories: ['marriage-family'] },
+  { id: 'hadith-studies', label: 'Hadith Studies', labelUr: 'احادیث کا مطالعہ', categories: ['hadith-studies'] },
+  { id: 'study-ilm', label: 'Study & Ilm', labelUr: 'تعلیم اور علم', categories: ['study-ilm'] },
+];
+
 export const Topics: React.FC = () => {
   const { language } = useSettings();
+  const [selectedPillar, setSelectedPillar] = useState<string>('all');
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
   const [filterStrength, setFilterStrength] = useState<string>('all');
 
   const categories = getCategories();
   const allTopics = getAllTopics();
 
+  const activePillarDef = TOPIC_PILLARS.find((p) => p.id === selectedPillar) || TOPIC_PILLARS[0];
+
+  const visibleCategories = activePillarDef.categories
+    ? categories.filter((c) => activePillarDef.categories!.includes(c.id))
+    : categories;
+
   const filteredTopics = allTopics.filter((t) => {
+    const matchesPillar =
+      !activePillarDef.categories || activePillarDef.categories.includes(t.category);
     const matchesCat = selectedCategory === 'all' || t.category === selectedCategory;
     const matchesStrength = filterStrength === 'all' || t.interpretationStrength === filterStrength;
-    return matchesCat && matchesStrength;
+    return matchesPillar && matchesCat && matchesStrength;
   });
 
   const title =
@@ -62,37 +96,66 @@ export const Topics: React.FC = () => {
           </span>
         </div>
 
-        {/* Category Chips with Clean Multiline Wrapping (No Horizontal Scrollbar) */}
-        <div className="flex flex-wrap items-center gap-2 pt-1">
-          <button
-            onClick={() => setSelectedCategory('all')}
-            className={`px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${
-              selectedCategory === 'all'
-                ? 'bg-brand-green text-white shadow-sm font-bold'
-                : 'bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:text-text-light'
-            }`}
-          >
-            All Domains ({allTopics.length})
-          </button>
-
-          {categories.map((c) => {
-            const count = allTopics.filter((t) => t.category === c.id).length;
-            const active = selectedCategory === c.id;
+        {/* Main Pillar Tabs */}
+        <div className="flex flex-wrap items-center gap-2">
+          {TOPIC_PILLARS.map((pillar) => {
+            const count = pillar.categories
+              ? allTopics.filter((t) => pillar.categories!.includes(t.category)).length
+              : allTopics.length;
+            const active = selectedPillar === pillar.id;
             return (
               <button
-                key={c.id}
-                onClick={() => setSelectedCategory(c.id)}
-                className={`px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${
+                key={pillar.id}
+                onClick={() => {
+                  setSelectedPillar(pillar.id);
+                  setSelectedCategory('all');
+                }}
+                className={`px-3.5 py-2 rounded-xl text-xs font-bold whitespace-nowrap transition-all border ${
                   active
-                    ? 'bg-brand-green text-white shadow-sm font-bold'
-                    : 'bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:text-text-light'
+                    ? 'bg-brand-green text-white border-brand-green shadow-sm'
+                    : 'bg-surface-light dark:bg-surface-dark border-border-light dark:border-border-dark text-text-light dark:text-text-dark hover:border-brand-green/50'
                 }`}
               >
-                {c.title.en} ({count})
+                {language === 'ur' ? pillar.labelUr : pillar.label}{' '}
+                <span className="opacity-75 font-mono">({count})</span>
               </button>
             );
           })}
         </div>
+
+        {/* Sub-Domain Chips (shown when multiple sub-domains exist in selected pillar) */}
+        {visibleCategories.length > 1 && (
+          <div className="flex flex-wrap items-center gap-2 pt-1">
+            <button
+              onClick={() => setSelectedCategory('all')}
+              className={`px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${
+                selectedCategory === 'all'
+                  ? 'bg-brand-green/15 text-brand-green dark:text-emerald-400 border border-brand-green/30 font-bold'
+                  : 'bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:text-text-light'
+              }`}
+            >
+              All in {activePillarDef.label}
+            </button>
+
+            {visibleCategories.map((c) => {
+              const count = allTopics.filter((t) => t.category === c.id).length;
+              const active = selectedCategory === c.id;
+              return (
+                <button
+                  key={c.id}
+                  onClick={() => setSelectedCategory(c.id)}
+                  className={`px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${
+                    active
+                      ? 'bg-brand-green text-white shadow-sm font-bold'
+                      : 'bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:text-text-light'
+                  }`}
+                >
+                  {c.title.en} ({count})
+                </button>
+              );
+            })}
+          </div>
+        )}
 
         {/* Strength Filter Pills */}
         <div className="flex flex-wrap items-center gap-2 pt-1">
@@ -115,9 +178,9 @@ export const Topics: React.FC = () => {
         </div>
       </div>
 
-      {/* Responsive Topic Cards Grid */}
+      {/* Responsive Topic Cards Grid (3 Cards Per Row on Desktop) */}
       {filteredTopics.length > 0 ? (
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
           {filteredTopics.map((topic) => (
             <TopicCard key={topic.id} topic={topic} />
           ))}

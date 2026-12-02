@@ -9,7 +9,11 @@ export type CategoryId =
   | 'environment'
   | 'health-lifestyle'
   | 'math-time'
-  | 'technology';
+  | 'technology'
+  | 'real-life'
+  | 'marriage-family'
+  | 'hadith-studies'
+  | 'study-ilm';
 
 export type EvidenceType =
   | 'scientific'

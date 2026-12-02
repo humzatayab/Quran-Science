@@ -10,6 +10,10 @@ export const CATEGORY_IMAGE_MAP: Record<string, string> = {
   history: '/images/categories/history-archaeology.png',
   'math-time': '/images/categories/math-time-balance.png',
   technology: '/images/categories/math-time-balance.png',
+  'real-life': '/images/categories/health-lifestyle.png',
+  'marriage-family': '/images/categories/nature-creation.png',
+  'hadith-studies': '/images/characters/open-quran-glow.png',
+  'study-ilm': '/images/characters/muslim-scholar-student.png',
 };
 
 export function getCategoryImage(categoryId: string): string {
