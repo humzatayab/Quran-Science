@@ -97,9 +97,11 @@ function drawInstagramLogo(
 }
 
 const imageCache: Record<string, HTMLImageElement> = {};
+const pendingImageLoads: Record<string, Promise<HTMLImageElement | null>> = {};
 
 /**
  * Loads an image from a URL and caches it in memory for instant canvas re-renders.
+ * Includes a 1500ms timeout so slow networks never stall card rendering.
  */
 export function loadCanvasImage(src: string): Promise<HTMLImageElement | null> {
   if (typeof window === 'undefined' || typeof Image === 'undefined') {
@@ -108,19 +110,36 @@ export function loadCanvasImage(src: string): Promise<HTMLImageElement | null> {
   if (imageCache[src]) {
     return Promise.resolve(imageCache[src]);
   }
+  if (src in pendingImageLoads) {
+    return pendingImageLoads[src];
+  }
 
-  return new Promise((resolve) => {
+  const promise = new Promise<HTMLImageElement | null>((resolve) => {
+    let settled = false;
+    const finish = (result: HTMLImageElement | null) => {
+      if (settled) return;
+      settled = true;
+      delete pendingImageLoads[src];
+      resolve(result);
+    };
+
+    const timer = setTimeout(() => finish(null), 1500);
     const img = new Image();
     img.crossOrigin = 'anonymous';
     img.onload = () => {
+      clearTimeout(timer);
       imageCache[src] = img;
-      resolve(img);
+      finish(img);
     };
     img.onerror = () => {
-      resolve(null);
+      clearTimeout(timer);
+      finish(null);
     };
     img.src = src;
   });
+
+  pendingImageLoads[src] = promise;
+  return promise;
 }
 
 /**
@@ -324,10 +343,13 @@ export async function renderAyahCardCanvas(
     transLang = 'en',
   } = options;
 
-  // Wait for all local fonts to be ready
+  // Wait briefly for local fonts (capped at 500ms so slow font fetches never block card rendering)
   if (typeof document !== 'undefined' && document.fonts) {
     try {
-      await document.fonts.ready;
+      await Promise.race([
+        document.fonts.ready,
+        new Promise<void>((resolve) => setTimeout(resolve, 500)),
+      ]);
     } catch {
       // Continue even if font ready throws in test environments
     }

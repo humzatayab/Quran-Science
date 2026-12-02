@@ -8,6 +8,7 @@ import {
   renderAyahCardCanvas,
   downloadCanvasPNG,
   shareCanvasImage,
+  loadCanvasImage,
 } from '../lib/shareCard';
 
 interface ShareCardModalProps {
@@ -31,10 +32,26 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
   const [transLang, setTransLang] = useState<TranslationLang>('en');
   const [shared, setShared] = useState(false);
   const [isRendering, setIsRendering] = useState(false);
+  const renderIdRef = useRef(0);
+
+  // Preload both card logos when modal opens so theme switching is instant
+  useEffect(() => {
+    if (isOpen) {
+      loadCanvasImage('/Logo/card-logo-dark-trimmed.png');
+      loadCanvasImage('/Logo/card-logo-light-trimmed.png');
+    }
+  }, [isOpen]);
 
   const drawCard = useCallback(async () => {
     if (!canvasRef.current) return;
-    setIsRendering(true);
+    const currentId = ++renderIdRef.current;
+    // Only show "Rendering card..." if rendering takes >180ms (prevents flash on instant renders)
+    const indicatorTimer = setTimeout(() => {
+      if (renderIdRef.current === currentId) {
+        setIsRendering(true);
+      }
+    }, 180);
+
     try {
       await renderAyahCardCanvas(canvasRef.current, {
         ayah,
@@ -45,16 +62,18 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
         transLang,
       });
     } finally {
-      setIsRendering(false);
+      clearTimeout(indicatorTimer);
+      if (renderIdRef.current === currentId) {
+        setIsRendering(false);
+      }
     }
   }, [ayah, topicTitle, annotationTitle, cardTheme, aspectRatio, transLang]);
 
   useEffect(() => {
     if (isOpen) {
-      // Small timeout to allow canvas mount
       const t = setTimeout(() => {
         drawCard();
-      }, 50);
+      }, 10);
       return () => clearTimeout(t);
     }
   }, [isOpen, drawCard]);
