@@ -16,8 +16,8 @@ graph TD
     subgraph UI_Layer [Presentation & Interaction Layer]
         Router[HashRouter & Deep Linking]
         App --> Router
-        Router --> Pages[Pages: Home, Topics, QuranBrowser, Search, Duas, Explore, Paths, Bookmarks]
-        Pages --> Components[Components: AyahCard, AyahFolderModal, QuickJump, ShareCardModal, Badges]
+        Router --> Pages[Pages: Home, Topics, QuranBrowser, Search, Duas, Ikhtilaf, Roadmap, Explore, Paths, Bookmarks]
+        Pages --> Components[Components: AyahCard, AyahFolderModal, QuickJump, ShareCardModal, PageHeroBanner, ExploreMegaMenu]
     end
 
     subgraph State_Layer [Reactive State Layer]
@@ -65,6 +65,7 @@ aafaq/
 ├── public/
 │   ├── favicon.svg              # Minimal star/horizon logo
 │   ├── og-image.png             # Social sharing preview
+│   ├── images/                  # 74 compressed PNG artworks (banners, topics, duas, ikhtilaf, shortcuts)
 │   ├── fonts/                   # Bundled WOFF2 fonts
 │   │   ├── uthmanic-hafs.woff2  # Official Quran.com King Fahd Complex font
 │   │   ├── indopak-quran.woff2  # IndoPak Quran font

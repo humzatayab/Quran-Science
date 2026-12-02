@@ -22,6 +22,10 @@ This document outlines the theological, editorial, and scientific standards gove
   - *"Thematic and linguistic resonance with empirical observation..."*
 * **Dynamic Science vs. Eternal Revelation**: Science is an evolving, provisional empirical endeavor based on observation and revision; the Quran is divine, eternal guidance. Scientific theories may change, and the Quran must never be forced into transient scientific models.
 
+### 1.3 Ikhtilafi Masail & Tahqeeq Editorial Adab
+* **Respectful Multi-School Representation**: Every juristic issue (`src/data/ikhtilafTopics.ts`) presents both sides' arguments fairly without sectarian mockery or bias, honoring all four classical Sunni schools (*Hanafi, Shafi'i, Maliki, Hanbali*) and Ahl-e-Hadith scholarship.
+* **5-Step Structure**: (1) Definition & Who Practices It, (2) Arguments From Both Sides, (3) Verified Scholar Clips, (4) Quran & Sahih Hadith Evidence, (5) Balanced Conclusion & Classical/Modern Scholar Quotes.
+
 ---
 
 ## 2. Scientific Classification Standards

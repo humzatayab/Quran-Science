@@ -1,7 +1,21 @@
-# Aafaq (آفاق) — Quran & Science at a glance
+<div align="center">
+
+![Aafaq — Quran & Science Banner](public/images/banners/home-hero-banner.png)
+
+# Aafaq (آفاق) — Quran & Science at a Glance
 ### قرآنی آیات اور جدید سائنسی حقائق کا مستند اور تفصیلی مرجع
 
-An educational, 100% offline-first web application mapping modern scientific concepts (gravity, cosmic expansion, Big Bang singularity, embryology, water cycle, ocean barriers, isostatic mountain roots, honeybee navigation, etc.) to verified Quranic verses (*ayat*) and authentic Hadiths (*sunnah*).
+[![Offline First](https://img.shields.io/badge/Offline--First-100%25-1F5C4D?style=for-the-badge)](https://aafaq-qs.vercel.app)
+[![Quran Ayat](https://img.shields.io/badge/Verified%20Ayat-6%2C236-B8964B?style=for-the-badge)](https://aafaq-qs.vercel.app/#/quran)
+[![Science Topics](https://img.shields.io/badge/Science%20Studies-28-1F5C4D?style=for-the-badge)](https://aafaq-qs.vercel.app/#/topics)
+[![Authentic Duas](https://img.shields.io/badge/Masnoon%20Duas-54-B8964B?style=for-the-badge)](https://aafaq-qs.vercel.app/#/duas)
+[![Android APK](https://img.shields.io/badge/Android%20APK-v3.0.0-1F5C4D?style=for-the-badge&logo=android)](https://github.com/humzatayab/Quran-Science/releases/latest/download/aafaq.apk)
+
+**🌐 Live Web App:** [aafaq-qs.vercel.app](https://aafaq-qs.vercel.app) &nbsp;•&nbsp; **📱 Download Android APK:** [Aafaq v3.0.0](https://github.com/humzatayab/Quran-Science/releases/latest/download/aafaq.apk)
+
+</div>
+
+An educational, **100% offline-first** web and Android application mapping modern scientific concepts (gravity, cosmic expansion, Big Bang singularity, embryology, water cycle, ocean barriers, isostatic mountain roots, honeybee navigation, etc.) to verified Quranic verses (*ayat*) and authentic Hadiths (*sunnah*).
 
 Inspired by the noble verse:
 > **سَنُرِيهِمْ ءَايَٰتِنَا فِى ٱلْءَافَاقِ وَفِىٓ أَنفُسِهِمْ حَتَّىٰ يَتَبَيَّنَ لَهُمْ أَنَّهُ ٱلْحَقُّ**  
@@ -59,6 +73,18 @@ Inspired by the noble verse:
   * Lossless PNG download and native Web Share API integration.
 * **Offline Fuzzy Search**: Instant multilingual search across English, Urdu, Arabic, surah:ayah citations (`51:47`), and scientists (powered by Fuse.js).
 * **Cross-Referenced Quran Browser**: Explore all 114 Surahs offline with interactive links back to scientific studies.
+* **Curved Hero, 3D Clay Shortcut Dock & Daily Rotating Digest (`/`)**:
+  * Full-width animated curved Hero Banner with instant `Ctrl + K` search.
+  * **9 3D Clay Circular Quick-Access Medallions** mirroring all Explore Mega Menu hubs (`Science Topics`, `Noble Quran`, `Masnoon Duas`, `Ikhtilafi Masail`, `Learning Paths`, `Deen Roadmap`, `Surah Badges`, `Verse Search`, `Bookmarks`).
+  * **Aaj Ka Paigham • Daily Digest**: Automatically rotates **Topic of the Day**, **Ayah of the Day**, and **Dua of the Day** every 24 hours based on the user's local calendar date.
+* **Ikhtilafi Masail & Tahqeeq (`/ikhtilaf` & `/ikhtilaf/:slug`)**:
+  * Evidence-based, respectful **5-step analysis** of juristic differences within the Ummah (Rafa-ul-Yadain, Ameen bil-Jahr, Qiraat Khalaf al-Imam, Taraweeh, Witr, and more) in Roman Urdu, Urdu, and English with Quran/Sahih Hadith proofs, scholar quotes, and audio summaries.
+* **Deen Learning Roadmap (`/roadmap`)**:
+  * Clear 5-stage guided path for newcomers to learn Deen step-by-step on Aafaq, alongside Mission & Vision statements.
+* **74 Optimized Offline Illustrations (`public/images/`)**:
+  * Custom atmospheric artwork for Hero Banners, 28 Science Topics, 11 Domains, 7 Dua Categories, 12+ Ikhtilaf studies, and 9 3D Clay Shortcut medallions — compressed by **90%** (`130.18 MB → 13.51 MB`) for instant loading.
+* **Native Android Companion App (`aafaq-mobile/` — v3.0.0)**:
+  * Full-featured Expo / React Native offline Android app with Prayer Times & Azan notifications, Quran Browser, Daily Digest, Duas, Ikhtilafi Masail, Roadmap, and Share Cards.
 * **PWA & Standalone App**: Workbox service worker precaching, install prompts, and offline badge.
 
 ---
@@ -105,6 +131,14 @@ aafaq/
 ├── public/
 │   ├── favicon.svg
 │   ├── logo.svg
+│   ├── images/              # 74 compressed offline PNG illustrations (90% optimized)
+│   │   ├── banners/         # Full-width page hero banners
+│   │   ├── categories/      # Domain artwork headers
+│   │   ├── characters/      # Atmospheric spot-art illustrations
+│   │   ├── duas/            # 7 Dua category artworks
+│   │   ├── ikhtilaf/        # Ikhtilafi Masail study artworks
+│   │   ├── shortcuts/       # 9 3D clay circular dock icons
+│   │   └── topics/          # 28 Science Topic illustrations
 │   ├── fonts/               # 100% offline bundled WOFF2 fonts
 │   │   ├── uthmanic-hafs.woff2        # Official Quran.com King Fahd Hafs font
 │   │   ├── indopak-quran.woff2        # IndoPak Nastaleeq Quran font
@@ -159,9 +193,13 @@ aafaq/
 │       ├── QuranBrowser.tsx  # 114 Surahs catalog, reader & Last Read resume
 │       ├── QuranSearchResults.tsx
 │       ├── Bookmarks.tsx     # Folders management & saved items
+│       ├── Ikhtilaf.tsx      # Ikhtilafi Masail catalog
+│       ├── IkhtilafDetail.tsx # 5-step juristic study & proofs
+│       ├── Roadmap.tsx       # 5-stage Deen learning roadmap, Mission & Vision
 │       ├── Methodology.tsx
 │       ├── About.tsx
 │       └── Settings.tsx
+└── aafaq-mobile/             # Expo / React Native offline Android app (v3.0.0)
 ```
 
 ---

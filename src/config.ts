@@ -23,10 +23,10 @@ export const APP_CONFIG = {
   feedbackEmail: 'feedback@aafaq-app.org',
   instagramUrl: 'https://www.instagram.com/aafaq.app/',
   instagramHandle: '@aafaq.app',
-  version: '2.0.0',
+  version: '3.0.0',
   license: 'MIT',
   githubUrl: 'https://github.com/humzatayab/Quran-Science',
-  apkDownloadUrl: 'https://expo.dev/artifacts/eas/Gv7qp6-Hq2fPazdYxepJadGHICoZjz_KXtlU_WN7eCo.apk',
+  apkDownloadUrl: 'https://github.com/humzatayab/Quran-Science/releases/latest/download/aafaq.apk',
   apkReleaseUrl: 'https://github.com/humzatayab/Quran-Science/releases',
 };
 

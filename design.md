@@ -6,6 +6,12 @@ This document specifies the visual identity, typography rules, color tokens, lay
 
 ## 1. Brand Identity & Design Principles
 
+### Visual Media, Hero Banners & 3D Clay Shortcut Dock
+* **Curved Full-Width Hero (`Home.tsx`)**: Edge-to-edge atmospheric hero (`home-hero-banner.png`) with slow Ken Burns motion, subtle dark gradient scrim, floating light motes, and an organic curved SVG divider.
+* **3D Clay Circular Dock**: 9 frosted-glass circular medallions (`public/images/shortcuts/*.png`, `256px` optimized) mirroring all Explore Mega Menu hubs.
+* **Reusable `PageHeroBanner`**: Consistent full-width banner header across Topics, Quran Browser, Learning Paths, Duas, Ikhtilaf, Roadmap, and Category pages.
+* **Image Optimization Standard**: All web PNGs in `public/images/` are quantized and resized via `scripts/optimize-web-images.mjs` (~90% smaller) for instant loading.
+
 ### Brand Philosophy
 Aafaq bridges divine scripture and empirical observation. The design balances classical Islamic dignity with modern, distraction-free digital design.
 

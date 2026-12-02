@@ -52,9 +52,13 @@ This document is the authoritative instruction manual for any AI coding agent (C
 |---|---|---|
 | **Scripture Datasets** | `src/data/quran/` | `quran-arabic.json` (Tanzil), `quran-en.json`, `quran-ur.json`, `surahs.json` |
 | **Scientific Topics** | `src/data/topics/` | 28 Topic definitions + `index.json` |
-| **Authentic Duas** | `src/data/duas/` | 54 Authentic Islamic supplications with Hadith citations & hikmat |
+| **Authentic Duas** | `src/data/duas.json` | 54 Authentic Islamic supplications with Hadith citations & hikmat |
+| **Ikhtilafi Masail** | `src/data/ikhtilafTopics.ts` | 5-step evidence-based juristic studies in Roman Urdu, Urdu & English |
 | **Thematic Annotations**| `src/data/annotations/` | 11 Annotation files (Prophets, Events, Duas, Sajdah, Laws, etc.) + `index.json` |
 | **Learning Paths** | `src/data/paths/` | 7 Curated tracks (Cosmos, Human Body, Earth/Oceans, Nature, etc.) + `index.json` |
+| **Compressed Visuals** | `public/images/` | 74 compressed PNGs (banners, topics, duas, ikhtilaf, categories, 3D clay shortcuts) |
+| **Image Optimizer** | `scripts/optimize-web-images.mjs` | Compresses all web PNGs via Sharp (90% size reduction) |
+| **Mobile Companion** | `aafaq-mobile/` | Expo / React Native offline Android app (`v3.0.0`, EAS Cloud APK) |
 | **Data Hydrator** | `src/lib/dataLoader.ts` | Pure functions hydrating topics, ayat, and authentic duas from disk |
 | **Unified Link Index** | `src/lib/linkIndex.ts` | Multi-type indexing connecting surahs/ayat to all annotations |
 | **Reference Parser** | `src/lib/parseReference.ts` | Universal reference parser (`12:56`, `۱۲:۵۶`, `yusuf 56`, etc.) |
