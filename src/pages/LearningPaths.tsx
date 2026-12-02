@@ -12,12 +12,15 @@ import {
   Landmark,
   HeartPulse,
   Scale,
+  History,
+  Sparkles,
 } from 'lucide-react';
 import { getLearningPaths } from '../lib/dataLoader';
 import { usePathProgress } from '../hooks/usePathProgress';
 import { PageHeroBanner } from '../components/PageHeroBanner';
 
 const PATH_ICONS: Record<string, React.ReactNode> = {
+  Compass: <Compass className="w-6 h-6" />,
   Orbit: <Orbit className="w-6 h-6" />,
   Dna: <Dna className="w-6 h-6" />,
   Globe: <Globe2 className="w-6 h-6" />,
@@ -30,8 +33,22 @@ const PATH_ICONS: Record<string, React.ReactNode> = {
 };
 
 export const LearningPaths: React.FC = () => {
-  const paths = getLearningPaths();
-  const { getPathProgress } = usePathProgress();
+  const rawPaths = getLearningPaths();
+  const paths = [...rawPaths].sort((a, b) => {
+    const order = [
+      'complete-aafaq-master-journey',
+      'real-life-akhlaq-marriage',
+      'ikhtilaf-salah-fiqh',
+      'hadith-ilm-duas',
+    ];
+    const ia = order.indexOf(a.id);
+    const ib = order.indexOf(b.id);
+    if (ia !== -1 && ib !== -1) return ia - ib;
+    if (ia !== -1) return -1;
+    if (ib !== -1) return 1;
+    return 0;
+  });
+  const { getPathProgress, lastSeen } = usePathProgress();
 
   return (
     <div className="space-y-8 animate-in fade-in duration-200">
@@ -49,28 +66,86 @@ export const LearningPaths: React.FC = () => {
         }
       />
 
-      {/* Grid of Learning Paths */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+      {/* Last Seen / Continue Studying Banner */}
+      {lastSeen && (
+        <div className="p-4 sm:p-5 rounded-2xl border border-brand-green/35 bg-brand-green/5 dark:bg-brand-green/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div className="flex items-start sm:items-center gap-3">
+            <div className="w-10 h-10 rounded-xl bg-brand-green/15 text-brand-green dark:text-emerald-400 flex items-center justify-center shrink-0">
+              <History className="w-5 h-5" />
+            </div>
+            <div>
+              <div className="flex items-center gap-2 flex-wrap">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-brand-green dark:text-emerald-400">
+                  Last Seen • Jahan Aapne Chhora Tha
+                </span>
+                <span className="text-[10px] px-2 py-0.5 rounded-full bg-brand-gold/15 text-brand-gold font-bold uppercase">
+                  {lastSeen.stepType}
+                </span>
+              </div>
+              <p className="text-sm sm:text-base font-bold text-text-light dark:text-text-dark mt-0.5">
+                {lastSeen.stepTitleEn}
+              </p>
+              <p className="text-xs text-text-mutedLight dark:text-text-mutedDark">
+                Path: {lastSeen.pathTitleEn}
+              </p>
+            </div>
+          </div>
+
+          <div className="flex items-center gap-2 shrink-0">
+            <Link
+              to={`/paths/${lastSeen.pathId}`}
+              className="px-3.5 py-2 rounded-xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-xs font-semibold text-text-light dark:text-text-dark hover:border-brand-green transition-colors"
+            >
+              Open Path
+            </Link>
+            <Link
+              to={lastSeen.route}
+              state={{ returnTo: `/paths/${lastSeen.pathId}`, returnLabel: `Back to ${lastSeen.pathTitleEn}` }}
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-green text-white text-xs font-bold hover:bg-brand-green/90 transition-all"
+            >
+              <span>Resume Step</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </Link>
+          </div>
+        </div>
+      )}
+
+      {/* Grid of Learning Paths (3 Cards Per Row on Desktop) */}
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {paths.map((path) => {
           const progress = getPathProgress(path);
           const icon = PATH_ICONS[path.icon] || <Compass className="w-6 h-6" />;
+          const totalCount = path.steps ? path.steps.length : path.topicIds.length;
+          const isMaster = path.id === 'complete-aafaq-master-journey';
 
           return (
             <div
               key={path.id}
-              className="p-6 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark space-y-5 shadow-sm hover:border-brand-green/40 dark:hover:border-emerald-500/40 hover:shadow-md transition-all flex flex-col justify-between"
+              className={`p-6 rounded-2xl border bg-surface-light dark:bg-surface-dark space-y-5 shadow-sm hover:shadow-md transition-all flex flex-col justify-between ${
+                isMaster
+                  ? 'border-brand-gold/50 dark:border-brand-gold/40 ring-1 ring-brand-gold/20'
+                  : 'border-border-light dark:border-border-dark hover:border-brand-green/40 dark:hover:border-emerald-500/40'
+              }`}
             >
               <div className="space-y-4">
                 {/* Icon & Count Badge */}
-                <div className="flex items-center justify-between">
-                  <div className="w-12 h-12 rounded-xl bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 flex items-center justify-center">
+                <div className="flex items-center justify-between gap-2">
+                  <div className="w-12 h-12 rounded-xl bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 flex items-center justify-center shrink-0">
                     {icon}
                   </div>
 
-                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surfaceElevated-light dark:bg-surfaceElevated-dark border border-border-light dark:border-border-dark text-xs font-semibold text-text-mutedLight dark:text-text-mutedDark">
-                    <BookOpen className="w-3.5 h-3.5" />
-                    <span>{path.topicIds.length} Topics</span>
-                  </span>
+                  <div className="flex items-center gap-1.5 flex-wrap justify-end">
+                    {isMaster && (
+                      <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-brand-gold/15 text-brand-gold text-[10px] font-bold border border-brand-gold/30">
+                        <Sparkles className="w-3 h-3" />
+                        <span>All-in-One</span>
+                      </span>
+                    )}
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surfaceElevated-light dark:bg-surfaceElevated-dark border border-border-light dark:border-border-dark text-xs font-semibold text-text-mutedLight dark:text-text-mutedDark">
+                      <BookOpen className="w-3.5 h-3.5" />
+                      <span>{totalCount} Steps</span>
+                    </span>
+                  </div>
                 </div>
 
                 {/* Titles */}

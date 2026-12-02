@@ -31,6 +31,7 @@ import { UrduExplanationDropdown } from '../components/UrduExplanationDropdown';
 import { HealthDisclaimer } from '../components/HealthDisclaimer';
 import { TopicAudioPlayer } from '../components/TopicAudioPlayer';
 import { useBookmarks } from '../hooks/useBookmarks';
+import { useReturnNavigation } from '../lib/useReturnNavigation';
 import { APP_CONFIG } from '../config';
 
 const TOPIC_STEPS = [
@@ -45,6 +46,7 @@ export const TopicDetail: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
   const navigate = useNavigate();
   const { isTopicBookmarked, toggleTopicBookmark } = useBookmarks();
+  const { backTo, backLabel } = useReturnNavigation('/topics', 'Back to Topics');
   const [searchParams] = useSearchParams();
 
   const [activeStep, setActiveStep] = useState<number>(1);
@@ -119,11 +121,11 @@ export const TopicDetail: React.FC = () => {
       {/* Top Action Bar */}
       <div className="flex items-center justify-between gap-2 no-print">
         <button
-          onClick={() => navigate('/topics')}
+          onClick={() => navigate(backTo)}
           className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-text-mutedLight dark:text-text-mutedDark hover:text-brand-green dark:hover:text-emerald-400 transition-colors"
         >
           <ArrowLeft className="w-4 h-4" />
-          <span>Back to Topics</span>
+          <span>{backLabel}</span>
         </button>
 
         <div className="flex items-center gap-1.5 flex-wrap">

@@ -18,6 +18,7 @@ import { getSurahs, getSurah, getSurahAyat, getTopicsForAyah, getTopicsForSurah 
 import { useSettings } from '../hooks/useSettings';
 import { useBookmarks } from '../hooks/useBookmarks';
 import { useLastRead } from '../hooks/useLastRead';
+import { useReturnNavigation } from '../lib/useReturnNavigation';
 import { formatAyahWithEndMarker } from '../lib/arabicUtils';
 import { QuickJump } from '../components/QuickJump';
 import { BadgeGuideModal } from '../components/BadgeGuideModal';
@@ -180,7 +181,13 @@ export const QuranBrowser: React.FC = () => {
     navigate(`/quran/${num}`);
   };
 
+  const { backTo, backLabel, isContextual } = useReturnNavigation('/quran', 'Back to All 114 Surahs');
+
   const handleBackToCatalog = () => {
+    if (isContextual) {
+      navigate(backTo);
+      return;
+    }
     setSelectedSurahNumber(null);
     navigate('/quran');
   };
@@ -251,7 +258,7 @@ export const QuranBrowser: React.FC = () => {
               className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-text-mutedLight dark:text-text-mutedDark hover:text-brand-green dark:hover:text-emerald-400 transition-colors"
             >
               <ChevronLeft className="w-4 h-4" />
-              <span>Back to All 114 Surahs</span>
+              <span>{backLabel}</span>
             </button>
 
             {/* Previous & Next Surah Buttons */}

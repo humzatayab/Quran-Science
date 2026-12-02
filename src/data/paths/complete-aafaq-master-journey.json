@@ -1,0 +1,1178 @@
+{
+  "id": "complete-aafaq-master-journey",
+  "slug": "complete-aafaq-master-journey",
+  "title": {
+    "en": "Complete Aafaq Master Curriculum (All-in-One)",
+    "ur": "مکمل آفاق نصاب: قرآن، دعائیں، زندگی، اختلاف اور سائنس",
+    "ar": "منهج آفاق الشامل: القرآن والدعاء والحياة والعلم"
+  },
+  "description": {
+    "en": "Everything on Aafaq in one proper step-by-step sequence: start with foundational Quranic Surahs, build daily Masnoon Duas, master Real Life & Family ethics, understand Ikhtilaf-e-Ummah with adab, and explore Quran & Science.",
+    "ur": "ایک مکمل اور منظم ترتیب کے ساتھ سب کچھ سیکھیں: پہلے بنیادی قرآنی سورتیں، پھر مسنون دعائیں، پھر عملی زندگی و خاندان، پھر فقہی اختلافات اور آخر میں قرآن و سائنس کا مطالعہ۔"
+  },
+  "icon": "Compass",
+  "topicIds": [
+    "sabr-patience-resilience",
+    "anger-management-islam",
+    "shukr-gratitude-mental-peace",
+    "honesty-amanat-character",
+    "guarding-tongue-avoiding-backbiting",
+    "nikah-sakoon-mawaddah-rahmah",
+    "mutual-rights-respect-spouses",
+    "choosing-righteous-partner-nikah",
+    "raising-children-prophetic-tarbiyat",
+    "rights-of-parents-birr-walidayn",
+    "seeking-knowledge-talab-al-ilm",
+    "value-of-time-barakah-fajr",
+    "tabayyun-critical-thinking-verification",
+    "itqan-excellence-halal-work-ethic",
+    "humility-adab-in-learning",
+    "power-of-niyyah-sincere-intention",
+    "silah-rahmi-ties-of-kinship",
+    "helping-others-sadaqah-jariyah",
+    "mercy-to-creation-rahmah",
+    "moderation-balanced-worship",
+    "gravity-sky-without-pillars",
+    "expanding-universe",
+    "big-bang-smoke-separation",
+    "water-cycle",
+    "mountains-as-stabilizers",
+    "embryo-development-stages",
+    "iron-sent-down",
+    "barrier-between-seas",
+    "orbits-sun-moon",
+    "honey-bee-and-healing"
+  ],
+  "steps": [
+    {
+      "id": "quran:1:1",
+      "type": "quran",
+      "ref": "1:1",
+      "phase": {
+        "en": "Phase 1: Quran Foundation",
+        "ur": "مرحلہ 1: قرآنی بنیاد",
+        "romanUr": "Phase 1: Pehle Quran ki buniyadi Surahs parhein"
+      },
+      "title": {
+        "en": "Surah Al-Fatiha (The Opening Prayer & Core Creed)",
+        "ur": "سورۃ الفاتحہ: قرآن کا خلاصہ اور روزانہ کی دعا",
+        "romanUr": "Surah Al-Fatiha: Quran ka khulasa aur rozana ki dua"
+      },
+      "guidance": {
+        "en": "Start here: Read Surah Al-Fatiha with translation & Tafsir before anything else.",
+        "ur": "سب سے پہلے سورۃ الفاتحہ کو ترجمے اور فہم کے ساتھ پڑھیں — یہی پورے دین کی بنیاد ہے۔",
+        "romanUr": "Step 1: Sab se pehle Surah Al-Fatiha tarjume ke sath parhein."
+      }
+    },
+    {
+      "id": "quran:2:255",
+      "type": "quran",
+      "ref": "2:255",
+      "phase": {
+        "en": "Phase 1: Quran Foundation",
+        "ur": "مرحلہ 1: قرآنی بنیاد",
+        "romanUr": "Phase 1: Pehle Quran ki buniyadi Surahs parhein"
+      },
+      "title": {
+        "en": "Ayat al-Kursi (Tawheed & Divine Sovereignty)",
+        "ur": "آیت الکرسی: توحید اور اللہ کی عظمت کا بیان",
+        "romanUr": "Ayat al-Kursi: Tawheed aur Allah ki azmat"
+      },
+      "guidance": {
+        "en": "Step 2: Understand Allah's absolute sovereignty and memorize Ayat al-Kursi for daily protection.",
+        "ur": "دوسرا قدم: آیت الکرسی کے معانی سمجھیں اور حفاظت کے لیے یاد کریں۔",
+        "romanUr": "Step 2: Ayat al-Kursi ke maani samjhein aur rozana parhne ki aadat dalen."
+      }
+    },
+    {
+      "id": "quran:112:1",
+      "type": "quran",
+      "ref": "112:1",
+      "phase": {
+        "en": "Phase 1: Quran Foundation",
+        "ur": "مرحلہ 1: قرآنی بنیاد",
+        "romanUr": "Phase 1: Pehle Quran ki buniyadi Surahs parhein"
+      },
+      "title": {
+        "en": "Surah Al-Ikhlas (Pure Monotheism)",
+        "ur": "سورۃ الاخلاص: خالص توحید کی پہچان",
+        "romanUr": "Surah Al-Ikhlas: Khalis Tawheed"
+      },
+      "guidance": {
+        "en": "Step 3: Establish pure Tawheed in heart and mind.",
+        "ur": "تیسرا قدم: خالص توحید کا عقیدہ دل میں پختہ کریں۔",
+        "romanUr": "Step 3: Khalis Tawheed ka aqeedah dil mein pukhta karein."
+      }
+    },
+    {
+      "id": "quran:18:1",
+      "type": "quran",
+      "ref": "18:1",
+      "phase": {
+        "en": "Phase 1: Quran Foundation",
+        "ur": "مرحلہ 1: قرآنی بنیاد",
+        "romanUr": "Phase 1: Pehle Quran ki buniyadi Surahs parhein"
+      },
+      "title": {
+        "en": "Surah Al-Kahf (Protection from Trials & Dajjal)",
+        "ur": "سورۃ الکہف: فتنوں سے حفاظت اور علمی بصیرت",
+        "romanUr": "Surah Al-Kahf: Fitnon se hifazat"
+      },
+      "guidance": {
+        "en": "Step 4: Study the opening & lessons of Surah Al-Kahf (recommended every Friday).",
+        "ur": "چوتھا قدم: سورۃ الکہف کا آغاز اور اس کے فتنوں سے بچاؤ کے اسباق پڑھیں۔",
+        "romanUr": "Step 4: Surah Al-Kahf ka aaghaz aur fitnon se bachao ke asbaaq parhein."
+      }
+    },
+    {
+      "id": "quran:36:1",
+      "type": "quran",
+      "ref": "36:1",
+      "phase": {
+        "en": "Phase 1: Quran Foundation",
+        "ur": "مرحلہ 1: قرآنی بنیاد",
+        "romanUr": "Phase 1: Pehle Quran ki buniyadi Surahs parhein"
+      },
+      "title": {
+        "en": "Surah Ya-Sin (Heart of the Quran & Resurrection)",
+        "ur": "سورۃ یٰسٓ: قرآن کا دل اور آخرت کی یاددہانی",
+        "romanUr": "Surah Ya-Sin: Quran ka dil aur Akhirat"
+      },
+      "guidance": {
+        "en": "Step 5: Reflect on Prophethood, signs in nature, and accountability.",
+        "ur": "پانچواں قدم: رسالت، کائنات کی نشانیوں اور آخرت کے حساب پر غور کریں۔",
+        "romanUr": "Step 5: Risalat, kainat ki nishaniyon aur Akhirat par ghaur karein."
+      }
+    },
+    {
+      "id": "quran:55:1",
+      "type": "quran",
+      "ref": "55:1",
+      "phase": {
+        "en": "Phase 1: Quran Foundation",
+        "ur": "مرحلہ 1: قرآنی بنیاد",
+        "romanUr": "Phase 1: Pehle Quran ki buniyadi Surahs parhein"
+      },
+      "title": {
+        "en": "Surah Ar-Rahman (Gratitude & Cosmic Balance)",
+        "ur": "سورۃ الرحمن: شکر گزاری اور کائناتی توازن",
+        "romanUr": "Surah Ar-Rahman: Shukr aur kainati tawazun"
+      },
+      "guidance": {
+        "en": "Step 6: Contemplate Allah's favors and the balance (Mizan) of creation.",
+        "ur": "چھٹا قدم: اللہ کی نعمتوں اور کائنات کے توازن پر تدبر کریں۔",
+        "romanUr": "Step 6: Allah ki naimaton aur kainat ke Mizan par tadabbur karein."
+      }
+    },
+    {
+      "id": "quran:67:1",
+      "type": "quran",
+      "ref": "67:1",
+      "phase": {
+        "en": "Phase 1: Quran Foundation",
+        "ur": "مرحلہ 1: قرآنی بنیاد",
+        "romanUr": "Phase 1: Pehle Quran ki buniyadi Surahs parhein"
+      },
+      "title": {
+        "en": "Surah Al-Mulk (Observation of Cosmos & Protection)",
+        "ur": "سورۃ الملک: کائنات کا مشاہدہ اور عذابِ قبر سے بچاؤ",
+        "romanUr": "Surah Al-Mulk: Kainat ka mushahida aur hifazat"
+      },
+      "guidance": {
+        "en": "Step 7: Read nightly before sleep and reflect on the heavens above.",
+        "ur": "ساتواں قدم: رات سونے سے پہلے پڑھیں اور آسمانوں کی تخلیق پر غور کریں۔",
+        "romanUr": "Step 7: Raat sone se pehle parhne aur aasmano par ghaur karne ki aadat banayein."
+      }
+    },
+    {
+      "id": "dua:ilm-me-izafe-ki-dua",
+      "type": "dua",
+      "ref": "ilm-me-izafe-ki-dua",
+      "phase": {
+        "en": "Phase 2: Masnoon Duas & Daily Adhkar",
+        "ur": "مرحلہ 2: مسنون دعائیں اور روزمرہ اذکار",
+        "romanUr": "Phase 2: Phir rozana ki Masnoon Duas yaad karein"
+      },
+      "title": {
+        "en": "Dua for Increase in Knowledge & Wisdom",
+        "ur": "علم اور فہم و حکمت میں اضافے کی قرآنی دعا",
+        "romanUr": "Ilm me Izafe ki Dua (Rabbi Zidni Ilma)"
+      },
+      "guidance": {
+        "en": "Read the Arabic, translation, and hikmat of this Masnoon Dua and add it to your daily routine.",
+        "ur": "اس مسنون دعا کے الفاظ، ترجمہ اور حکمت پڑھیں اور روزمرہ زندگی میں شامل کریں۔",
+        "romanUr": "Is Masnoon Dua ka tarjuma aur hikmat parh kar rozana ki aadat mein shamil karein."
+      }
+    },
+    {
+      "id": "dua:afiyat-aur-hifazat-subah-sham",
+      "type": "dua",
+      "ref": "afiyat-aur-hifazat-subah-sham",
+      "phase": {
+        "en": "Phase 2: Masnoon Duas & Daily Adhkar",
+        "ur": "مرحلہ 2: مسنون دعائیں اور روزمرہ اذکار",
+        "romanUr": "Phase 2: Phir rozana ki Masnoon Duas yaad karein"
+      },
+      "title": {
+        "en": "Comprehensive Dua for Complete Well-Being (Afiyah)",
+        "ur": "صبح و شام ہر آفت سے عافیت اور حفاظت کی مسنون دعا",
+        "romanUr": "Subah o Shaam Afiyat Aur Hifazat Ki Dua"
+      },
+      "guidance": {
+        "en": "Read the Arabic, translation, and hikmat of this Masnoon Dua and add it to your daily routine.",
+        "ur": "اس مسنون دعا کے الفاظ، ترجمہ اور حکمت پڑھیں اور روزمرہ زندگی میں شامل کریں۔",
+        "romanUr": "Is Masnoon Dua ka tarjuma aur hikmat parh kar rozana ki aadat mein shamil karein."
+      }
+    },
+    {
+      "id": "dua:sone-se-pehle-ki-dua",
+      "type": "dua",
+      "ref": "sone-se-pehle-ki-dua",
+      "phase": {
+        "en": "Phase 2: Masnoon Duas & Daily Adhkar",
+        "ur": "مرحلہ 2: مسنون دعائیں اور روزمرہ اذکار",
+        "romanUr": "Phase 2: Phir rozana ki Masnoon Duas yaad karein"
+      },
+      "title": {
+        "en": "Dua Before Sleeping",
+        "ur": "سوتے وقت کی مسنون دعا",
+        "romanUr": "Sone se Pehle ki Dua"
+      },
+      "guidance": {
+        "en": "Read the Arabic, translation, and hikmat of this Masnoon Dua and add it to your daily routine.",
+        "ur": "اس مسنون دعا کے الفاظ، ترجمہ اور حکمت پڑھیں اور روزمرہ زندگی میں شامل کریں۔",
+        "romanUr": "Is Masnoon Dua ka tarjuma aur hikmat parh kar rozana ki aadat mein shamil karein."
+      }
+    },
+    {
+      "id": "dua:neend-se-bedar-hone-ki-dua",
+      "type": "dua",
+      "ref": "neend-se-bedar-hone-ki-dua",
+      "phase": {
+        "en": "Phase 2: Masnoon Duas & Daily Adhkar",
+        "ur": "مرحلہ 2: مسنون دعائیں اور روزمرہ اذکار",
+        "romanUr": "Phase 2: Phir rozana ki Masnoon Duas yaad karein"
+      },
+      "title": {
+        "en": "Dua Upon Waking Up",
+        "ur": "نیند سے بیدار ہونے کی دعا",
+        "romanUr": "Neend se Bedar Hone ki Dua"
+      },
+      "guidance": {
+        "en": "Read the Arabic, translation, and hikmat of this Masnoon Dua and add it to your daily routine.",
+        "ur": "اس مسنون دعا کے الفاظ، ترجمہ اور حکمت پڑھیں اور روزمرہ زندگی میں شامل کریں۔",
+        "romanUr": "Is Masnoon Dua ka tarjuma aur hikmat parh kar rozana ki aadat mein shamil karein."
+      }
+    },
+    {
+      "id": "dua:sayyid-ul-istighfar",
+      "type": "dua",
+      "ref": "sayyid-ul-istighfar",
+      "phase": {
+        "en": "Phase 2: Masnoon Duas & Daily Adhkar",
+        "ur": "مرحلہ 2: مسنون دعائیں اور روزمرہ اذکار",
+        "romanUr": "Phase 2: Phir rozana ki Masnoon Duas yaad karein"
+      },
+      "title": {
+        "en": "Sayyid-ul-Istighfar (Chief of Forgiveness)",
+        "ur": "سید الاستغفار (بخشش کی سب سے بڑی اور فضیلت والی دعا)",
+        "romanUr": "Sayyid-ul-Istighfar (Chief of Forgiveness)"
+      },
+      "guidance": {
+        "en": "Read the Arabic, translation, and hikmat of this Masnoon Dua and add it to your daily routine.",
+        "ur": "اس مسنون دعا کے الفاظ، ترجمہ اور حکمت پڑھیں اور روزمرہ زندگی میں شامل کریں۔",
+        "romanUr": "Is Masnoon Dua ka tarjuma aur hikmat parh kar rozana ki aadat mein shamil karein."
+      }
+    },
+    {
+      "id": "dua:ghussa-qaboo-karne-ki-dua",
+      "type": "dua",
+      "ref": "ghussa-qaboo-karne-ki-dua",
+      "phase": {
+        "en": "Phase 2: Masnoon Duas & Daily Adhkar",
+        "ur": "مرحلہ 2: مسنون دعائیں اور روزمرہ اذکار",
+        "romanUr": "Phase 2: Phir rozana ki Masnoon Duas yaad karein"
+      },
+      "title": {
+        "en": "Dua for Extinguishing Anger & Irritation",
+        "ur": "غصہ اور اشتعال ختم کرنے کی مسنون دعا",
+        "romanUr": "Ghussa Qaboo Karne Ki Masnoon Dua"
+      },
+      "guidance": {
+        "en": "Read the Arabic, translation, and hikmat of this Masnoon Dua and add it to your daily routine.",
+        "ur": "اس مسنون دعا کے الفاظ، ترجمہ اور حکمت پڑھیں اور روزمرہ زندگی میں شامل کریں۔",
+        "romanUr": "Is Masnoon Dua ka tarjuma aur hikmat parh kar rozana ki aadat mein shamil karein."
+      }
+    },
+    {
+      "id": "dua:nek-aulad-aur-sharik-e-hayat-ki-dua",
+      "type": "dua",
+      "ref": "nek-aulad-aur-sharik-e-hayat-ki-dua",
+      "phase": {
+        "en": "Phase 2: Masnoon Duas & Daily Adhkar",
+        "ur": "مرحلہ 2: مسنون دعائیں اور روزمرہ اذکار",
+        "romanUr": "Phase 2: Phir rozana ki Masnoon Duas yaad karein"
+      },
+      "title": {
+        "en": "Dua for Righteous Family, Spouse & Children",
+        "ur": "نیک شریکِ حیات اور آنکھوں کی ٹھنڈک بننے والی اولاد کی دعا",
+        "romanUr": "Nek Aulad aur Sharik-e-Hayat ki Dua (Qurrata A'yun)"
+      },
+      "guidance": {
+        "en": "Read the Arabic, translation, and hikmat of this Masnoon Dua and add it to your daily routine.",
+        "ur": "اس مسنون دعا کے الفاظ، ترجمہ اور حکمت پڑھیں اور روزمرہ زندگی میں شامل کریں۔",
+        "romanUr": "Is Masnoon Dua ka tarjuma aur hikmat parh kar rozana ki aadat mein shamil karein."
+      }
+    },
+    {
+      "id": "dua:istikhara-ki-dua",
+      "type": "dua",
+      "ref": "istikhara-ki-dua",
+      "phase": {
+        "en": "Phase 2: Masnoon Duas & Daily Adhkar",
+        "ur": "مرحلہ 2: مسنون دعائیں اور روزمرہ اذکار",
+        "romanUr": "Phase 2: Phir rozana ki Masnoon Duas yaad karein"
+      },
+      "title": {
+        "en": "Salat-ul-Istikhara: Seeking Divine Guidance in Decisions",
+        "ur": "نمازِ استخارہ: ہر اہم فیصلے میں اللہ تعالیٰ سے رہنمائی کی مسنون دعا",
+        "romanUr": "Salat-ul-Istikhara Ki Masnoon Dua"
+      },
+      "guidance": {
+        "en": "Read the Arabic, translation, and hikmat of this Masnoon Dua and add it to your daily routine.",
+        "ur": "اس مسنون دعا کے الفاظ، ترجمہ اور حکمت پڑھیں اور روزمرہ زندگی میں شامل کریں۔",
+        "romanUr": "Is Masnoon Dua ka tarjuma aur hikmat parh kar rozana ki aadat mein shamil karein."
+      }
+    },
+    {
+      "id": "dua:roza-iftar-ki-dua",
+      "type": "dua",
+      "ref": "roza-iftar-ki-dua",
+      "phase": {
+        "en": "Phase 2: Masnoon Duas & Daily Adhkar",
+        "ur": "مرحلہ 2: مسنون دعائیں اور روزمرہ اذکار",
+        "romanUr": "Phase 2: Phir rozana ki Masnoon Duas yaad karein"
+      },
+      "title": {
+        "en": "Dua for Breaking the Fast (Iftar)",
+        "ur": "افطاری کرتے وقت کی مسنون دعا",
+        "romanUr": "Roza Iftar Karne Ki Masnoon Dua"
+      },
+      "guidance": {
+        "en": "Read the Arabic, translation, and hikmat of this Masnoon Dua and add it to your daily routine.",
+        "ur": "اس مسنون دعا کے الفاظ، ترجمہ اور حکمت پڑھیں اور روزمرہ زندگی میں شامل کریں۔",
+        "romanUr": "Is Masnoon Dua ka tarjuma aur hikmat parh kar rozana ki aadat mein shamil karein."
+      }
+    },
+    {
+      "id": "topic:sabr-patience-resilience",
+      "type": "topic",
+      "ref": "sabr-patience-resilience",
+      "phase": {
+        "en": "Phase 3: Real Life & Akhlaq",
+        "ur": "مرحلہ 3: عملی زندگی اور اخلاق",
+        "romanUr": "Phase 3: Ab amli zindagi aur akhlaq par tawajjoh dein"
+      },
+      "title": {
+        "en": "Sabr: Strategic Resilience, Impulse Control & Divine Law",
+        "ur": "صبر: ذہنی مضبوطی، جذبات پر قابو اور الٰہی قانون"
+      },
+      "guidance": {
+        "en": "Listen to the Urdu audio story, review the Quran & Hadith proofs, and complete the quiz.",
+        "ur": "اردو آڈیو کہانی سنیں، قرآن و حدیث کے دلائل پڑھیں اور کوئز مکمل کریں۔",
+        "romanUr": "Audio story sunein, Quran o Hadith ke dalail parhein aur quiz solve karein."
+      }
+    },
+    {
+      "id": "topic:anger-management-islam",
+      "type": "topic",
+      "ref": "anger-management-islam",
+      "phase": {
+        "en": "Phase 3: Real Life & Akhlaq",
+        "ur": "مرحلہ 3: عملی زندگی اور اخلاق",
+        "romanUr": "Phase 3: Ab amli zindagi aur akhlaq par tawajjoh dein"
+      },
+      "title": {
+        "en": "Controlling Anger: Neurological Hijack & Prophetic Discipline",
+        "ur": "غصے پر قابو: دماغی کنٹرول اور نبوی نظم و ضبط"
+      },
+      "guidance": {
+        "en": "Listen to the Urdu audio story, review the Quran & Hadith proofs, and complete the quiz.",
+        "ur": "اردو آڈیو کہانی سنیں، قرآن و حدیث کے دلائل پڑھیں اور کوئز مکمل کریں۔",
+        "romanUr": "Audio story sunein, Quran o Hadith ke dalail parhein aur quiz solve karein."
+      }
+    },
+    {
+      "id": "topic:shukr-gratitude-mental-peace",
+      "type": "topic",
+      "ref": "shukr-gratitude-mental-peace",
+      "phase": {
+        "en": "Phase 3: Real Life & Akhlaq",
+        "ur": "مرحلہ 3: عملی زندگی اور اخلاق",
+        "romanUr": "Phase 3: Ab amli zindagi aur akhlaq par tawajjoh dein"
+      },
+      "title": {
+        "en": "Shukr: The Psychology of Abundance vs. The Sin of Kufran-e-Nemat",
+        "ur": "شکر گزاری کی نفسیات اور کفرانِ نعمت کا انجام"
+      },
+      "guidance": {
+        "en": "Listen to the Urdu audio story, review the Quran & Hadith proofs, and complete the quiz.",
+        "ur": "اردو آڈیو کہانی سنیں، قرآن و حدیث کے دلائل پڑھیں اور کوئز مکمل کریں۔",
+        "romanUr": "Audio story sunein, Quran o Hadith ke dalail parhein aur quiz solve karein."
+      }
+    },
+    {
+      "id": "topic:honesty-amanat-character",
+      "type": "topic",
+      "ref": "honesty-amanat-character",
+      "phase": {
+        "en": "Phase 3: Real Life & Akhlaq",
+        "ur": "مرحلہ 3: عملی زندگی اور اخلاق",
+        "romanUr": "Phase 3: Ab amli zindagi aur akhlaq par tawajjoh dein"
+      },
+      "title": {
+        "en": "Sidq & Amanah: Why Dishonesty Collapses Societies & Iman",
+        "ur": "سچائی اور امانت: بددیانتی کیوں ایمان اور معاشرے کو تباہ کرتی ہے"
+      },
+      "guidance": {
+        "en": "Listen to the Urdu audio story, review the Quran & Hadith proofs, and complete the quiz.",
+        "ur": "اردو آڈیو کہانی سنیں، قرآن و حدیث کے دلائل پڑھیں اور کوئز مکمل کریں۔",
+        "romanUr": "Audio story sunein, Quran o Hadith ke dalail parhein aur quiz solve karein."
+      }
+    },
+    {
+      "id": "topic:guarding-tongue-avoiding-backbiting",
+      "type": "topic",
+      "ref": "guarding-tongue-avoiding-backbiting",
+      "phase": {
+        "en": "Phase 3: Real Life & Akhlaq",
+        "ur": "مرحلہ 3: عملی زندگی اور اخلاق",
+        "romanUr": "Phase 3: Ab amli zindagi aur akhlaq par tawajjoh dein"
+      },
+      "title": {
+        "en": "Guarding the Tongue: How Gossip Burns Your Good Deeds",
+        "ur": "زبان کی حفاظت: غیبت کیسے تمام نیکیاں جلا دیتی ہے"
+      },
+      "guidance": {
+        "en": "Listen to the Urdu audio story, review the Quran & Hadith proofs, and complete the quiz.",
+        "ur": "اردو آڈیو کہانی سنیں، قرآن و حدیث کے دلائل پڑھیں اور کوئز مکمل کریں۔",
+        "romanUr": "Audio story sunein, Quran o Hadith ke dalail parhein aur quiz solve karein."
+      }
+    },
+    {
+      "id": "topic:nikah-sakoon-mawaddah-rahmah",
+      "type": "topic",
+      "ref": "nikah-sakoon-mawaddah-rahmah",
+      "phase": {
+        "en": "Phase 4: Marriage & Family",
+        "ur": "مرحلہ 4: نکاح اور خاندانی نظام",
+        "romanUr": "Phase 4: Nikah, walidain aur aulad ki tarbiyat seekhein"
+      },
+      "title": {
+        "en": "Nikah: The Architecture of Sakoon, Mawaddah & Rahmah",
+        "ur": "نکاح کا اصل نظام: سکون، محبت اور رحمت کی حکمت"
+      },
+      "guidance": {
+        "en": "Study the Islamic framework for family harmony, spousal rights, and parenting.",
+        "ur": "خاندانی سکون، میاں بیوی کے حقوق اور تربیتِ اولاد کا اسلامی نظام سمجھیں۔",
+        "romanUr": "Khandani sakoon, miyan biwi ke huqooq aur aulad ki tarbiyat ka tariqa samjhein."
+      }
+    },
+    {
+      "id": "topic:mutual-rights-respect-spouses",
+      "type": "topic",
+      "ref": "mutual-rights-respect-spouses",
+      "phase": {
+        "en": "Phase 4: Marriage & Family",
+        "ur": "مرحلہ 4: نکاح اور خاندانی نظام",
+        "romanUr": "Phase 4: Nikah, walidain aur aulad ki tarbiyat seekhein"
+      },
+      "title": {
+        "en": "Spousal Rights: Justice, Qiwamah & Emotional Accountability",
+        "ur": "میاں بیوی کے حقوق: قوامیت، عدل اور جذباتی ذمہ داری"
+      },
+      "guidance": {
+        "en": "Study the Islamic framework for family harmony, spousal rights, and parenting.",
+        "ur": "خاندانی سکون، میاں بیوی کے حقوق اور تربیتِ اولاد کا اسلامی نظام سمجھیں۔",
+        "romanUr": "Khandani sakoon, miyan biwi ke huqooq aur aulad ki tarbiyat ka tariqa samjhein."
+      }
+    },
+    {
+      "id": "topic:choosing-righteous-partner-nikah",
+      "type": "topic",
+      "ref": "choosing-righteous-partner-nikah",
+      "phase": {
+        "en": "Phase 4: Marriage & Family",
+        "ur": "مرحلہ 4: نکاح اور خاندانی نظام",
+        "romanUr": "Phase 4: Nikah, walidain aur aulad ki tarbiyat seekhein"
+      },
+      "title": {
+        "en": "Marriage Criteria: Character Over Status & Ending Dowry Culture",
+        "ur": "انتخابِ شریکِ حیات: کردار بمقابلہ دولت اور جہیز کی لعنت"
+      },
+      "guidance": {
+        "en": "Study the Islamic framework for family harmony, spousal rights, and parenting.",
+        "ur": "خاندانی سکون، میاں بیوی کے حقوق اور تربیتِ اولاد کا اسلامی نظام سمجھیں۔",
+        "romanUr": "Khandani sakoon, miyan biwi ke huqooq aur aulad ki tarbiyat ka tariqa samjhein."
+      }
+    },
+    {
+      "id": "topic:raising-children-prophetic-tarbiyat",
+      "type": "topic",
+      "ref": "raising-children-prophetic-tarbiyat",
+      "phase": {
+        "en": "Phase 4: Marriage & Family",
+        "ur": "مرحلہ 4: نکاح اور خاندانی نظام",
+        "romanUr": "Phase 4: Nikah, walidain aur aulad ki tarbiyat seekhein"
+      },
+      "title": {
+        "en": "Child Tarbiyat: Building Critical Thinkers & God-Conscious Youth",
+        "ur": "اولاد کی تربیت: ذہنی نشوونما اور خدا ترس نسل کی تیاری"
+      },
+      "guidance": {
+        "en": "Study the Islamic framework for family harmony, spousal rights, and parenting.",
+        "ur": "خاندانی سکون، میاں بیوی کے حقوق اور تربیتِ اولاد کا اسلامی نظام سمجھیں۔",
+        "romanUr": "Khandani sakoon, miyan biwi ke huqooq aur aulad ki tarbiyat ka tariqa samjhein."
+      }
+    },
+    {
+      "id": "topic:rights-of-parents-birr-walidayn",
+      "type": "topic",
+      "ref": "rights-of-parents-birr-walidayn",
+      "phase": {
+        "en": "Phase 4: Marriage & Family",
+        "ur": "مرحلہ 4: نکاح اور خاندانی نظام",
+        "romanUr": "Phase 4: Nikah, walidain aur aulad ki tarbiyat seekhein"
+      },
+      "title": {
+        "en": "Birr al-Walidayn: Why Disrespecting Parents Ruins Both Worlds",
+        "ur": "والدین کی نافرمانی کیوں دنیا و آخرت دونوں تباہ کرتی ہے"
+      },
+      "guidance": {
+        "en": "Study the Islamic framework for family harmony, spousal rights, and parenting.",
+        "ur": "خاندانی سکون، میاں بیوی کے حقوق اور تربیتِ اولاد کا اسلامی نظام سمجھیں۔",
+        "romanUr": "Khandani sakoon, miyan biwi ke huqooq aur aulad ki tarbiyat ka tariqa samjhein."
+      }
+    },
+    {
+      "id": "topic:seeking-knowledge-talab-al-ilm",
+      "type": "topic",
+      "ref": "seeking-knowledge-talab-al-ilm",
+      "phase": {
+        "en": "Phase 5: Study, Time & Verification",
+        "ur": "مرحلہ 5: طلبِ علم، وقت اور تحقیق",
+        "romanUr": "Phase 5: Ilm, waqt ki qadr aur tahqeeq ka shaoor"
+      },
+      "title": {
+        "en": "Talab al-Ilm: Why Ignorance (Jahl) Is a Spiritual & Civilizational Crisis",
+        "ur": "طلبِ علم: جہالت کیوں ایک دینی اور تہذیبی بحران ہے"
+      },
+      "guidance": {
+        "en": "Build intellectual discipline: Tabayyun (fact-checking), barakah in time, and sincerity.",
+        "ur": "تحقیق (تبین)، وقت کی برکت اور طلبِ علم کے آداب سیکھیں۔",
+        "romanUr": "Tahqeeq (Tabayyun), waqt ki qadr aur ilm hasil karne ke aadab seekhein."
+      }
+    },
+    {
+      "id": "topic:value-of-time-barakah-fajr",
+      "type": "topic",
+      "ref": "value-of-time-barakah-fajr",
+      "phase": {
+        "en": "Phase 5: Study, Time & Verification",
+        "ur": "مرحلہ 5: طلبِ علم، وقت اور تحقیق",
+        "romanUr": "Phase 5: Ilm, waqt ki qadr aur tahqeeq ka shaoor"
+      },
+      "title": {
+        "en": "Barakah in Time: Surah Al-Asr, Fajr Biology & Screen Addiction",
+        "ur": "وقت کی قدر، فجر کی حیاتیاتی برکت اور سکرین کی لت"
+      },
+      "guidance": {
+        "en": "Build intellectual discipline: Tabayyun (fact-checking), barakah in time, and sincerity.",
+        "ur": "تحقیق (تبین)، وقت کی برکت اور طلبِ علم کے آداب سیکھیں۔",
+        "romanUr": "Tahqeeq (Tabayyun), waqt ki qadr aur ilm hasil karne ke aadab seekhein."
+      }
+    },
+    {
+      "id": "topic:tabayyun-critical-thinking-verification",
+      "type": "topic",
+      "ref": "tabayyun-critical-thinking-verification",
+      "phase": {
+        "en": "Phase 5: Study, Time & Verification",
+        "ur": "مرحلہ 5: طلبِ علم، وقت اور تحقیق",
+        "romanUr": "Phase 5: Ilm, waqt ki qadr aur tahqeeq ka shaoor"
+      },
+      "title": {
+        "en": "Tabayyun: Fact-Checking, Fake News & Intellectual Honesty",
+        "ur": "تبیّن: فیک نیوز، اندھی تقلید اور تحقیقی شعور"
+      },
+      "guidance": {
+        "en": "Build intellectual discipline: Tabayyun (fact-checking), barakah in time, and sincerity.",
+        "ur": "تحقیق (تبین)، وقت کی برکت اور طلبِ علم کے آداب سیکھیں۔",
+        "romanUr": "Tahqeeq (Tabayyun), waqt ki qadr aur ilm hasil karne ke aadab seekhein."
+      }
+    },
+    {
+      "id": "topic:itqan-excellence-halal-work-ethic",
+      "type": "topic",
+      "ref": "itqan-excellence-halal-work-ethic",
+      "phase": {
+        "en": "Phase 5: Study, Time & Verification",
+        "ur": "مرحلہ 5: طلبِ علم، وقت اور تحقیق",
+        "romanUr": "Phase 5: Ilm, waqt ki qadr aur tahqeeq ka shaoor"
+      },
+      "title": {
+        "en": "Itqan & Halal Rizq: Why Mediocrity & Cheating Destroy Barakah",
+        "ur": "اتقان اور رزقِ حلال: کام چوری اور حرام کمائی کا انجام"
+      },
+      "guidance": {
+        "en": "Build intellectual discipline: Tabayyun (fact-checking), barakah in time, and sincerity.",
+        "ur": "تحقیق (تبین)، وقت کی برکت اور طلبِ علم کے آداب سیکھیں۔",
+        "romanUr": "Tahqeeq (Tabayyun), waqt ki qadr aur ilm hasil karne ke aadab seekhein."
+      }
+    },
+    {
+      "id": "topic:humility-adab-in-learning",
+      "type": "topic",
+      "ref": "humility-adab-in-learning",
+      "phase": {
+        "en": "Phase 5: Study, Time & Verification",
+        "ur": "مرحلہ 5: طلبِ علم، وقت اور تحقیق",
+        "romanUr": "Phase 5: Ilm, waqt ki qadr aur tahqeeq ka shaoor"
+      },
+      "title": {
+        "en": "Adab vs. Kibr: Why Arrogance Locks the Heart & Leads to Hellfire",
+        "ur": "عاجزی بمقابلہ تکبر: تکبر کیسے دل پر تالا لگاتا ہے"
+      },
+      "guidance": {
+        "en": "Build intellectual discipline: Tabayyun (fact-checking), barakah in time, and sincerity.",
+        "ur": "تحقیق (تبین)، وقت کی برکت اور طلبِ علم کے آداب سیکھیں۔",
+        "romanUr": "Tahqeeq (Tabayyun), waqt ki qadr aur ilm hasil karne ke aadab seekhein."
+      }
+    },
+    {
+      "id": "topic:power-of-niyyah-sincere-intention",
+      "type": "topic",
+      "ref": "power-of-niyyah-sincere-intention",
+      "phase": {
+        "en": "Phase 6: Hadith & Character",
+        "ur": "مرحلہ 6: مطالعہ حدیث اور کردار سازی",
+        "romanUr": "Phase 6: Sahih Hadith ki roshni mein kirdar sazi"
+      },
+      "title": {
+        "en": "Niyyah & Riya: The Hidden Shirk That Destroys Good Deeds",
+        "ur": "نیت اور ریاکاری: وہ پوشیدہ شرک جو نیکیوں کو راکھ کر دیتا ہے"
+      },
+      "guidance": {
+        "en": "Examine authentic Prophetic teachings on intention, kinship, mercy, and balanced worship.",
+        "ur": "نیت، صلہ رحمی، رحمت اور اعتدال پر مبنی احادیث کا گہرا مطالعہ کریں۔",
+        "romanUr": "Niyyah, silah rahmi, rahmat aur balanced worship par Sahih Ahadith parhein."
+      }
+    },
+    {
+      "id": "topic:silah-rahmi-ties-of-kinship",
+      "type": "topic",
+      "ref": "silah-rahmi-ties-of-kinship",
+      "phase": {
+        "en": "Phase 6: Hadith & Character",
+        "ur": "مرحلہ 6: مطالعہ حدیث اور کردار سازی",
+        "romanUr": "Phase 6: Sahih Hadith ki roshni mein kirdar sazi"
+      },
+      "title": {
+        "en": "Silah Rahmi: Why Breaking Family Ties Blocks Jannah & Rizq",
+        "ur": "صلہ رحمی اور قطع رحمی: رشتے توڑنے کی وعید اور رزق کا راز"
+      },
+      "guidance": {
+        "en": "Examine authentic Prophetic teachings on intention, kinship, mercy, and balanced worship.",
+        "ur": "نیت، صلہ رحمی، رحمت اور اعتدال پر مبنی احادیث کا گہرا مطالعہ کریں۔",
+        "romanUr": "Niyyah, silah rahmi, rahmat aur balanced worship par Sahih Ahadith parhein."
+      }
+    },
+    {
+      "id": "topic:helping-others-sadaqah-jariyah",
+      "type": "topic",
+      "ref": "helping-others-sadaqah-jariyah",
+      "phase": {
+        "en": "Phase 6: Hadith & Character",
+        "ur": "مرحلہ 6: مطالعہ حدیث اور کردار سازی",
+        "romanUr": "Phase 6: Sahih Hadith ki roshni mein kirdar sazi"
+      },
+      "title": {
+        "en": "Sadaqah & Khidmat: Economic Circulation & Eternal ROI",
+        "ur": "صدقہ، خدمتِ خلق اور صدقہ جاریہ کا ابدی نظام"
+      },
+      "guidance": {
+        "en": "Examine authentic Prophetic teachings on intention, kinship, mercy, and balanced worship.",
+        "ur": "نیت، صلہ رحمی، رحمت اور اعتدال پر مبنی احادیث کا گہرا مطالعہ کریں۔",
+        "romanUr": "Niyyah, silah rahmi, rahmat aur balanced worship par Sahih Ahadith parhein."
+      }
+    },
+    {
+      "id": "topic:mercy-to-creation-rahmah",
+      "type": "topic",
+      "ref": "mercy-to-creation-rahmah",
+      "phase": {
+        "en": "Phase 6: Hadith & Character",
+        "ur": "مرحلہ 6: مطالعہ حدیث اور کردار سازی",
+        "romanUr": "Phase 6: Sahih Hadith ki roshni mein kirdar sazi"
+      },
+      "title": {
+        "en": "Rahmah vs. Zulm: Why Cruelty to Any Creature Invites Allah's Wrath",
+        "ur": "رحم دلی بمقابلہ ظلم: مخلوق پر ظلم کی سخت سزا"
+      },
+      "guidance": {
+        "en": "Examine authentic Prophetic teachings on intention, kinship, mercy, and balanced worship.",
+        "ur": "نیت، صلہ رحمی، رحمت اور اعتدال پر مبنی احادیث کا گہرا مطالعہ کریں۔",
+        "romanUr": "Niyyah, silah rahmi, rahmat aur balanced worship par Sahih Ahadith parhein."
+      }
+    },
+    {
+      "id": "topic:moderation-balanced-worship",
+      "type": "topic",
+      "ref": "moderation-balanced-worship",
+      "phase": {
+        "en": "Phase 6: Hadith & Character",
+        "ur": "مرحلہ 6: مطالعہ حدیث اور کردار سازی",
+        "romanUr": "Phase 6: Sahih Hadith ki roshni mein kirdar sazi"
+      },
+      "title": {
+        "en": "Wasatiyyah: Burnout, Extremism & The Sunnah of Consistency",
+        "ur": "اعتدال پسندی: انتہا پسندی سے بچاؤ اور عمل میں تسلسل"
+      },
+      "guidance": {
+        "en": "Examine authentic Prophetic teachings on intention, kinship, mercy, and balanced worship.",
+        "ur": "نیت، صلہ رحمی، رحمت اور اعتدال پر مبنی احادیث کا گہرا مطالعہ کریں۔",
+        "romanUr": "Niyyah, silah rahmi, rahmat aur balanced worship par Sahih Ahadith parhein."
+      }
+    },
+    {
+      "id": "ikhtilaf:rafa-ul-yadain",
+      "type": "ikhtilaf",
+      "ref": "rafa-ul-yadain",
+      "phase": {
+        "en": "Phase 7: Salah & Ikhtilaf-e-Ummah",
+        "ur": "مرحلہ 7: نماز اور فقہی اختلافات",
+        "romanUr": "Phase 7: Ikhtilafi masail ko 5 steps mein samjhein"
+      },
+      "title": {
+        "en": "Rafa-ul-Yadain in Salah",
+        "ur": "نماز میں رفع الیدین",
+        "romanUr": "Hazrat Abdullah bin Mas’ood (RA) ki Riwayat"
+      },
+      "guidance": {
+        "en": "Follow the 5-step balanced study: Listen to Roman Urdu audio, watch scholar clips, and compare authentic proofs.",
+        "ur": "پانچ مراحل میں معتدل تحقیق پڑھیں: آڈیو سنیں، علماء کی آراء دیکھیں اور دلائل کا موازنہ کریں۔",
+        "romanUr": "5-step tahqeeq parhein: pehle audio sunein phir dono masalik ke dalail dekhein."
+      }
+    },
+    {
+      "id": "ikhtilaf:ameen-bil-jahr",
+      "type": "ikhtilaf",
+      "ref": "ameen-bil-jahr",
+      "phase": {
+        "en": "Phase 7: Salah & Ikhtilaf-e-Ummah",
+        "ur": "مرحلہ 7: نماز اور فقہی اختلافات",
+        "romanUr": "Phase 7: Ikhtilafi masail ko 5 steps mein samjhein"
+      },
+      "title": {
+        "en": "Ameen bil-Jahr (Aloud vs Silent)",
+        "ur": "نماز میں آمین بالجہر (اونچی آواز سے آمین)",
+        "romanUr": "Dua Aahista Mangne ka Qurani Usool"
+      },
+      "guidance": {
+        "en": "Follow the 5-step balanced study: Listen to Roman Urdu audio, watch scholar clips, and compare authentic proofs.",
+        "ur": "پانچ مراحل میں معتدل تحقیق پڑھیں: آڈیو سنیں، علماء کی آراء دیکھیں اور دلائل کا موازنہ کریں۔",
+        "romanUr": "5-step tahqeeq parhein: pehle audio sunein phir dono masalik ke dalail dekhein."
+      }
+    },
+    {
+      "id": "ikhtilaf:qiraat-khalaf-al-imam",
+      "type": "ikhtilaf",
+      "ref": "qiraat-khalaf-al-imam",
+      "phase": {
+        "en": "Phase 7: Salah & Ikhtilaf-e-Ummah",
+        "ur": "مرحلہ 7: نماز اور فقہی اختلافات",
+        "romanUr": "Phase 7: Ikhtilafi masail ko 5 steps mein samjhein"
+      },
+      "title": {
+        "en": "Reciting Surah Al-Fatiha Behind the Imam",
+        "ur": "امام کے پیچھے سورۃ الفاتحہ پڑھنا",
+        "romanUr": "Tilawat ke Waqt Chup Rehne ka Hukum"
+      },
+      "guidance": {
+        "en": "Follow the 5-step balanced study: Listen to Roman Urdu audio, watch scholar clips, and compare authentic proofs.",
+        "ur": "پانچ مراحل میں معتدل تحقیق پڑھیں: آڈیو سنیں، علماء کی آراء دیکھیں اور دلائل کا موازنہ کریں۔",
+        "romanUr": "5-step tahqeeq parhein: pehle audio sunein phir dono masalik ke dalail dekhein."
+      }
+    },
+    {
+      "id": "ikhtilaf:hath-bandhna-qiyam",
+      "type": "ikhtilaf",
+      "ref": "hath-bandhna-qiyam",
+      "phase": {
+        "en": "Phase 7: Salah & Ikhtilaf-e-Ummah",
+        "ur": "مرحلہ 7: نماز اور فقہی اختلافات",
+        "romanUr": "Phase 7: Ikhtilafi masail ko 5 steps mein samjhein"
+      },
+      "title": {
+        "en": "Placing Hands in Salah (Chest vs Below Navel)",
+        "ur": "نماز میں ہاتھ باندھنا (سینے پر یا ناف کے نیچے)",
+        "romanUr": "Hazrat Ali (RA) se Mansoob Riwayat"
+      },
+      "guidance": {
+        "en": "Follow the 5-step balanced study: Listen to Roman Urdu audio, watch scholar clips, and compare authentic proofs.",
+        "ur": "پانچ مراحل میں معتدل تحقیق پڑھیں: آڈیو سنیں، علماء کی آراء دیکھیں اور دلائل کا موازنہ کریں۔",
+        "romanUr": "5-step tahqeeq parhein: pehle audio sunein phir dono masalik ke dalail dekhein."
+      }
+    },
+    {
+      "id": "ikhtilaf:taraweeh-8-ya-20",
+      "type": "ikhtilaf",
+      "ref": "taraweeh-8-ya-20",
+      "phase": {
+        "en": "Phase 7: Salah & Ikhtilaf-e-Ummah",
+        "ur": "مرحلہ 7: نماز اور فقہی اختلافات",
+        "romanUr": "Phase 7: Ikhtilafi masail ko 5 steps mein samjhein"
+      },
+      "title": {
+        "en": "Taraweeh Prayer: 8 Rakaat vs 20 Rakaat",
+        "ur": "نمازِ تراویح کی رکعتیں (8 یا 20 رکعت)",
+        "romanUr": "Hazrat Umar (RA) ke Daur mein 20 Rakaat"
+      },
+      "guidance": {
+        "en": "Follow the 5-step balanced study: Listen to Roman Urdu audio, watch scholar clips, and compare authentic proofs.",
+        "ur": "پانچ مراحل میں معتدل تحقیق پڑھیں: آڈیو سنیں، علماء کی آراء دیکھیں اور دلائل کا موازنہ کریں۔",
+        "romanUr": "5-step tahqeeq parhein: pehle audio sunein phir dono masalik ke dalail dekhein."
+      }
+    },
+    {
+      "id": "ikhtilaf:witr-ka-tareeqa",
+      "type": "ikhtilaf",
+      "ref": "witr-ka-tareeqa",
+      "phase": {
+        "en": "Phase 7: Salah & Ikhtilaf-e-Ummah",
+        "ur": "مرحلہ 7: نماز اور فقہی اختلافات",
+        "romanUr": "Phase 7: Ikhtilafi masail ko 5 steps mein samjhein"
+      },
+      "title": {
+        "en": "Witr Prayer: 1 Salam vs 2+1 & Dua-e-Qunoot",
+        "ur": "نمازِ وتر کا طریقہ اور دعائے قنوت",
+        "romanUr": "Aakhir Mein Ek Salam ki Riwayat"
+      },
+      "guidance": {
+        "en": "Follow the 5-step balanced study: Listen to Roman Urdu audio, watch scholar clips, and compare authentic proofs.",
+        "ur": "پانچ مراحل میں معتدل تحقیق پڑھیں: آڈیو سنیں، علماء کی آراء دیکھیں اور دلائل کا موازنہ کریں۔",
+        "romanUr": "5-step tahqeeq parhein: pehle audio sunein phir dono masalik ke dalail dekhein."
+      }
+    },
+    {
+      "id": "ikhtilaf:teen-talaq-ek-majlis",
+      "type": "ikhtilaf",
+      "ref": "teen-talaq-ek-majlis",
+      "phase": {
+        "en": "Phase 7: Salah & Ikhtilaf-e-Ummah",
+        "ur": "مرحلہ 7: نماز اور فقہی اختلافات",
+        "romanUr": "Phase 7: Ikhtilafi masail ko 5 steps mein samjhein"
+      },
+      "title": {
+        "en": "Three Divorces in One Sitting (Teen Talaq)",
+        "ur": "ایک مجلس میں تین طلاق کا شرعی حکم",
+        "romanUr": "Hazrat Umar (RA) ka Taziri Faisla"
+      },
+      "guidance": {
+        "en": "Follow the 5-step balanced study: Listen to Roman Urdu audio, watch scholar clips, and compare authentic proofs.",
+        "ur": "پانچ مراحل میں معتدل تحقیق پڑھیں: آڈیو سنیں، علماء کی آراء دیکھیں اور دلائل کا موازنہ کریں۔",
+        "romanUr": "5-step tahqeeq parhein: pehle audio sunein phir dono masalik ke dalail dekhein."
+      }
+    },
+    {
+      "id": "ikhtilaf:farz-namaz-ijtimai-dua",
+      "type": "ikhtilaf",
+      "ref": "farz-namaz-ijtimai-dua",
+      "phase": {
+        "en": "Phase 7: Salah & Ikhtilaf-e-Ummah",
+        "ur": "مرحلہ 7: نماز اور فقہی اختلافات",
+        "romanUr": "Phase 7: Ikhtilafi masail ko 5 steps mein samjhein"
+      },
+      "title": {
+        "en": "Collective Dua After Farz Prayer (Ijtimai Dua)",
+        "ur": "فرض نماز کے بعد اجتماعی دعا کا حکم",
+        "romanUr": "Farz Namaz ke Baad Dua ki Qubooliyat"
+      },
+      "guidance": {
+        "en": "Follow the 5-step balanced study: Listen to Roman Urdu audio, watch scholar clips, and compare authentic proofs.",
+        "ur": "پانچ مراحل میں معتدل تحقیق پڑھیں: آڈیو سنیں، علماء کی آراء دیکھیں اور دلائل کا موازنہ کریں۔",
+        "romanUr": "5-step tahqeeq parhein: pehle audio sunein phir dono masalik ke dalail dekhein."
+      }
+    },
+    {
+      "id": "ikhtilaf:jurabon-par-masah",
+      "type": "ikhtilaf",
+      "ref": "jurabon-par-masah",
+      "phase": {
+        "en": "Phase 7: Salah & Ikhtilaf-e-Ummah",
+        "ur": "مرحلہ 7: نماز اور فقہی اختلافات",
+        "romanUr": "Phase 7: Ikhtilafi masail ko 5 steps mein samjhein"
+      },
+      "title": {
+        "en": "Wiping Over Socks in Wudu (Jurabon Par Masah)",
+        "ur": "وضو میں جرابوں پر مسح کرنے کا حکم",
+        "romanUr": "Patli Jurabon aur Sakht Mozon ka Farq"
+      },
+      "guidance": {
+        "en": "Follow the 5-step balanced study: Listen to Roman Urdu audio, watch scholar clips, and compare authentic proofs.",
+        "ur": "پانچ مراحل میں معتدل تحقیق پڑھیں: آڈیو سنیں، علماء کی آراء دیکھیں اور دلائل کا موازنہ کریں۔",
+        "romanUr": "5-step tahqeeq parhein: pehle audio sunein phir dono masalik ke dalail dekhein."
+      }
+    },
+    {
+      "id": "ikhtilaf:bismillah-jahri-ya-sirri",
+      "type": "ikhtilaf",
+      "ref": "bismillah-jahri-ya-sirri",
+      "phase": {
+        "en": "Phase 7: Salah & Ikhtilaf-e-Ummah",
+        "ur": "مرحلہ 7: نماز اور فقہی اختلافات",
+        "romanUr": "Phase 7: Ikhtilafi masail ko 5 steps mein samjhein"
+      },
+      "title": {
+        "en": "Bismillah Before Al-Fatiha: Aloud or Silent?",
+        "ur": "نماز میں بسم اللہ اونچی آواز سے یا آہستہ؟",
+        "romanUr": "Bismillah Surah Fatiha ka Hissa"
+      },
+      "guidance": {
+        "en": "Follow the 5-step balanced study: Listen to Roman Urdu audio, watch scholar clips, and compare authentic proofs.",
+        "ur": "پانچ مراحل میں معتدل تحقیق پڑھیں: آڈیو سنیں، علماء کی آراء دیکھیں اور دلائل کا موازنہ کریں۔",
+        "romanUr": "5-step tahqeeq parhein: pehle audio sunein phir dono masalik ke dalail dekhein."
+      }
+    },
+    {
+      "id": "ikhtilaf:masbooq-ruku-rakah",
+      "type": "ikhtilaf",
+      "ref": "masbooq-ruku-rakah",
+      "phase": {
+        "en": "Phase 7: Salah & Ikhtilaf-e-Ummah",
+        "ur": "مرحلہ 7: نماز اور فقہی اختلافات",
+        "romanUr": "Phase 7: Ikhtilafi masail ko 5 steps mein samjhein"
+      },
+      "title": {
+        "en": "Catching the Imam in Ruku (Does That Rakah Count?)",
+        "ur": "امام کو رکوع میں پانے سے رکعت شمار ہوگی یا نہیں؟",
+        "romanUr": "Surah Fatiha ki Farziyat"
+      },
+      "guidance": {
+        "en": "Follow the 5-step balanced study: Listen to Roman Urdu audio, watch scholar clips, and compare authentic proofs.",
+        "ur": "پانچ مراحل میں معتدل تحقیق پڑھیں: آڈیو سنیں، علماء کی آراء دیکھیں اور دلائل کا موازنہ کریں۔",
+        "romanUr": "5-step tahqeeq parhein: pehle audio sunein phir dono masalik ke dalail dekhein."
+      }
+    },
+    {
+      "id": "ikhtilaf:qabron-par-dua-waseela",
+      "type": "ikhtilaf",
+      "ref": "qabron-par-dua-waseela",
+      "phase": {
+        "en": "Phase 7: Salah & Ikhtilaf-e-Ummah",
+        "ur": "مرحلہ 7: نماز اور فقہی اختلافات",
+        "romanUr": "Phase 7: Ikhtilafi masail ko 5 steps mein samjhein"
+      },
+      "title": {
+        "en": "Visiting Graves, Dua & Tawassul (Waseela)",
+        "ur": "قبروں پر دعا، زیارت اور وسیلہ کا شرعی حکم",
+        "romanUr": "Hazrat Umar (RA) aur Abbas (RA) ka Waseela"
+      },
+      "guidance": {
+        "en": "Follow the 5-step balanced study: Listen to Roman Urdu audio, watch scholar clips, and compare authentic proofs.",
+        "ur": "پانچ مراحل میں معتدل تحقیق پڑھیں: آڈیو سنیں، علماء کی آراء دیکھیں اور دلائل کا موازنہ کریں۔",
+        "romanUr": "5-step tahqeeq parhein: pehle audio sunein phir dono masalik ke dalail dekhein."
+      }
+    },
+    {
+      "id": "topic:gravity-sky-without-pillars",
+      "type": "topic",
+      "ref": "gravity-sky-without-pillars",
+      "phase": {
+        "en": "Phase 8: Quran & Empirical Science",
+        "ur": "مرحلہ 8: قرآن اور جدید سائنس",
+        "romanUr": "Phase 8: Aakhir mein Quran aur Science ke dalail dekhein"
+      },
+      "title": {
+        "en": "Gravity & The Sky Held Without Pillars",
+        "ur": "کششِ ثقل اور بغیر ستونوں کے آسمان کا قائم رہنا"
+      },
+      "guidance": {
+        "en": "Explore verified scientific discoveries alongside Quranic Ayat and classical Tafsir.",
+        "ur": "قرآنی آیات اور کلاسیکی تفسیر کے ساتھ جدید سائنسی شواہد کا مطالعہ کریں۔",
+        "romanUr": "Quranic Ayat aur tafsir ke sath jadeed science ke shawahid dekhein."
+      }
+    },
+    {
+      "id": "topic:expanding-universe",
+      "type": "topic",
+      "ref": "expanding-universe",
+      "phase": {
+        "en": "Phase 8: Quran & Empirical Science",
+        "ur": "مرحلہ 8: قرآن اور جدید سائنس",
+        "romanUr": "Phase 8: Aakhir mein Quran aur Science ke dalail dekhein"
+      },
+      "title": {
+        "en": "The Expanding Universe",
+        "ur": "کائنات کا مسلسل پھیلاؤ"
+      },
+      "guidance": {
+        "en": "Explore verified scientific discoveries alongside Quranic Ayat and classical Tafsir.",
+        "ur": "قرآنی آیات اور کلاسیکی تفسیر کے ساتھ جدید سائنسی شواہد کا مطالعہ کریں۔",
+        "romanUr": "Quranic Ayat aur tafsir ke sath jadeed science ke shawahid dekhein."
+      }
+    },
+    {
+      "id": "topic:big-bang-smoke-separation",
+      "type": "topic",
+      "ref": "big-bang-smoke-separation",
+      "phase": {
+        "en": "Phase 8: Quran & Empirical Science",
+        "ur": "مرحلہ 8: قرآن اور جدید سائنس",
+        "romanUr": "Phase 8: Aakhir mein Quran aur Science ke dalail dekhein"
+      },
+      "title": {
+        "en": "The Primordial Universe (Big Bang & Separation)",
+        "ur": "بگ بینگ، ابتدائی دھواں اور آسمان و زمین کی جدائی"
+      },
+      "guidance": {
+        "en": "Explore verified scientific discoveries alongside Quranic Ayat and classical Tafsir.",
+        "ur": "قرآنی آیات اور کلاسیکی تفسیر کے ساتھ جدید سائنسی شواہد کا مطالعہ کریں۔",
+        "romanUr": "Quranic Ayat aur tafsir ke sath jadeed science ke shawahid dekhein."
+      }
+    },
+    {
+      "id": "topic:water-cycle",
+      "type": "topic",
+      "ref": "water-cycle",
+      "phase": {
+        "en": "Phase 8: Quran & Empirical Science",
+        "ur": "مرحلہ 8: قرآن اور جدید سائنس",
+        "romanUr": "Phase 8: Aakhir mein Quran aur Science ke dalail dekhein"
+      },
+      "title": {
+        "en": "The Hydrological Water Cycle",
+        "ur": "بارش اور پانی کا ہائیڈرولوجیکل چکر"
+      },
+      "guidance": {
+        "en": "Explore verified scientific discoveries alongside Quranic Ayat and classical Tafsir.",
+        "ur": "قرآنی آیات اور کلاسیکی تفسیر کے ساتھ جدید سائنسی شواہد کا مطالعہ کریں۔",
+        "romanUr": "Quranic Ayat aur tafsir ke sath jadeed science ke shawahid dekhein."
+      }
+    },
+    {
+      "id": "topic:mountains-as-stabilizers",
+      "type": "topic",
+      "ref": "mountains-as-stabilizers",
+      "phase": {
+        "en": "Phase 8: Quran & Empirical Science",
+        "ur": "مرحلہ 8: قرآن اور جدید سائنس",
+        "romanUr": "Phase 8: Aakhir mein Quran aur Science ke dalail dekhein"
+      },
+      "title": {
+        "en": "Mountains as Stabilizers (Isostasy & Deep Roots)",
+        "ur": "پہاڑوں کی گہری جڑیں اور زمین کا توازن (آئسوسٹیسی)"
+      },
+      "guidance": {
+        "en": "Explore verified scientific discoveries alongside Quranic Ayat and classical Tafsir.",
+        "ur": "قرآنی آیات اور کلاسیکی تفسیر کے ساتھ جدید سائنسی شواہد کا مطالعہ کریں۔",
+        "romanUr": "Quranic Ayat aur tafsir ke sath jadeed science ke shawahid dekhein."
+      }
+    },
+    {
+      "id": "topic:embryo-development-stages",
+      "type": "topic",
+      "ref": "embryo-development-stages",
+      "phase": {
+        "en": "Phase 8: Quran & Empirical Science",
+        "ur": "مرحلہ 8: قرآن اور جدید سائنس",
+        "romanUr": "Phase 8: Aakhir mein Quran aur Science ke dalail dekhein"
+      },
+      "title": {
+        "en": "Human Embryo Development Stages",
+        "ur": "انسانی جنین کی تخلیق کے مراحل"
+      },
+      "guidance": {
+        "en": "Explore verified scientific discoveries alongside Quranic Ayat and classical Tafsir.",
+        "ur": "قرآنی آیات اور کلاسیکی تفسیر کے ساتھ جدید سائنسی شواہد کا مطالعہ کریں۔",
+        "romanUr": "Quranic Ayat aur tafsir ke sath jadeed science ke shawahid dekhein."
+      }
+    },
+    {
+      "id": "topic:iron-sent-down",
+      "type": "topic",
+      "ref": "iron-sent-down",
+      "phase": {
+        "en": "Phase 8: Quran & Empirical Science",
+        "ur": "مرحلہ 8: قرآن اور جدید سائنس",
+        "romanUr": "Phase 8: Aakhir mein Quran aur Science ke dalail dekhein"
+      },
+      "title": {
+        "en": "Iron Sent Down (Supernova Nucleosynthesis)",
+        "ur": "لوہے کا آسمان سے اتارا جانا (سپر نووا نیوکلیوسینتھسز)"
+      },
+      "guidance": {
+        "en": "Explore verified scientific discoveries alongside Quranic Ayat and classical Tafsir.",
+        "ur": "قرآنی آیات اور کلاسیکی تفسیر کے ساتھ جدید سائنسی شواہد کا مطالعہ کریں۔",
+        "romanUr": "Quranic Ayat aur tafsir ke sath jadeed science ke shawahid dekhein."
+      }
+    },
+    {
+      "id": "topic:barrier-between-seas",
+      "type": "topic",
+      "ref": "barrier-between-seas",
+      "phase": {
+        "en": "Phase 8: Quran & Empirical Science",
+        "ur": "مرحلہ 8: قرآن اور جدید سائنس",
+        "romanUr": "Phase 8: Aakhir mein Quran aur Science ke dalail dekhein"
+      },
+      "title": {
+        "en": "Barrier Between Seas (Halocline & Pycnocline)",
+        "ur": "دو سمندروں کے درمیان حدِ فاصل (ہیلوکلائن و پکنوکلائن)"
+      },
+      "guidance": {
+        "en": "Explore verified scientific discoveries alongside Quranic Ayat and classical Tafsir.",
+        "ur": "قرآنی آیات اور کلاسیکی تفسیر کے ساتھ جدید سائنسی شواہد کا مطالعہ کریں۔",
+        "romanUr": "Quranic Ayat aur tafsir ke sath jadeed science ke shawahid dekhein."
+      }
+    },
+    {
+      "id": "topic:orbits-sun-moon",
+      "type": "topic",
+      "ref": "orbits-sun-moon",
+      "phase": {
+        "en": "Phase 8: Quran & Empirical Science",
+        "ur": "مرحلہ 8: قرآن اور جدید سائنس",
+        "romanUr": "Phase 8: Aakhir mein Quran aur Science ke dalail dekhein"
+      },
+      "title": {
+        "en": "Orbital Motions of the Sun and Moon",
+        "ur": "سورج اور چاند کی فلکیاتی گردش اور تیرنا"
+      },
+      "guidance": {
+        "en": "Explore verified scientific discoveries alongside Quranic Ayat and classical Tafsir.",
+        "ur": "قرآنی آیات اور کلاسیکی تفسیر کے ساتھ جدید سائنسی شواہد کا مطالعہ کریں۔",
+        "romanUr": "Quranic Ayat aur tafsir ke sath jadeed science ke shawahid dekhein."
+      }
+    },
+    {
+      "id": "topic:honey-bee-and-healing",
+      "type": "topic",
+      "ref": "honey-bee-and-healing",
+      "phase": {
+        "en": "Phase 8: Quran & Empirical Science",
+        "ur": "مرحلہ 8: قرآن اور جدید سائنس",
+        "romanUr": "Phase 8: Aakhir mein Quran aur Science ke dalail dekhein"
+      },
+      "title": {
+        "en": "The Honeybee, Navigation & Medicine",
+        "ur": "شہد کی مکھی، راستہ شناسی اور شفاء"
+      },
+      "guidance": {
+        "en": "Explore verified scientific discoveries alongside Quranic Ayat and classical Tafsir.",
+        "ur": "قرآنی آیات اور کلاسیکی تفسیر کے ساتھ جدید سائنسی شواہد کا مطالعہ کریں۔",
+        "romanUr": "Quranic Ayat aur tafsir ke sath jadeed science ke shawahid dekhein."
+      }
+    }
+  ]
+}

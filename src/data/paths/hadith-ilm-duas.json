@@ -1,0 +1,278 @@
+{
+  "id": "hadith-ilm-duas",
+  "slug": "hadith-ilm-duas",
+  "title": {
+    "en": "Hadith Sciences, Talab-ul-Ilm & Masnoon Duas",
+    "ur": "علومِ حدیث، طلبِ علم اور مسنون دعائیں",
+    "ar": "علوم الحديث وطلب العلم والأدعية المأثورة"
+  },
+  "description": {
+    "en": "Master sincere intention (Niyyah), fact-checking (Tabayyun), excellence (Itqan), and essential Quranic & Prophetic Duas.",
+    "ur": "اخلاصِ نیت، تحقیق (تبین)، وقت کی برکت اور قرآن و سنت کی اہم دعاؤں کا جامع تعلیمی سفر۔"
+  },
+  "icon": "Landmark",
+  "topicIds": [
+    "seeking-knowledge-talab-al-ilm",
+    "value-of-time-barakah-fajr",
+    "tabayyun-critical-thinking-verification",
+    "itqan-excellence-halal-work-ethic",
+    "humility-adab-in-learning",
+    "power-of-niyyah-sincere-intention",
+    "silah-rahmi-ties-of-kinship",
+    "helping-others-sadaqah-jariyah",
+    "mercy-to-creation-rahmah",
+    "moderation-balanced-worship"
+  ],
+  "steps": [
+    {
+      "id": "quran:2:255",
+      "type": "quran",
+      "ref": "2:255",
+      "phase": {
+        "en": "Step 1: Knowledge & Tawheed",
+        "ur": "قدم 1: توحید اور علم",
+        "romanUr": "Step 1: Ayat al-Kursi se shuru karein"
+      },
+      "title": {
+        "en": "Ayat al-Kursi (Tawheed & Divine Sovereignty)",
+        "ur": "آیت الکرسی: توحید اور اللہ کی عظمت کا بیان",
+        "romanUr": "Ayat al-Kursi: Tawheed aur Allah ki azmat"
+      },
+      "guidance": {
+        "en": "Step 2: Understand Allah's absolute sovereignty and memorize Ayat al-Kursi for daily protection.",
+        "ur": "دوسرا قدم: آیت الکرسی کے معانی سمجھیں اور حفاظت کے لیے یاد کریں۔",
+        "romanUr": "Step 2: Ayat al-Kursi ke maani samjhein aur rozana parhne ki aadat dalen."
+      }
+    },
+    {
+      "id": "dua:ilm-me-izafe-ki-dua",
+      "type": "dua",
+      "ref": "ilm-me-izafe-ki-dua",
+      "phase": {
+        "en": "Step 2: Duas for Knowledge & Focus",
+        "ur": "قدم 2: علم و بصیرت کی دعائیں",
+        "romanUr": "Step 2: Ilm aur hikmat ki duas parhein"
+      },
+      "title": {
+        "en": "Dua for Increase in Knowledge & Wisdom",
+        "ur": "علم اور فہم و حکمت میں اضافے کی قرآنی دعا",
+        "romanUr": "Ilm me Izafe ki Dua (Rabbi Zidni Ilma)"
+      },
+      "guidance": {
+        "en": "Recite Rabbi Zidni Ilma before starting your study sessions.",
+        "ur": "مطالعہ شروع کرنے سے پہلے علم میں اضافے کی دعا پڑھیں۔",
+        "romanUr": "Mutala shuru karne se pehle Rabbi Zidni Ilma parhein."
+      }
+    },
+    {
+      "id": "dua:musa-ki-dua-ilm-o-bayan",
+      "type": "dua",
+      "ref": "musa-ki-dua-ilm-o-bayan",
+      "phase": {
+        "en": "Step 2: Duas for Knowledge & Focus",
+        "ur": "قدم 2: علم و بصیرت کی دعائیں",
+        "romanUr": "Step 2: Ilm aur hikmat ki duas parhein"
+      },
+      "title": {
+        "en": "Moses' Supplication for Inner Peace, Ease & Eloquent Speech",
+        "ur": "حضرت موسیٰ علیہ السلام کی سینہ کشادہ کرنے اور زبان کی گرہ کھولنے کی دعا",
+        "romanUr": "Hazrat Musa (AS) Ki Seena Kushada Karne Ki Dua"
+      },
+      "guidance": {
+        "en": "Prophet Musa's Dua (Rabbi Ishrah Li Sadri) for clarity of speech and heart.",
+        "ur": "شرحِ صدر اور فصاحتِ بیان کے لیے حضرت موسیٰؑ کی دعا پڑھیں۔",
+        "romanUr": "Sharah-e-sadr aur ilm o bayan ke liye Hazrat Musa AS ki dua parhein."
+      }
+    },
+    {
+      "id": "topic:seeking-knowledge-talab-al-ilm",
+      "type": "topic",
+      "ref": "seeking-knowledge-talab-al-ilm",
+      "phase": {
+        "en": "Step 3: Study & Verification",
+        "ur": "قدم 3: طلبِ علم اور تحقیق",
+        "romanUr": "Step 3: Seekhne aur tahqeeq ke usool"
+      },
+      "title": {
+        "en": "Talab al-Ilm: Why Ignorance (Jahl) Is a Spiritual & Civilizational Crisis",
+        "ur": "طلبِ علم: جہالت کیوں ایک دینی اور تہذیبی بحران ہے"
+      },
+      "guidance": {
+        "en": "Learn how Islam commands verification, time discipline, and excellence.",
+        "ur": "اسلام میں تحقیق، وقت کی پابندی اور اتقان کی اہمیت پڑھیں۔",
+        "romanUr": "Islam mein tahqeeq, waqt ki pabandi aur itqan seekhein."
+      }
+    },
+    {
+      "id": "topic:value-of-time-barakah-fajr",
+      "type": "topic",
+      "ref": "value-of-time-barakah-fajr",
+      "phase": {
+        "en": "Step 3: Study & Verification",
+        "ur": "قدم 3: طلبِ علم اور تحقیق",
+        "romanUr": "Step 3: Seekhne aur tahqeeq ke usool"
+      },
+      "title": {
+        "en": "Barakah in Time: Surah Al-Asr, Fajr Biology & Screen Addiction",
+        "ur": "وقت کی قدر، فجر کی حیاتیاتی برکت اور سکرین کی لت"
+      },
+      "guidance": {
+        "en": "Learn how Islam commands verification, time discipline, and excellence.",
+        "ur": "اسلام میں تحقیق، وقت کی پابندی اور اتقان کی اہمیت پڑھیں۔",
+        "romanUr": "Islam mein tahqeeq, waqt ki pabandi aur itqan seekhein."
+      }
+    },
+    {
+      "id": "topic:tabayyun-critical-thinking-verification",
+      "type": "topic",
+      "ref": "tabayyun-critical-thinking-verification",
+      "phase": {
+        "en": "Step 3: Study & Verification",
+        "ur": "قدم 3: طلبِ علم اور تحقیق",
+        "romanUr": "Step 3: Seekhne aur tahqeeq ke usool"
+      },
+      "title": {
+        "en": "Tabayyun: Fact-Checking, Fake News & Intellectual Honesty",
+        "ur": "تبیّن: فیک نیوز، اندھی تقلید اور تحقیقی شعور"
+      },
+      "guidance": {
+        "en": "Learn how Islam commands verification, time discipline, and excellence.",
+        "ur": "اسلام میں تحقیق، وقت کی پابندی اور اتقان کی اہمیت پڑھیں۔",
+        "romanUr": "Islam mein tahqeeq, waqt ki pabandi aur itqan seekhein."
+      }
+    },
+    {
+      "id": "topic:itqan-excellence-halal-work-ethic",
+      "type": "topic",
+      "ref": "itqan-excellence-halal-work-ethic",
+      "phase": {
+        "en": "Step 3: Study & Verification",
+        "ur": "قدم 3: طلبِ علم اور تحقیق",
+        "romanUr": "Step 3: Seekhne aur tahqeeq ke usool"
+      },
+      "title": {
+        "en": "Itqan & Halal Rizq: Why Mediocrity & Cheating Destroy Barakah",
+        "ur": "اتقان اور رزقِ حلال: کام چوری اور حرام کمائی کا انجام"
+      },
+      "guidance": {
+        "en": "Learn how Islam commands verification, time discipline, and excellence.",
+        "ur": "اسلام میں تحقیق، وقت کی پابندی اور اتقان کی اہمیت پڑھیں۔",
+        "romanUr": "Islam mein tahqeeq, waqt ki pabandi aur itqan seekhein."
+      }
+    },
+    {
+      "id": "topic:humility-adab-in-learning",
+      "type": "topic",
+      "ref": "humility-adab-in-learning",
+      "phase": {
+        "en": "Step 3: Study & Verification",
+        "ur": "قدم 3: طلبِ علم اور تحقیق",
+        "romanUr": "Step 3: Seekhne aur tahqeeq ke usool"
+      },
+      "title": {
+        "en": "Adab vs. Kibr: Why Arrogance Locks the Heart & Leads to Hellfire",
+        "ur": "عاجزی بمقابلہ تکبر: تکبر کیسے دل پر تالا لگاتا ہے"
+      },
+      "guidance": {
+        "en": "Learn how Islam commands verification, time discipline, and excellence.",
+        "ur": "اسلام میں تحقیق، وقت کی پابندی اور اتقان کی اہمیت پڑھیں۔",
+        "romanUr": "Islam mein tahqeeq, waqt ki pabandi aur itqan seekhein."
+      }
+    },
+    {
+      "id": "topic:power-of-niyyah-sincere-intention",
+      "type": "topic",
+      "ref": "power-of-niyyah-sincere-intention",
+      "phase": {
+        "en": "Step 4: Core Hadith Studies",
+        "ur": "قدم 4: بنیادی احادیث کا مطالعہ",
+        "romanUr": "Step 4: Sahih Ahadith par mabni asbaaq"
+      },
+      "title": {
+        "en": "Niyyah & Riya: The Hidden Shirk That Destroys Good Deeds",
+        "ur": "نیت اور ریاکاری: وہ پوشیدہ شرک جو نیکیوں کو راکھ کر دیتا ہے"
+      },
+      "guidance": {
+        "en": "Deep-dive into foundational Hadiths shaping a Muslim's heart and society.",
+        "ur": "معاشرے اور دل کی اصلاح کرنے والی بنیادی احادیث کا مطالعہ کریں۔",
+        "romanUr": "Dil aur muashray ki islah karne wali aham Ahadith parhein."
+      }
+    },
+    {
+      "id": "topic:silah-rahmi-ties-of-kinship",
+      "type": "topic",
+      "ref": "silah-rahmi-ties-of-kinship",
+      "phase": {
+        "en": "Step 4: Core Hadith Studies",
+        "ur": "قدم 4: بنیادی احادیث کا مطالعہ",
+        "romanUr": "Step 4: Sahih Ahadith par mabni asbaaq"
+      },
+      "title": {
+        "en": "Silah Rahmi: Why Breaking Family Ties Blocks Jannah & Rizq",
+        "ur": "صلہ رحمی اور قطع رحمی: رشتے توڑنے کی وعید اور رزق کا راز"
+      },
+      "guidance": {
+        "en": "Deep-dive into foundational Hadiths shaping a Muslim's heart and society.",
+        "ur": "معاشرے اور دل کی اصلاح کرنے والی بنیادی احادیث کا مطالعہ کریں۔",
+        "romanUr": "Dil aur muashray ki islah karne wali aham Ahadith parhein."
+      }
+    },
+    {
+      "id": "topic:helping-others-sadaqah-jariyah",
+      "type": "topic",
+      "ref": "helping-others-sadaqah-jariyah",
+      "phase": {
+        "en": "Step 4: Core Hadith Studies",
+        "ur": "قدم 4: بنیادی احادیث کا مطالعہ",
+        "romanUr": "Step 4: Sahih Ahadith par mabni asbaaq"
+      },
+      "title": {
+        "en": "Sadaqah & Khidmat: Economic Circulation & Eternal ROI",
+        "ur": "صدقہ، خدمتِ خلق اور صدقہ جاریہ کا ابدی نظام"
+      },
+      "guidance": {
+        "en": "Deep-dive into foundational Hadiths shaping a Muslim's heart and society.",
+        "ur": "معاشرے اور دل کی اصلاح کرنے والی بنیادی احادیث کا مطالعہ کریں۔",
+        "romanUr": "Dil aur muashray ki islah karne wali aham Ahadith parhein."
+      }
+    },
+    {
+      "id": "topic:mercy-to-creation-rahmah",
+      "type": "topic",
+      "ref": "mercy-to-creation-rahmah",
+      "phase": {
+        "en": "Step 4: Core Hadith Studies",
+        "ur": "قدم 4: بنیادی احادیث کا مطالعہ",
+        "romanUr": "Step 4: Sahih Ahadith par mabni asbaaq"
+      },
+      "title": {
+        "en": "Rahmah vs. Zulm: Why Cruelty to Any Creature Invites Allah's Wrath",
+        "ur": "رحم دلی بمقابلہ ظلم: مخلوق پر ظلم کی سخت سزا"
+      },
+      "guidance": {
+        "en": "Deep-dive into foundational Hadiths shaping a Muslim's heart and society.",
+        "ur": "معاشرے اور دل کی اصلاح کرنے والی بنیادی احادیث کا مطالعہ کریں۔",
+        "romanUr": "Dil aur muashray ki islah karne wali aham Ahadith parhein."
+      }
+    },
+    {
+      "id": "topic:moderation-balanced-worship",
+      "type": "topic",
+      "ref": "moderation-balanced-worship",
+      "phase": {
+        "en": "Step 4: Core Hadith Studies",
+        "ur": "قدم 4: بنیادی احادیث کا مطالعہ",
+        "romanUr": "Step 4: Sahih Ahadith par mabni asbaaq"
+      },
+      "title": {
+        "en": "Wasatiyyah: Burnout, Extremism & The Sunnah of Consistency",
+        "ur": "اعتدال پسندی: انتہا پسندی سے بچاؤ اور عمل میں تسلسل"
+      },
+      "guidance": {
+        "en": "Deep-dive into foundational Hadiths shaping a Muslim's heart and society.",
+        "ur": "معاشرے اور دل کی اصلاح کرنے والی بنیادی احادیث کا مطالعہ کریں۔",
+        "romanUr": "Dil aur muashray ki islah karne wali aham Ahadith parhein."
+      }
+    }
+  ]
+}

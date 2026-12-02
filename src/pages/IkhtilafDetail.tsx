@@ -21,6 +21,7 @@ import {
 import { getIkhtilafTopicBySlug } from '../data/ikhtilafTopics';
 import { IkhtilafAudioPlayer } from '../components/IkhtilafAudioPlayer';
 import { useSettings } from '../hooks/useSettings';
+import { useReturnNavigation } from '../lib/useReturnNavigation';
 
 const STEPS = [
   { num: 1, titleRoman: 'Ta’aruf & Masalik', titleEn: 'What & Who', titleUr: 'تعارف اور مسالک' },
@@ -34,6 +35,7 @@ export const IkhtilafDetail: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
   const topic = slug ? getIkhtilafTopicBySlug(slug) : undefined;
   const { language } = useSettings();
+  const { backTo, backLabel } = useReturnNavigation('/ikhtilaf', 'All Ikhtilafi Masail');
 
   const [langMode, setLangMode] = useState<'roman' | 'en' | 'ur'>(
     language === 'ur' ? 'ur' : 'roman'
@@ -82,11 +84,11 @@ export const IkhtilafDetail: React.FC = () => {
       {/* Top Breadcrumb & Controls */}
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
         <Link
-          to="/ikhtilaf"
+          to={backTo}
           className="self-start inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-text-mutedLight dark:text-text-mutedDark hover:text-brand-green dark:hover:text-emerald-400 transition-colors"
         >
           <ArrowLeft className="w-4 h-4" />
-          <span>All Ikhtilafi Masail</span>
+          <span>{backLabel}</span>
         </Link>
 
         <div className="flex flex-col xs:flex-row sm:flex-row items-stretch xs:items-center gap-2">

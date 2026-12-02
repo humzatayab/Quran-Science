@@ -1,0 +1,340 @@
+{
+  "id": "ikhtilaf-salah-fiqh",
+  "slug": "ikhtilaf-salah-fiqh",
+  "title": {
+    "en": "Salah & Ikhtilaf-e-Ummah (5-Step Fiqh)",
+    "ur": "نماز اور فقہی اختلافات کا معتدل مطالعہ",
+    "ar": "الصلاة وفقه الاختلاف"
+  },
+  "description": {
+    "en": "Learn why scholars differ in Salah, Wudu, Taraweeh, and Family Fiqh through authentic Quran & Sahih Hadith proofs without sectarianism.",
+    "ur": "بغیر تعصب کے قرآن و صحیح حدیث کی روشنی میں نماز، وضو، تراویح اور فقہی اختلافات کو 5 آسان مراحل میں سمجھیں۔"
+  },
+  "icon": "Scale",
+  "topicIds": [
+    "moderation-balanced-worship",
+    "tabayyun-critical-thinking-verification",
+    "humility-adab-in-learning"
+  ],
+  "steps": [
+    {
+      "id": "quran:1:1",
+      "type": "quran",
+      "ref": "1:1",
+      "phase": {
+        "en": "Step 1: Salah Foundation",
+        "ur": "قدم 1: نماز کی روح",
+        "romanUr": "Step 1: Pehle Surah Al-Fatiha aur adab samjhein"
+      },
+      "title": {
+        "en": "Surah Al-Fatiha (The Opening Prayer & Core Creed)",
+        "ur": "سورۃ الفاتحہ: قرآن کا خلاصہ اور روزانہ کی دعا",
+        "romanUr": "Surah Al-Fatiha: Quran ka khulasa aur rozana ki dua"
+      },
+      "guidance": {
+        "en": "Start here: Read Surah Al-Fatiha with translation & Tafsir before anything else.",
+        "ur": "سب سے پہلے سورۃ الفاتحہ کو ترجمے اور فہم کے ساتھ پڑھیں — یہی پورے دین کی بنیاد ہے۔",
+        "romanUr": "Step 1: Sab se pehle Surah Al-Fatiha tarjume ke sath parhein."
+      }
+    },
+    {
+      "id": "dua:wudu-ke-baad-ki-dua",
+      "type": "dua",
+      "ref": "wudu-ke-baad-ki-dua",
+      "phase": {
+        "en": "Step 2: Wudu & Salah Duas",
+        "ur": "قدم 2: وضو اور نماز کی دعائیں",
+        "romanUr": "Step 2: Wudu aur namaz ki masnoon duas"
+      },
+      "title": {
+        "en": "Dua After Completing Wudu (Ablution)",
+        "ur": "وضو مکمل کرنے کے بعد کی مسنون دعا",
+        "romanUr": "Wudu Mukammal Karne Ke Baad Ki Dua"
+      },
+      "guidance": {
+        "en": "Start with the Sunnah Dua after Wudu before diving into Salah Fiqh.",
+        "ur": "نماز کے فقہی مسائل سے پہلے وضو کے بعد کی مسنون دعا یاد کریں۔",
+        "romanUr": "Wudu ke baad ki masnoon dua yaad karein."
+      }
+    },
+    {
+      "id": "dua:dua-e-masura-namaz",
+      "type": "dua",
+      "ref": "dua-e-masura-namaz",
+      "phase": {
+        "en": "Step 2: Wudu & Salah Duas",
+        "ur": "قدم 2: وضو اور نماز کی دعائیں",
+        "romanUr": "Step 2: Wudu aur namaz ki masnoon duas"
+      },
+      "title": {
+        "en": "Dua-e-Mathura: Abu Bakr's Prayer for Absolute Forgiveness",
+        "ur": "دعائے ماثورہ: سیدنا ابوبکر صدیقؓ کو نماز کے لیے سکھائی گئی دعا",
+        "romanUr": "Dua-e-Mathura (Abu Bakr Siddiq Ki Namaz Ki Dua)"
+      },
+      "guidance": {
+        "en": "Review Dua-e-Masura recited at the end of Salah.",
+        "ur": "نماز کے آخر میں پڑھی جانے والی دعائے ماثورہ پڑھیں۔",
+        "romanUr": "Namaz ke aakhir mein parhi jane wali Dua-e-Masura dekhein."
+      }
+    },
+    {
+      "id": "topic:humility-adab-in-learning",
+      "type": "topic",
+      "ref": "humility-adab-in-learning",
+      "phase": {
+        "en": "Step 3: Adab of Disagreement",
+        "ur": "قدم 3: اختلاف کا ادب",
+        "romanUr": "Step 3: Ikhtilaf parhne se pehle adab seekhein"
+      },
+      "title": {
+        "en": "Adab vs. Kibr: Why Arrogance Locks the Heart & Leads to Hellfire",
+        "ur": "عاجزی بمقابلہ تکبر: تکبر کیسے دل پر تالا لگاتا ہے"
+      },
+      "guidance": {
+        "en": "Read this first so you approach scholarly differences with humility and respect.",
+        "ur": "فقہی اختلافات پڑھنے سے پہلے علم اور اختلاف کا ادب سیکھیں۔",
+        "romanUr": "Ikhtilaf parhne se pehle adab-e-ikhtilaf zaroor parhein."
+      }
+    },
+    {
+      "id": "ikhtilaf:rafa-ul-yadain",
+      "type": "ikhtilaf",
+      "ref": "rafa-ul-yadain",
+      "phase": {
+        "en": "Step 4: 5-Step Ikhtilaf Studies",
+        "ur": "قدم 4: فقہی اختلافات کی تحقیق",
+        "romanUr": "Step 4: Ab ek ek kar ke sabhi Ikhtilaf studies parhein"
+      },
+      "title": {
+        "en": "Rafa-ul-Yadain in Salah",
+        "ur": "نماز میں رفع الیدین",
+        "romanUr": "Hazrat Abdullah bin Mas’ood (RA) ki Riwayat"
+      },
+      "guidance": {
+        "en": "Listen to the Roman Urdu audio summary and review the Quran, Hadith & scholarly positions.",
+        "ur": "رومن اردو آڈیو سنیں اور قرآن، حدیث اور فقہاء کے دلائل دیکھیں۔",
+        "romanUr": "Roman Urdu audio sunein aur dono taraf ke sahih dalail dekhein."
+      }
+    },
+    {
+      "id": "ikhtilaf:ameen-bil-jahr",
+      "type": "ikhtilaf",
+      "ref": "ameen-bil-jahr",
+      "phase": {
+        "en": "Step 4: 5-Step Ikhtilaf Studies",
+        "ur": "قدم 4: فقہی اختلافات کی تحقیق",
+        "romanUr": "Step 4: Ab ek ek kar ke sabhi Ikhtilaf studies parhein"
+      },
+      "title": {
+        "en": "Ameen bil-Jahr (Aloud vs Silent)",
+        "ur": "نماز میں آمین بالجہر (اونچی آواز سے آمین)",
+        "romanUr": "Dua Aahista Mangne ka Qurani Usool"
+      },
+      "guidance": {
+        "en": "Listen to the Roman Urdu audio summary and review the Quran, Hadith & scholarly positions.",
+        "ur": "رومن اردو آڈیو سنیں اور قرآن، حدیث اور فقہاء کے دلائل دیکھیں۔",
+        "romanUr": "Roman Urdu audio sunein aur dono taraf ke sahih dalail dekhein."
+      }
+    },
+    {
+      "id": "ikhtilaf:qiraat-khalaf-al-imam",
+      "type": "ikhtilaf",
+      "ref": "qiraat-khalaf-al-imam",
+      "phase": {
+        "en": "Step 4: 5-Step Ikhtilaf Studies",
+        "ur": "قدم 4: فقہی اختلافات کی تحقیق",
+        "romanUr": "Step 4: Ab ek ek kar ke sabhi Ikhtilaf studies parhein"
+      },
+      "title": {
+        "en": "Reciting Surah Al-Fatiha Behind the Imam",
+        "ur": "امام کے پیچھے سورۃ الفاتحہ پڑھنا",
+        "romanUr": "Tilawat ke Waqt Chup Rehne ka Hukum"
+      },
+      "guidance": {
+        "en": "Listen to the Roman Urdu audio summary and review the Quran, Hadith & scholarly positions.",
+        "ur": "رومن اردو آڈیو سنیں اور قرآن، حدیث اور فقہاء کے دلائل دیکھیں۔",
+        "romanUr": "Roman Urdu audio sunein aur dono taraf ke sahih dalail dekhein."
+      }
+    },
+    {
+      "id": "ikhtilaf:hath-bandhna-qiyam",
+      "type": "ikhtilaf",
+      "ref": "hath-bandhna-qiyam",
+      "phase": {
+        "en": "Step 4: 5-Step Ikhtilaf Studies",
+        "ur": "قدم 4: فقہی اختلافات کی تحقیق",
+        "romanUr": "Step 4: Ab ek ek kar ke sabhi Ikhtilaf studies parhein"
+      },
+      "title": {
+        "en": "Placing Hands in Salah (Chest vs Below Navel)",
+        "ur": "نماز میں ہاتھ باندھنا (سینے پر یا ناف کے نیچے)",
+        "romanUr": "Hazrat Ali (RA) se Mansoob Riwayat"
+      },
+      "guidance": {
+        "en": "Listen to the Roman Urdu audio summary and review the Quran, Hadith & scholarly positions.",
+        "ur": "رومن اردو آڈیو سنیں اور قرآن، حدیث اور فقہاء کے دلائل دیکھیں۔",
+        "romanUr": "Roman Urdu audio sunein aur dono taraf ke sahih dalail dekhein."
+      }
+    },
+    {
+      "id": "ikhtilaf:taraweeh-8-ya-20",
+      "type": "ikhtilaf",
+      "ref": "taraweeh-8-ya-20",
+      "phase": {
+        "en": "Step 4: 5-Step Ikhtilaf Studies",
+        "ur": "قدم 4: فقہی اختلافات کی تحقیق",
+        "romanUr": "Step 4: Ab ek ek kar ke sabhi Ikhtilaf studies parhein"
+      },
+      "title": {
+        "en": "Taraweeh Prayer: 8 Rakaat vs 20 Rakaat",
+        "ur": "نمازِ تراویح کی رکعتیں (8 یا 20 رکعت)",
+        "romanUr": "Hazrat Umar (RA) ke Daur mein 20 Rakaat"
+      },
+      "guidance": {
+        "en": "Listen to the Roman Urdu audio summary and review the Quran, Hadith & scholarly positions.",
+        "ur": "رومن اردو آڈیو سنیں اور قرآن، حدیث اور فقہاء کے دلائل دیکھیں۔",
+        "romanUr": "Roman Urdu audio sunein aur dono taraf ke sahih dalail dekhein."
+      }
+    },
+    {
+      "id": "ikhtilaf:witr-ka-tareeqa",
+      "type": "ikhtilaf",
+      "ref": "witr-ka-tareeqa",
+      "phase": {
+        "en": "Step 4: 5-Step Ikhtilaf Studies",
+        "ur": "قدم 4: فقہی اختلافات کی تحقیق",
+        "romanUr": "Step 4: Ab ek ek kar ke sabhi Ikhtilaf studies parhein"
+      },
+      "title": {
+        "en": "Witr Prayer: 1 Salam vs 2+1 & Dua-e-Qunoot",
+        "ur": "نمازِ وتر کا طریقہ اور دعائے قنوت",
+        "romanUr": "Aakhir Mein Ek Salam ki Riwayat"
+      },
+      "guidance": {
+        "en": "Listen to the Roman Urdu audio summary and review the Quran, Hadith & scholarly positions.",
+        "ur": "رومن اردو آڈیو سنیں اور قرآن، حدیث اور فقہاء کے دلائل دیکھیں۔",
+        "romanUr": "Roman Urdu audio sunein aur dono taraf ke sahih dalail dekhein."
+      }
+    },
+    {
+      "id": "ikhtilaf:teen-talaq-ek-majlis",
+      "type": "ikhtilaf",
+      "ref": "teen-talaq-ek-majlis",
+      "phase": {
+        "en": "Step 4: 5-Step Ikhtilaf Studies",
+        "ur": "قدم 4: فقہی اختلافات کی تحقیق",
+        "romanUr": "Step 4: Ab ek ek kar ke sabhi Ikhtilaf studies parhein"
+      },
+      "title": {
+        "en": "Three Divorces in One Sitting (Teen Talaq)",
+        "ur": "ایک مجلس میں تین طلاق کا شرعی حکم",
+        "romanUr": "Hazrat Umar (RA) ka Taziri Faisla"
+      },
+      "guidance": {
+        "en": "Listen to the Roman Urdu audio summary and review the Quran, Hadith & scholarly positions.",
+        "ur": "رومن اردو آڈیو سنیں اور قرآن، حدیث اور فقہاء کے دلائل دیکھیں۔",
+        "romanUr": "Roman Urdu audio sunein aur dono taraf ke sahih dalail dekhein."
+      }
+    },
+    {
+      "id": "ikhtilaf:farz-namaz-ijtimai-dua",
+      "type": "ikhtilaf",
+      "ref": "farz-namaz-ijtimai-dua",
+      "phase": {
+        "en": "Step 4: 5-Step Ikhtilaf Studies",
+        "ur": "قدم 4: فقہی اختلافات کی تحقیق",
+        "romanUr": "Step 4: Ab ek ek kar ke sabhi Ikhtilaf studies parhein"
+      },
+      "title": {
+        "en": "Collective Dua After Farz Prayer (Ijtimai Dua)",
+        "ur": "فرض نماز کے بعد اجتماعی دعا کا حکم",
+        "romanUr": "Farz Namaz ke Baad Dua ki Qubooliyat"
+      },
+      "guidance": {
+        "en": "Listen to the Roman Urdu audio summary and review the Quran, Hadith & scholarly positions.",
+        "ur": "رومن اردو آڈیو سنیں اور قرآن، حدیث اور فقہاء کے دلائل دیکھیں۔",
+        "romanUr": "Roman Urdu audio sunein aur dono taraf ke sahih dalail dekhein."
+      }
+    },
+    {
+      "id": "ikhtilaf:jurabon-par-masah",
+      "type": "ikhtilaf",
+      "ref": "jurabon-par-masah",
+      "phase": {
+        "en": "Step 4: 5-Step Ikhtilaf Studies",
+        "ur": "قدم 4: فقہی اختلافات کی تحقیق",
+        "romanUr": "Step 4: Ab ek ek kar ke sabhi Ikhtilaf studies parhein"
+      },
+      "title": {
+        "en": "Wiping Over Socks in Wudu (Jurabon Par Masah)",
+        "ur": "وضو میں جرابوں پر مسح کرنے کا حکم",
+        "romanUr": "Patli Jurabon aur Sakht Mozon ka Farq"
+      },
+      "guidance": {
+        "en": "Listen to the Roman Urdu audio summary and review the Quran, Hadith & scholarly positions.",
+        "ur": "رومن اردو آڈیو سنیں اور قرآن، حدیث اور فقہاء کے دلائل دیکھیں۔",
+        "romanUr": "Roman Urdu audio sunein aur dono taraf ke sahih dalail dekhein."
+      }
+    },
+    {
+      "id": "ikhtilaf:bismillah-jahri-ya-sirri",
+      "type": "ikhtilaf",
+      "ref": "bismillah-jahri-ya-sirri",
+      "phase": {
+        "en": "Step 4: 5-Step Ikhtilaf Studies",
+        "ur": "قدم 4: فقہی اختلافات کی تحقیق",
+        "romanUr": "Step 4: Ab ek ek kar ke sabhi Ikhtilaf studies parhein"
+      },
+      "title": {
+        "en": "Bismillah Before Al-Fatiha: Aloud or Silent?",
+        "ur": "نماز میں بسم اللہ اونچی آواز سے یا آہستہ؟",
+        "romanUr": "Bismillah Surah Fatiha ka Hissa"
+      },
+      "guidance": {
+        "en": "Listen to the Roman Urdu audio summary and review the Quran, Hadith & scholarly positions.",
+        "ur": "رومن اردو آڈیو سنیں اور قرآن، حدیث اور فقہاء کے دلائل دیکھیں۔",
+        "romanUr": "Roman Urdu audio sunein aur dono taraf ke sahih dalail dekhein."
+      }
+    },
+    {
+      "id": "ikhtilaf:masbooq-ruku-rakah",
+      "type": "ikhtilaf",
+      "ref": "masbooq-ruku-rakah",
+      "phase": {
+        "en": "Step 4: 5-Step Ikhtilaf Studies",
+        "ur": "قدم 4: فقہی اختلافات کی تحقیق",
+        "romanUr": "Step 4: Ab ek ek kar ke sabhi Ikhtilaf studies parhein"
+      },
+      "title": {
+        "en": "Catching the Imam in Ruku (Does That Rakah Count?)",
+        "ur": "امام کو رکوع میں پانے سے رکعت شمار ہوگی یا نہیں؟",
+        "romanUr": "Surah Fatiha ki Farziyat"
+      },
+      "guidance": {
+        "en": "Listen to the Roman Urdu audio summary and review the Quran, Hadith & scholarly positions.",
+        "ur": "رومن اردو آڈیو سنیں اور قرآن، حدیث اور فقہاء کے دلائل دیکھیں۔",
+        "romanUr": "Roman Urdu audio sunein aur dono taraf ke sahih dalail dekhein."
+      }
+    },
+    {
+      "id": "ikhtilaf:qabron-par-dua-waseela",
+      "type": "ikhtilaf",
+      "ref": "qabron-par-dua-waseela",
+      "phase": {
+        "en": "Step 4: 5-Step Ikhtilaf Studies",
+        "ur": "قدم 4: فقہی اختلافات کی تحقیق",
+        "romanUr": "Step 4: Ab ek ek kar ke sabhi Ikhtilaf studies parhein"
+      },
+      "title": {
+        "en": "Visiting Graves, Dua & Tawassul (Waseela)",
+        "ur": "قبروں پر دعا، زیارت اور وسیلہ کا شرعی حکم",
+        "romanUr": "Hazrat Umar (RA) aur Abbas (RA) ka Waseela"
+      },
+      "guidance": {
+        "en": "Listen to the Roman Urdu audio summary and review the Quran, Hadith & scholarly positions.",
+        "ur": "رومن اردو آڈیو سنیں اور قرآن، حدیث اور فقہاء کے دلائل دیکھیں۔",
+        "romanUr": "Roman Urdu audio sunein aur dono taraf ke sahih dalail dekhein."
+      }
+    }
+  ]
+}

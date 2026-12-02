@@ -29,6 +29,7 @@ import {
 import { getAllTopics, getCategories, getLearningPaths, getAllDuas } from '../lib/dataLoader';
 import { TopicCard } from '../components/TopicCard';
 import { getCategoryImage } from '../lib/categoryImages';
+import { usePathProgress } from '../hooks/usePathProgress';
 
 interface CategoryTheme {
   gradient: string;
@@ -175,7 +176,36 @@ export const Home: React.FC = () => {
     allTopics.length > 0 ? allTopics[(dayIndex + 7) % allTopics.length] : undefined;
   const dailyAyah = dailyAyahTopic?.ayat?.[0];
   const dailyDua = allDuas.length > 0 ? allDuas[(dayIndex * 3) % allDuas.length] : undefined;
-  const featuredTopics = allTopics.slice(0, 4);
+  const featuredTopics = allTopics.slice(0, 3);
+  const { getPathProgress } = usePathProgress();
+
+  const preferredDomainOrder = [
+    'real-life',
+    'marriage-family',
+    'hadith-studies',
+    'study-ilm',
+    'astronomy',
+    'medicine',
+    'earth-science',
+  ];
+  const featuredCategories = [
+    ...preferredDomainOrder
+      .map((id) => categories.find((c) => c.id === id))
+      .filter((c): c is NonNullable<typeof c> => Boolean(c)),
+    ...categories.filter((c) => !preferredDomainOrder.includes(c.id)),
+  ].slice(0, 7);
+
+  const preferredPathOrder = [
+    'complete-aafaq-master-journey',
+    'real-life-akhlaq-marriage',
+    'ikhtilaf-salah-fiqh',
+  ];
+  const featuredPaths = [
+    ...preferredPathOrder
+      .map((id) => learningPaths.find((p) => p.id === id))
+      .filter((p): p is NonNullable<typeof p> => Boolean(p)),
+    ...learningPaths.filter((p) => !preferredPathOrder.includes(p.id)),
+  ].slice(0, 3);
 
   const getCategoryIcon = (id: string) => {
     switch (id) {
@@ -399,6 +429,8 @@ export const Home: React.FC = () => {
                       <img
                         src={item.image}
                         alt={item.label}
+                        loading="lazy"
+                        decoding="async"
                         className="w-full h-full object-cover scale-110 group-hover:scale-125 transition-transform duration-500"
                       />
                     </div>
@@ -443,6 +475,8 @@ export const Home: React.FC = () => {
                 src={`/images/topics/${topicOfTheDay.slug}.png`}
                 alt=""
                 aria-hidden="true"
+                loading="lazy"
+                decoding="async"
                 className="absolute inset-0 w-full h-full object-cover object-right opacity-55 group-hover:scale-105 transition-transform duration-700 pointer-events-none"
               />
               <div
@@ -509,6 +543,8 @@ export const Home: React.FC = () => {
                     src="/images/characters/open-quran-glow.png"
                     alt=""
                     aria-hidden="true"
+                    loading="lazy"
+                    decoding="async"
                     className="absolute inset-0 w-full h-full object-cover opacity-25 group-hover:scale-105 transition-transform duration-700 pointer-events-none"
                   />
                   <div
@@ -530,9 +566,14 @@ export const Home: React.FC = () => {
                     <p className="font-arabic text-base sm:text-lg text-white leading-[2.2] line-clamp-2 text-right" dir="rtl">
                       {dailyAyah.arabic}
                     </p>
-                    <p className="text-xs text-white/75 line-clamp-2 leading-relaxed">
+                    <p className="text-xs text-white/80 line-clamp-2 leading-relaxed">
                       "{dailyAyah.translationEn}"
                     </p>
+                    {dailyAyah.translationUr && (
+                      <p className="font-urdu text-xs sm:text-sm text-emerald-300/90 line-clamp-1 leading-[2.2] text-right" dir="rtl">
+                        {dailyAyah.translationUr}
+                      </p>
+                    )}
                   </div>
 
                   <div className="relative z-10 pt-3 mt-2 border-t border-white/10 flex items-center justify-between text-xs font-bold text-emerald-300">
@@ -552,6 +593,8 @@ export const Home: React.FC = () => {
                     src={`/images/duas/${dailyDua.category}.png`}
                     alt=""
                     aria-hidden="true"
+                    loading="lazy"
+                    decoding="async"
                     className="absolute inset-0 w-full h-full object-cover opacity-35 group-hover:scale-105 transition-transform duration-700 pointer-events-none"
                   />
                   <div
@@ -620,8 +663,8 @@ export const Home: React.FC = () => {
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-          {categories.map((cat) => {
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          {featuredCategories.map((cat) => {
             const count = allTopics.filter((t) => t.category === cat.id).length;
             const theme = CATEGORY_THEMES[cat.id] || defaultTheme;
 
@@ -737,7 +780,7 @@ export const Home: React.FC = () => {
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
           {featuredTopics.map((topic) => (
             <TopicCard key={topic.id} topic={topic} />
           ))}
@@ -764,65 +807,95 @@ export const Home: React.FC = () => {
             to="/paths"
             className="text-xs sm:text-sm font-bold text-brand-green dark:text-emerald-400 hover:underline flex items-center gap-1 group shrink-0"
           >
-            <span>Explore All Paths</span>
+            <span>Explore All {learningPaths.length} Paths</span>
             <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          {learningPaths.map((lp, index) => (
-            <Link
-              key={lp.id}
-              to={`/paths/${lp.id}`}
-              className="group relative overflow-hidden p-5 sm:p-6 rounded-3xl border border-border-light dark:border-border-dark bg-gradient-to-b from-surface-light to-surfaceElevated-light dark:from-surface-dark dark:to-surfaceElevated-dark hover:border-brand-green/50 dark:hover:border-emerald-400/50 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between"
-            >
-              <div className="space-y-3.5">
-                <div className="flex items-center justify-between gap-2">
-                  <div className="w-12 h-12 rounded-2xl bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 flex items-center justify-center border border-brand-green/20 group-hover:scale-105 transition-transform duration-300">
-                    {lp.id === 'cosmos' ? (
-                      <Orbit className="w-6 h-6" />
-                    ) : lp.id === 'human-body' ? (
-                      <Dna className="w-6 h-6" />
-                    ) : lp.id === 'earth-oceans' ? (
-                      <Globe2 className="w-6 h-6" />
-                    ) : lp.id === 'history-archaeology' ? (
-                      <Landmark className="w-6 h-6" />
-                    ) : lp.id === 'health-lifestyle' ? (
-                      <HeartPulse className="w-6 h-6" />
-                    ) : lp.id === 'math-time-balance' ? (
-                      <Scale className="w-6 h-6" />
-                    ) : (
-                      <TreePine className="w-6 h-6" />
-                    )}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+          {featuredPaths.map((lp, index) => {
+            const progress = getPathProgress(lp);
+            const totalSteps = lp.steps ? lp.steps.length : lp.topicIds.length;
+            const isMaster = lp.id === 'complete-aafaq-master-journey';
+
+            return (
+              <Link
+                key={lp.id}
+                to={`/paths/${lp.id}`}
+                className={`group relative overflow-hidden p-5 sm:p-6 rounded-3xl border bg-gradient-to-b from-surface-light to-surfaceElevated-light dark:from-surface-dark dark:to-surfaceElevated-dark shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between ${
+                  isMaster
+                    ? 'border-brand-gold/50 dark:border-brand-gold/40 ring-1 ring-brand-gold/20'
+                    : 'border-border-light dark:border-border-dark hover:border-brand-green/50 dark:hover:border-emerald-400/50'
+                }`}
+              >
+                <div className="space-y-3.5">
+                  <div className="flex items-center justify-between gap-2">
+                    <div className="w-12 h-12 rounded-2xl bg-brand-green/10 dark:bg-brand-green/20 text-brand-green dark:text-emerald-400 flex items-center justify-center border border-brand-green/20 group-hover:scale-105 transition-transform duration-300">
+                      {lp.icon === 'Compass' ? (
+                        <Compass className="w-6 h-6" />
+                      ) : lp.icon === 'Orbit' ? (
+                        <Orbit className="w-6 h-6" />
+                      ) : lp.icon === 'Dna' ? (
+                        <Dna className="w-6 h-6" />
+                      ) : lp.icon === 'Globe' || lp.icon === 'Globe2' ? (
+                        <Globe2 className="w-6 h-6" />
+                      ) : lp.icon === 'Landmark' ? (
+                        <Landmark className="w-6 h-6" />
+                      ) : lp.icon === 'HeartPulse' ? (
+                        <HeartPulse className="w-6 h-6" />
+                      ) : lp.icon === 'Scale' ? (
+                        <Scale className="w-6 h-6" />
+                      ) : (
+                        <TreePine className="w-6 h-6" />
+                      )}
+                    </div>
+
+                    <div className="flex items-center gap-1.5">
+                      {isMaster && (
+                        <span className="inline-flex items-center gap-1 text-[10px] font-bold px-2.5 py-1 rounded-full bg-brand-gold/15 text-brand-gold border border-brand-gold/30">
+                          <Sparkles className="w-3 h-3" />
+                          <span>All-in-One</span>
+                        </span>
+                      )}
+                      <span className="text-[10px] font-mono font-bold px-2.5 py-1 rounded-full bg-black/5 dark:bg-white/5 text-text-mutedLight dark:text-text-mutedDark border border-border-light dark:border-border-dark">
+                        Track 0{index + 1}
+                      </span>
+                    </div>
                   </div>
 
-                  <span className="text-[10px] font-mono font-bold px-2.5 py-1 rounded-full bg-black/5 dark:bg-white/5 text-text-mutedLight dark:text-text-mutedDark border border-border-light dark:border-border-dark">
-                    Track 0{index + 1}
-                  </span>
-                </div>
+                  <div>
+                    <h3 className="text-base sm:text-lg font-bold text-text-light dark:text-text-dark group-hover:text-brand-green dark:group-hover:text-emerald-400 transition-colors leading-snug">
+                      {lp.title.en}
+                    </h3>
+                    <p className="font-urdu text-xs sm:text-sm text-brand-green dark:text-emerald-400 font-medium leading-[2.3] pt-1" dir="rtl">
+                      {lp.title.ur}
+                    </p>
+                  </div>
 
-                <div>
-                  <h3 className="text-base font-bold text-text-light dark:text-text-dark group-hover:text-brand-green dark:group-hover:text-emerald-400 transition-colors leading-snug">
-                    {lp.title.en}
-                  </h3>
-                  <p className="font-urdu text-xs sm:text-sm text-brand-green dark:text-emerald-400 font-medium leading-[2.2] pt-1" dir="rtl">
-                    {lp.title.ur}
+                  <p className="text-xs text-text-mutedLight dark:text-text-mutedDark line-clamp-2 leading-relaxed">
+                    {lp.description.en}
                   </p>
                 </div>
 
-                <p className="text-xs text-text-mutedLight dark:text-text-mutedDark line-clamp-2 leading-relaxed">
-                  {lp.description.en}
-                </p>
-              </div>
-
-              <div className="pt-4 border-t border-border-light dark:border-border-dark mt-4 flex items-center justify-between text-xs font-semibold text-brand-gold">
-                <span className="font-mono text-[11px] font-bold">{lp.topicIds.length} Sequential Studies</span>
-                <div className="w-6 h-6 rounded-full bg-brand-gold/15 flex items-center justify-center group-hover:bg-brand-gold group-hover:text-white transition-colors">
-                  <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+                <div className="mt-4 pt-3.5 border-t border-border-light dark:border-border-dark space-y-2.5">
+                  <div className="w-full h-1.5 rounded-full bg-black/5 dark:bg-white/5 overflow-hidden">
+                    <div
+                      className="h-full bg-brand-green dark:bg-emerald-400 rounded-full transition-all duration-300"
+                      style={{ width: `${progress.percent}%` }}
+                    />
+                  </div>
+                  <div className="flex items-center justify-between text-xs font-semibold text-brand-gold">
+                    <span className="font-mono text-[11px] font-bold">
+                      {totalSteps} Guided Steps • {progress.percent}%
+                    </span>
+                    <div className="w-7 h-7 rounded-full bg-brand-gold/15 flex items-center justify-center group-hover:bg-brand-gold group-hover:text-white transition-colors">
+                      <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+                    </div>
+                  </div>
                 </div>
-              </div>
-            </Link>
-          ))}
+              </Link>
+            );
+          })}
         </div>
       </section>
     </div>

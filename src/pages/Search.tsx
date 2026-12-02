@@ -1,5 +1,5 @@
 import React, { useState, useMemo, useEffect } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams, useLocation } from 'react-router-dom';
 import {
   Search as SearchIcon,
   X,
@@ -28,6 +28,7 @@ import { ShareCardModal } from '../components/ShareCardModal';
 import { AyahFolderModal } from '../components/AyahFolderModal';
 import { ShareCardAyah } from '../lib/shareCard';
 import { ANNOTATION_CONFIGS } from '../lib/linkIndex';
+import { buildReturnState } from '../lib/useReturnNavigation';
 
 type SearchTab = 'all' | 'quran' | 'science' | 'duas' | 'surahs';
 
@@ -101,6 +102,8 @@ const HighlightText: React.FC<{ text: string; query: string }> = ({ text, query 
 
 export const Search: React.FC = () => {
   const [searchParams, setSearchParams] = useSearchParams();
+  const location = useLocation();
+  const returnState = buildReturnState(location, 'Back to Search Results');
 
   const initialQuery = searchParams.get('q') || '';
   const [query, setQuery] = useState(initialQuery);
@@ -490,6 +493,7 @@ export const Search: React.FC = () => {
                       <Link
                         key={item.id}
                         to={`/topics/${item.topicSlug}`}
+                        state={returnState}
                         className="group relative overflow-hidden p-5 rounded-3xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark hover:border-brand-green/60 dark:hover:border-emerald-400/60 shadow-sm hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300 flex flex-col justify-between"
                       >
                         <div className="space-y-2.5">
@@ -553,6 +557,7 @@ export const Search: React.FC = () => {
                       <Link
                         key={dua.id}
                         to={`/duas/${dua.slug}`}
+                        state={returnState}
                         className="group relative overflow-hidden p-5 rounded-3xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark hover:border-brand-green dark:hover:border-emerald-400 shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between"
                       >
                         <div className="space-y-2.5">
@@ -794,6 +799,7 @@ export const Search: React.FC = () => {
                             <div className="pt-2 flex justify-end">
                               <Link
                                 to={`/quran/${ayah.surah}/${ayah.ayah}`}
+                                state={returnState}
                                 className="inline-flex items-center gap-1 text-xs font-bold text-brand-green dark:text-emerald-400 hover:underline"
                               >
                                 <span>Read in Quran Explorer</span>

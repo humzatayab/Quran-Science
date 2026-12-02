@@ -21,6 +21,7 @@ import { ShareCardModal } from '../components/ShareCardModal';
 import { ShareCardAyah } from '../lib/shareCard';
 import { useSettings } from '../hooks/useSettings';
 import { useBookmarks } from '../hooks/useBookmarks';
+import { useReturnNavigation } from '../lib/useReturnNavigation';
 
 export const DuaDetail: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -31,6 +32,7 @@ export const DuaDetail: React.FC = () => {
   const [shareTarget, setShareTarget] = useState<ShareCardAyah | null>(null);
 
   const { isDuaBookmarked, toggleDuaBookmark } = useBookmarks();
+  const { backTo, backLabel } = useReturnNavigation('/duas', 'Back to All Duas (تمام دعائیں)');
   const isSaved = dua ? isDuaBookmarked(dua.id) : false;
 
   const handleToggleBookmark = () => {
@@ -111,11 +113,11 @@ export const DuaDetail: React.FC = () => {
       {/* Top Navigation Bar: Back Button & Next/Prev */}
       <div className="flex items-center justify-between gap-3 pb-4 border-b border-border-light dark:border-border-dark flex-wrap">
         <Link
-          to="/duas"
+          to={backTo}
           className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-text-mutedLight dark:text-text-mutedDark hover:text-brand-green dark:hover:text-emerald-400 transition-colors group"
         >
           <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
-          <span>Back to All Duas (تمام دعائیں)</span>
+          <span>{backLabel}</span>
         </Link>
 
         {/* Prev & Next controls */}
