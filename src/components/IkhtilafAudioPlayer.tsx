@@ -307,35 +307,39 @@ export const IkhtilafAudioPlayer: React.FC<IkhtilafAudioPlayerProps> = ({
   }
 
   // ================= FULL DETAIL PAGE PLAYER =================
+  const progressPct = duration > 0 ? Math.min(100, (currentTime / duration) * 100) : 0;
+
   return (
     <section
       aria-label="Ikhtilaf Audio Explanation Player"
-      className="rounded-2xl sm:rounded-3xl border border-brand-green/30 dark:border-emerald-500/30 bg-gradient-to-br from-emerald-50/70 via-surface-light to-amber-50/30 dark:from-emerald-950/20 dark:via-surface-dark dark:to-amber-950/10 p-5 sm:p-7 shadow-md relative overflow-hidden transition-all duration-300"
+      className="rounded-3xl border border-brand-gold/30 dark:border-brand-gold/35 bg-gradient-to-br from-[#0B1713] via-[#10221B] to-[#0B1612] text-white p-5 sm:p-7 shadow-xl relative overflow-hidden transition-all duration-300"
     >
-      <div className="absolute top-0 right-0 w-64 h-64 bg-brand-green/5 dark:bg-emerald-500/5 rounded-full blur-3xl pointer-events-none -mr-20 -mt-20"></div>
+      {/* Decorative Ambient Glows */}
+      <div className="absolute top-0 right-0 w-72 h-72 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none -mr-20 -mt-20" />
+      <div className="absolute bottom-0 left-0 w-56 h-56 bg-amber-500/10 rounded-full blur-3xl pointer-events-none -ml-16 -mb-16" />
 
       {audioElement}
 
       {/* Header Info Bar */}
-      <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-black/5 dark:border-white/5 relative z-10">
-        <div className="flex items-center gap-2.5">
-          <div className="w-10 h-10 rounded-xl bg-brand-green/10 dark:bg-emerald-500/20 flex items-center justify-center text-brand-green dark:text-emerald-400">
+      <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-white/10 relative z-10">
+        <div className="flex items-center gap-3">
+          <div className="w-11 h-11 rounded-2xl bg-gradient-to-br from-emerald-500/25 to-amber-500/15 border border-emerald-400/30 flex items-center justify-center text-emerald-300 shadow-inner">
             <Headphones className="w-5 h-5" />
           </div>
           <div>
             <div className="flex items-center gap-2 flex-wrap">
-              <span className="text-xs font-bold uppercase tracking-wider text-brand-green dark:text-emerald-400">
+              <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-300">
                 Audio Explanation (Roman Urdu)
               </span>
-              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-semibold bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/20">
+              <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-amber-500/15 text-amber-300 border border-amber-400/30">
                 <Sparkles className="w-2.5 h-2.5" />
                 <span>بنا پڑھے سنیں</span>
               </span>
             </div>
-            <p className="text-xs text-text-mutedLight dark:text-text-mutedDark mt-0.5">
+            <p className="text-xs text-white/75 mt-0.5">
               <span>{titleRomanUr || 'Complete 5-Step Audio Summary'}</span>
               {titleUr && (
-                <span className="font-urdu mr-1.5 text-xs text-brand-green dark:text-emerald-400 opacity-90 font-medium">
+                <span className="font-urdu mr-1.5 text-xs text-emerald-300 font-medium">
                   {' '}• {titleUr}
                 </span>
               )}
@@ -343,20 +347,32 @@ export const IkhtilafAudioPlayer: React.FC<IkhtilafAudioPlayerProps> = ({
           </div>
         </div>
 
-        {isPlaying && (
-          <div className="flex items-end gap-1 h-5 px-3 py-1 rounded-full bg-brand-green/10 dark:bg-emerald-500/20" title="Playing...">
-            <span className="w-1 bg-brand-green dark:bg-emerald-400 rounded-full animate-bounce [animation-delay:0ms] h-3"></span>
-            <span className="w-1 bg-brand-green dark:bg-emerald-400 rounded-full animate-bounce [animation-delay:150ms] h-5"></span>
-            <span className="w-1 bg-brand-green dark:bg-emerald-400 rounded-full animate-bounce [animation-delay:300ms] h-2"></span>
-            <span className="w-1 bg-brand-green dark:bg-emerald-400 rounded-full animate-bounce [animation-delay:450ms] h-4"></span>
-          </div>
-        )}
+        {/* Equalizer Wave Animation */}
+        <div
+          className={`flex items-end gap-1 h-7 px-3 py-1.5 rounded-full border transition-all ${
+            isPlaying
+              ? 'bg-emerald-500/15 border-emerald-400/30'
+              : 'bg-white/5 border-white/10 opacity-60'
+          }`}
+          title={isPlaying ? 'Playing...' : 'Ready to play'}
+        >
+          <span className={`w-1 rounded-full bg-emerald-400 ${isPlaying ? 'animate-bounce h-3 [animation-delay:0ms]' : 'h-1.5'}`} />
+          <span className={`w-1 rounded-full bg-amber-300 ${isPlaying ? 'animate-bounce h-4 [animation-delay:120ms]' : 'h-2.5'}`} />
+          <span className={`w-1 rounded-full bg-emerald-300 ${isPlaying ? 'animate-bounce h-2.5 [animation-delay:240ms]' : 'h-2'}`} />
+          <span className={`w-1 rounded-full bg-amber-400 ${isPlaying ? 'animate-bounce h-4 [animation-delay:360ms]' : 'h-3'}`} />
+          <span className={`w-1 rounded-full bg-emerald-400 ${isPlaying ? 'animate-bounce h-3 [animation-delay:480ms]' : 'h-1.5'}`} />
+        </div>
       </div>
 
       {/* Main Player Controls & Timeline */}
-      <div className="pt-4 space-y-3 relative z-10">
-        <div className="space-y-1">
-          <div className="relative flex items-center group">
+      <div className="pt-4 space-y-3.5 relative z-10">
+        {/* Custom Gradient Progress Bar + Scrubber */}
+        <div className="space-y-1.5">
+          <div className="relative h-2.5 w-full rounded-full bg-white/10 overflow-hidden">
+            <div
+              className="absolute inset-y-0 left-0 rounded-full bg-gradient-to-r from-emerald-400 via-teal-300 to-amber-300 transition-all duration-150"
+              style={{ width: `${progressPct}%` }}
+            />
             <input
               type="range"
               min={0}
@@ -364,34 +380,37 @@ export const IkhtilafAudioPlayer: React.FC<IkhtilafAudioPlayerProps> = ({
               step={0.1}
               value={currentTime}
               onChange={handleSeek}
-              className="w-full h-2 bg-black/10 dark:bg-white/10 rounded-lg appearance-none cursor-pointer accent-brand-green dark:accent-emerald-400 transition-all focus:outline-none"
+              className="absolute inset-0 w-full h-full opacity-0 cursor-pointer"
               aria-label="Audio timeline progress"
             />
           </div>
 
-          <div className="flex justify-between items-center text-[11px] font-mono text-text-mutedLight dark:text-text-mutedDark font-medium px-0.5">
+          <div className="flex justify-between items-center text-[11px] font-mono text-white/65 font-medium px-0.5">
             <span>{formatTime(currentTime)}</span>
             <span>{duration > 0 ? formatTime(duration) : scriptData ? `~${scriptData.estimatedMinutes}:00` : '00:00'}</span>
           </div>
         </div>
 
-        <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
-          {/* Speed Controller */}
-          <button
-            type="button"
-            onClick={cycleSpeed}
-            className="px-2.5 py-1.5 rounded-xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-xs font-bold text-text-light dark:text-text-dark hover:border-brand-green transition-all"
-            title="Change playback speed"
-          >
-            {playbackRate}x
-          </button>
+        {/* Buttons Control Row (True Mathematical Centering via 3-Column Grid) */}
+        <div className="grid grid-cols-3 items-center gap-2 pt-1">
+          {/* Left: Speed Controller */}
+          <div className="justify-self-start">
+            <button
+              type="button"
+              onClick={cycleSpeed}
+              className="px-3 py-1.5 rounded-xl border border-white/15 bg-white/5 hover:bg-white/10 text-xs font-bold text-white hover:border-emerald-400/50 transition-all"
+              title="Change playback speed"
+            >
+              {playbackRate}x
+            </button>
+          </div>
 
-          {/* Rewind, Play/Pause, Forward */}
-          <div className="flex items-center gap-3">
+          {/* Center: Rewind, Glowing Play/Pause, Forward */}
+          <div className="justify-self-center flex items-center gap-2 sm:gap-3.5">
             <button
               type="button"
               onClick={handleRewind10}
-              className="p-2 rounded-full text-text-mutedLight dark:text-text-mutedDark hover:text-brand-green dark:hover:text-emerald-400 hover:bg-black/5 dark:hover:bg-white/5 transition-colors"
+              className="p-2 sm:p-2.5 rounded-full text-white/75 hover:text-emerald-300 hover:bg-white/10 transition-colors"
               title="Rewind 10 seconds"
               aria-label="Rewind 10 seconds"
             >
@@ -401,17 +420,17 @@ export const IkhtilafAudioPlayer: React.FC<IkhtilafAudioPlayerProps> = ({
             <button
               type="button"
               onClick={togglePlay}
-              className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-brand-green to-emerald-600 hover:from-emerald-700 hover:to-emerald-500 text-white flex items-center justify-center shadow-lg shadow-brand-green/20 hover:scale-105 active:scale-95 transition-all"
+              className="w-14 h-14 rounded-full bg-gradient-to-br from-emerald-400 via-brand-green to-teal-600 hover:brightness-110 text-white flex items-center justify-center shadow-lg shadow-emerald-500/30 ring-4 ring-emerald-400/15 hover:scale-105 active:scale-95 transition-all"
               title={isPlaying ? 'Pause' : 'Play audio explanation'}
               aria-label={isPlaying ? 'Pause' : 'Play'}
             >
-              {isPlaying ? <Pause className="w-5 h-5 fill-current" /> : <Play className="w-5 h-5 fill-current ml-0.5" />}
+              {isPlaying ? <Pause className="w-6 h-6 fill-current" /> : <Play className="w-6 h-6 fill-current ml-0.5" />}
             </button>
 
             <button
               type="button"
               onClick={handleForward10}
-              className="p-2 rounded-full text-text-mutedLight dark:text-text-mutedDark hover:text-brand-green dark:hover:text-emerald-400 hover:bg-black/5 dark:hover:bg-white/5 transition-colors"
+              className="p-2 sm:p-2.5 rounded-full text-white/75 hover:text-emerald-300 hover:bg-white/10 transition-colors"
               title="Forward 10 seconds"
               aria-label="Forward 10 seconds"
             >
@@ -419,12 +438,12 @@ export const IkhtilafAudioPlayer: React.FC<IkhtilafAudioPlayerProps> = ({
             </button>
           </div>
 
-          {/* Volume & Script Toggle */}
-          <div className="flex items-center gap-2">
+          {/* Right: Volume & Script Toggle */}
+          <div className="justify-self-end flex items-center gap-1.5 sm:gap-2">
             <button
               type="button"
               onClick={toggleMute}
-              className="p-2 rounded-xl text-text-mutedLight dark:text-text-mutedDark hover:text-brand-green dark:hover:text-emerald-400 hover:bg-black/5 dark:hover:bg-white/5 transition-colors"
+              className="p-2 rounded-xl text-white/75 hover:text-emerald-300 hover:bg-white/10 transition-colors"
               title={isMuted ? 'Unmute' : 'Mute'}
               aria-label="Toggle mute"
             >
@@ -437,8 +456,8 @@ export const IkhtilafAudioPlayer: React.FC<IkhtilafAudioPlayerProps> = ({
                 onClick={() => setShowScript(!showScript)}
                 className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-semibold transition-all ${
                   showScript
-                    ? 'bg-brand-green text-white border-brand-green shadow-xs'
-                    : 'border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-text-light dark:text-text-dark hover:border-brand-green'
+                    ? 'bg-brand-green text-white border-brand-green shadow-md'
+                    : 'border-white/15 bg-white/5 hover:bg-white/10 text-white hover:border-emerald-400/50'
                 }`}
                 title="Read complete audio script"
               >
@@ -451,7 +470,7 @@ export const IkhtilafAudioPlayer: React.FC<IkhtilafAudioPlayerProps> = ({
         </div>
 
         {audioError && (
-          <p className="text-xs text-rose-500 dark:text-rose-400 pt-1 text-center font-medium">
+          <p className="text-xs text-rose-400 pt-1 text-center font-medium">
             Audio chalane mein masla hua. Barah-e-karam check karein ke browser ne audio block toh nahi kiya.
           </p>
         )}
@@ -459,24 +478,24 @@ export const IkhtilafAudioPlayer: React.FC<IkhtilafAudioPlayerProps> = ({
 
       {/* Expandable Script Drawer */}
       {showScript && scriptData && (
-        <div className="mt-5 pt-4 border-t border-black/10 dark:border-white/10 space-y-3 animate-in fade-in slide-in-from-top-2 duration-200 relative z-10">
+        <div className="mt-5 pt-4 border-t border-white/10 space-y-3 animate-in fade-in slide-in-from-top-2 duration-200 relative z-10">
           <div className="flex items-center justify-between gap-2">
-            <span className="text-xs font-bold text-brand-green dark:text-emerald-400">
+            <span className="text-xs font-bold text-emerald-300">
               Roman Urdu Audio Script ({scriptData.wordCount} words)
             </span>
             <button
               type="button"
               onClick={handleCopyScript}
-              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium text-text-mutedLight dark:text-text-mutedDark hover:text-brand-green dark:hover:text-emerald-400 transition-colors"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-white/5 border border-white/10 text-white/80 hover:text-emerald-300 hover:border-emerald-400/40 transition-colors"
               title="Copy script text"
             >
-              {copied ? <Check className="w-3.5 h-3.5 text-emerald-500" /> : <Copy className="w-3.5 h-3.5" />}
+              {copied ? <Check className="w-3.5 h-3.5 text-emerald-400" /> : <Copy className="w-3.5 h-3.5" />}
               <span>{copied ? 'Copied' : 'Copy Text'}</span>
             </button>
           </div>
 
-          <div className="p-4 sm:p-5 rounded-2xl bg-surfaceElevated-light dark:bg-surfaceElevated-dark border border-border-light dark:border-border-dark max-h-72 overflow-y-auto">
-            <p className="text-xs sm:text-sm text-text-light dark:text-text-dark leading-relaxed select-text">
+          <div className="p-4 sm:p-5 rounded-2xl bg-black/30 border border-white/10 max-h-72 overflow-y-auto">
+            <p className="text-xs sm:text-sm text-white/85 leading-relaxed select-text">
               {scriptData.script_roman}
             </p>
           </div>

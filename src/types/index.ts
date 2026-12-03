@@ -234,7 +234,7 @@ export interface SurahMeta {
   revelationType: string;
 }
 
-export type ThemeMode = 'light' | 'dark' | 'sepia';
+export type ThemeMode = 'light' | 'dark' | 'sepia' | 'midnight' | 'rosewood' | 'desert';
 export type AppLanguage = 'en' | 'ur' | 'ar';
 export type ArabicFontFamily = 'uthmanic' | 'indopak' | 'amiri';
 
@@ -272,6 +272,7 @@ export interface Annotation {
 
 export interface AppSettings {
   theme: ThemeMode;
+  headerThemes?: ThemeMode[];
   language: AppLanguage;
   arabicFontSize: number;      // e.g. 24 to 44 px
   translationFontSize: number; // e.g. 14 to 24 px

@@ -2,7 +2,9 @@ import { create } from 'zustand';
 import { AppSettings, ThemeMode, AppLanguage, UrduFontFamily, ArabicFontFamily } from '../types';
 
 interface SettingsState extends AppSettings {
+  headerThemes: ThemeMode[];
   setTheme: (theme: ThemeMode) => void;
+  toggleHeaderTheme: (theme: ThemeMode) => void;
   setLanguage: (language: AppLanguage) => void;
   setArabicFontSize: (size: number) => void;
   setTranslationFontSize: (size: number) => void;
@@ -15,8 +17,11 @@ interface SettingsState extends AppSettings {
   resetDefaults: () => void;
 }
 
-const DEFAULT_SETTINGS: AppSettings = {
+const DEFAULT_HEADER_THEMES: ThemeMode[] = ['light', 'sepia', 'dark'];
+
+const DEFAULT_SETTINGS: AppSettings & { headerThemes: ThemeMode[] } = {
   theme: 'dark',
+  headerThemes: DEFAULT_HEADER_THEMES,
   language: 'en',
   arabicFontSize: 30, // Optimized default size for crystal-clear tashkeel identification
   translationFontSize: 16,
@@ -73,11 +78,17 @@ const getInitialSettings = (): AppSettings => {
 
 export const applyThemeToDocument = (theme: ThemeMode) => {
   const root = document.documentElement;
-  root.classList.remove('dark', 'sepia');
+  root.classList.remove('dark', 'sepia', 'midnight', 'rosewood', 'desert');
   if (theme === 'dark') {
     root.classList.add('dark');
+  } else if (theme === 'midnight') {
+    root.classList.add('dark', 'midnight');
+  } else if (theme === 'rosewood') {
+    root.classList.add('dark', 'rosewood');
   } else if (theme === 'sepia') {
     root.classList.add('sepia');
+  } else if (theme === 'desert') {
+    root.classList.add('desert');
   }
 };
 
@@ -131,6 +142,7 @@ export const useSettings = create<SettingsState>((set, get) => {
       const current = get();
       const nextSettings: AppSettings = {
         theme: state.theme ?? current.theme,
+        headerThemes: state.headerThemes ?? current.headerThemes,
         language: state.language ?? current.language,
         arabicFontSize: state.arabicFontSize ?? current.arabicFontSize,
         translationFontSize: state.translationFontSize ?? current.translationFontSize,
@@ -148,10 +160,21 @@ export const useSettings = create<SettingsState>((set, get) => {
 
   return {
     ...initial,
+    headerThemes:
+      Array.isArray(initial.headerThemes) && initial.headerThemes.length === 3
+        ? initial.headerThemes
+        : DEFAULT_HEADER_THEMES,
     setTheme: (theme: ThemeMode) => {
       applyThemeToDocument(theme);
       persistSettings({ theme });
       set({ theme });
+    },
+    toggleHeaderTheme: (theme: ThemeMode) => {
+      const current = get().headerThemes;
+      if (current.includes(theme)) return; // Already pinned; always keep 3 pinned in header
+      const next = [...current.slice(1), theme].slice(0, 3);
+      persistSettings({ headerThemes: next });
+      set({ headerThemes: next });
     },
     setLanguage: (language: AppLanguage) => {
       applyLanguageToDocument(language);

@@ -105,27 +105,27 @@ export const Profile: React.FC = () => {
             </div>
           </div>
 
-          <div className="flex items-center gap-2 flex-wrap">
+          <div className="flex items-center gap-2 flex-wrap sm:flex-nowrap shrink-0">
             <button
               type="button"
               onClick={openWizard}
-              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-green text-white text-xs font-bold hover:bg-brand-greenHover transition-all"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-brand-green text-white text-xs font-bold hover:bg-brand-greenHover transition-all whitespace-nowrap shrink-0"
             >
               <Edit3 className="w-3.5 h-3.5" />
-              <span>{profile.completedWizard ? 'Edit Profile / Retake Quiz' : 'Complete Setup Wizard'}</span>
+              <span>{profile.completedWizard ? 'Edit Profile' : 'Setup Profile'}</span>
             </button>
 
             <Link
               to="/settings"
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-border-light dark:border-border-dark bg-surfaceElevated-light dark:bg-surfaceElevated-dark text-xs font-semibold text-text-light dark:text-text-dark hover:border-brand-green transition-colors"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-border-light dark:border-border-dark bg-surfaceElevated-light dark:bg-surfaceElevated-dark text-xs font-semibold text-text-light dark:text-text-dark hover:border-brand-green transition-colors whitespace-nowrap shrink-0"
             >
               <SettingsIcon className="w-3.5 h-3.5" />
-              <span>Settings &amp; Backup</span>
+              <span>Settings</span>
             </Link>
 
             <Link
               to="/bookmarks"
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-border-light dark:border-border-dark bg-surfaceElevated-light dark:bg-surfaceElevated-dark text-xs font-semibold text-text-light dark:text-text-dark hover:border-brand-gold transition-colors"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-border-light dark:border-border-dark bg-surfaceElevated-light dark:bg-surfaceElevated-dark text-xs font-semibold text-text-light dark:text-text-dark hover:border-brand-gold transition-colors whitespace-nowrap shrink-0"
             >
               <Bookmark className="w-3.5 h-3.5 text-brand-gold" />
               <span>Bookmarks</span>
@@ -179,9 +179,6 @@ export const Profile: React.FC = () => {
             <h2 className="text-xl sm:text-2xl font-extrabold text-text-light dark:text-text-dark">
               {personalizedPath.title.en}
             </h2>
-            <p className="font-urdu text-sm text-brand-green dark:text-emerald-400 leading-[2.2]" dir="rtl">
-              {personalizedPath.title.ur}
-            </p>
           </div>
 
           <Link

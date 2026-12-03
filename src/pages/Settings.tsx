@@ -6,7 +6,7 @@ import { usePathProgress } from '../hooks/usePathProgress';
 import { useQuizScores } from '../hooks/useQuizScores';
 import { getAllTopics } from '../lib/dataLoader';
 import { exportFullAafaqBackup, importFullAafaqBackup } from '../lib/fullBackup';
-import { ThemeToggle } from '../components/ThemeToggle';
+import { ThemeToggle, THEME_CATALOG } from '../components/ThemeToggle';
 import { LanguageSelector } from '../components/LanguageSelector';
 import { FontSizeControl } from '../components/FontSizeControl';
 import { InstallPrompt } from '../components/InstallPrompt';
@@ -55,6 +55,10 @@ export const Settings: React.FC = () => {
   };
 
   const {
+    theme,
+    setTheme,
+    headerThemes,
+    toggleHeaderTheme,
     arabicFontSize,
     translationFontSize,
     urduFont,
@@ -98,14 +102,82 @@ export const Settings: React.FC = () => {
           <span>Appearance &amp; Language</span>
         </h2>
 
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 py-2 border-b border-border-light dark:border-border-dark">
-          <div>
-            <span className="text-sm font-semibold text-text-light dark:text-text-dark">Color Theme</span>
-            <p className="text-xs text-text-mutedLight dark:text-text-mutedDark">
-              Choose Light, Eye-friendly Sepia, or Dark Mode.
-            </p>
+        <div className="space-y-4 py-2 border-b border-border-light dark:border-border-dark">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <span className="text-sm font-semibold text-text-light dark:text-text-dark">
+                Color Themes (6 Available • Pick Any 3 for Header)
+              </span>
+              <p className="text-xs text-text-mutedLight dark:text-text-mutedDark">
+                Kisi bhi theme par click kar ke apply karein, aur jo 3 themes header mein dikhani hon unhein pin karein.
+              </p>
+            </div>
+            <ThemeToggle />
           </div>
-          <ThemeToggle />
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            {THEME_CATALOG.map((item) => {
+              const isActive = theme === item.id;
+              const isPinned = headerThemes.includes(item.id);
+              return (
+                <div
+                  key={item.id}
+                  onClick={() => setTheme(item.id)}
+                  className={`cursor-pointer p-3.5 rounded-2xl border transition-all space-y-2.5 ${
+                    isActive
+                      ? 'border-brand-green ring-1 ring-brand-green/40 bg-brand-green/5 dark:bg-brand-green/10'
+                      : 'border-border-light dark:border-border-dark bg-surfaceElevated-light/70 dark:bg-surfaceElevated-dark/70 hover:border-brand-green/50'
+                  }`}
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <div className="flex items-center gap-2">
+                      <span
+                        className="w-7 h-7 rounded-xl border border-black/10 dark:border-white/15 flex items-center justify-center shadow-xs"
+                        style={{ backgroundColor: item.surfacePreview, color: item.accentPreview }}
+                      >
+                        {item.icon}
+                      </span>
+                      <div>
+                        <p className="text-xs font-bold text-text-light dark:text-text-dark leading-tight">
+                          {item.name}
+                        </p>
+                        <p className="text-[10px] text-text-mutedLight dark:text-text-mutedDark">
+                          {item.subtitle}
+                        </p>
+                      </div>
+                    </div>
+
+                    {/* Color Swatch Dots */}
+                    <div className="flex items-center -space-x-1">
+                      <span className="w-3.5 h-3.5 rounded-full border border-white/30" style={{ backgroundColor: item.bgPreview }} />
+                      <span className="w-3.5 h-3.5 rounded-full border border-white/30" style={{ backgroundColor: item.accentPreview }} />
+                    </div>
+                  </div>
+
+                  <div className="flex items-center justify-between pt-2 border-t border-border-light/60 dark:border-border-dark/60">
+                    <span className={`text-[10px] font-bold ${isActive ? 'text-brand-green dark:text-emerald-400' : 'text-text-mutedLight dark:text-text-mutedDark'}`}>
+                      {isActive ? 'Active Theme' : 'Click to Apply'}
+                    </span>
+
+                    <button
+                      type="button"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        toggleHeaderTheme(item.id);
+                      }}
+                      className={`px-2 py-0.5 rounded-md text-[10px] font-bold border transition-colors ${
+                        isPinned
+                          ? 'bg-brand-green text-white border-brand-green'
+                          : 'bg-surface-light dark:bg-surface-dark border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:border-brand-green'
+                      }`}
+                    >
+                      {isPinned ? '✓ In Header' : 'Pin to Header'}
+                    </button>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
         </div>
 
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 py-2">

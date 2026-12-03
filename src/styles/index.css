@@ -36,6 +36,317 @@
     --color-brand-gold: #A9833B;
   }
 
+  /* 4. Midnight Sapphire (Deep Royal Navy) */
+  html.midnight {
+    --color-bg: #090F1D;
+    --color-surface: #111A2E;
+    --color-surface-elevated: #18243E;
+    --color-border: #253659;
+    --color-text: #E6EDF7;
+    --color-text-muted: #93A6C8;
+    --color-brand-green: #0284C7;
+    --color-brand-gold: #FBBF24;
+    --t-accent: #0284C7;
+    --t-accent-hover: #0369A1;
+    --t-accent-text: #38BDF8;
+    --t-accent-soft: rgba(14, 165, 233, 0.14);
+    --t-accent-soft-strong: rgba(14, 165, 233, 0.24);
+    --t-accent-border: rgba(56, 189, 248, 0.35);
+    --t-header-bg: rgba(9, 15, 29, 0.94);
+    --t-card-deep: #0B1528;
+    --t-card-mid: #132444;
+  }
+  html.midnight .bg-background-dark { background-color: #090F1D !important; }
+  html.midnight .bg-surface-dark { background-color: #111A2E !important; }
+  html.midnight .bg-surfaceElevated-dark { background-color: #18243E !important; }
+  html.midnight .border-border-dark { border-color: #253659 !important; }
+
+  /* 5. Madinah Rosewood (Deep Plum & Gold) */
+  html.rosewood {
+    --color-bg: #160D12;
+    --color-surface: #22141C;
+    --color-surface-elevated: #2D1B25;
+    --color-border: #442938;
+    --color-text: #F6EAEF;
+    --color-text-muted: #B89AA8;
+    --color-brand-green: #BE185D;
+    --color-brand-gold: #EAB308;
+    --t-accent: #BE185D;
+    --t-accent-hover: #9D174D;
+    --t-accent-text: #FB7185;
+    --t-accent-soft: rgba(244, 63, 94, 0.14);
+    --t-accent-soft-strong: rgba(244, 63, 94, 0.24);
+    --t-accent-border: rgba(251, 113, 133, 0.35);
+    --t-header-bg: rgba(22, 13, 18, 0.94);
+    --t-card-deep: #1D0E17;
+    --t-card-mid: #331928;
+  }
+  html.rosewood .bg-background-dark { background-color: #160D12 !important; }
+  html.rosewood .bg-surface-dark { background-color: #22141C !important; }
+  html.rosewood .bg-surfaceElevated-dark { background-color: #2D1B25 !important; }
+  html.rosewood .border-border-dark { border-color: #442938 !important; }
+
+  /* 6. Golden Desert (Warm Sandstone Daylight) */
+  html.desert {
+    --color-bg: #F5EFE2;
+    --color-surface: #FFFBF2;
+    --color-surface-elevated: #ECE2CE;
+    --color-border: #DFD2B8;
+    --color-text: #2D2316;
+    --color-text-muted: #76644B;
+    --color-brand-green: #B45309;
+    --color-brand-gold: #D97706;
+    --t-accent: #B45309;
+    --t-accent-hover: #92400E;
+    --t-accent-text: #B45309;
+    --t-accent-soft: rgba(180, 83, 9, 0.12);
+    --t-accent-soft-strong: rgba(180, 83, 9, 0.20);
+    --t-accent-border: rgba(180, 83, 9, 0.32);
+    --t-header-bg: rgba(245, 239, 226, 0.94);
+    --t-card-deep: #2A1E12;
+    --t-card-mid: #43301C;
+  }
+  html.desert .bg-background-light { background-color: #F5EFE2 !important; }
+  html.desert .bg-surface-light { background-color: #FFFBF2 !important; }
+  html.desert .bg-surfaceElevated-light { background-color: #ECE2CE !important; }
+  html.desert .border-border-light { border-color: #DFD2B8 !important; }
+
+  /* Unified Accent & Component Overrides for Custom Themes (Midnight, Rosewood, Desert) */
+  :is(html.midnight, html.rosewood, html.desert) .bg-brand-green,
+  :is(html.midnight, html.rosewood, html.desert) .bg-emerald-500,
+  :is(html.midnight, html.rosewood, html.desert) .bg-emerald-600 {
+    background-color: var(--t-accent) !important;
+  }
+  :is(html.midnight, html.rosewood, html.desert) .hover\:bg-brand-greenHover:hover,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:bg-brand-green\/90:hover {
+    background-color: var(--t-accent-hover) !important;
+  }
+  :is(html.midnight, html.rosewood, html.desert) .bg-brand-green\/5,
+  :is(html.midnight, html.rosewood, html.desert) .bg-brand-green\/10,
+  :is(html.midnight, html.rosewood, html.desert) .bg-brand-green\/15,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:bg-brand-green\/10,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:bg-emerald-500\/5,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:bg-emerald-500\/10,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:bg-emerald-500\/15,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:bg-emerald-950\/10,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:bg-emerald-950\/20,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:bg-emerald-950\/30,
+  :is(html.midnight, html.rosewood, html.desert) .bg-emerald-500\/5,
+  :is(html.midnight, html.rosewood, html.desert) .bg-emerald-500\/10,
+  :is(html.midnight, html.rosewood, html.desert) .bg-emerald-500\/15,
+  :is(html.midnight, html.rosewood, html.desert) .bg-teal-500\/10,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:bg-brand-green\/20:hover,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:bg-emerald-500\/20:hover {
+    background-color: var(--t-accent-soft) !important;
+  }
+  :is(html.midnight, html.rosewood, html.desert) .bg-brand-green\/20,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:bg-brand-green\/20,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:bg-emerald-500\/20,
+  :is(html.midnight, html.rosewood, html.desert) .bg-emerald-500\/20 {
+    background-color: var(--t-accent-soft-strong) !important;
+  }
+  :is(html.midnight, html.rosewood, html.desert) .bg-emerald-950\/75,
+  :is(html.midnight, html.rosewood, html.desert) .bg-emerald-950\/70,
+  :is(html.midnight, html.rosewood, html.desert) .bg-emerald-950\/90,
+  :is(html.midnight, html.rosewood, html.desert) .bg-emerald-950\/60,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:bg-emerald-950\/40,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:bg-emerald-950\/60 {
+    background-color: var(--t-card-deep) !important;
+  }
+  :is(html.midnight, html.rosewood, html.desert) .text-brand-green,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:text-emerald-400,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:text-emerald-300,
+  :is(html.midnight, html.rosewood, html.desert) .text-emerald-400,
+  :is(html.midnight, html.rosewood, html.desert) .text-emerald-300,
+  :is(html.midnight, html.rosewood, html.desert) .text-emerald-500,
+  :is(html.midnight, html.rosewood, html.desert) .text-emerald-600,
+  :is(html.midnight, html.rosewood, html.desert) .text-emerald-700,
+  :is(html.midnight, html.rosewood, html.desert) .text-teal-300,
+  :is(html.midnight, html.rosewood, html.desert) .text-teal-600,
+  :is(html.midnight, html.rosewood, html.desert) .text-teal-700,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:text-emerald-300:hover,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:text-emerald-400:hover,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:text-emerald-500\/90:hover,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:text-emerald-600:hover,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:text-teal-400:hover,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:text-teal-600:hover {
+    color: var(--t-accent-text) !important;
+  }
+  :is(html.midnight, html.rosewood, html.desert) .border-brand-green,
+  :is(html.midnight, html.rosewood, html.desert) .border-brand-green\/20,
+  :is(html.midnight, html.rosewood, html.desert) .border-brand-green\/30,
+  :is(html.midnight, html.rosewood, html.desert) .border-brand-green\/35,
+  :is(html.midnight, html.rosewood, html.desert) .border-brand-green\/40,
+  :is(html.midnight, html.rosewood, html.desert) .border-brand-green\/50,
+  :is(html.midnight, html.rosewood, html.desert) .border-brand-green\/60,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:border-emerald-400\/60,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:border-emerald-500\/20,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:border-emerald-500\/25,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:border-emerald-500\/30,
+  :is(html.midnight, html.rosewood, html.desert) .border-emerald-400\/25,
+  :is(html.midnight, html.rosewood, html.desert) .border-emerald-400\/30,
+  :is(html.midnight, html.rosewood, html.desert) .border-emerald-400\/40,
+  :is(html.midnight, html.rosewood, html.desert) .border-emerald-500\/20,
+  :is(html.midnight, html.rosewood, html.desert) .border-emerald-500\/25,
+  :is(html.midnight, html.rosewood, html.desert) .border-emerald-500\/30,
+  :is(html.midnight, html.rosewood, html.desert) .border-teal-400\/40,
+  :is(html.midnight, html.rosewood, html.desert) .border-teal-500\/20,
+  :is(html.midnight, html.rosewood, html.desert) .border-teal-500\/30,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:border-brand-green:hover,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:border-brand-green\/30:hover,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:border-brand-green\/40:hover,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:border-brand-green\/50:hover,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:border-brand-green\/60:hover,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:border-emerald-400:hover,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:border-emerald-400\/50:hover,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:border-emerald-400\/60:hover,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:border-emerald-400\/70:hover,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:border-emerald-500\/40:hover,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:border-emerald-500\/50:hover,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:border-teal-400\/50:hover,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:border-teal-500\/50:hover,
+  :is(html.midnight, html.rosewood, html.desert) .focus\:border-brand-green:focus {
+    border-color: var(--t-accent-border) !important;
+  }
+  :is(html.midnight, html.rosewood, html.desert) .ring-brand-green,
+  :is(html.midnight, html.rosewood, html.desert) .ring-brand-green\/20,
+  :is(html.midnight, html.rosewood, html.desert) .ring-brand-green\/40,
+  :is(html.midnight, html.rosewood, html.desert) .ring-emerald-400\/15 {
+    --tw-ring-color: var(--t-accent-border) !important;
+  }
+  :is(html.midnight, html.rosewood, html.desert) .accent-brand-green,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:accent-emerald-400 {
+    accent-color: var(--t-accent) !important;
+  }
+  :is(html.midnight, html.rosewood, html.desert) header.sticky {
+    background-color: var(--t-header-bg) !important;
+  }
+  :is(html.midnight, html.rosewood, html.desert) .from-\[\#0B1713\],
+  :is(html.midnight, html.rosewood, html.desert) .from-\[\#0B2018\],
+  :is(html.midnight, html.rosewood, html.desert) .from-\[\#09120F\],
+  :is(html.midnight, html.rosewood, html.desert) .bg-\[\#09120F\] {
+    --tw-gradient-from: var(--t-card-deep) var(--tw-gradient-from-position) !important;
+    --tw-gradient-to: transparent var(--tw-gradient-to-position) !important;
+    background-color: var(--t-card-deep) !important;
+  }
+  :is(html.midnight, html.rosewood, html.desert) .via-\[\#10221B\],
+  :is(html.midnight, html.rosewood, html.desert) .via-\[\#133829\] {
+    --tw-gradient-stops: var(--tw-gradient-from), var(--t-card-mid) var(--tw-gradient-via-position), var(--tw-gradient-to) !important;
+  }
+  :is(html.midnight, html.rosewood, html.desert) .to-\[\#0B1612\],
+  :is(html.midnight, html.rosewood, html.desert) .to-\[\#1D2D24\] {
+    --tw-gradient-to: var(--t-card-deep) var(--tw-gradient-to-position) !important;
+  }
+  :is(html.midnight, html.rosewood, html.desert) .from-brand-green,
+  :is(html.midnight, html.rosewood, html.desert) .from-emerald-400,
+  :is(html.midnight, html.rosewood, html.desert) .from-emerald-500,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:from-emerald-700:hover {
+    --tw-gradient-from: var(--t-accent) var(--tw-gradient-from-position) !important;
+    --tw-gradient-to: var(--t-accent-hover) var(--tw-gradient-to-position) !important;
+  }
+  :is(html.midnight, html.rosewood, html.desert) .via-brand-green,
+  :is(html.midnight, html.rosewood, html.desert) .via-teal-300,
+  :is(html.midnight, html.rosewood, html.desert) .via-emerald-400 {
+    --tw-gradient-stops: var(--tw-gradient-from), var(--t-accent-text) var(--tw-gradient-via-position), var(--tw-gradient-to) !important;
+  }
+  :is(html.midnight, html.rosewood, html.desert) .to-brand-green,
+  :is(html.midnight, html.rosewood, html.desert) .to-brand-greenHover,
+  :is(html.midnight, html.rosewood, html.desert) .to-teal-600,
+  :is(html.midnight, html.rosewood, html.desert) .to-emerald-600,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:to-emerald-500:hover {
+    --tw-gradient-to: var(--t-accent-hover) var(--tw-gradient-to-position) !important;
+  }
+  :is(html.midnight, html.rosewood, html.desert) .from-brand-green\/5,
+  :is(html.midnight, html.rosewood, html.desert) .from-brand-green\/10,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:from-brand-green\/10,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:from-brand-green\/15,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:from-brand-green\/20,
+  :is(html.midnight, html.rosewood, html.desert) .from-brand-greenLight\/30,
+  :is(html.midnight, html.rosewood, html.desert) .from-emerald-50\/70,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:from-emerald-950\/20,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:from-emerald-950\/25,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:from-teal-950\/25,
+  :is(html.midnight, html.rosewood, html.desert) .from-emerald-500\/10,
+  :is(html.midnight, html.rosewood, html.desert) .from-emerald-500\/20,
+  :is(html.midnight, html.rosewood, html.desert) .from-emerald-500\/25,
+  :is(html.midnight, html.rosewood, html.desert) .from-teal-500\/10,
+  :is(html.midnight, html.rosewood, html.desert) .from-teal-500\/20 {
+    --tw-gradient-from: var(--t-accent-soft) var(--tw-gradient-from-position) !important;
+    --tw-gradient-to: transparent var(--tw-gradient-to-position) !important;
+    --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to) !important;
+  }
+  :is(html.midnight, html.rosewood, html.desert) .to-emerald-500\/10,
+  :is(html.midnight, html.rosewood, html.desert) .to-teal-500\/10,
+  :is(html.midnight, html.rosewood, html.desert) .to-emerald-900\/40,
+  :is(html.midnight, html.rosewood, html.desert) .to-teal-900\/40 {
+    --tw-gradient-to: var(--t-accent-soft) var(--tw-gradient-to-position) !important;
+  }
+  :is(html.midnight, html.rosewood) .dark\:from-surface-dark {
+    --tw-gradient-from: var(--color-surface) var(--tw-gradient-from-position) !important;
+    --tw-gradient-to: transparent var(--tw-gradient-to-position) !important;
+    --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to) !important;
+  }
+  :is(html.midnight, html.rosewood) .dark\:via-surface-dark {
+    --tw-gradient-stops: var(--tw-gradient-from), var(--color-surface) var(--tw-gradient-via-position), var(--tw-gradient-to) !important;
+  }
+  :is(html.midnight, html.rosewood) .dark\:to-surface-dark {
+    --tw-gradient-to: var(--color-surface) var(--tw-gradient-to-position) !important;
+  }
+  :is(html.midnight, html.rosewood) .dark\:to-surfaceElevated-dark {
+    --tw-gradient-to: var(--color-surface-elevated) var(--tw-gradient-to-position) !important;
+  }
+  html.desert .from-surface-light {
+    --tw-gradient-from: var(--color-surface) var(--tw-gradient-from-position) !important;
+    --tw-gradient-to: transparent var(--tw-gradient-to-position) !important;
+    --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to) !important;
+  }
+  html.desert .via-surface-light {
+    --tw-gradient-stops: var(--tw-gradient-from), var(--color-surface) var(--tw-gradient-via-position), var(--tw-gradient-to) !important;
+  }
+  html.desert .to-surface-light {
+    --tw-gradient-to: var(--color-surface) var(--tw-gradient-to-position) !important;
+  }
+  html.desert .to-surfaceElevated-light {
+    --tw-gradient-to: var(--color-surface-elevated) var(--tw-gradient-to-position) !important;
+  }
+  :is(html.midnight, html.rosewood) .dark\:bg-\[\#0B1411\]\/85,
+  :is(html.midnight, html.rosewood) .dark\:bg-\[\#0B1511\]\/90,
+  :is(html.midnight, html.rosewood) .dark\:bg-\[\#1A211D\],
+  :is(html.midnight, html.rosewood) .hover\:bg-\[\#1A211D\]:hover {
+    background-color: var(--color-surface) !important;
+  }
+  :is(html.midnight, html.rosewood) .from-\[\#070D0B\]\/90,
+  :is(html.midnight, html.rosewood) .from-\[\#070D0B\]\/95 {
+    --tw-gradient-from: var(--t-card-deep) var(--tw-gradient-from-position) !important;
+    --tw-gradient-to: transparent var(--tw-gradient-to-position) !important;
+    --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to) !important;
+  }
+  :is(html.midnight, html.rosewood) .via-\[\#070D0B\]\/85,
+  :is(html.midnight, html.rosewood) .via-\[\#070D0B\]\/80,
+  :is(html.midnight, html.rosewood) .via-\[\#070D0B\]\/75,
+  :is(html.midnight, html.rosewood) .via-\[\#070D0B\]\/60,
+  :is(html.midnight, html.rosewood) .via-\[\#070D0B\]\/55,
+  :is(html.midnight, html.rosewood) .via-\[\#070D0B\]\/25 {
+    --tw-gradient-stops: var(--tw-gradient-from), var(--t-header-bg) var(--tw-gradient-via-position), var(--tw-gradient-to) !important;
+  }
+  :is(html.midnight, html.rosewood) .to-\[\#070D0B\]\/60,
+  :is(html.midnight, html.rosewood) .to-\[\#070D0B\]\/55,
+  :is(html.midnight, html.rosewood) .to-\[\#070D0B\]\/35,
+  :is(html.midnight, html.rosewood) .to-\[\#070D0B\]\/15 {
+    --tw-gradient-to: transparent var(--tw-gradient-to-position) !important;
+  }
+  :is(html.midnight, html.rosewood, html.desert) .bg-emerald-300,
+  :is(html.midnight, html.rosewood, html.desert) .bg-emerald-400,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:bg-emerald-400,
+  :is(html.midnight, html.rosewood, html.desert) .dark\:bg-teal-400,
+  :is(html.midnight, html.rosewood, html.desert) .bg-emerald-500,
+  :is(html.midnight, html.rosewood, html.desert) .bg-teal-500,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:bg-emerald-600:hover,
+  :is(html.midnight, html.rosewood, html.desert) .hover\:bg-brand-green:hover,
+  :is(html.midnight, html.rosewood, html.desert) .group:hover .group-hover\:bg-brand-green {
+    background-color: var(--t-accent) !important;
+  }
+
   body {
     background-color: var(--color-bg);
     color: var(--color-text);
