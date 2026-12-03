@@ -2,12 +2,15 @@ import React, { useEffect, useState } from 'react';
 import { Outlet, Link, useNavigate, useLocation } from 'react-router-dom';
 import { Header } from './Header';
 import { BottomNav } from './BottomNav';
+import { ProfileWizardModal } from './ProfileWizardModal';
 import { useSettings } from '../hooks/useSettings';
-import { ShieldCheck, Instagram, ArrowUp } from 'lucide-react';
+import { useUserProfile } from '../hooks/useUserProfile';
+import { ShieldCheck, Instagram, ArrowUp, Sparkles, X, ArrowRight } from 'lucide-react';
 import { APP_CONFIG } from '../config';
 
 export const Layout: React.FC = () => {
   const { language } = useSettings();
+  const { profile, openWizard, dismissBanner } = useUserProfile();
   const isRtl = language === 'ur' || language === 'ar';
   const navigate = useNavigate();
   const location = useLocation();
@@ -53,6 +56,39 @@ export const Layout: React.FC = () => {
       className="min-h-screen flex flex-col overflow-x-clip bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark transition-colors duration-200"
       dir={isRtl ? 'rtl' : 'ltr'}
     >
+      {/* Top Personalized Learning Wizard Announcement Bar (New Users) */}
+      {!profile.completedWizard && !profile.bannerDismissed && (
+        <div className="w-full bg-gradient-to-r from-[#0B2018] via-[#133829] to-[#0B2018] border-b border-emerald-500/30 text-white px-4 py-2.5">
+          <div className="max-w-7xl mx-auto flex items-center justify-between gap-3 flex-wrap">
+            <div className="flex items-center gap-2 text-xs sm:text-sm">
+              <Sparkles className="w-4 h-4 text-brand-gold shrink-0" />
+              <span>
+                <strong>Apna Personalized Deen Path Banayein:</strong> Umar aur ilm ke mutabiq Quran, Duas aur Topics ka custom roadmap haasil karein!
+              </span>
+            </div>
+
+            <div className="flex items-center gap-2 ml-auto">
+              <button
+                type="button"
+                onClick={openWizard}
+                className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-xl bg-brand-green hover:bg-brand-greenHover text-white text-xs font-bold border border-emerald-400/40 transition-all shadow-xs"
+              >
+                <span>Complete Profile</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </button>
+              <button
+                type="button"
+                onClick={dismissBanner}
+                aria-label="Dismiss announcement"
+                className="p-1 rounded-lg text-white/60 hover:text-white hover:bg-white/10 transition-colors"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
       <Header />
 
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 pb-24 md:pb-8">
@@ -125,6 +161,7 @@ export const Layout: React.FC = () => {
       </button>
 
       <BottomNav />
+      <ProfileWizardModal />
     </div>
   );
 };

@@ -1,10 +1,11 @@
-import React from 'react';
-import { Type, Eye, RotateCcw, Palette, Smartphone, Award } from 'lucide-react';
+import React, { useState } from 'react';
+import { Type, Eye, RotateCcw, Palette, Smartphone, Award, Download, Upload, ShieldCheck } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useSettings } from '../hooks/useSettings';
 import { usePathProgress } from '../hooks/usePathProgress';
 import { useQuizScores } from '../hooks/useQuizScores';
 import { getAllTopics } from '../lib/dataLoader';
+import { exportFullAafaqBackup, importFullAafaqBackup } from '../lib/fullBackup';
 import { ThemeToggle } from '../components/ThemeToggle';
 import { LanguageSelector } from '../components/LanguageSelector';
 import { FontSizeControl } from '../components/FontSizeControl';
@@ -14,6 +15,44 @@ export const Settings: React.FC = () => {
   const allTopics = getAllTopics();
   const { completedTopics } = usePathProgress();
   const { totalQuizzesTaken, averagePercentage } = useQuizScores();
+  const [backupMessage, setBackupMessage] = useState<{ type: 'ok' | 'err'; text: string } | null>(null);
+
+  const handleFullExport = () => {
+    const jsonStr = exportFullAafaqBackup();
+    const blob = new Blob([jsonStr], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `aafaq-full-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+    setBackupMessage({
+      type: 'ok',
+      text: 'Full backup exported! Is file mein aapki Profile, Pic, Paths Progress, Last Seen, Bookmarks, Quiz Scores aur Settings sab shamil hain.',
+    });
+  };
+
+  const handleFullImport = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = (event) => {
+      const content = event.target?.result as string;
+      if (content && importFullAafaqBackup(content)) {
+        setBackupMessage({
+          type: 'ok',
+          text: 'Aapka saara data (Profile, Bookmarks, Path Progress, Last Seen, Quiz Scores aur Settings) successfully restore ho gaya hai!',
+        });
+      } else {
+        setBackupMessage({
+          type: 'err',
+          text: 'Invalid backup file. Please select a valid Aafaq .json backup file.',
+        });
+      }
+    };
+    reader.readAsText(file);
+    e.target.value = '';
+  };
 
   const {
     arabicFontSize,
@@ -233,6 +272,51 @@ export const Settings: React.FC = () => {
             </div>
           )}
         </div>
+      </section>
+
+      {/* Full Data Backup & Transfer (Export / Import Everything) */}
+      <section className="p-6 rounded-2xl border border-brand-green/35 bg-surface-light dark:bg-surface-dark space-y-4">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h2 className="text-sm font-bold text-text-light dark:text-text-dark uppercase tracking-wider flex items-center gap-2">
+              <ShieldCheck className="w-4 h-4 text-brand-green dark:text-emerald-400" />
+              <span>Full Data Backup &amp; Restore (All Devices)</span>
+            </h2>
+            <p className="text-xs text-text-mutedLight dark:text-text-mutedDark mt-1">
+              Ek hi file mein apna poora data export karein aur kisi bhi doosre phone ya browser mein import kar ke sab wapas le aayein:
+              Profile &amp; Pic, Bookmarks, Checked Path Steps, Last Seen, Quiz Scores, aur Settings.
+            </p>
+          </div>
+        </div>
+
+        <div className="flex items-center gap-3 flex-wrap">
+          <button
+            type="button"
+            onClick={handleFullExport}
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-brand-green hover:bg-brand-greenHover text-white text-xs sm:text-sm font-bold transition-all shadow-xs"
+          >
+            <Download className="w-4 h-4" />
+            <span>Export Full Backup (.json)</span>
+          </button>
+
+          <label className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-border-light dark:border-border-dark bg-surfaceElevated-light dark:bg-surfaceElevated-dark hover:border-brand-green text-xs sm:text-sm font-bold text-text-light dark:text-text-dark transition-all cursor-pointer">
+            <Upload className="w-4 h-4 text-brand-gold" />
+            <span>Import Full Backup (.json)</span>
+            <input type="file" accept=".json" onChange={handleFullImport} className="hidden" />
+          </label>
+        </div>
+
+        {backupMessage && (
+          <div
+            className={`p-3 rounded-xl text-xs font-semibold border ${
+              backupMessage.type === 'ok'
+                ? 'bg-emerald-500/10 border-emerald-500/30 text-emerald-700 dark:text-emerald-300'
+                : 'bg-rose-500/10 border-rose-500/30 text-rose-600 dark:text-rose-400'
+            }`}
+          >
+            {backupMessage.text}
+          </div>
+        )}
       </section>
 
       {/* PWA & Offline Installation */}

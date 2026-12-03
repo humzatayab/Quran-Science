@@ -5,8 +5,6 @@ import {
   BookOpen,
   Trash2,
   Compass,
-  Download,
-  Upload,
   Copy,
   Check,
   ChevronRight,
@@ -37,8 +35,6 @@ export const Bookmarks: React.FC = () => {
     removeAyahBookmark,
     removeDuaBookmark,
     clearAllBookmarks,
-    exportBookmarksJson,
-    importBookmarksJson,
   } = useBookmarks();
 
   const filteredAyat = useMemo(() => {
@@ -54,36 +50,6 @@ export const Bookmarks: React.FC = () => {
     setSelectedFolder(trimmed);
     setNewFolderName('');
     setShowNewFolderInput(false);
-  };
-
-  const handleExport = () => {
-    const jsonStr = exportBookmarksJson();
-    const blob = new Blob([jsonStr], { type: 'application/json' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = `quran-science-bookmarks-${new Date().toISOString().slice(0, 10)}.json`;
-    a.click();
-    URL.revokeObjectURL(url);
-  };
-
-  const handleImport = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0];
-    if (file) {
-      const reader = new FileReader();
-      reader.onload = (event) => {
-        const content = event.target?.result as string;
-        if (content) {
-          const success = importBookmarksJson(content);
-          if (success) {
-            alert('Bookmarks imported successfully!');
-          } else {
-            alert('Invalid bookmark file format.');
-          }
-        }
-      };
-      reader.readAsText(file);
-    }
   };
 
   const handleCopyAyah = (id: string, arabic: string, en: string, ur: string, ref: string) => {
@@ -113,22 +79,15 @@ export const Bookmarks: React.FC = () => {
           </p>
         </div>
 
-        {/* Export / Import Utilities */}
+        {/* Clear Bookmarks & Backup Link */}
         <div className="flex items-center gap-2">
-          <button
-            onClick={handleExport}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-xs font-semibold text-text-mutedLight dark:text-text-mutedDark hover:text-text-light hover:bg-black/5 dark:hover:bg-white/5 transition-colors"
-            title="Export bookmarks as JSON backup"
+          <Link
+            to="/settings"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-xs font-semibold text-text-mutedLight dark:text-text-mutedDark hover:text-brand-green transition-colors"
+            title="Full Backup Export & Import is in Settings"
           >
-            <Download className="w-3.5 h-3.5" />
-            <span className="hidden sm:inline">Export</span>
-          </button>
-
-          <label className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-xs font-semibold text-text-mutedLight dark:text-text-mutedDark hover:text-text-light hover:bg-black/5 dark:hover:bg-white/5 transition-colors cursor-pointer">
-            <Upload className="w-3.5 h-3.5" />
-            <span className="hidden sm:inline">Import</span>
-            <input type="file" accept=".json" onChange={handleImport} className="hidden" />
-          </label>
+            <span>Backup in Settings</span>
+          </Link>
 
           {(topics.length > 0 || ayat.length > 0 || duas.length > 0) && (
             <button

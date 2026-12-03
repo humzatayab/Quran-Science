@@ -286,7 +286,7 @@
     },
     {
       "order": 26,
-      "slug": "itikaf-ki-muddat-aur-jagah",
+      "slug": "",
       "category": "Ramadan & Fiqh",
       "titleRomanUr": "Itikaf Ki Kam Se Kam Muddat Aur Khawateen Ka Itikaf",
       "audioFileName": "itikaf-ki-muddat-aur-jagah.wav",
@@ -297,7 +297,7 @@
     },
     {
       "order": 27,
-      "slug": "shab-e-barat-15-shaban",
+      "slug": "",
       "category": "Ramadan & Fiqh",
       "titleRomanUr": "Shab-e-Barat (15 Shaban) Ki Fazilat Aur Ibadat",
       "audioFileName": "shab-e-barat-15-shaban.wav",
@@ -308,7 +308,7 @@
     },
     {
       "order": 28,
-      "slug": "eid-ki-namaz-mein-takbeerat",
+      "slug": "",
       "category": "Ramadan & Fiqh",
       "titleRomanUr": "Eid Ki Namaz Mein Zayid Takbeerat (6 vs 12 Takbeerat)",
       "audioFileName": "eid-ki-namaz-mein-takbeerat.wav",
@@ -319,7 +319,7 @@
     },
     {
       "order": 29,
-      "slug": "ruet-e-hilal-chaand-dekhna",
+      "slug": "",
       "category": "Ramadan & Fiqh",
       "titleRomanUr": "Ruet-e-Hilal (Chaand Dekhna: Aankh Se Ya Astronomy? Aur Ek Eid?)",
       "audioFileName": "ruet-e-hilal-chaand-dekhna.wav",

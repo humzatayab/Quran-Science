@@ -1,5 +1,6 @@
 import { create } from 'zustand';
 import { exportPathProgressBackup, importPathProgressBackup } from './usePathProgress';
+import { exportUserProfileBackup, importUserProfileBackup } from './useUserProfile';
 
 export interface BookmarkedTopic {
   id: string;
@@ -275,6 +276,7 @@ export const useBookmarks = create<BookmarksState>((set, get) => {
           duas: get().duas,
           folders: get().folders,
           pathProgress: exportPathProgressBackup(),
+          userProfile: exportUserProfileBackup(),
         },
         null,
         2
@@ -304,6 +306,9 @@ export const useBookmarks = create<BookmarksState>((set, get) => {
           persist(data.topics, loadedAyat, importedDuas, importedFolders);
           if (data.pathProgress) {
             importPathProgressBackup(data.pathProgress);
+          }
+          if (data.userProfile) {
+            importUserProfileBackup(data.userProfile);
           }
           set({
             topics: data.topics,

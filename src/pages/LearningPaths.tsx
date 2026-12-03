@@ -14,9 +14,12 @@ import {
   Scale,
   History,
   Sparkles,
+  User,
 } from 'lucide-react';
 import { getLearningPaths } from '../lib/dataLoader';
 import { usePathProgress } from '../hooks/usePathProgress';
+import { useUserProfile } from '../hooks/useUserProfile';
+import { buildPersonalizedPath } from '../lib/personalizedPath';
 import { PageHeroBanner } from '../components/PageHeroBanner';
 
 const PATH_ICONS: Record<string, React.ReactNode> = {
@@ -49,6 +52,9 @@ export const LearningPaths: React.FC = () => {
     return 0;
   });
   const { getPathProgress, lastSeen } = usePathProgress();
+  const { profile, openWizard } = useUserProfile();
+  const personalizedPath = profile.completedWizard ? buildPersonalizedPath(profile) : null;
+  const personalizedProgress = personalizedPath ? getPathProgress(personalizedPath) : null;
 
   return (
     <div className="space-y-8 animate-in fade-in duration-200">
@@ -65,6 +71,69 @@ export const LearningPaths: React.FC = () => {
           </span>
         }
       />
+
+      {/* Personalized For-You Path Banner */}
+      {personalizedPath && personalizedProgress ? (
+        <div className="p-5 rounded-2xl border border-brand-gold/40 bg-gradient-to-r from-brand-gold/10 via-surface-light to-surface-light dark:from-brand-gold/10 dark:via-surface-dark dark:to-surface-dark flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-xs">
+          <div className="flex items-center gap-3.5">
+            <div className="w-12 h-12 rounded-full overflow-hidden bg-brand-green/15 border border-brand-green/30 flex items-center justify-center shrink-0">
+              {profile.avatarDataUrl ? (
+                <img src={profile.avatarDataUrl} alt={profile.name || 'Profile'} className="w-full h-full object-cover" />
+              ) : (
+                <User className="w-6 h-6 text-brand-green dark:text-emerald-400" />
+              )}
+            </div>
+            <div>
+              <div className="flex items-center gap-2 flex-wrap">
+                <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-brand-gold/20 text-brand-gold">
+                  For You • Custom Roadmap
+                </span>
+                <span className="text-xs font-mono font-bold text-brand-green dark:text-emerald-400">
+                  {personalizedProgress.completed}/{personalizedProgress.total} ({personalizedProgress.percent}%)
+                </span>
+              </div>
+              <h2 className="text-base sm:text-lg font-extrabold text-text-light dark:text-text-dark mt-0.5">
+                {personalizedPath.title.en}
+              </h2>
+              <p className="text-xs text-text-mutedLight dark:text-text-mutedDark">
+                {personalizedPath.description.en}
+              </p>
+            </div>
+          </div>
+
+          <Link
+            to="/profile"
+            className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-brand-green text-white text-xs font-bold hover:bg-brand-greenHover transition-all shrink-0"
+          >
+            <span>Open My Path</span>
+            <ArrowRight className="w-4 h-4" />
+          </Link>
+        </div>
+      ) : (
+        <div className="p-5 rounded-2xl border border-dashed border-brand-green/40 bg-brand-green/5 dark:bg-brand-green/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div className="flex items-center gap-3">
+            <div className="w-11 h-11 rounded-xl bg-brand-green/15 text-brand-green dark:text-emerald-400 flex items-center justify-center shrink-0">
+              <Sparkles className="w-5 h-5" />
+            </div>
+            <div>
+              <h2 className="text-sm sm:text-base font-extrabold text-text-light dark:text-text-dark">
+                Want a Learning Path Tailored to Your Age &amp; Deen Level?
+              </h2>
+              <p className="text-xs text-text-mutedLight dark:text-text-mutedDark">
+                Apni profile aur 4 asaan sawalat mukammal karein taake Aafaq aapke liye custom roadmap banaye.
+              </p>
+            </div>
+          </div>
+          <button
+            type="button"
+            onClick={openWizard}
+            className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-brand-green text-white text-xs font-bold hover:bg-brand-greenHover transition-all shrink-0"
+          >
+            <span>Create My Path</span>
+            <ArrowRight className="w-4 h-4" />
+          </button>
+        </div>
+      )}
 
       {/* Last Seen / Continue Studying Banner */}
       {lastSeen && (

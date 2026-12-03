@@ -30,6 +30,7 @@ const Roadmap = lazy(() => import('./pages/Roadmap').then((m) => ({ default: m.R
 const Methodology = lazy(() => import('./pages/Methodology').then((m) => ({ default: m.Methodology })));
 const About = lazy(() => import('./pages/About').then((m) => ({ default: m.About })));
 const Settings = lazy(() => import('./pages/Settings').then((m) => ({ default: m.Settings })));
+const Profile = lazy(() => import('./pages/Profile').then((m) => ({ default: m.Profile })));
 const NotFound = lazy(() => import('./pages/NotFound').then((m) => ({ default: m.NotFound })));
 
 // Non-blocking content skeleton matching real cards
@@ -180,6 +181,14 @@ export const App: React.FC = () => {
             element={
               <Suspense fallback={<PageSkeleton />}>
                 <Bookmarks />
+              </Suspense>
+            }
+          />
+          <Route
+            path="profile"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <Profile />
               </Suspense>
             }
           />

@@ -18,13 +18,16 @@ import {
   Download,
   Scale,
   GraduationCap,
+  User,
 } from 'lucide-react';
 import { ThemeToggle } from './ThemeToggle';
 import { ExploreMegaMenu } from './ExploreMegaMenu';
 import { useSettings } from '../hooks/useSettings';
+import { useUserProfile } from '../hooks/useUserProfile';
 import { APP_CONFIG } from '../config';
 
 export const Header: React.FC = () => {
+  const { profile } = useUserProfile();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [megaMenuOpen, setMegaMenuOpen] = useState(false);
   const timeoutRef = useRef<NodeJS.Timeout | null>(null);
@@ -225,16 +228,27 @@ export const Header: React.FC = () => {
             </div>
 
             <Link
-              to="/settings"
-              aria-label="Settings"
-              className={`p-2 rounded-lg transition-colors ${
-                location.pathname === '/settings'
-                  ? 'bg-brand-green/10 text-brand-green dark:text-emerald-400'
-                  : 'text-text-mutedLight dark:text-text-mutedDark hover:text-text-light dark:hover:text-text-dark hover:bg-black/5 dark:hover:bg-white/5'
+              to="/profile"
+              aria-label="My Profile & Settings"
+              className={`relative p-1.5 rounded-full transition-all border ${
+                location.pathname === '/profile' || location.pathname === '/settings'
+                  ? 'border-brand-green bg-brand-green/10 text-brand-green dark:text-emerald-400'
+                  : 'border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:text-text-light dark:hover:text-text-dark hover:border-brand-green/50'
               }`}
-              title="Settings"
+              title={profile.name ? `${profile.name} • Profile & Settings` : 'My Profile & Settings'}
             >
-              <SettingsIcon className="w-4 h-4" />
+              {profile.avatarDataUrl ? (
+                <img
+                  src={profile.avatarDataUrl}
+                  alt={profile.name || 'Profile'}
+                  className="w-6 h-6 rounded-full object-cover"
+                />
+              ) : (
+                <User className="w-4 h-4 m-0.5" />
+              )}
+              {!profile.completedWizard && (
+                <span className="absolute -top-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-brand-gold ring-2 ring-background-light dark:ring-background-dark" />
+              )}
             </Link>
 
             {/* Mobile Menu Button */}
