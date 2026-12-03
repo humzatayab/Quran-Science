@@ -63,7 +63,7 @@ export interface ReviewerInfo {
 export interface QuizQuestion {
   id: string;
   question: LocalizedString;
-  options: LocalizedString[];
+  options: Array<LocalizedString | string>;
   correctIndex: number;
   explanation: LocalizedString;
 }

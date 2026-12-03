@@ -121,7 +121,7 @@
     },
     {
       "order": 11,
-      "slug": "janazah-mein-haath-uthana",
+      "slug": "",
       "category": "Salah & Fiqh",
       "titleRomanUr": "Namaz-e-Janazah Mein Har Takbeer Par Haath Uthana",
       "audioFileName": "janazah-mein-haath-uthana.wav",
@@ -132,7 +132,7 @@
     },
     {
       "order": 12,
-      "slug": "qunoot-e-nazila",
+      "slug": "",
       "category": "Salah & Fiqh",
       "titleRomanUr": "Musibat Ke Waqt Farz Namaz Mein Dua-e-Qunoot-e-Nazila",
       "audioFileName": "qunoot-e-nazila.wav",
@@ -143,7 +143,7 @@
     },
     {
       "order": 13,
-      "slug": "khutba-jumuah-tahiyyatul-masjid",
+      "slug": "",
       "category": "Salah & Fiqh",
       "titleRomanUr": "Khutba-e-Jumu’ah Ke Dauran Tahiyyatul Masjid (2 Rakat)",
       "audioFileName": "khutba-jumuah-tahiyyatul-masjid.wav",
@@ -154,7 +154,7 @@
     },
     {
       "order": 14,
-      "slug": "jumuah-ki-azaan-aur-sunnatein",
+      "slug": "",
       "category": "Salah & Fiqh",
       "titleRomanUr": "Jumu’ah Ki Do Azanein Aur Khutbe Se Pehle 4 Sunnatein",
       "audioFileName": "jumuah-ki-azaan-aur-sunnatein.wav",
@@ -165,7 +165,7 @@
     },
     {
       "order": 15,
-      "slug": "safar-mein-qasr-ki-had",
+      "slug": "",
       "category": "Salah & Fiqh",
       "titleRomanUr": "Safar Mein Qasr Namaz Ki Had (Kitne Kilometer Aur Kitne Din?)",
       "audioFileName": "safar-mein-qasr-ki-had.wav",
@@ -176,7 +176,7 @@
     },
     {
       "order": 16,
-      "slug": "aurat-ko-chhoone-se-wudu",
+      "slug": "",
       "category": "Taharah & Fiqh",
       "titleRomanUr": "Aurat (Biwi) Ko Chhoone Se Wudu Toot-ta Hai Ya Nahi?",
       "audioFileName": "aurat-ko-chhoone-se-wudu.wav",
@@ -187,7 +187,7 @@
     },
     {
       "order": 17,
-      "slug": "khoon-ya-qay-se-wudu",
+      "slug": "",
       "category": "Taharah & Fiqh",
       "titleRomanUr": "Khoon Ya Qay (Vomiting) Nikalne Se Wudu Toot-ta Hai?",
       "audioFileName": "khoon-ya-qay-se-wudu.wav",
@@ -198,7 +198,7 @@
     },
     {
       "order": 18,
-      "slug": "oont-ka-gosht-aur-wudu",
+      "slug": "",
       "category": "Taharah & Fiqh",
       "titleRomanUr": "Oont (Camel) Ka Gosht Khane Ke Baad Wudu Toot-ta Hai?",
       "audioFileName": "oont-ka-gosht-aur-wudu.wav",
@@ -209,7 +209,7 @@
     },
     {
       "order": 19,
-      "slug": "mard-ke-satr-ki-had",
+      "slug": "",
       "category": "Taharah & Fiqh",
       "titleRomanUr": "Mard Ke Ghutne Aur Raan (Satr Ki Had)",
       "audioFileName": "mard-ke-satr-ki-had.wav",
@@ -220,7 +220,7 @@
     },
     {
       "order": 20,
-      "slug": "napaak-kapda-paak-karna",
+      "slug": "",
       "category": "Taharah & Fiqh",
       "titleRomanUr": "Napaak Kapde Paak Karna Aur Shakk (Waswasa) Ka Ilaj",
       "audioFileName": "napaak-kapda-paak-karna.wav",
@@ -231,7 +231,7 @@
     },
     {
       "order": 21,
-      "slug": "sar-ke-masah-ki-miqdar",
+      "slug": "",
       "category": "Taharah & Fiqh",
       "titleRomanUr": "Wudu Mein Sar Ke Masah Ki Miqdar (Chauthai Ya Poora Sar?)",
       "audioFileName": "sar-ke-masah-ki-miqdar.wav",
@@ -242,7 +242,7 @@
     },
     {
       "order": 22,
-      "slug": "wudu-mein-gardan-ka-masah",
+      "slug": "",
       "category": "Taharah & Fiqh",
       "titleRomanUr": "Wudu Mein Gardan Ka Masah Aur Aasmaan Ki Taraf Dekh Kar Dua",
       "audioFileName": "wudu-mein-gardan-ka-masah.wav",
@@ -253,7 +253,7 @@
     },
     {
       "order": 23,
-      "slug": "sehri-ka-aakhri-waqt",
+      "slug": "",
       "category": "Ramadan & Fiqh",
       "titleRomanUr": "Sehri Ka Aakhri Waqt (Ihtiyat Ke 10 Minute vs Azan-e-Fajr)",
       "audioFileName": "sehri-ka-aakhri-waqt.wav",
@@ -264,7 +264,7 @@
     },
     {
       "order": 24,
-      "slug": "roze-mein-inhaler-aur-injection",
+      "slug": "",
       "category": "Ramadan & Fiqh",
       "titleRomanUr": "Roze Ki Halat Mein Inhaler, Injection Aur Eye/Ear Drops",
       "audioFileName": "roze-mein-inhaler-aur-injection.wav",
@@ -275,7 +275,7 @@
     },
     {
       "order": 25,
-      "slug": "bhool-kar-khana-farz-vs-nafl",
+      "slug": "",
       "category": "Ramadan & Fiqh",
       "titleRomanUr": "Bhool Kar Khane Peene Se Farz vs Nafl Roza",
       "audioFileName": "bhool-kar-khana-farz-vs-nafl.wav",

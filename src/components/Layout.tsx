@@ -1,9 +1,9 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Outlet, Link, useNavigate, useLocation } from 'react-router-dom';
 import { Header } from './Header';
 import { BottomNav } from './BottomNav';
 import { useSettings } from '../hooks/useSettings';
-import { ShieldCheck, Instagram } from 'lucide-react';
+import { ShieldCheck, Instagram, ArrowUp } from 'lucide-react';
 import { APP_CONFIG } from '../config';
 
 export const Layout: React.FC = () => {
@@ -11,6 +11,19 @@ export const Layout: React.FC = () => {
   const isRtl = language === 'ur' || language === 'ar';
   const navigate = useNavigate();
   const location = useLocation();
+  const [showScrollTop, setShowScrollTop] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => {
+      setShowScrollTop(window.scrollY > 320);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
 
   // Global Ctrl+K / Cmd+K Search Shortcut listener
   useEffect(() => {
@@ -37,7 +50,7 @@ export const Layout: React.FC = () => {
 
   return (
     <div
-      className="min-h-screen flex flex-col overflow-x-hidden bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark transition-colors duration-200"
+      className="min-h-screen flex flex-col overflow-x-clip bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark transition-colors duration-200"
       dir={isRtl ? 'rtl' : 'ltr'}
     >
       <Header />
@@ -95,6 +108,21 @@ export const Layout: React.FC = () => {
           </div>
         </div>
       </footer>
+
+      {/* Smooth Floating Scroll-to-Top Button */}
+      <button
+        type="button"
+        onClick={scrollToTop}
+        aria-label="Scroll to top"
+        title="Back to Top"
+        className={`fixed bottom-20 lg:bottom-6 right-4 sm:right-6 z-40 w-11 h-11 rounded-2xl bg-brand-green hover:bg-brand-greenHover text-white shadow-lg shadow-brand-green/25 border border-emerald-400/30 backdrop-blur-md flex items-center justify-center transition-all duration-300 hover:-translate-y-1 active:scale-95 ${
+          showScrollTop
+            ? 'opacity-100 translate-y-0 pointer-events-auto'
+            : 'opacity-0 translate-y-4 pointer-events-none'
+        }`}
+      >
+        <ArrowUp className="w-5 h-5" />
+      </button>
 
       <BottomNav />
     </div>

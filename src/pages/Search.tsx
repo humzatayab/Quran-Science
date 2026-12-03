@@ -613,7 +613,7 @@ export const Search: React.FC = () => {
                           </div>
 
                           <div className="p-3 rounded-2xl bg-black/5 dark:bg-white/5 text-center" dir="rtl">
-                            <p className="font-arabic text-sm text-text-light dark:text-text-dark leading-[2.2] line-clamp-2">
+                            <p className="font-arabic-prose text-sm text-text-light dark:text-text-dark leading-[2.2] line-clamp-2">
                               <HighlightText text={dua.arabic} query={query} />
                             </p>
                           </div>

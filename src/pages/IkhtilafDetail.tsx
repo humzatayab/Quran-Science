@@ -702,7 +702,7 @@ export const IkhtilafDetail: React.FC = () => {
 
                 {ev.arabic && (
                   <p
-                    className="font-arabic text-xl sm:text-2xl text-right leading-[2.2] text-text-light dark:text-text-dark bg-surface-light dark:bg-surface-dark p-4 rounded-xl border border-border-light/50 dark:border-border-dark/50"
+                    className="font-arabic-prose text-xl sm:text-2xl text-right leading-[2.2] text-text-light dark:text-text-dark bg-surface-light dark:bg-surface-dark p-4 rounded-xl border border-border-light/50 dark:border-border-dark/50"
                     dir="rtl"
                   >
                     {ev.arabic}

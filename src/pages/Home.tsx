@@ -622,7 +622,7 @@ export const Home: React.FC = () => {
                       </p>
                     </div>
 
-                    <p className="font-arabic text-sm sm:text-base text-white/95 leading-[2.2] line-clamp-1 text-right" dir="rtl">
+                    <p className="font-arabic-prose text-sm sm:text-base text-white/95 leading-[2.2] line-clamp-1 text-right" dir="rtl">
                       {dailyDua.arabic}
                     </p>
                   </div>

@@ -194,7 +194,7 @@ export const DuaDetail: React.FC = () => {
         {/* Large Vocalized Arabic Card */}
         <div className="relative p-6 sm:p-8 rounded-3xl bg-gradient-to-br from-surfaceElevated-light to-surface-light dark:from-surfaceElevated-dark dark:to-surface-dark border-2 border-brand-green/20 text-center shadow-xs group" dir="rtl">
           <p
-            className="font-arabic font-normal text-text-light dark:text-text-dark leading-[2.6]"
+            className="font-arabic-prose font-normal text-text-light dark:text-text-dark leading-[2.6]"
             style={{ fontSize: `${(arabicFontSize || 28) + 4}px` }}
           >
             {dua.arabic}

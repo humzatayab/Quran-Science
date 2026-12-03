@@ -167,8 +167,8 @@ export const Quiz: React.FC = () => {
                     className={`w-full p-4 rounded-xl border text-left text-xs sm:text-sm font-medium transition-all flex items-center justify-between gap-3 ${btnStyle}`}
                   >
                     <div className="space-y-1 flex-1">
-                      <div>{opt.en}</div>
-                      {opt.ur && (
+                      <div>{typeof opt === 'string' ? opt : opt.en}</div>
+                      {typeof opt === 'object' && opt !== null && opt.ur && (
                         <div className="font-urdu text-xs text-text-mutedLight dark:text-text-mutedDark leading-[2.3]" dir="rtl">
                           {opt.ur}
                         </div>

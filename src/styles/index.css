@@ -74,6 +74,18 @@
     line-height: 2.3 !important;
   }
 
+  /* Non-Quranic Arabic (Hadith, Duas, Ikhtilaf) — supports punctuation like ، ؛ ؟ without dotted circles */
+  .font-arabic-prose {
+    font-family: 'Amiri', 'Noto Sans Arabic', 'Scheherazade New', serif !important;
+    font-feature-settings: "calt" on, "liga" on;
+    line-height: 2.4;
+    direction: rtl;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-weight: 400;
+  }
+
   /* Universal Urdu Typography with generous line spacing to eliminate glyph collisions */
   .font-urdu,
   p.font-urdu,

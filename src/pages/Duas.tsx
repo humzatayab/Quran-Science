@@ -263,7 +263,7 @@ export const Duas: React.FC = () => {
 
                       {/* Arabic Text Snippet */}
                       <div className="p-3.5 rounded-2xl bg-surfaceElevated-light dark:bg-surfaceElevated-dark border border-border-light/60 dark:border-border-dark/60 text-center" dir="rtl">
-                        <p className="font-arabic text-base sm:text-lg text-text-light dark:text-text-dark leading-[2.4] line-clamp-2">
+                        <p className="font-arabic-prose text-base sm:text-lg text-text-light dark:text-text-dark leading-[2.4] line-clamp-2">
                           {dua.arabic}
                         </p>
                       </div>

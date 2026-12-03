@@ -70,7 +70,7 @@ export const HadithCard: React.FC<HadithCardProps> = ({ hadith }) => {
       {hadith.arabicText && (
         <div className="p-4 sm:p-5 rounded-2xl bg-surfaceElevated-light/80 dark:bg-surfaceElevated-dark/80 border border-border-light dark:border-border-dark shadow-xs">
           <div
-            className="font-arabic text-text-light dark:text-text-dark text-center px-1 sm:px-4 leading-loose select-text"
+            className="font-arabic-prose text-text-light dark:text-text-dark text-center px-1 sm:px-4 leading-loose select-text"
             style={{ fontSize: `${arabicFontSize - 4}px` }}
             dir="rtl"
           >
