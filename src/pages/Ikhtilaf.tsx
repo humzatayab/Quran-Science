@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Scale, ArrowRight, BookOpen, Youtube, CheckCircle2, Clock, Globe, Filter } from 'lucide-react';
 import { IKHTILAF_TOPICS } from '../data/ikhtilafTopics';
 import { PageHeroBanner } from '../components/PageHeroBanner';
+import { CardStatusBadges } from '../components/CardStatusBadges';
 import { IkhtilafAudioPlayer } from '../components/IkhtilafAudioPlayer';
 import { useSettings } from '../hooks/useSettings';
 
@@ -165,6 +166,7 @@ export const Ikhtilaf: React.FC = () => {
           >
             {/* Topic Artwork Header */}
             <div className="relative h-36 sm:h-40 w-full overflow-hidden bg-gradient-to-br from-[#0B2018] via-[#133829] to-[#1D2D24]">
+              <CardStatusBadges type="ikhtilaf" slug={topic.slug} />
               <Scale className="absolute right-4 top-4 w-16 h-16 text-amber-400/10 pointer-events-none" />
               <img
                 src={`/images/ikhtilaf/${topic.slug}.png`}

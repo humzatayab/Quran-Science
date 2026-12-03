@@ -17,6 +17,7 @@ import { ShareCardModal } from '../components/ShareCardModal';
 import { ShareCardAyah } from '../lib/shareCard';
 import { useBookmarks } from '../hooks/useBookmarks';
 import { PageHeroBanner } from '../components/PageHeroBanner';
+import { CardStatusBadges } from '../components/CardStatusBadges';
 
 const CATEGORY_TABS = [
   { id: 'all', label: { en: 'All Duas', ur: 'تمام دعائیں', romanUr: 'Tamam Duain' } },
@@ -216,6 +217,7 @@ export const Duas: React.FC = () => {
                 >
                   {/* Dua Category Artwork Header */}
                   <div className="relative h-32 sm:h-36 w-full overflow-hidden bg-[#09120F]">
+                    <CardStatusBadges type="dua" slug={dua.slug} />
                     <img
                       src={`/images/duas/${dua.category}.png`}
                       alt={dua.title.en}

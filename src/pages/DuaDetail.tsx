@@ -22,6 +22,7 @@ import { ShareCardAyah } from '../lib/shareCard';
 import { useSettings } from '../hooks/useSettings';
 import { useBookmarks } from '../hooks/useBookmarks';
 import { useReturnNavigation } from '../lib/useReturnNavigation';
+import { MarkAsReadButton } from '../components/MarkAsReadButton';
 
 export const DuaDetail: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -120,8 +121,10 @@ export const DuaDetail: React.FC = () => {
           <span>{backLabel}</span>
         </Link>
 
-        {/* Prev & Next controls */}
-        <div className="flex items-center gap-1.5">
+        {/* Prev & Next controls + Mark as Read */}
+        <div className="flex items-center gap-1.5 flex-wrap">
+          <MarkAsReadButton type="dua" slug={dua.slug} compact />
+
           {prevDua && (
             <Link
               to={`/duas/${prevDua.slug}`}

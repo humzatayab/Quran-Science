@@ -32,6 +32,7 @@ import { HealthDisclaimer } from '../components/HealthDisclaimer';
 import { TopicAudioPlayer } from '../components/TopicAudioPlayer';
 import { useBookmarks } from '../hooks/useBookmarks';
 import { useReturnNavigation } from '../lib/useReturnNavigation';
+import { MarkAsReadButton } from '../components/MarkAsReadButton';
 import { APP_CONFIG } from '../config';
 
 const TOPIC_STEPS = [
@@ -129,6 +130,8 @@ export const TopicDetail: React.FC = () => {
         </button>
 
         <div className="flex items-center gap-1.5 flex-wrap">
+          {topic && <MarkAsReadButton type="topic" slug={topic.slug} />}
+
           <button
             type="button"
             onClick={() => setViewAll(!viewAll)}

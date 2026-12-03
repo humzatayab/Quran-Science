@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { BookOpen, Calendar, ArrowRight, Play, Pause, Headphones } from 'lucide-react';
 import { ResolvedTopic } from '../types';
 import { StatusBadge } from './StatusBadge';
+import { CardStatusBadges } from './CardStatusBadges';
 import { useSettings } from '../hooks/useSettings';
 import { TOPIC_AUDIO_MAP } from './TopicAudioPlayer';
 
@@ -77,6 +78,7 @@ export const TopicCard: React.FC<TopicCardProps> = ({ topic }) => {
     >
       {/* Topic Atmospheric Artwork Thumbnail */}
       <div className="relative h-40 sm:h-44 w-full overflow-hidden bg-[#09120F]">
+        <CardStatusBadges type="topic" slug={topic.slug} />
         <img
           src={`/images/topics/${topic.slug}.png`}
           alt={topic.title.en}

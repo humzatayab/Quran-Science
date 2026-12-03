@@ -22,6 +22,7 @@ import { getIkhtilafTopicBySlug } from '../data/ikhtilafTopics';
 import { IkhtilafAudioPlayer } from '../components/IkhtilafAudioPlayer';
 import { useSettings } from '../hooks/useSettings';
 import { useReturnNavigation } from '../lib/useReturnNavigation';
+import { MarkAsReadButton } from '../components/MarkAsReadButton';
 
 const STEPS = [
   { num: 1, titleRoman: 'Ta’aruf & Masalik', titleEn: 'What & Who', titleUr: 'تعارف اور مسالک' },
@@ -92,6 +93,8 @@ export const IkhtilafDetail: React.FC = () => {
         </Link>
 
         <div className="flex flex-col xs:flex-row sm:flex-row items-stretch xs:items-center gap-2">
+          <MarkAsReadButton type="ikhtilaf" slug={topic.slug} />
+
           {/* View All vs Step-by-Step Toggle */}
           <button
             type="button"

@@ -1,6 +1,7 @@
 import { useBookmarks } from '../hooks/useBookmarks';
 import { exportPathProgressBackup, importPathProgressBackup } from '../hooks/usePathProgress';
 import { exportUserProfileBackup, importUserProfileBackup } from '../hooks/useUserProfile';
+import { exportStudyStatusBackup, importStudyStatusBackup } from '../hooks/useStudyStatus';
 
 const LAST_READ_KEY = 'quran_last_read_v1';
 const QUIZ_SCORES_KEY = 'aafaq_quiz_scores_v1';
@@ -30,6 +31,7 @@ export function exportFullAafaqBackup(): string {
     },
     pathProgress: exportPathProgressBackup(),
     userProfile: exportUserProfileBackup(),
+    studyStatus: exportStudyStatusBackup(),
     quranLastRead: safeReadJson(LAST_READ_KEY),
     quizScores: safeReadJson(QUIZ_SCORES_KEY),
     settings: safeReadJson(SETTINGS_KEY),
@@ -61,6 +63,12 @@ export function importFullAafaqBackup(jsonStr: string): boolean {
     // 3. Restore User Profile (Name, Avatar, DOB, Assessment)
     if (data.userProfile) {
       importUserProfileBackup(data.userProfile);
+      restoredAnything = true;
+    }
+
+    // 3.5. Restore Study Status (Read cards + Recently Viewed)
+    if (data.studyStatus) {
+      importStudyStatusBackup(data.studyStatus);
       restoredAnything = true;
     }
 
