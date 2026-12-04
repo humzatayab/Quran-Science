@@ -4,7 +4,6 @@ import {
   Compass,
   Map,
   BookOpen,
-  Search,
   Sparkles,
   Bookmark,
   HeartHandshake,
@@ -14,6 +13,7 @@ import {
   ShieldCheck,
   Instagram,
   Zap,
+  Library,
 } from 'lucide-react';
 import { APP_CONFIG } from '../config';
 import { getAllTopics, getLearningPaths } from '../lib/dataLoader';
@@ -194,19 +194,24 @@ export const ExploreMegaMenu: React.FC<ExploreMegaMenuProps> = ({
                 </Link>
 
                 <Link
-                  to="/search"
+                  to="/books"
                   onClick={onClose}
                   className="group flex items-start gap-3 p-3 rounded-2xl hover:bg-black/5 dark:hover:bg-white/5 transition-all border border-transparent hover:border-border-light dark:hover:border-border-dark"
                 >
                   <div className="w-9 h-9 rounded-xl bg-rose-500/10 text-rose-600 dark:text-rose-400 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
-                    <Search className="w-4 h-4" />
+                    <Library className="w-4 h-4" />
                   </div>
                   <div className="min-w-0 flex-1">
-                    <span className="text-xs font-bold text-text-light dark:text-text-dark group-hover:text-rose-600 dark:group-hover:text-rose-400 transition-colors">
-                      Search &amp; Quick Verse Jump
-                    </span>
+                    <div className="flex items-center justify-between gap-1">
+                      <span className="text-xs font-bold text-text-light dark:text-text-dark group-hover:text-rose-600 dark:group-hover:text-rose-400 transition-colors">
+                        Islamic Books Library
+                      </span>
+                      <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-rose-500/10 text-rose-600 dark:text-rose-400">
+                        34 Books
+                      </span>
+                    </div>
                     <p className="text-[11px] text-text-mutedLight dark:text-text-mutedDark line-clamp-2 mt-0.5">
-                      Instant verse reference jumps (e.g. 12:56) and multilingual word searches.
+                      Tafseer, Sihah Sittah &amp; classical Hadith PDFs — read online anytime.
                     </p>
                   </div>
                 </Link>

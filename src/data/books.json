@@ -1,0 +1,1925 @@
+[
+  {
+    "id": "tafseer-ibn-e-kaseer",
+    "titleEn": "Tafseer Ibn-e-Kaseer (Complete 5 Volumes)",
+    "titleUr": "تفسیر ابنِ کثیر (مکمل 5 جلدیں)",
+    "titleRomanUr": "Tafseer Ibn-e-Kaseer (Jild 1–5)",
+    "author": "Hafiz Ibn Kathir (Urdu Translation)",
+    "category": "tafseer",
+    "coverImage": "https://ahlesunnatpak.com/images/quran-parah.png",
+    "description": "Classical Quranic exegesis explaining the Quran through the Quran, authentic Hadith, and statements of the Sahabah.",
+    "volumes": [
+      {
+        "label": "Jild 1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Tafseer-ibne-kaseer-jild1.pdf"
+      },
+      {
+        "label": "Jild 2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Tafseer-ibne-kaseer-jild2.pdf"
+      },
+      {
+        "label": "Jild 3",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Tafseer-ibne-kaseer-jild3.pdf"
+      },
+      {
+        "label": "Jild 4",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Tafseer-ibne-kaseer-jild4.pdf"
+      },
+      {
+        "label": "Jild 5",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Tafseer-ibne-kaseer-jild5.pdf"
+      }
+    ]
+  },
+  {
+    "id": "tafheem-ul-quran",
+    "titleEn": "Tafheem-ul-Quran (6 Volumes)",
+    "titleUr": "تفہیم القرآن (6 جلدیں)",
+    "titleRomanUr": "Tafheem-ul-Quran (Vol 1–6)",
+    "author": "Sayyid Abul A'la Maududi",
+    "category": "tafseer",
+    "coverImage": "https://ahlesunnatpak.com/images/quran-parah.png",
+    "description": "Comprehensive modern Urdu Tafseer focusing on Quranic coherence, socio-moral guidance, and practical understanding.",
+    "volumes": [
+      {
+        "label": "Volume 1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Tafheem_ul_Quran_Vol-1.pdf"
+      },
+      {
+        "label": "Volume 2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Tafheem_ul_Quran_Vol-2.pdf"
+      },
+      {
+        "label": "Volume 3",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Tafheem_ul_Quran_Vol-3.pdf"
+      },
+      {
+        "label": "Volume 4",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Tafheem_ul_Quran_Vol-4.pdf"
+      },
+      {
+        "label": "Volume 5",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Tafheem_ul_Quran_Vol-5.pdf"
+      },
+      {
+        "label": "Volume 6",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Tafheem_ul_Quran_Vol-6.pdf"
+      }
+    ]
+  },
+  {
+    "id": "bayan-ul-quran",
+    "titleEn": "Bayan-ul-Quran (7 Volumes)",
+    "titleUr": "بیان القرآن (7 جلدیں)",
+    "titleRomanUr": "Bayan-ul-Quran (Dr. Israr Ahmad)",
+    "author": "Dr. Israr Ahmad",
+    "category": "tafseer",
+    "coverImage": "https://ahlesunnatpak.com/images/quran-parah.png",
+    "description": "In-depth Urdu Tafseer highlighting the thematic structure (nazm) and wisdom of each Surah.",
+    "volumes": [
+      {
+        "label": "Volume 1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Bayan_ul_Quran_1.pdf"
+      },
+      {
+        "label": "Volume 2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Bayan_ul_Quran_2.pdf"
+      },
+      {
+        "label": "Volume 3",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Bayan_ul_Quran_3.pdf"
+      },
+      {
+        "label": "Volume 4",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Bayan_ul_Quran_4.pdf"
+      },
+      {
+        "label": "Volume 5",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Bayan_ul_Quran_5.pdf"
+      },
+      {
+        "label": "Volume 6",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Bayan_ul_Quran_6.pdf"
+      },
+      {
+        "label": "Volume 7",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Bayan_ul_Quran_7.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jamal-ul-quran",
+    "titleEn": "Jamal-ul-Quran (30 Parahs)",
+    "titleUr": "جمال القرآن (30 پارے)",
+    "titleRomanUr": "Jamal-ul-Quran (30 Parahs)",
+    "author": "Pir Karam Shah al-Azhari",
+    "category": "tafseer",
+    "coverImage": "https://ahlesunnatpak.com/images/quran-parah.png",
+    "description": "Parah-wise Urdu Quran translation and concise explanatory notes.",
+    "volumes": [
+      {
+        "label": "Parah 01",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-01.pdf"
+      },
+      {
+        "label": "Parah 02",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-02.pdf"
+      },
+      {
+        "label": "Parah 03",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-03.pdf"
+      },
+      {
+        "label": "Parah 04",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-04.pdf"
+      },
+      {
+        "label": "Parah 05",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-05.pdf"
+      },
+      {
+        "label": "Parah 06",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-06.pdf"
+      },
+      {
+        "label": "Parah 07",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-07.pdf"
+      },
+      {
+        "label": "Parah 08",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-08.pdf"
+      },
+      {
+        "label": "Parah 09",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-09.pdf"
+      },
+      {
+        "label": "Parah 10",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-10.pdf"
+      },
+      {
+        "label": "Parah 11",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-11.pdf"
+      },
+      {
+        "label": "Parah 12",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-12.pdf"
+      },
+      {
+        "label": "Parah 13",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-13.pdf"
+      },
+      {
+        "label": "Parah 14",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-14.pdf"
+      },
+      {
+        "label": "Parah 15",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-15.pdf"
+      },
+      {
+        "label": "Parah 16",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-16.pdf"
+      },
+      {
+        "label": "Parah 17",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-17.pdf"
+      },
+      {
+        "label": "Parah 18",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-18.pdf"
+      },
+      {
+        "label": "Parah 19",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-19.pdf"
+      },
+      {
+        "label": "Parah 20",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-20.pdf"
+      },
+      {
+        "label": "Parah 21",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-21.pdf"
+      },
+      {
+        "label": "Parah 22",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-22.pdf"
+      },
+      {
+        "label": "Parah 23",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-23.pdf"
+      },
+      {
+        "label": "Parah 24",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-24.pdf"
+      },
+      {
+        "label": "Parah 25",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-25.pdf"
+      },
+      {
+        "label": "Parah 26",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-26.pdf"
+      },
+      {
+        "label": "Parah 27",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-27.pdf"
+      },
+      {
+        "label": "Parah 28",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-28.pdf"
+      },
+      {
+        "label": "Parah 29",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-29.pdf"
+      },
+      {
+        "label": "Parah 30",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Parah-30.pdf"
+      }
+    ]
+  },
+  {
+    "id": "quran-word-by-word-urdu",
+    "titleEn": "Quran Word-by-Word Urdu Translation (30 Parahs)",
+    "titleUr": "لفظی ترجمہ قرآن مجید (30 پارے)",
+    "titleRomanUr": "Lafzi Tarjuma Quran (30 Parahs)",
+    "author": "Quran-o-Sunnat Research Academy",
+    "category": "tafseer",
+    "coverImage": "https://ahlesunnatpak.com/images/quran-parah.png",
+    "description": "Colour-coded word-by-word Arabic to Urdu Quran translation PDFs for every Parah.",
+    "volumes": [
+      {
+        "label": "Parah 01",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para01.pdf"
+      },
+      {
+        "label": "Parah 02",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para02.pdf"
+      },
+      {
+        "label": "Parah 03",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para03.pdf"
+      },
+      {
+        "label": "Parah 04",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para04.pdf"
+      },
+      {
+        "label": "Parah 05",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para05.pdf"
+      },
+      {
+        "label": "Parah 06",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para06.pdf"
+      },
+      {
+        "label": "Parah 07",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para07.pdf"
+      },
+      {
+        "label": "Parah 08",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para08.pdf"
+      },
+      {
+        "label": "Parah 09",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para09.pdf"
+      },
+      {
+        "label": "Parah 10",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para10.pdf"
+      },
+      {
+        "label": "Parah 11",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para11.pdf"
+      },
+      {
+        "label": "Parah 12",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para12.pdf"
+      },
+      {
+        "label": "Parah 13",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para13.pdf"
+      },
+      {
+        "label": "Parah 14",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para14.pdf"
+      },
+      {
+        "label": "Parah 15",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para15.pdf"
+      },
+      {
+        "label": "Parah 16",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para16.pdf"
+      },
+      {
+        "label": "Parah 17",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para17.pdf"
+      },
+      {
+        "label": "Parah 18",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para18.pdf"
+      },
+      {
+        "label": "Parah 19",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para19.pdf"
+      },
+      {
+        "label": "Parah 20",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para20.pdf"
+      },
+      {
+        "label": "Parah 21",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para21.pdf"
+      },
+      {
+        "label": "Parah 22",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para22.pdf"
+      },
+      {
+        "label": "Parah 23",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para23.pdf"
+      },
+      {
+        "label": "Parah 24",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para24.pdf"
+      },
+      {
+        "label": "Parah 25",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para25.pdf"
+      },
+      {
+        "label": "Parah 26",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para26.pdf"
+      },
+      {
+        "label": "Parah 27",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para27.pdf"
+      },
+      {
+        "label": "Parah 28",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para28.pdf"
+      },
+      {
+        "label": "Parah 29",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para29.pdf"
+      },
+      {
+        "label": "Parah 30",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/quran_book_data/Quran_wordbyword_Urdu_Translation_para30.pdf"
+      }
+    ]
+  },
+  {
+    "id": "sahih-al-bukhari",
+    "titleEn": "Sahih al-Bukhari (Urdu & English)",
+    "titleUr": "صحیح البخاری (اردو و انگریزی)",
+    "titleRomanUr": "Sahih al-Bukhari (Mukammal)",
+    "author": "Imam Muhammad ibn Ismail al-Bukhari",
+    "category": "hadith",
+    "coverImage": "https://ahlesunnatpak.com/images/hadith-books/bukhari.png",
+    "description": "The most authentic collection of Prophetic Hadith, available in complete Urdu (Dawood Raaz) and English (Darussalam) volumes.",
+    "volumes": [
+      {
+        "label": "Saheh Al-Bukhari Vol.1",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Bukhari/english/SahihAl-bukhariVol.1-Ahadith1-875.pdf"
+      },
+      {
+        "label": "Saheh Al-Bukhari Vol.2",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Bukhari/english/SahihAl-bukhariVol.2-Ahadith876-1772.pdf"
+      },
+      {
+        "label": "Saheh Al-Bukhari Vol.3",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Bukhari/english/SahihAl-bukhariVol.3-Ahadith1773-2737.pdf"
+      },
+      {
+        "label": "Saheh Al-Bukhari Vol.4",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Bukhari/english/SahihAl-bukhariVol.4-Ahadith2738-3648.pdf"
+      },
+      {
+        "label": "Saheh Al-Bukhari Vol.5",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Bukhari/english/SahihAl-bukhariVol.5-Ahadith3649-4473.pdf"
+      },
+      {
+        "label": "Saheh Al-Bukhari Vol.6",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Bukhari/english/SahihAl-bukhariVol.6-Ahadith4474-5062.pdf"
+      },
+      {
+        "label": "Saheh Al-Bukhari Vol.7",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Bukhari/english/SahihAl-bukhariVol.7-Ahadith5063-5969.pdf"
+      },
+      {
+        "label": "Saheh Al-Bukhari Vol.8",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Bukhari/english/SahihAl-bukhariVol.8-Ahadith5970-6860.pdf"
+      },
+      {
+        "label": "Saheh Al-Bukhari Vol.9",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Bukhari/english/SahihAl-bukhariVol.9-Ahadith6861-7563.pdf"
+      },
+      {
+        "label": "Saheh Al-Bukhari Vol.1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Bukhari/urdu/Sahi-Bukhari-Jilad-1.pdf"
+      },
+      {
+        "label": "Saheh Al-Bukhari Vol.2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Bukhari/urdu/Sahi-Bukhari-Jilad-2.pdf"
+      },
+      {
+        "label": "Saheh Al-Bukhari Vol.3",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Bukhari/urdu/Sahi-Bukhari-Jilad-3.pdf"
+      },
+      {
+        "label": "Saheh Al-Bukhari Vol.4",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Bukhari/urdu/Sahi-Bukhari-Jilad-4.pdf"
+      },
+      {
+        "label": "Saheh Al-Bukhari Vol.5",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Bukhari/urdu/Sahi-Bukhari-Jilad-5.pdf"
+      },
+      {
+        "label": "Saheh Al-Bukhari Vol.6",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Bukhari/urdu/Sahi-Bukhari-Jilad-6.pdf"
+      }
+    ]
+  },
+  {
+    "id": "sahih-muslim",
+    "titleEn": "Sahih Muslim (Urdu & English)",
+    "titleUr": "صحیح مسلم (اردو و انگریزی)",
+    "titleRomanUr": "Sahih Muslim (Mukammal)",
+    "author": "Imam Muslim ibn al-Hajjaj",
+    "category": "hadith",
+    "coverImage": "https://ahlesunnatpak.com/images/hadith-books/muslim.png",
+    "description": "Second most authentic collection of Hadith in Islam, available in multi-volume Urdu and English PDFs.",
+    "volumes": [
+      {
+        "label": "Saheh Al-Muslim Vol.1",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Muslim/english/SahihMuslimVol.1-Ahadith1-1160.pdf"
+      },
+      {
+        "label": "Saheh Al-Muslim Vol.2",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Muslim/english/SahihMuslimVol.2-Ahadith1161-2262.pdf"
+      },
+      {
+        "label": "Saheh Al-Muslim Vol.3",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Muslim/english/Sahihmuslimvol.3-ahadith2263-33971.pdf"
+      },
+      {
+        "label": "Saheh Al-Muslim Vol.4",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Muslim/english/SahihMuslimVol.4-Ahadith3398-4518.pdf"
+      },
+      {
+        "label": "Saheh Al-Muslim Vol.5",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Muslim/english/SahihMuslimVol.5-Ahadith4519-5645.pdf"
+      },
+      {
+        "label": "Saheh Al-Muslim Vol.6",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Muslim/english/SahihMuslimVol.6-Ahadith5646-6722.pdf"
+      },
+      {
+        "label": "Saheh Al-Muslim Vol.7",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Muslim/english/SahihMuslimVol.7-Ahadith6723-7563.pdf"
+      },
+      {
+        "label": "Saheh Al-Muslim Vol.1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Muslim/urdu/Saheeh_Muslim_Vol_1.pdf"
+      },
+      {
+        "label": "Saheh Al-Muslim Vol.2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Muslim/urdu/Saheeh_Muslim_Vol_2.pdf"
+      },
+      {
+        "label": "Saheh Al-Muslim Vol.3",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Muslim/urdu/Saheeh_Muslim_Vol_3.pdf"
+      },
+      {
+        "label": "Saheh Al-Muslim Vol.4",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Muslim/urdu/Saheeh_Muslim_Vol_4.pdf"
+      },
+      {
+        "label": "Saheh Al-Muslim Vol.5",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Saheh%20Al-Muslim/urdu/Saheeh_Muslim_Vol_5.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jami-at-tirmidhi",
+    "titleEn": "Jami at-Tirmidhi (Urdu & English)",
+    "titleUr": "جامع الترمذی (اردو و انگریزی)",
+    "titleRomanUr": "Jami at-Tirmidhi (Mukammal)",
+    "author": "Imam Abu Isa at-Tirmidhi",
+    "category": "hadith",
+    "coverImage": "https://ahlesunnatpak.com/images/hadith-books/tirmazi.png",
+    "description": "One of the six canonical Hadith books, famous for juristic commentary and Hadith grading.",
+    "volumes": [
+      {
+        "label": "Jamia Tirmazi Mutarjam Vol.1",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Jamia%20Tirmazi%20Mutarjam/english/Jami-at-Tirmidhi-Vol-1-1-543.pdf"
+      },
+      {
+        "label": "Jamia Tirmazi Mutarjam Vol.2",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Jamia%20Tirmazi%20Mutarjam/english/Jami-at-Tirmidhi-Vol-2-544-1204.pdf"
+      },
+      {
+        "label": "Jamia Tirmazi Mutarjam Vol.3",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Jamia%20Tirmazi%20Mutarjam/english/Jami-at-Tirmidhi-Vol-3-1205-1896.pdf"
+      },
+      {
+        "label": "Jamia Tirmazi Mutarjam Vol.4",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Jamia%20Tirmazi%20Mutarjam/english/Jami-at-Tirmidhi-Vol-4-1897-2605.pdf"
+      },
+      {
+        "label": "Jamia Tirmazi Mutarjam Vol.5",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Jamia%20Tirmazi%20Mutarjam/english/Jami-at-Tirmidhi-Vol-5-2606-3290.pdf"
+      },
+      {
+        "label": "Jamia Tirmazi Mutarjam Vol.6",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Jamia%20Tirmazi%20Mutarjam/english/Jami-at-Tirmidhi-Vol-6-3291-3956.pdf"
+      },
+      {
+        "label": "Jamia Tirmazi Mutarjam Vol.1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Jamia-Tirmazi-Mutarjam-(-Tehqiq-w-Takhreej-Shuda-Audition-)-1-URDU.pdf"
+      },
+      {
+        "label": "Jamia Tirmazi Mutarjam Vol.2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Jamia-Tirmazi-Mutarjam-(-Tehqiq-w-Takhreej-Shuda-Audition-)-2-URDU.pdf"
+      }
+    ]
+  },
+  {
+    "id": "sunan-abu-dawood",
+    "titleEn": "Sunan Abi Dawud (Urdu & English)",
+    "titleUr": "سنن ابی داؤد (اردو و انگریزی)",
+    "titleRomanUr": "Sunan Abi Dawud (Mukammal)",
+    "author": "Imam Abu Dawud as-Sijistani",
+    "category": "hadith",
+    "coverImage": "https://ahlesunnatpak.com/images/hadith-books/abu_dawood.png",
+    "description": "Essential Sunan collection focusing on legal and practical rulings (Ahkam) of Islam.",
+    "volumes": [
+      {
+        "label": "Sunan Abu-Dawud Vol.1",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Abe-Dawood/english/Sunan-Abu-Dawud-Vol-1-1-1160.pdf"
+      },
+      {
+        "label": "Sunan Abu-Dawud Vol.2",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Abe-Dawood/english/Sunan-Abu-Dawud-Vol-2-1161-2174.pdf"
+      },
+      {
+        "label": "Sunan Abu-Dawud Vol.3",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Abe-Dawood/english/Sunan-Abu-Dawud-Vol-3-2175-3241.pdf"
+      },
+      {
+        "label": "Sunan Abu-Dawud Vol.4",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Abe-Dawood/english/Sunan-Abu-Dawud-Vol-4-3242-4350.pdf"
+      },
+      {
+        "label": "Sunan Abu-Dawud Vol.5",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Abe-Dawood/english/Sunan-Abu-Dawud-Vol-5-4351-5274.pdf"
+      },
+      {
+        "label": "Sunan Abu-Dawud Vol.1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Abe-Dawood/urdu/Sunan-Abo-Dawood-(Jild-1).pdf"
+      },
+      {
+        "label": "Sunan Abu-Dawud Vol.2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Abe-Dawood/urdu/Sunan-Abo-Dawood-(Jild-2).pdf"
+      },
+      {
+        "label": "Sunan Abu-Dawud Vol.3",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Abe-Dawood/urdu/Sunan-Abo-Dawood-(Jild-3).pdf"
+      },
+      {
+        "label": "Sunan Abu-Dawud Vol.4",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Abe-Dawood/urdu/Sunan-Abo-Dawood-(Jild-4).pdf"
+      }
+    ]
+  },
+  {
+    "id": "sunan-ibn-majah",
+    "titleEn": "Sunan Ibn Majah (Urdu & English)",
+    "titleUr": "سنن ابن ماجہ (اردو و انگریزی)",
+    "titleRomanUr": "Sunan Ibn Majah (Mukammal)",
+    "author": "Imam Ibn Majah al-Qazwini",
+    "category": "hadith",
+    "coverImage": "https://ahlesunnatpak.com/images/hadith-books/ibn_e_maja.png",
+    "description": "The sixth canonical book of Sihah Sittah, covering creed, worship, and daily dealings.",
+    "volumes": [
+      {
+        "label": "Sunan Ibn Majah Vol. 1",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Ibne%20Majah/english/Sunan%20Ibn%20Majah%20Vol.%201%20-%201-802.pdf"
+      },
+      {
+        "label": "Sunan Ibn Majah Vol. 2",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Ibne%20Majah/english/Sunan%20Ibn%20Majah%20Vol.%202%20-%20803-1782.pdf"
+      },
+      {
+        "label": "Sunan Ibn Majah Vol. 3",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Ibne%20Majah/english/Sunan%20Ibn%20Majah%20Vol.%203%20-%201783-2718.pdf"
+      },
+      {
+        "label": "Sunan Ibn Majah Vol. 4",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Ibne%20Majah/english/Sunan%20Ibn%20Majah%20Vol.%204%20-%202719-3656.pdf"
+      },
+      {
+        "label": "Sunan Ibn Majah Vol. 5",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Ibne%20Majah/english/Sunan%20Ibn%20Majah%20Vol.%205%20-%203657-4341.pdf"
+      },
+      {
+        "label": "Sunan Ibn Majah Vol. 1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Ibne%20Majah/urdu/Sunan%20Ibne%20Maja%201.pdf"
+      },
+      {
+        "label": "Sunan Ibn Majah Vol. 2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Ibne%20Majah/urdu/Sunan%20Ibne%20Maja%202.pdf"
+      },
+      {
+        "label": "Sunan Ibn Majah Vol. 3",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Ibne%20Majah/urdu/Sunan%20Ibne%20Maja%203.pdf"
+      },
+      {
+        "label": "Sunan Ibn Majah Vol. 4",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Ibne%20Majah/urdu/Sunan%20Ibne%20Maja%204.pdf"
+      },
+      {
+        "label": "Sunan Ibn Majah Vol. 5",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Ibne%20Majah/urdu/Sunan%20Ibne%20Maja%205.pdf"
+      }
+    ]
+  },
+  {
+    "id": "sunan-an-nasai",
+    "titleEn": "Sunan an-Nasa'i (Urdu & English)",
+    "titleUr": "سنن النسائی (اردو و انگریزی)",
+    "titleRomanUr": "Sunan an-Nasa'i (Mukammal)",
+    "author": "Imam Ahmad an-Nasa'i",
+    "category": "hadith",
+    "coverImage": "https://ahlesunnatpak.com/images/hadith-books/nasai.png",
+    "description": "Renowned for strict chain verification and chapters on purification, Salah, and worship.",
+    "volumes": [
+      {
+        "label": "Sunan Al-Nisai Vol.1",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Al-Nisai/english/Sunan-an-Nasa-i-Vol-1-English.pdf"
+      },
+      {
+        "label": "Sunan Al-Nisai Vol.2",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Al-Nisai/english/Sunan-an-Nasa-i-Vol-2-English.pdf"
+      },
+      {
+        "label": "Sunan Al-Nisai Vol.3",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Al-Nisai/english/Sunan-an-Nasa-i-Vol-3-English.pdf"
+      },
+      {
+        "label": "Sunan Al-Nisai Vol.4",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Al-Nisai/english/Sunan-an-Nasa-i-Vol-4-English.pdf"
+      },
+      {
+        "label": "Sunan Al-Nisai Vol.5",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Al-Nisai/english/Sunan-an-Nasa-i-Vol-5-English.pdf"
+      },
+      {
+        "label": "Sunan Al-Nisai Vol.1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Al-Nisai/urdu/Mutarjam-Sunan-Nasai-1.pdf"
+      },
+      {
+        "label": "Sunan Al-Nisai Vol.2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Al-Nisai/urdu/Mutarjam-Sunan-Nasai-2.pdf"
+      },
+      {
+        "label": "Sunan Al-Nisai Vol.3",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Al-Nisai/urdu/Mutarjam-Sunan-Nasai-3.pdf"
+      },
+      {
+        "label": "Sunan Al-Nisai Vol.4",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Al-Nisai/urdu/Mutarjam-Sunan-Nasai-4.pdf"
+      },
+      {
+        "label": "Sunan Al-Nisai Vol.5",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Al-Nisai/urdu/Mutarjam-Sunan-Nasai-5.pdf"
+      },
+      {
+        "label": "Sunan Al-Nisai Vol.6",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Al-Nisai/urdu/Mutarjam-Sunan-Nasai-6.pdf"
+      },
+      {
+        "label": "Sunan Al-Nisai Vol.7",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan%20Al-Nisai/urdu/Mutarjam-Sunan-Nasai-7.pdf"
+      }
+    ]
+  },
+  {
+    "id": "mishkat-al-masabih",
+    "titleEn": "Mishkat al-Masabih (Urdu)",
+    "titleUr": "مشکوٰۃ المصابیح (اردو)",
+    "titleRomanUr": "Mishkat al-Masabih (Mukammal)",
+    "author": "Imam al-Khatib at-Tabrizi",
+    "category": "hadith",
+    "coverImage": "https://ahlesunnatpak.com/images/hadith-books/mishkat.png",
+    "description": "Classic encyclopedic Hadith anthology widely taught in Islamic seminaries.",
+    "volumes": [
+      {
+        "label": "MISHKAAT Vol.1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/MISHKAAT/MISHKAAT_JILD-01%20(Complete%20&amp;%20with%20Tahkeem-o-Takhreej%20of%20Sheikh%20Hafiz%20Zubair%20Ali%20Zai%20r.a).pdf"
+      },
+      {
+        "label": "MISHKAAT Vol.2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/MISHKAAT/MISHKAAT_JILD-02%20(Complete%20&amp;%20with%20Tahkeem-o-Takhreej%20of%20Sheikh%20Hafiz%20Zubair%20Ali%20Zai%20r.a).pdf"
+      },
+      {
+        "label": "MISHKAAT Vol.3",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/MISHKAAT/MISHKAAT_JILD-03%20(Complete%20&amp;%20with%20Tahkeem-o-Takhreej%20of%20Sheikh%20Hafiz%20Zubair%20Ali%20Zai%20r.a).pdf"
+      }
+    ]
+  },
+  {
+    "id": "musnad-ahmad",
+    "titleEn": "Musnad Imam Ahmad ibn Hanbal (Urdu)",
+    "titleUr": "مسند امام احمد بن حنبل (اردو)",
+    "titleRomanUr": "Musnad Ahmad ibn Hanbal (28 Volumes)",
+    "author": "Imam Ahmad ibn Hanbal",
+    "category": "hadith",
+    "coverImage": "https://ahlesunnatpak.com/images/hadith-books/musnad_ahmed.png",
+    "description": "One of the largest classical Musnad collections organized by Sahabah narrators.",
+    "volumes": [
+      {
+        "label": "MusnadAhmadIbnHanbal Vol.1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/MusnadAhmadIbnHanbal/MusnadAhmadIbnHanbal1.pdf"
+      },
+      {
+        "label": "MusnadAhmadIbnHanbal Vol.2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/MusnadAhmadIbnHanbal/MusnadAhmadIbnHanbal2.pdf"
+      },
+      {
+        "label": "MusnadAhmadIbnHanbal Vol.3",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/MusnadAhmadIbnHanbal/MusnadAhmadIbnHanbal3.pdf"
+      },
+      {
+        "label": "MusnadAhmadIbnHanbal Vol.4",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/MusnadAhmadIbnHanbal/MusnadAhmadIbnHanbal4.pdf"
+      },
+      {
+        "label": "MusnadAhmadIbnHanbal Vol.5",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/MusnadAhmadIbnHanbal/MusnadAhmadIbnHanbal5.pdf"
+      },
+      {
+        "label": "MusnadAhmadIbnHanbal Vol.6",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/MusnadAhmadIbnHanbal/MusnadAhmadIbnHanbal6.pdf"
+      },
+      {
+        "label": "MusnadAhmadIbnHanbal Vol.7",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/MusnadAhmadIbnHanbal/MusnadAhmadIbnHanbal7.pdf"
+      },
+      {
+        "label": "MusnadAhmadIbnHanbal Vol.8",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/MusnadAhmadIbnHanbal/MusnadAhmadIbnHanbal8.pdf"
+      },
+      {
+        "label": "MusnadAhmadIbnHanbal Vol.9",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/MusnadAhmadIbnHanbal/MusnadAhmadIbnHanbal9.pdf"
+      },
+      {
+        "label": "MusnadAhmadIbnHanbal Vol.10",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/MusnadAhmadIbnHanbal/MusnadAhmadIbnHanbal10.pdf"
+      },
+      {
+        "label": "MusnadAhmadIbnHanbal Vol.11",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/MusnadAhmadIbnHanbal/MusnadAhmadIbnHanbal11.pdf"
+      },
+      {
+        "label": "MusnadAhmadIbnHanbal Vol.12",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/MusnadAhmadIbnHanbal/MusnadAhmadIbnHanbal12.pdf"
+      },
+      {
+        "label": "MusnadAhmadIbnHanbal Vol.13",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/MusnadAhmadIbnHanbal/MusnadAhmadIbnHanbal13.pdf"
+      },
+      {
+        "label": "MusnadAhmadIbnHanbal Vol.14",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/MusnadAhmadIbnHanbal/MusnadAhmadIbnHanbal14.pdf"
+      }
+    ]
+  },
+  {
+    "id": "silsila-ahadees-sahiha",
+    "titleEn": "Silsila al-Ahadees as-Sahiha (Urdu)",
+    "titleUr": "سلسلہ احادیث الصحیحہ (اردو)",
+    "titleRomanUr": "Silsila Ahadees-e-Sahiha",
+    "author": "Shaykh Muhammad Nasiruddin al-Albani",
+    "category": "hadith",
+    "coverImage": "https://ahlesunnatpak.com/images/hadith-books/sahiha.png",
+    "description": "Thematic compilation of authenticated Sahih and Hasan narrations with detailed chain analysis.",
+    "volumes": [
+      {
+        "label": "Silsila Ahadees e Sahiha 1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Silsila-Ahadees-e-Sahiha-1.pdf"
+      },
+      {
+        "label": "Silsila Ahadees e Sahiha 2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Silsila-Ahadees-e-Sahiha-2.pdf"
+      },
+      {
+        "label": "Silsila Ahadees e Sahiha 3",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Silsila-Ahadees-e-Sahiha-3.pdf"
+      },
+      {
+        "label": "Silsila Ahadees e Sahiha 4",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Silsila-Ahadees-e-Sahiha-4.pdf"
+      },
+      {
+        "label": "Silsila Ahadees e Sahiha 5",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Silsila-Ahadees-e-Sahiha-5.pdf"
+      },
+      {
+        "label": "Silsila Ahadees e Sahiha 6",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Silsila-Ahadees-e-Sahiha-6.pdf"
+      },
+      {
+        "label": "Ahadeese Zaifa Ka Majmoua 1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Ahadeese-Zaifa-Ka-Majmoua-1.pdf"
+      },
+      {
+        "label": "Ahadeese Zaifa Ka Majmoua 2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Ahadeese-Zaifa-Ka-Majmoua-2.pdf"
+      },
+      {
+        "label": "Ahadeese Zaifa Ka Majmoua 3",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Ahadeese-Zaifa-Ka-Majmoua-3.pdf"
+      }
+    ]
+  },
+  {
+    "id": "shamail-tirmidhi",
+    "titleEn": "Shama'il al-Muhammadiyyah (At-Tirmidhi)",
+    "titleUr": "شمائلِ ترمذی (سیرت و خصائلِ نبوی ﷺ)",
+    "titleRomanUr": "Shama'il-e-Tirmidhi",
+    "author": "Imam at-Tirmidhi",
+    "category": "classical-hadith",
+    "description": "Authentic descriptions of the Prophet Muhammad's ﷺ appearance, character, and daily habits.",
+    "volumes": [
+      {
+        "label": "ShamaailTirmidhi-ImamTirmidhi",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/ShamaailTirmidhi-ImamTirmidhi/ShamaailTirmidhi-ImamTirmidhi-IntroAndPage1-223.pdf"
+      },
+      {
+        "label": "ShamaailTirmidhi-ImamTirmidhi",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/ShamaailTirmidhi-ImamTirmidhi/ShamaailTirmidhi-ImamTirmidhi-IntroAndPage224-458.pdf"
+      }
+    ]
+  },
+  {
+    "id": "muwatta-imam-malik",
+    "titleEn": "Muwatta Imam Malik (Urdu)",
+    "titleUr": "موطا امام مالک (اردو)",
+    "titleRomanUr": "Muwatta Imam Malik",
+    "author": "Imam Malik ibn Anas",
+    "category": "classical-hadith",
+    "description": "The earliest written collection of Hadith and Madinan legal practice.",
+    "volumes": [
+      {
+        "label": "Mu&#039;att-Imam-Malik",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Mu'att-Imam-Malik-Urdu-(Online-Edition)/Mu'att-Imam-Malik-Urdu-(Online-Edition).pdf"
+      },
+      {
+        "label": "Mota Imam Malik By Allama Waheed uz Zaman.pdf",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Mota%20Imam%20Malik%20By%20Allama%20Waheed%20uz%20Zaman.pdf"
+      }
+    ]
+  },
+  {
+    "id": "al-adab-al-mufrad",
+    "titleEn": "Al-Adab al-Mufrad (Islamic Manners)",
+    "titleUr": "الادب المفرد (اسلامی آداب و اخلاق)",
+    "titleRomanUr": "Al-Adab al-Mufrad (Imam Bukhari)",
+    "author": "Imam Muhammad ibn Ismail al-Bukhari",
+    "category": "classical-hadith",
+    "description": "Dedicated compilation of Hadith on Islamic etiquette, family ties, and noble character.",
+    "volumes": [
+      {
+        "label": "Adab-ul-Mufrid.PDF",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Al-Adab-ul-Mufrid.PDF"
+      }
+    ]
+  },
+  {
+    "id": "sahih-ibn-khuzaimah",
+    "titleEn": "Sahih Ibn Khuzaimah (Urdu)",
+    "titleUr": "صحیح ابن خزیمہ (اردو)",
+    "titleRomanUr": "Sahih Ibn Khuzaimah",
+    "author": "Imam Ibn Khuzaimah",
+    "category": "classical-hadith",
+    "description": "Valuable authentic Hadith compilation arranged by juristic chapters.",
+    "volumes": [
+      {
+        "label": "Sahi Ibne Khuzaima 1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sahi-Ibne-Khuzaima-1.pdf"
+      },
+      {
+        "label": "Sahi Ibne Khuzaima 2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sahi-Ibne-Khuzaima-2.pdf"
+      },
+      {
+        "label": "Sahi Ibne Khuzaima 3",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sahi-Ibne-Khuzaima-3.pdf"
+      },
+      {
+        "label": "Sahi Ibne Khuzaima4",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sahi-Ibne-Khuzaima-4.pdf"
+      }
+    ]
+  },
+  {
+    "id": "sahih-ibn-hibban",
+    "titleEn": "Sahih Ibn Hibban (8 Volumes)",
+    "titleUr": "صحیح ابن حبان (8 جلدیں)",
+    "titleRomanUr": "Sahih Ibn Hibban (Jild 1–8)",
+    "author": "Imam Ibn Hibban al-Busti",
+    "category": "classical-hadith",
+    "description": "Major classical Hadith collection with Urdu translation across 8 volumes.",
+    "volumes": [
+      {
+        "label": "Sahih Ibn Hibban Jild 1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sahih%20Ibn%20Hibban%20Jild%201%20LRes.pdf"
+      },
+      {
+        "label": "Sahih Ibn Hibban Jild 2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sahih%20Ibn%20Hibban%20Jild%202%20LRes.pdf"
+      },
+      {
+        "label": "Sahih Ibn Hibban Jild 3",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sahih%20Ibn%20Hibban%20Jild%203%20LRes.pdf"
+      },
+      {
+        "label": "Sahih Ibn Hibban Jild 4",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sahih%20Ibn%20Hibban%20Jild%204%20LRes.pdf"
+      },
+      {
+        "label": "Sahih Ibn Hibban Jild 5",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sahih%20Ibn%20Hibban%20Jild%205%20LRes.pdf"
+      },
+      {
+        "label": "Sahih Ibn Hibban Jild 6",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sahih%20Ibn%20Hibban%20Jild%206%20LRes.pdf"
+      },
+      {
+        "label": "Sahih Ibn Hibban Jild 7",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sahih%20Ibn%20Hibban%20Jild%207%20LRes.pdf"
+      },
+      {
+        "label": "Sahih Ibn Hibban Jild 8",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sahih%20Ibn%20Hibban%20Jild%208%20LRes.pdf"
+      }
+    ]
+  },
+  {
+    "id": "mustadrak-al-hakim",
+    "titleEn": "Al-Mustadrak 'ala as-Sahihayn (6 Volumes)",
+    "titleUr": "المستدرک علی الصحیحین (حاکم)",
+    "titleRomanUr": "Mustadrak al-Hakim (Jild 1–6)",
+    "author": "Imam al-Hakim an-Nisaburi",
+    "category": "classical-hadith",
+    "description": "Supplemental Hadith collection compiled according to the conditions of Bukhari and Muslim.",
+    "volumes": [
+      {
+        "label": "Mustadrak Hakim Jild 1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Jild+1+(Low+Quality).pdf"
+      },
+      {
+        "label": "Mustadrak Hakim Jild 2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Jild+2+(Low+Quality).pdf"
+      },
+      {
+        "label": "Mustadrak Hakim Jild 3",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Jild+3+(Low+Quality).pdf"
+      },
+      {
+        "label": "Mustadrak Hakim Jild 4",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Jild+4+(Low+Quality).pdf"
+      },
+      {
+        "label": "Mustadrak Hakim Jild 5",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Jild+5+(Low+Quality).pdf"
+      },
+      {
+        "label": "Mustadrak Hakim Jild 6",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Jild+6+(Low+Quality).pdf"
+      }
+    ]
+  },
+  {
+    "id": "sunan-ad-darimi",
+    "titleEn": "Sunan ad-Darimi (Urdu)",
+    "titleUr": "سنن الدارمی (اردو)",
+    "titleRomanUr": "Sunan ad-Darimi",
+    "author": "Imam Abdullah ad-Darimi",
+    "category": "classical-hadith",
+    "description": "Early Musnad/Sunan collection with rich introductory chapters on following the Sunnah.",
+    "volumes": [
+      {
+        "label": "Sunan Darmi",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan+darmi/Sunan+darmi+1.pdf"
+      },
+      {
+        "label": "Sunan Darmi",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Sunan+darmi/Sunan+darmi+2.pdf"
+      },
+      {
+        "label": "Sunan Darmi 1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sunan%20darmi%201.pdf"
+      },
+      {
+        "label": "Sunan Darmi 2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sunan%20darmi%202.pdf"
+      }
+    ]
+  },
+  {
+    "id": "al-lulu-wal-marjan",
+    "titleEn": "Al-Lu'lu' wal-Marjan (Agreed Upon Hadiths)",
+    "titleUr": "اللؤلؤ والمرجان (متفق علیہ احادیث)",
+    "titleRomanUr": "Al-Lu'lu' wal-Marjan (Bukhari & Muslim)",
+    "author": "Muhammad Fu'ad Abdul Baqi",
+    "category": "classical-hadith",
+    "description": "Collection of Hadith jointly agreed upon by both Sahih al-Bukhari and Sahih Muslim.",
+    "volumes": [
+      {
+        "label": "Al Lu Loo Wal Marjaan 1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Al-Lu-Loo-Wal-Marjaan-1.pdf"
+      },
+      {
+        "label": "Al Lu Loo Wal Marjaan 2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Al-Lu-Loo-Wal-Marjaan-2.pdf"
+      }
+    ]
+  },
+  {
+    "id": "sahih-at-targhib",
+    "titleEn": "Sahih at-Targhib wat-Tarhib (Urdu)",
+    "titleUr": "صحیح الترغیب والترہیب (اردو)",
+    "titleRomanUr": "Sahih at-Targhib wat-Tarhib",
+    "author": "Imam al-Mundhiri / Shaykh al-Albani",
+    "category": "classical-hadith",
+    "description": "Authenticated narrations encouraging righteous deeds and warning against sins.",
+    "volumes": [
+      {
+        "label": "Sahi Al Targheeb Wal Tarheeb 1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sahi-Al-Targheeb-Wal-Tarheeb-1.pdf"
+      },
+      {
+        "label": "Sahi Al Targheeb Wal Tarheeb 2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sahi-Al-Targheeb-Wal-Tarheeb-2.pdf"
+      }
+    ]
+  },
+  {
+    "id": "shuab-al-iman",
+    "titleEn": "Shu'ab al-Iman (Branches of Faith)",
+    "titleUr": "شعب الایمان (امام بیہقی)",
+    "titleRomanUr": "Shu'ab al-Iman (Imam Bayhaqi)",
+    "author": "Imam Abu Bakr al-Bayhaqi",
+    "category": "classical-hadith",
+    "description": "Comprehensive multi-volume work detailing the seventy-seven branches of faith.",
+    "volumes": [
+      {
+        "label": "Shuab Al Imaan 1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/ShuabUlImanVol1.pdf"
+      },
+      {
+        "label": "Shuab Al Imaan 2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/ShuabUlImanVol2.pdf"
+      },
+      {
+        "label": "Shuab Al Imaan 3",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/ShuabUlImanVol3.pdf"
+      },
+      {
+        "label": "Shuab Al Imaan 4",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/ShuabUlImanVol4.pdf"
+      },
+      {
+        "label": "Shuab Al Imaan 5",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/ShuabUlImanVol5.pdf"
+      },
+      {
+        "label": "Shuab Al Imaan 6",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/ShuabUlImanVol6.pdf"
+      },
+      {
+        "label": "Shuab Al Imaan 7",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/ShuabUlImanVol7.pdf"
+      }
+    ]
+  },
+  {
+    "id": "sunan-al-kubra-bayhaqi",
+    "titleEn": "As-Sunan al-Kubra (Imam al-Bayhaqi)",
+    "titleUr": "السنن الکبریٰ للبیہقی (اردو)",
+    "titleRomanUr": "Sunan al-Kubra Bayhaqi",
+    "author": "Imam Abu Bakr al-Bayhaqi",
+    "category": "classical-hadith",
+    "description": "Monumental collection of legal Hadith and Athar.",
+    "volumes": [
+      {
+        "label": "Sunan Al Kubra Bayhaqi Urdu Vol-1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sunan-Al-Kubra-Bayhaqi-Urdu-Vol-01.pdf"
+      },
+      {
+        "label": "Sunan Al Kubra Bayhaqi Urdu Vol-2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sunan-Al-Kubra-Bayhaqi-Urdu-Vol-02.pdf"
+      },
+      {
+        "label": "Sunan Al Kubra Bayhaqi Urdu Vol-3",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sunan-Al-Kubra-Bayhaqi-Urdu-Vol-03.pdf"
+      },
+      {
+        "label": "Sunan Al Kubra Bayhaqi Urdu Vol-4",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sunan-Al-Kubra-Bayhaqi-Urdu-Vol-04.pdf"
+      },
+      {
+        "label": "Sunan Al Kubra Bayhaqi Urdu Vol-5",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sunan-Al-Kubra-Bayhaqi-Urdu-Vol-05.pdf"
+      },
+      {
+        "label": "Sunan Al Kubra Bayhaqi Urdu Vol-6",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sunan-Al-Kubra-Bayhaqi-Urdu-Vol-06.pdf"
+      },
+      {
+        "label": "Sunan Al Kubra Bayhaqi Urdu Vol-7",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sunan-Al-Kubra-Bayhaqi-Urdu-Vol-07.pdf"
+      },
+      {
+        "label": "Sunan Al Kubra Bayhaqi Urdu Vol-8",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sunan-Al-Kubra-Bayhaqi-Urdu-Vol-08.pdf"
+      },
+      {
+        "label": "Sunan Al Kubra Bayhaqi Urdu Vol-9",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sunan-Al-Kubra-Bayhaqi-Urdu-Vol-09.pdf"
+      },
+      {
+        "label": "Sunan Al Kubra Bayhaqi Urdu Vol-10",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sunan-Al-Kubra-Bayhaqi-Urdu-Vol-10.pdf"
+      },
+      {
+        "label": "Sunan Al Kubra Bayhaqi Urdu Vol-11",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sunan-Al-Kubra-Bayhaqi-Urdu-Vol-11.pdf"
+      },
+      {
+        "label": "Sunan Al Kubra Bayhaqi Urdu Vol-12",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Sunan-Al-Kubra-Bayhaqi-Urdu-Vol-12.pdf"
+      }
+    ]
+  },
+  {
+    "id": "musannaf-ibn-abi-shaybah",
+    "titleEn": "Musannaf Ibn Abi Shaybah (Urdu)",
+    "titleUr": "مصنف ابن ابی شیبہ (اردو)",
+    "titleRomanUr": "Musannaf Ibn Abi Shaybah",
+    "author": "Imam Ibn Abi Shaybah",
+    "category": "classical-hadith",
+    "description": "Early classical Musannaf containing Hadith and narrations of the Sahabah and Tabi'in.",
+    "volumes": [
+      {
+        "label": "Musannaf Ibn e Abi Shaibah 1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/musannaf%20ibn%20abi%20shaibah%201.pdf"
+      },
+      {
+        "label": "Musannaf Ibn e Abi Shaibah 2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/musannaf%20ibn%20abi%20shaibah%202.pdf"
+      },
+      {
+        "label": "Musannaf Ibn e Abi Shaibah 3",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/musannaf%20ibn%20abi%20shaibah%203.pdf"
+      },
+      {
+        "label": "Musannaf Ibn e Abi Shaibah 4",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/musannaf%20ibn%20abi%20shaibah%204.pdf"
+      },
+      {
+        "label": "Musannaf Ibn e Abi Shaibah 5",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/musannaf%20ibn%20abi%20shaibah%205.pdf"
+      },
+      {
+        "label": "Musannaf Ibn e Abi Shaibah 6",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/musannaf%20ibn%20abi%20shaibah%206.pdf"
+      },
+      {
+        "label": "Musannaf Ibn e Abi Shaibah 7",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/musannaf%20ibn%20abi%20shaibah%207.pdf"
+      },
+      {
+        "label": "Musannaf Ibn e Abi Shaibah 8",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/musannaf%20ibn%20abi%20shaibah%208.pdf"
+      },
+      {
+        "label": "Musannaf Ibn e Abi Shaibah 9",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/musannaf%20ibn%20abi%20shaibah%209.pdf"
+      },
+      {
+        "label": "Musannaf Ibn e Abi Shaibah 10",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/musannaf%20ibn%20abi%20shaibah%2010.pdf"
+      },
+      {
+        "label": "Musannaf Ibn e Abi Shaibah 11",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/musannaf%20ibn%20abi%20shaibah%2011.pdf"
+      }
+    ]
+  },
+  {
+    "id": "musannaf-abdur-razzaq",
+    "titleEn": "Musannaf Abdur-Razzaq (Urdu)",
+    "titleUr": "مصنف عبدالرزاق (اردو)",
+    "titleRomanUr": "Musannaf Abdur-Razzaq",
+    "author": "Imam Abdur-Razzaq as-San'ani",
+    "category": "classical-hadith",
+    "description": "One of the earliest surviving thematic Hadith and Athar compilations.",
+    "volumes": [
+      {
+        "label": "Musannaf Abdul Razzaq Jild 1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/JILD%201.pdf"
+      },
+      {
+        "label": "Musannaf Abdul Razzaq Jild 2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/JILD%202.pdf"
+      },
+      {
+        "label": "Musannaf Abdul Razzaq Jild 3",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/JILD%203.pdf"
+      },
+      {
+        "label": "Musannaf Abdul Razzaq Jild 4",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/JILD%204.pdf"
+      },
+      {
+        "label": "Musannaf Abdul Razzaq Jild 5",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/JILD%205.pdf"
+      },
+      {
+        "label": "Musannaf Abdul Razzaq Jild 6",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/JILD%206.pdf"
+      },
+      {
+        "label": "Musannaf Abdul Razzaq Jild 7",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/JILD%207.pdf"
+      }
+    ]
+  },
+  {
+    "id": "musnad-imam-shafii",
+    "titleEn": "Musnad Imam ash-Shafi'i (Urdu)",
+    "titleUr": "مسند امام شافعی (اردو)",
+    "titleRomanUr": "Musnad Imam Shafi'i",
+    "author": "Imam Muhammad ibn Idris ash-Shafi'i",
+    "category": "classical-hadith",
+    "description": "Hadith narrations relied upon by Imam ash-Shafi'i in jurisprudence.",
+    "volumes": [
+      {
+        "label": "Musnad-Imam-Shafi",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Musnad-Imam-Shafi/Musnad-Imam-Shafi.pdf"
+      }
+    ]
+  },
+  {
+    "id": "dalail-an-nubuwwah",
+    "titleEn": "Dala'il an-Nubuwwah (Proofs of Prophethood)",
+    "titleUr": "دلائل النبوۃ (امام بیہقی)",
+    "titleRomanUr": "Dala'il an-Nubuwwah",
+    "author": "Imam al-Bayhaqi",
+    "category": "classical-hadith",
+    "description": "Historical and Hadith-based account of the signs and life of Prophet Muhammad ﷺ.",
+    "volumes": [
+      {
+        "label": "Dalail-un-Nubowah 1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Dalail-Un-Nubowah-%201.pdf"
+      },
+      {
+        "label": "Dalail-un-Nubowah 2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Dalail-Un-Nubowah-%202.pdf"
+      },
+      {
+        "label": "Dalail-un-Nubowah 3",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Dalail-Un-Nubowah-%203.pdf"
+      },
+      {
+        "label": "Dalail-un-Nubowah 4",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Dalail-Un-Nubowah-%204.pdf"
+      },
+      {
+        "label": "Dalail-un-Nubowah 5",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Dalail-Un-Nubowah-%205.pdf"
+      },
+      {
+        "label": "Dalail-un-Nubowah 6",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Dalail-Un-Nubowah-%206.pdf"
+      },
+      {
+        "label": "Dalail-un-Nubowah 7",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Dalail-Un-Nubowah-%207.pdf"
+      }
+    ]
+  },
+  {
+    "id": "faiz-ul-bari",
+    "titleEn": "Fath al-Bari / Faiz-ul-Bari (Sharh Sahih Bukhari)",
+    "titleUr": "فیض الباری ترجمہ فتح الباری (شرح بخاری)",
+    "titleRomanUr": "Faiz-ul-Bari (Sharh Bukhari)",
+    "author": "Hafiz Ibn Hajar al-Asqalani",
+    "category": "classical-hadith",
+    "description": "Urdu translation of the premier classical commentary on Sahih al-Bukhari.",
+    "volumes": [
+      {
+        "label": "Faiz-ul-bari-tarjuma 1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Faiz-ul-bari-tarjuma-fathul-bari-1.pdf"
+      },
+      {
+        "label": "Faiz-ul-bari-tarjuma 2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Faiz-ul-bari-tarjuma-fathul-bari-2.pdf"
+      },
+      {
+        "label": "Faiz-ul-bari-tarjuma 3",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Faiz-ul-bari-tarjuma-fathul-bari-3.pdf"
+      },
+      {
+        "label": "Faiz-ul-bari-tarjuma 4",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Faiz-ul-bari-tarjuma-fathul-bari-4.pdf"
+      },
+      {
+        "label": "Faiz-ul-bari-tarjuma 5",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Faiz-ul-bari-tarjuma-fathul-bari-5.pdf"
+      },
+      {
+        "label": "Faiz-ul-bari-tarjuma 6",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Faiz-ul-bari-tarjuma-fathul-bari-6.pdf"
+      },
+      {
+        "label": "Faiz-ul-bari-tarjuma 7",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Faiz-ul-bari-tarjuma-fathul-bari-7.pdf"
+      },
+      {
+        "label": "Faiz-ul-bari-tarjuma 8",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Faiz-ul-bari-tarjuma-fathul-bari-8.pdf"
+      },
+      {
+        "label": "Faiz-ul-bari-tarjuma 9",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Faiz-ul-bari-tarjuma-fathul-bari-9.pdf"
+      },
+      {
+        "label": "Faiz-ul-bari-tarjuma 10",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Faiz-ul-bari-tarjuma-fathul-bari-10.pdf"
+      }
+    ]
+  },
+  {
+    "id": "sunnat-tareeqay-collection",
+    "titleEn": "Sunnat Tareeqay (Namaz, Wudu & Daily Worship PDFs)",
+    "titleUr": "سنت طریقے (نمازِ نبوی، وضو اور مسنون طریقے)",
+    "titleRomanUr": "Sunnat Tareeqay (Namaz-e-Nabawi, Wudu & Ibadat)",
+    "author": "Darussalam & Quran-o-Sunnat Research Academy",
+    "category": "sunnah",
+    "description": "Illustrated and referenced Urdu/English booklets on Wudu, Namaz-e-Nabawi, and everyday Sunnah practices.",
+    "volumes": [
+      {
+        "label": "Namaz e Nabavi (Darussalam) urdu",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Namaz_e_Nabavi_(Darussalam)_urdu.pdf"
+      },
+      {
+        "label": "Wazu ka Sunnat Tareeqah aur urdu",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Wazu_ka_Sunnat_Tareeqah_aur_urdu.pdf"
+      },
+      {
+        "label": "Namaz ka Sunnat Tareeqah aur urdu",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Namaz_ka_Sunnat_Tareeqah_aur_urdu.pdf"
+      },
+      {
+        "label": "Namaz e Janazah ka Sunnat Tareeqah urdu",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Namaz-e-Janazah_ka_Sunnat_Tareeqah_urdu.pdf"
+      },
+      {
+        "label": "Saheh HAJJ",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Saheh_HAJJ.pdf"
+      },
+      {
+        "label": "Saheh UMRAH",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Saheh_UMRAH.pdf"
+      },
+      {
+        "label": "HISN ul MUSLIM urdu",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/HISN-ul-MUSLIM_urdu.pdf"
+      },
+      {
+        "label": "HISN ul MUSLIM hindi",
+        "lang": "Hindi",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/HISN-ul-MUSLIM_hindi.pdf"
+      },
+      {
+        "label": "HISN ul MUSLIM english",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/HISN-ul-MUSLIM_english.pdf"
+      }
+    ]
+  },
+  {
+    "id": "sunnat-azkaar-cards",
+    "titleEn": "Suboh-o-Sham ke Masnoon Azkaar & Duas",
+    "titleUr": "صبح و شام کے مسنون اذکار و دعائیں",
+    "titleRomanUr": "Suboh-o-Sham Ke Masnoon Azkaar (Urdu/EN/Hindi)",
+    "author": "Quran-o-Sunnat Research Academy",
+    "category": "sunnah",
+    "description": "Authentic morning, evening, and prayer Azkaar cards in Urdu, English, Hindi, and Bangla.",
+    "volumes": [
+      {
+        "label": "BLUE Card SUBOH o SHAM kay Saheh SUNNAT WAZA’IF o AZKAR urdu",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/BLUE_Card_SUBOH-o-SHAM_kay_Saheh_SUNNAT_WAZA%E2%80%99IF-o-AZKAR_urdu.pdf"
+      },
+      {
+        "label": "BLUE Card SUBOH o SHAM kay Saheh SUNNAT WAZA’IF o AZKAR hindi",
+        "lang": "Hindi",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/BLUE_Card_SUBOH-o-SHAM_kay_Saheh_SUNNAT_WAZA%E2%80%99IF-o-AZKAR_hindi.pdf"
+      },
+      {
+        "label": "BLUE Card SUBOH o SHAM kay Saheh SUNNAT WAZA’IF o AZKAR english",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/BLUE_Card_SUBOH-o-SHAM_kay_Saheh_SUNNAT_WAZA%E2%80%99IF-o-AZKAR_english.pdf"
+      },
+      {
+        "label": "BLUE Card SUBOH o SHAM kay Saheh SUNNAT WAZA’IF o AZKAR bangla",
+        "lang": "Bangla",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/BLUE_Card_SUBOH-o-SHAM_kay_Saheh_SUNNAT_WAZA%E2%80%99IF-o-AZKAR_bangla.pdf"
+      },
+      {
+        "label": "GREEN Card Farad NAMAZ kay ba’ad Saheh SUNNAT WAZA’IF o AZKAR Urdu",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/GREEN_Card_Farad_NAMAZ_kay_ba%E2%80%99ad_Saheh_SUNNAT_WAZA%E2%80%99IF-o-AZKAR_-_Urdu.pdf"
+      },
+      {
+        "label": "GREEN Card Farad NAMAZ kay ba’ad Saheh SUNNAT WAZA’IF o AZKAR Hindi",
+        "lang": "Hindi",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/GREEN_Card_Farad_NAMAZ_kay_ba%E2%80%99ad_Saheh_SUNNAT_WAZA%E2%80%99IF-o-AZKAR_-_Hindi.pdf"
+      },
+      {
+        "label": "GREEN Card Farad NAMAZ kay ba’ad Saheh SUNNAT WAZA’IF o AZKAR English",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/GREEN_Card_Farad_NAMAZ_kay_ba%E2%80%99ad_Saheh_SUNNAT_WAZA%E2%80%99IF-o-AZKAR_-_English.pdf"
+      },
+      {
+        "label": "Hisn ul Muslim By Imam Saeed Al Qahtani urdu",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Hisn-ul-Muslim_By_Imam_Saeed_Al-Qahtani_urdu.pdf"
+      },
+      {
+        "label": "Hisn ul Muslim By Imam Saeed Al Qahtani hindi",
+        "lang": "Hindi",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Hisn-ul-Muslim_By_Imam_Saeed_Al-Qahtani_hindi.pdf"
+      },
+      {
+        "label": "Hisn ul Muslim By Imam Saeed Al Qahtani english",
+        "lang": "English",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Hisn-ul-Muslim_By_Imam_Saeed_Al-Qahtani_english.pdf"
+      },
+      {
+        "label": "Jado Tona, Jinnaat o Taweezaat, Nazr e Badd, aur Amraaz o Hadsaat ka 5 Saheh SUNNAT WAZA’IF say ELAJ Urdu",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Jado-Tona,_Jinnaat-o-Taweezaat,_Nazr-e-Badd,_aur_Amraaz-o-Hadsaat_ka_5-Saheh_SUNNAT_WAZA%E2%80%99IF_say_ELAJ_-_Urdu.pdf"
+      },
+      {
+        "label": "Jado Tona, Jinnaat o Taweezaat, Nazr e Badd, aur Amraaz o Hadsaat ka 5 Saheh SUNNAT WAZA’IF say ELAJ Hindi",
+        "lang": "Hindi",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Jado-Tona,_Jinnaat-o-Taweezaat,_Nazr-e-Badd,_aur_Amraaz-o-Hadsaat_ka_5-Saheh_SUNNAT_WAZA%E2%80%99IF_say_ELAJ_-_Hindi.pdf"
+      },
+      {
+        "label": "ORANGE Card Jado Tona, Jinnat, Taweezat, Wabai Amraz aur Qudarti Hadsat say Bacho kay liay 5 Saheh Sunnat Wazaif urdu",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/ORANGE_Card_Jado_Tona,_Jinnat,_Taweezat,_Wabai_Amraz_aur_Qudarti_Hadsat_say_Bacho_kay_liay_5-Saheh_Sunnat_Wazaif_urdu.pdf"
+      }
+    ]
+  },
+  {
+    "id": "seerah-islamic-books",
+    "titleEn": "Seerah & Islamic Research Books Collection",
+    "titleUr": "سیرتِ نبوی ﷺ اور تحقیقی اسلامی کتب",
+    "titleRomanUr": "Seerah & Tahqeeqi Islami Kutub",
+    "author": "Classical & Contemporary Scholars",
+    "category": "islamic",
+    "description": "Curated Islamic books on Seerah, Qiyam-e-Ramadan, Prophetic daily routine, and classical treatises.",
+    "volumes": [
+      {
+        "label": "QIYAM e RAMZAN ki Rakaton ki Tadad ka Tahqeeqi Jaiza Book no 15",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/QIYAM-e-RAMZAN_ki_Rakaton_ki_Tadad_ka_Tahqeeqi_Jaiza_Book_no_15.pdf"
+      },
+      {
+        "label": "Rasool e Akrim K Mamolat Shab o ROZ",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Rasool-e-Akrim-K-Mamolat-Shab-o-ROZ.pdf"
+      },
+      {
+        "label": "Wafat Un Nabi Alaihissalam By Imam Nisai",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Wafat-Un-Nabi-Alaihissalam-By-Imam-Nisai.pdf"
+      },
+      {
+        "label": "Fazail e Quran By Imam Nisai",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Fazail-e-Quran-By-Imam-Nisai.pdf"
+      },
+      {
+        "label": "Fazail e Sehaba By Imam Nisai",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Fazail-e-Sehaba-By-Imam-Nisai.pdf"
+      },
+      {
+        "label": "Khassais e Ali By Imam Nisai",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Khassais-e-Ali-By-Imam-Nisai.pdf"
+      },
+      {
+        "label": "masalah khatamenabuwat 1589211441",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/masalah-khatamenabuwat-1589211441.pdf"
+      },
+      {
+        "label": "mukhtasar seerat ul rasool 1587367898",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/mukhtasar-seerat-ul-rasool-1587367898.pdf"
+      },
+      {
+        "label": "Pakistan ke Deeni Masalik",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/books/Pakistan-ke-Deeni-Masalik.pdf"
+      },
+      {
+        "label": "Quranic Arabic Grammar Course1 Book no 20",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Quranic_Arabic_Grammar_Course1_Book_no_20.pdf"
+      },
+      {
+        "label": "Jab ZINDAGI Shuru ho gi A LIFE Changing NOVEL in URDU about QIYAMAT (By Abu Yahya) Book no 19",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Jab_ZINDAGI_Shuru_ho_gi_A_LIFE_Changing_NOVEL_in_URDU_about_QIYAMAT_(By_Abu_Yahya)_Book_no_19.pdf"
+      },
+      {
+        "label": "Noor ul Aineen Book no 18",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Noor-ul-Aineen_Book_no_18.pdf"
+      },
+      {
+        "label": "Allah Tala Ke 99 Naam (Hindi) Book no 17",
+        "lang": "Hindi",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Allah_Tala_Ke_99_Naam_(Hindi)_Book_no_17.pdf"
+      },
+      {
+        "label": "DEEN Main TAQLEED Ka Masalah Book no 16",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/DEEN_Main_TAQLEED_Ka_Masalah_Book_no_16.pdf"
+      },
+      {
+        "label": "Complete NAMAZ e NABAWI (alaihimussalam) From Saheh ul Isnad AHADITH (By Sheikh Zubair Ali Zai r a) Book no 1",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Complete_NAMAZ-e-NABAWI_(alaihimussalam)_From_Saheh-ul-Isnad_AHADITH_(By_Sheikh_Zubair_Ali_Zai_r_a)_Book_no_1.pdf"
+      },
+      {
+        "label": "BU 1 01 Musalmanon per Quran ke haqooq Book no 14",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/BU-1-01_Musalmanon_per_Quran_ke_haqooq_Book_no_14.pdf"
+      },
+      {
+        "label": "Creation to CREATOR (Kainat Say KHALIQ e Kainat Tak) Book no 13",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Creation-to-CREATOR-(Kainat-Say-KHALIQ-e-Kainat-Tak)_Book_no_13.pdf"
+      },
+      {
+        "label": "FAZAIL e DUROOD o SALAM Book no 12",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/FAZAIL-e-DUROOD-o-SALAM_Book_no_12.pdf"
+      },
+      {
+        "label": "Khalafat o Malookiyat By Maolana Sayyid MAODOODI Book no 11",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Khalafat-o-Malookiyat-By-Maolana-Sayyid-MAODOODI_Book_no_11.pdf"
+      },
+      {
+        "label": "YAZEED aur Qustuntuniyah By DR Abu Jabir DAMANWI Book no 10",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/YAZEED-aur-Qustuntuniyah-By-DR-Abu-Jabir-DAMANWI_Book_no_10.pdf"
+      },
+      {
+        "label": "YAZEED ki Shakhsiyat(By Mohaddis Ibn e JAOZI r a) Book no 9",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/YAZEED-ki-Shakhsiyat(By-Mohaddis-Ibn-e-JAOZI-r_a)_Book_no_9.pdf"
+      },
+      {
+        "label": "HISN ul MUSLIM Book no 8",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/HISN-ul-MUSLIM_Book_no_8.pdf"
+      },
+      {
+        "label": "Juzz Al Qiraat by Imam Bukhari r a Book no 7",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Juzz_Al-Qiraat_by_Imam_Bukhari_r_a_Book_no_7.pdf"
+      },
+      {
+        "label": "Juzz Rafa ul Yadain Book no 6",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Juzz_Rafa_ul_Yadain_Book_no_6.pdf"
+      },
+      {
+        "label": "Hadiat ul Muslimeen 40 Ahadith on NAMAZ related MASAIL By Sheikh Hafiz Zubair Ali Zai r a Book no 5",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Hadiat-ul-Muslimeen-40-Ahadith-on-NAMAZ-related-MASAIL-By-Sheikh-Hafiz-Zubair-Ali-Zai-r_a_Book_no_5.pdf"
+      },
+      {
+        "label": "namaz muhammadi ahadith Book no 4",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/namaz-muhammadi-ahadith_Book_no_4.pdf"
+      },
+      {
+        "label": "Namaz e Nabavi (Albani) Book no 3",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Namaz_e_Nabavi_(Albani)_Book_no_3.pdf"
+      },
+      {
+        "label": "Namaz e Nabavi (Darussalam) Book no 2",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Namaz_e_Nabavi_(Darussalam)_Book_no_2.pdf"
+      }
+    ]
+  },
+  {
+    "id": "nahjul-balagha",
+    "titleEn": "Nahjul Balagha (Urdu Translation)",
+    "titleUr": "نہج البلاغہ (اردو ترجمہ)",
+    "titleRomanUr": "Nahjul Balagha (Urdu)",
+    "author": "Compiled by Al-Sharif al-Radi (Khutbat, Letters & Sayings attributed to Ali RA)",
+    "category": "islamic",
+    "description": "Classical compilation of eloquent sermons, letters, and wisdom sayings attributed to Amir al-Mu'minin Ali ibn Abi Talib (RA), with Urdu translation.",
+    "volumes": [
+      {
+        "label": "Complete Book (Urdu)",
+        "lang": "Urdu",
+        "pdfUrl": "https://ahlesunnatpak.com/uploads/Nahjul-Balagah-Urdu.pdf"
+      }
+    ]
+  }
+]

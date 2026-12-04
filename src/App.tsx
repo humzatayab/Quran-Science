@@ -28,6 +28,7 @@ const Ikhtilaf = lazy(() => import('./pages/Ikhtilaf').then((m) => ({ default: m
 const IkhtilafDetail = lazy(() => import('./pages/IkhtilafDetail').then((m) => ({ default: m.IkhtilafDetail })));
 const Guides = lazy(() => import('./pages/Guides').then((m) => ({ default: m.Guides })));
 const GuideDetail = lazy(() => import('./pages/GuideDetail').then((m) => ({ default: m.GuideDetail })));
+const Books = lazy(() => import('./pages/Books').then((m) => ({ default: m.Books })));
 const Roadmap = lazy(() => import('./pages/Roadmap').then((m) => ({ default: m.Roadmap })));
 const Methodology = lazy(() => import('./pages/Methodology').then((m) => ({ default: m.Methodology })));
 const About = lazy(() => import('./pages/About').then((m) => ({ default: m.About })));
@@ -303,6 +304,14 @@ export const App: React.FC = () => {
             element={
               <Suspense fallback={<PageSkeleton />}>
                 <About />
+              </Suspense>
+            }
+          />
+          <Route
+            path="books"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <Books />
               </Suspense>
             }
           />
