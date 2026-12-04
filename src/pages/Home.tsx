@@ -27,6 +27,8 @@ import {
   HeartHandshake,
 } from 'lucide-react';
 import { getAllTopics, getCategories, getLearningPaths, getAllDuas } from '../lib/dataLoader';
+import { getPublishedGuidesCount } from '../lib/guideLoader';
+import { useSettings } from '../hooks/useSettings';
 import { TopicCard } from '../components/TopicCard';
 import { getCategoryImage } from '../lib/categoryImages';
 import { usePathProgress } from '../hooks/usePathProgress';
@@ -400,9 +402,14 @@ export const Home: React.FC = () => {
                 pill: 'bg-purple-950/90 text-purple-300 border-purple-400/40',
               },
               {
-                to: '/search',
-                label: 'Verse Search',
-                badge: 'Jump',
+                to: '/guides',
+                label:
+                  useSettings.getState().language === 'ur'
+                    ? 'سنت گائیڈ'
+                    : useSettings.getState().language === 'ar'
+                    ? 'دليل السنة'
+                    : 'Sunnat Guide',
+                badge: getPublishedGuidesCount() > 0 ? `${getPublishedGuidesCount()}` : 'How-to',
                 image: '/images/shortcuts/verse-search.png',
                 ring: 'from-rose-400/50 via-pink-500/20 to-rose-900/40 group-hover:shadow-rose-500/25',
                 pill: 'bg-rose-950/90 text-rose-300 border-rose-400/40',

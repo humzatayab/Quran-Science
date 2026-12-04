@@ -1,0 +1,334 @@
+{
+  "id": "salat-al-janazah",
+  "slug": "salat-al-janazah",
+  "type": "janazah",
+  "title": {
+    "en": "How to Perform Salat al-Janazah (Funeral Prayer)",
+    "ur": "نمازِ جنازہ ادا کرنے کا طریقہ",
+    "romanUr": "Namaz-e-Janazah Ada Karne Ka Tariqa",
+    "ar": "صفة صلاة الجنازة"
+  },
+  "summary": {
+    "en": "Step-by-step guide to the four-Takbir funeral prayer, standing positions, du'a for the deceased, and burial etiquette.",
+    "ur": "نمازِ جنازہ کی فرضِ کفایہ حیثیت، امام کے کھڑے ہونے کی جگہ، چار تکبیروں اور دعاؤں کا مرحلہ وار بیان۔",
+    "romanUr": "Namaz-e-Janazah ki ahmiyat, Imam ke khare hone ki jagah, 4 Takbiron aur mayyit ki dua ka mukammal tariqa."
+  },
+  "estimatedMinutes": 7,
+  "prerequisites": ["wudu"],
+  "notes": {
+    "notAFatwa": true,
+    "learnFromTeacher": true,
+    "followLocalLaw": true
+  },
+  "steps": [
+    {
+      "id": "janazah-step-1",
+      "order": 1,
+      "title": {
+        "en": "Communal Obligation & Preparation",
+        "ur": "نمازِ جنازہ کی حیثیت اور تیاری",
+        "romanUr": "Namaz-e-Janazah ki Haisiyat aur Tayyari",
+        "ar": "حكم صلاة الجنازة والاستعداد لها"
+      },
+      "instruction": {
+        "en": "Salat al-Janazah is a communal obligation (fard kifayah). Those praying must be in a state of Wudu, facing the Qiblah, with no Ruku or Sajdah in this prayer.",
+        "ur": "نمازِ جنازہ فرضِ کفایہ ہے۔ نماز پڑھنے والوں کے لیے باوضو ہونا اور قبلہ رخ ہونا ضروری ہے؛ اس نماز میں رکوع اور سجدہ نہیں ہوتا۔",
+        "romanUr": "Namaz-e-Janazah Fard-e-Kifayah hai. Ba-wudu ho kar Qibla rukh khare hon; is namaz mein Ruku aur Sajdah nahi hota."
+      },
+      "status": "obligatory",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 1325 },
+          "whyCited": {
+            "en": "States the great reward (Qirat) for attending the funeral prayer and burial.",
+            "ur": "نمازِ جنازہ اور تدفین میں شرکت کے عظیم ثواب کی حدیث۔"
+          }
+        },
+        {
+          "type": "quran",
+          "quranRef": { "surah": 3, "ayahStart": 185 },
+          "whyCited": {
+            "en": "Reminds every soul of mortality and returning to Allah.",
+            "ur": "ہر جان کے موت کا ذائقہ چکھنے اور اللہ کی طرف لوٹنے کی یاددہانی۔"
+          }
+        }
+      ]
+    },
+    {
+      "id": "janazah-step-2",
+      "order": 2,
+      "title": {
+        "en": "Bier & Imam Standing Position",
+        "ur": "جنازہ رکھنے اور امام کے کھڑے ہونے کی جگہ",
+        "romanUr": "Janazah Rakhne aur Imam ke Khare Hone ki Jagah",
+        "ar": "موقف الإمام عند الجنازة"
+      },
+      "instruction": {
+        "en": "Place the deceased in front of the congregation facing the Qiblah. The Imam stands near the head of a deceased man and near the middle of a deceased woman, with followers lined up in rows behind.",
+        "ur": "میت کو صفوں کے آگے قبلہ رخ رکھا جائے۔ امام مرد کے سر کے قریب اور عورت کے درمیانی حصے کے مقابل کھڑا ہوتا ہے۔",
+        "romanUr": "Mayyit ko safon ke aage Qibla rukh rakhein. Imam mard ke sar ke qareeb aur aurat ke darmiyani hisse ke muqabil khara hota hai."
+      },
+      "status": "sunnah",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 1335 },
+          "whyCited": {
+            "en": "Documents the congregational practice of Salat al-Janazah behind the Imam.",
+            "ur": "امام کے پیچھے باجماعت نمازِ جنازہ کی صحیح بخاری کی روایت۔"
+          }
+        }
+      ]
+    },
+    {
+      "id": "janazah-step-3",
+      "order": 3,
+      "title": {
+        "en": "First Takbir & Opening Recitation",
+        "ur": "پہلی تکبیر اور ابتدائی قراءت",
+        "romanUr": "Pehli Takbir aur Sana ya Surah Fatiha",
+        "ar": "التكبيرة الأولى"
+      },
+      "instruction": {
+        "en": "Form the intention in the heart, say the first 'Allahu Akbar', place hands as in Salah, and recite Sana or Surah Al-Fatiha according to your school's documented practice.",
+        "ur": "دل میں نیت کر کے پہلی تکبیر 'اللہ اکبر' کہیں، ہاتھ باندھیں اور مستند فقہی طریقے کے مطابق ثناء یا سورۃ الفاتحہ پڑھیں۔",
+        "romanUr": "Dil mein niyyat kar ke pehli Takbir 'Allahu Akbar' kahein, haath bandhein aur Sana (Subhanaka Allahumma) ya Surah Al-Fatiha parhein."
+      },
+      "status": "classification-differs",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 1335 },
+          "whyCited": {
+            "en": "Ibn Abbas recited Surah Al-Fatiha in Salat al-Janazah so people would know it is Sunnah.",
+            "ur": "حضرت ابن عباس رضی اللہ عنہما نے نمازِ جنازہ میں سورۃ الفاتحہ پڑھی تاکہ لوگ جان لیں کہ یہ سنت ہے۔"
+          }
+        }
+      ],
+      "differences": [
+        {
+          "school": "hanafi",
+          "position": {
+            "en": "After the 1st Takbir, recite Sana ('Subhanaka Allahumma...'); Al-Fatiha is not recited as Quranic recitation in Janazah.",
+            "ur": "پہلی تکبیر کے بعد ثناء ('سبحانک اللھم') پڑھی جاتی ہے؛ نمازِ جنازہ میں بطورِ قراءت فاتحہ نہیں پڑھی جاتی۔",
+            "romanUr": "Pehli Takbir ke baad Sana parhi jati hai; Janazah mein bataur-e-qiraat Fatiha nahi parhi jati."
+          },
+          "source": { "work": "Al-Hidayah (al-Marghinani)" }
+        },
+        {
+          "school": "shafii",
+          "position": {
+            "en": "Reciting Surah Al-Fatiha after the 1st Takbir is a pillar of Salat al-Janazah.",
+            "ur": "پہلی تکبیر کے بعد سورۃ الفاتحہ پڑھنا نمازِ جنازہ کا رکن ہے۔",
+            "romanUr": "Pehli Takbir ke baad Surah Al-Fatiha parhna Namaz-e-Janazah ka rukn hai."
+          },
+          "source": { "work": "Al-Majmu' (an-Nawawi)" }
+        }
+      ]
+    },
+    {
+      "id": "janazah-step-4",
+      "order": 4,
+      "title": {
+        "en": "Second Takbir & Durood-e-Ibrahim",
+        "ur": "دوسری تکبیر اور درود شریف",
+        "romanUr": "Doosri Takbir aur Durood-e-Ibrahim",
+        "ar": "التكبيرة الثانية والصلاة على النبي ﷺ"
+      },
+      "instruction": {
+        "en": "Say the second 'Allahu Akbar' (without raising hands in most narrations) and silently recite Durood-e-Ibrahim.",
+        "ur": "دوسری تکبیر 'اللہ اکبر' کہہ کر آہستہ سے درودِ ابراہیمی پڑھیں۔",
+        "romanUr": "Doosri Takbir 'Allahu Akbar' keh kar aahista se Durood-e-Ibrahim parhein."
+      },
+      "status": "pillar",
+      "recitation": {
+        "kind": "hadith-excerpt",
+        "sourceRef": { "collection": "Sahih al-Bukhari", "number": 3370 },
+        "excerpt": { "startWord": 1, "endWord": 34 },
+        "repeat": "1x",
+        "volume": "silent",
+        "meaning": {
+          "en": "O Allah, send blessings and barakah upon Muhammad and the family of Muhammad...",
+          "ur": "اے اللہ! محمد ﷺ اور آلِ محمد پر رحمت اور برکت نازل فرما...",
+          "romanUr": "Aye Allah! Muhammad ﷺ aur Aal-e-Muhammad par rehmat aur barkat nazil farma..."
+        }
+      },
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 3370 },
+          "whyCited": {
+            "en": "Preserves the verified wording of Durood-e-Ibrahim.",
+            "ur": "مسنون درودِ ابراہیمی کے صحیح بخاری میں مروی الفاظ۔"
+          }
+        },
+        {
+          "type": "quran",
+          "quranRef": { "surah": 33, "ayahStart": 56 },
+          "whyCited": {
+            "en": "Commands invoking blessings upon the Prophet ﷺ.",
+            "ur": "نبی کریم ﷺ پر درود بھیجنے کا قرآنی حکم۔"
+          }
+        }
+      ]
+    },
+    {
+      "id": "janazah-step-5",
+      "order": 5,
+      "title": {
+        "en": "Third Takbir & Du'a for the Deceased",
+        "ur": "تیسری تکبیر اور میت کے لیے دعا",
+        "romanUr": "Teesri Takbir aur Mayyit ke Liye Dua",
+        "ar": "التكبيرة الثالثة والدعاء للميت"
+      },
+      "instruction": {
+        "en": "Say the third 'Allahu Akbar' and make sincere supplication for Allah's forgiveness and mercy upon the deceased.",
+        "ur": "تیسری تکبیر 'اللہ اکبر' کہہ کر خلوصِ دل سے میت کی مغفرت و رحمت کی دعا کریں۔",
+        "romanUr": "Teesri Takbir 'Allahu Akbar' keh kar khuloos-e-dil se mayyit ki maghfirat aur rehmat ki dua karein."
+      },
+      "status": "pillar",
+      "recitation": {
+        "kind": "hadith-excerpt",
+        "sourceRef": { "collection": "Sahih Muslim", "number": 963 },
+        "excerpt": { "startWord": 1, "endWord": 11 },
+        "repeat": "1x",
+        "volume": "silent",
+        "meaning": {
+          "en": "O Allah, forgive him and have mercy on him, grant him peace and pardon him, honor his reception, and widen his entrance.",
+          "ur": "اے اللہ! اسے بخش دے اور اس پر رحم فرما، اسے عافیت دے اور معاف فرما، اس کی مہمانی عزت والی بنا اور اس کی قبر کو کشادہ کر دے۔",
+          "romanUr": "Aye Allah! Ise bakhsh de aur is par reham farma, ise aafiyat de aur maaf farma, iski mehmandari izzat wali bana aur qabr kushadah kar de."
+        }
+      },
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": { "collection": "Sahih Muslim", "number": 963 },
+          "whyCited": {
+            "en": "Narrates the Prophet's ﷺ supplication for the deceased in Salat al-Janazah.",
+            "ur": "نمازِ جنازہ میں میت کے لیے نبی کریم ﷺ کی مسنون دعا۔"
+          }
+        },
+        {
+          "type": "quran",
+          "quranRef": { "surah": 59, "ayahStart": 10 },
+          "whyCited": {
+            "en": "Teaches believers to ask Allah to forgive those who preceded them in faith.",
+            "ur": "ایمان کے ساتھ گزر جانے والے مسلمانوں کے لیے مغفرت کی دعا۔"
+          }
+        }
+      ]
+    },
+    {
+      "id": "janazah-step-6",
+      "order": 6,
+      "title": {
+        "en": "Fourth Takbir & Salam",
+        "ur": "چوتھی تکبیر اور سلام",
+        "romanUr": "Chauthi Takbir aur Salam",
+        "ar": "التكبيرة الرابعة والتسليم"
+      },
+      "instruction": {
+        "en": "Say the fourth 'Allahu Akbar', pause briefly, and conclude with Salam.",
+        "ur": "چوتھی تکبیر 'اللہ اکبر' کہہ کر تھوڑا توقف کریں اور سلام پھیر کر نماز مکمل کریں۔",
+        "romanUr": "Chauthi Takbir 'Allahu Akbar' keh kar thoda rukhein aur Salam pher kar namaz mukammal karein."
+      },
+      "status": "classification-differs",
+      "recitation": {
+        "kind": "hadith-excerpt",
+        "sourceRef": { "collection": "Sahih Muslim", "number": 582 },
+        "excerpt": { "startWord": 1, "endWord": 4 },
+        "repeat": "1x or 2x per school",
+        "volume": "aloud",
+        "meaning": {
+          "en": "Peace be upon you and the mercy of Allah.",
+          "ur": "تم پر سلامتی اور اللہ کی رحمت ہو۔",
+          "romanUr": "Tum par salamti aur Allah ki rehmat ho."
+        }
+      },
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": { "collection": "Sahih Muslim", "number": 582 },
+          "whyCited": {
+            "en": "Words of Salam concluding the prayer.",
+            "ur": "نماز مکمل کرنے کے لیے سلام کے الفاظ۔"
+          }
+        }
+      ],
+      "differences": [
+        {
+          "school": "hanafi",
+          "position": {
+            "en": "Give Salam to the right and left after the 4th Takbir.",
+            "ur": "چوتھی تکبیر کے بعد دائیں اور بائیں دونوں طرف سلام پھیرا جاتا ہے۔",
+            "romanUr": "Chauthi Takbir ke baad dayein aur bayein dono taraf Salam phera jata hai."
+          },
+          "source": { "work": "Al-Hidayah (al-Marghinani)" }
+        },
+        {
+          "school": "hanbali",
+          "position": {
+            "en": "One Salam to the right is narrated and practiced in the Hanbali school (two are also permitted).",
+            "ur": "چوتھی تکبیر کے بعد دائیں طرف ایک سلام پھیرنا مسنون ہے۔",
+            "romanUr": "Chauthi Takbir ke baad dayein taraf ek Salam pherna Masnoon hai."
+          },
+          "source": { "work": "Al-Mughni (Ibn Qudamah)" }
+        }
+      ]
+    },
+    {
+      "id": "janazah-step-7",
+      "order": 7,
+      "title": {
+        "en": "Burial Etiquette, Haste & Condolence (Ta'ziyah)",
+        "ur": "تدفین میں جلدی اور تعزیت کے آداب",
+        "romanUr": "Tadfeen mein Jaldi aur Taziyat ke Aadaab",
+        "ar": "آداب الجنازة والتعزية"
+      },
+      "instruction": {
+        "en": "Carry the bier respectfully without undue delay, console the bereaved family kindly, and follow the burial laws of your country.",
+        "ur": "جنازے کو وقار کے ساتھ بغیر غیر ضروری تاخیر کے لے جائیں، غمزدہ خاندان سے تعزیت کریں، اور اپنے ملک کے تدفین سے متعلق قوانین کی پابندی کریں۔",
+        "romanUr": "Janaze ko waqar ke sath baghair dair ke le jayein, ghamzada khandan se taziyat karein aur apne mulk ke qawaneen ki pabandi karein."
+      },
+      "status": "adab",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 1315 },
+          "whyCited": {
+            "en": "Instructs hastening respectfully with the funeral procession.",
+            "ur": "جنازے کو جلدی لے جانے کا نبوی حکم۔"
+          }
+        },
+        {
+          "type": "quran",
+          "quranRef": { "surah": 2, "ayahStart": 156 },
+          "whyCited": {
+            "en": "Words of patience and return to Allah upon bereavement.",
+            "ur": "مصیبت اور وفات کے وقت صبر اور اللہ کی طرف رجوع کے کلمات۔"
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "en": "Performing Ruku or Sajdah in Salat al-Janazah (it is prayed standing only).",
+      "ur": "نمازِ جنازہ میں رکوع یا سجدہ کرنا (یہ صرف کھڑے ہو کر پڑھی جاتی ہے)۔",
+      "romanUr": "Namaz-e-Janazah mein Ruku ya Sajdah karna (yeh sirf khare ho kar parhi jati hai)."
+    }
+  ],
+  "recap": [
+    {
+      "en": "Stand in Wudu facing Qiblah -> 1st Takbir (Sana/Fatiha) -> 2nd Takbir (Durood) -> 3rd Takbir (Du'a for deceased) -> 4th Takbir -> Salam.",
+      "ur": "باوضو قبلہ رخ قیام -> پہلی تکبیر -> دوسری تکبیر (درود) -> تیسری تکبیر (دعائے میت) -> چوتھی تکبیر -> سلام۔",
+      "romanUr": "Ba-wudu Qibla rukh Qiyam -> 1st Takbir (Sana/Fatiha) -> 2nd Takbir (Durood) -> 3rd Takbir (Mayyit ki Dua) -> 4th Takbir -> Salam."
+    }
+  ],
+  "relatedGuideSlugs": ["wudu", "salah"],
+  "reviewStatus": "internally-checked",
+  "allowPublicPreview": true,
+  "status": "published",
+  "todoVerify": []
+}

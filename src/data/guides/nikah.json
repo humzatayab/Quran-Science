@@ -1,0 +1,308 @@
+{
+  "id": "nikah",
+  "slug": "nikah",
+  "type": "nikah",
+  "title": {
+    "en": "How Nikah (Islamic Marriage Contract) Is Conducted",
+    "ur": "نکاح کا شرعی طریقہ اور بنیادی شرائط",
+    "romanUr": "Nikah Ka Sharai Tariqa aur Buniyadi Sharait",
+    "ar": "عقد النكاح وآدابه"
+  },
+  "summary": {
+    "en": "Step-by-step overview of the Islamic marriage contract based on Quran and authentic Hadith, including guidance if conducted without an imam.",
+    "ur": "قرآن اور صحیح احادیث کی روشنی میں نکاح کا مرحلہ وار طریقہ، خود نکاح کرانے کی شرائط، اور قانونی اندراج کی رہنمائی۔",
+    "romanUr": "Quran aur Sahih Hadith ki roshni mein Nikah ka marhala-war tariqa, khud Nikah karane ki sharait, aur qanooni registration ki rahnumai."
+  },
+  "estimatedMinutes": 8,
+  "prerequisites": [],
+  "notes": {
+    "notAFatwa": true,
+    "learnFromTeacher": true,
+    "followLocalLaw": true
+  },
+  "conductYourself": {
+    "title": {
+      "en": "If You Conduct the Nikah Yourself (Without an Imam)",
+      "ur": "اگر آپ خود نکاح کروائیں (امام کے بغیر)",
+      "romanUr": "Agar Aap Khud Nikah Karwayein (Imam Ke Baghair)"
+    },
+    "requirements": [
+      {
+        "en": "Clear mutual consent of both bride and groom without any coercion.",
+        "ur": "دولہا اور دلہن دونوں کی واضح اور آزادانہ رضامندی۔",
+        "romanUr": "Dulha aur Dulhan dono ki saaf aur azadana razamandi."
+      },
+      {
+        "en": "Presence of the bride's guardian (Wali) according to the majority of schools (see Step 2).",
+        "ur": "جمہور فقہاء کے نزدیک ولی کی موجودگی اور اجازت (مرحلہ 2 دیکھیں)۔",
+        "romanUr": "Jamhoor fuqaha ke mutabiq Wali ki maujoodgi aur ijazat (Step 2 dekhein)."
+      },
+      {
+        "en": "Two adult Muslim witnesses present to hear the offer and acceptance.",
+        "ur": "ایجاب و قبول سننے کے لیے دو عاقل بالغ مسلمان گواہوں کی موجودگی۔",
+        "romanUr": "Ijab-o-Qubool sunne ke liye 2 aaqil baligh Musalman gawahon ki maujoodgi."
+      },
+      {
+        "en": "Agreed Mahr (bridal gift from groom to bride) clearly specified.",
+        "ur": "مہر کی مقدار باہمی رضامندی سے واضح طور پر طے کرنا۔",
+        "romanUr": "Mahr ki miqdar bahami razamandi se saaf tay karna."
+      },
+      {
+        "en": "Explicit Offer (Ijab) and Acceptance (Qubool) in the same sitting.",
+        "ur": "ایک ہی مجلس میں واضح الفاظ میں ایجاب و قبول۔",
+        "romanUr": "Ek hi majlis mein saaf alfaz mein Ijab-o-Qubool."
+      }
+    ],
+    "localLawNote": {
+      "en": "Follow the law of your country regarding marriage age, official nikahnama/registration, and civil documentation. Any marriage dispute should be referred to a qualified scholar.",
+      "ur": "شادی کی عمر اور سرکاری نکاح نامہ/رجسٹریشن کے لیے اپنے ملک کے قانون کی پابندی کریں۔ کسی بھی تنازع کی صورت میں مستند عالمِ دین سے رجوع کریں۔",
+      "romanUr": "Shadi ki umar aur sarkari Nikahnama/registration ke liye apne mulk ke qanoon ki pabandi karein. Kisi bhi tanaze mein mustanad aalim se rujoo karein."
+    }
+  },
+  "steps": [
+    {
+      "id": "nikah-step-1",
+      "order": 1,
+      "title": {
+        "en": "Quranic Purpose & Mutual Consent",
+        "ur": "نکاح کا مقصد اور باہمی رضامندی",
+        "romanUr": "Nikah Ka Maqsad aur Bahami Razamandi",
+        "ar": "مقصد النكاح والتراضي"
+      },
+      "instruction": {
+        "en": "Nikah is a solemn covenant (mithaqan ghaliza) built on tranquility, affection, and mercy. Both spouses must consent freely without compulsion.",
+        "ur": "نکاح ایک مضبوط عہد (میثاقِ غلیظ) ہے جس کی بنیاد سکون، محبت اور رحمت پر ہے۔ دونوں فریقین کی آزادانہ رضامندی لازم ہے۔",
+        "romanUr": "Nikah ek mazboot ahad (Mithaqan Ghaliza) hai jiski buniyad sukoon, mohabbat aur rehmat par hai. Dulha aur dulhan dono ki azadana razamandi lazim hai."
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 5136 },
+          "whyCited": {
+            "en": "Establishes that neither a previously married woman nor a virgin may be married without her consent.",
+            "ur": "عورت کی اجازت اور رضامندی کے بغیر نکاح نہ کرنے کا واضح نبوی حکم۔"
+          }
+        },
+        {
+          "type": "quran",
+          "quranRef": { "surah": 30, "ayahStart": 21 },
+          "whyCited": {
+            "en": "Describes tranquility, affection, and mercy as signs in marriage.",
+            "ur": "ازدواجی زندگی میں سکون، محبت اور رحمت کو اللہ کی نشانی قرار دیا گیا۔"
+          }
+        },
+        {
+          "type": "quran",
+          "quranRef": { "surah": 4, "ayahStart": 21 },
+          "whyCited": {
+            "en": "Calls the marriage bond a solemn covenant (mithaqan ghaliza).",
+            "ur": "نکاح کو ایک مضبوط عہد قرار دیا گیا۔"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nikah-step-2",
+      "order": 2,
+      "title": {
+        "en": "Role of the Guardian (Wali)",
+        "ur": "ولی کی اجازت اور کردار",
+        "romanUr": "Wali ki Ijazat aur Kirdar",
+        "ar": "الولاية في النكاح"
+      },
+      "instruction": {
+        "en": "Involve the bride's family guardian (Wali), typically her father or closest male relative, to represent and protect her interests.",
+        "ur": "دلہن کے ولی (مثلاً والد یا قریبی سرپرست) کی شمولیت اور مشاورت سے نکاح کا اہتمام کریں۔",
+        "romanUr": "Dulhan ke Wali (maslan walid ya qareebi sarparast) ki shamuliyat aur mashwarat se Nikah ka ehtemam karein."
+      },
+      "status": "classification-differs",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": { "collection": "Jami at-Tirmidhi", "number": 1101 },
+          "whyCited": {
+            "en": "Narrates: 'There is no marriage without a guardian (Wali).'",
+            "ur": "ولی کی اجازت کے بغیر نکاح نہ ہونے کی معروف حدیث۔"
+          }
+        }
+      ],
+      "differences": [
+        {
+          "school": "shafii",
+          "position": {
+            "en": "The permission and involvement of the Wali is an essential condition for the validity of Nikah.",
+            "ur": "ولی کی اجازت اور شمولیت نکاح کے صحیح ہونے کی بنیادی شرط ہے۔",
+            "romanUr": "Wali ki ijazat aur shamuliyat Nikah ke sahih hone ki buniyadi shart hai."
+          },
+          "source": { "work": "Al-Majmu' (an-Nawawi)" }
+        },
+        {
+          "school": "hanafi",
+          "position": {
+            "en": "An adult, sane woman's consent is valid on her own, though marrying through a Wali is strongly recommended; the Wali retains objection rights regarding compatibility (kafa'ah) in certain cases.",
+            "ur": "عاقل بالغ عورت کا نکاح اپنی رضامندی سے منعقد ہو جاتا ہے، تاہم ولی کی شمولیت مستحب اور بہتر ہے۔",
+            "romanUr": "Aaqil baligh aurat ka Nikah apni razamandi se ho jata hai, taham Wali ki shamuliyat mustahab aur behtar hai."
+          },
+          "source": { "work": "Al-Hidayah (al-Marghinani)" }
+        }
+      ]
+    },
+    {
+      "id": "nikah-step-3",
+      "order": 3,
+      "title": {
+        "en": "Witnesses & Public Announcement",
+        "ur": "گواہوں کی موجودگی اور نکاح کا اعلان",
+        "romanUr": "Gawahon ki Maujoodgi aur Nikah ka Elan",
+        "ar": "الشهادة والإعلان"
+      },
+      "instruction": {
+        "en": "Ensure qualified witnesses are present at the contract so the marriage is publicly known and distinguished from secret relationships.",
+        "ur": "عقدِ نکاح کے وقت معتبر گواہوں کی موجودگی لازم ہے تاکہ نکاح کا اعلان ہو اور خفیہ تعلقات سے امتیاز رہے۔",
+        "romanUr": "Aqd-e-Nikah ke waqt mutabar gawahon ki maujoodgi lazim hai taake Nikah ka elan ho."
+      },
+      "status": "obligatory",
+      "references": [
+        {
+          "type": "quran",
+          "quranRef": { "surah": 4, "ayahStart": 24 },
+          "whyCited": {
+            "en": "Establishes lawful marriage in uprightness rather than secret immorality.",
+            "ur": "علانیہ اور پاکیزہ نکاح کا قرآنی حکم۔"
+          }
+        }
+      ],
+      "differences": [
+        {
+          "school": "hanafi",
+          "position": {
+            "en": "Two adult Muslim male witnesses (or one man and two women) must hear the offer and acceptance.",
+            "ur": "دو عاقل بالغ مسلمان مرد (یا ایک مرد اور دو عورتیں) ایجاب و قبول کے گواہ ہوں۔",
+            "romanUr": "2 aaqil baligh Musalman mard (ya 1 mard aur 2 aurtein) Ijab-o-Qubool ke gawah hon."
+          },
+          "source": { "work": "Al-Hidayah (al-Marghinani)" }
+        },
+        {
+          "school": "maliki",
+          "position": {
+            "en": "Public announcement (i'lan) of the marriage is the essential condition; witnesses are required before consummation.",
+            "ur": "نکاح کا اعلان شرطِ اساسی ہے اور رخصتی سے پہلے گواہی ضروری ہے۔",
+            "romanUr": "Nikah ka elan shart-e-asasi hai aur rukhsati se pehle gawahi zaroori hai."
+          },
+          "source": { "work": "Bidayat al-Mujtahid (Ibn Rushd)" }
+        }
+      ]
+    },
+    {
+      "id": "nikah-step-4",
+      "order": 4,
+      "title": {
+        "en": "Agreeing on Mahr (Bridal Gift)",
+        "ur": "مہر مقرر کرنا",
+        "romanUr": "Mahr Muqarrar Karna",
+        "ar": "تسمية المهر"
+      },
+      "instruction": {
+        "en": "Agree clearly on the Mahr—a mandatory gift given by the groom to the bride as her exclusive financial right.",
+        "ur": "مہر کی رقم یا مال واضح طور پر طے کریں؛ یہ شوہر کی طرف سے بیوی کا خالص شرعی حق ہے۔",
+        "romanUr": "Mahr ki raqam ya maal saaf tay karein; yeh shauhar ki taraf se biwi ka khalis sharai haq hai."
+      },
+      "status": "obligatory",
+      "references": [
+        {
+          "type": "quran",
+          "quranRef": { "surah": 4, "ayahStart": 4 },
+          "whyCited": {
+            "en": "Commands giving women their bridal gifts (saduqat) graciously as an obligation.",
+            "ur": "عورتوں کو ان کا مہر خوش دلی سے بطورِ فرض دینے کا قرآنی حکم۔"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nikah-step-5",
+      "order": 5,
+      "title": {
+        "en": "Offer & Acceptance (Ijab-o-Qubool)",
+        "ur": "ایجاب و قبول",
+        "romanUr": "Ijab-o-Qubool (Offer & Acceptance)",
+        "ar": "الإيجاب والقبول"
+      },
+      "instruction": {
+        "en": "Begin with praising Allah and sending Salawat, then the offer (Ijab) and acceptance (Qubool) are clearly spoken in the same sitting before the witnesses, stating the agreed Mahr.",
+        "ur": "حمد و ثناء اور درود شریف کے بعد گواہوں کے سامنے واضح الفاظ میں ایجاب و قبول کیا جاتا ہے۔",
+        "romanUr": "Hamd-o-Sana aur Durood ke baad gawahon ke samne saaf alfaz mein Mahr ke sath Ijab-o-Qubool kiya jata hai."
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "quran",
+          "quranRef": { "surah": 4, "ayahStart": 21 },
+          "whyCited": {
+            "en": "Affirms the solemn verbal covenant establishing marriage.",
+            "ur": "نکاح کے مضبوط عہد و پیمان کا بیان۔"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nikah-step-6",
+      "order": 6,
+      "title": {
+        "en": "Walimah (Wedding Feast) & Legal Registration",
+        "ur": "ولیمہ اور قانونی رجسٹریشن",
+        "romanUr": "Walimah aur Qanooni Registration",
+        "ar": "الوليمة والتوثيق"
+      },
+      "instruction": {
+        "en": "Hosting a simple Walimah meal after marriage is a recommended Sunnah without extravagance. Register the marriage officially by following the law of your country.",
+        "ur": "نکاح کے بعد استطاعت کے مطابق سادگی سے ولیمہ کرنا سنت ہے۔ نیز اپنے ملک کے قانون کے مطابق نکاح کی سرکاری رجسٹریشن ضرور کروائیں۔",
+        "romanUr": "Nikah ke baad istitaat ke mutabiq sadgi se Walimah karna Sunnat hai. Apne mulk ke qanoon ke mutabiq sarkari registration zaroor karwayein."
+      },
+      "status": "sunnah",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 5167 },
+          "whyCited": {
+            "en": "The Prophet ﷺ instructed: 'Host a Walimah even if with a single sheep.'",
+            "ur": "نبی کریم ﷺ کا ارشاد: ولیمہ کرو خواہ ایک بکری ہی سے ہو۔"
+          }
+        },
+        {
+          "type": "quran",
+          "quranRef": { "surah": 4, "ayahStart": 19 },
+          "whyCited": {
+            "en": "Commands living with spouses in kindness and fairness.",
+            "ur": "بیویوں کے ساتھ بھلائی اور حسنِ سلوک سے رہنے کا حکم۔"
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "en": "Treating Mahr as symbolic only and delaying or withholding payment unfairly.",
+      "ur": "مہر کو محض رسمی سمجھنا اور ادا کرنے میں ٹال مٹول کرنا۔",
+      "romanUr": "Mahr ko sirf rasmi samajhna aur ada karne mein taal-matol karna."
+    },
+    {
+      "en": "Skipping official marriage registration required by local law, leaving spouses legally unprotected.",
+      "ur": "ملکی قانون کے مطابق نکاح رجسٹر نہ کرانا، جس سے قانونی حقوق متاثر ہو سکتے ہیں۔",
+      "romanUr": "Mulki qanoon ke mutabiq Nikah register na karana, jisse qanooni huqooq mutasir ho sakte hain."
+    }
+  ],
+  "recap": [
+    {
+      "en": "Free consent -> Wali (per school) -> 2 witnesses -> clear Mahr -> Ijab & Qubool -> Walimah & official registration.",
+      "ur": "باہمی رضامندی -> ولی -> دو گواہ -> مہر -> ایجاب و قبول -> ولیمہ اور قانونی اندراج۔",
+      "romanUr": "Bahami razamandi -> Wali -> 2 gawah -> Mahr -> Ijab & Qubool -> Walimah aur sarkari registration."
+    }
+  ],
+  "relatedGuideSlugs": ["salah"],
+  "reviewStatus": "internally-checked",
+  "allowPublicPreview": true,
+  "status": "published",
+  "todoVerify": []
+}

@@ -354,3 +354,194 @@ export interface DuaItem {
     };
   };
 }
+
+// ================= SUNNAT GUIDE TYPES =================
+export type GuideType =
+  | 'salah'
+  | 'janazah'
+  | 'nikah'
+  | 'purification'
+  | 'fasting'
+  | 'hajj-umrah'
+  | 'zakat'
+  | 'family-life'
+  | 'other';
+
+export type GuideStepStatus =
+  | 'pillar'
+  | 'obligatory'
+  | 'sunnah'
+  | 'recommended'
+  | 'adab'
+  | 'classification-differs';
+
+export type GuideReviewStatus = 'ai-drafted' | 'internally-checked' | 'scholar-reviewed';
+
+export type GuideSchool = 'hanafi' | 'maliki' | 'shafii' | 'hanbali' | 'ahl-e-hadith' | 'other';
+
+export interface GuideQuranRef {
+  surah: number;
+  ayahStart: number;
+  ayahEnd?: number;
+}
+
+export interface GuideHadithLocator {
+  collection: string;
+  number: number | string;
+}
+
+export interface GuideRecitation {
+  kind: 'quran' | 'hadith-excerpt' | 'dua-ref';
+  quranRef?: GuideQuranRef;
+  sourceRef?: GuideHadithLocator;
+  excerpt?: {
+    startWord: number;
+    endWord: number;
+  };
+  masnoonDuaId?: string;
+  repeat?: string;
+  volume?: 'aloud' | 'silent' | 'not-specified';
+  meaning?: {
+    en: string;
+    ur: string;
+    romanUr?: string;
+  };
+}
+
+export interface GuideReference {
+  type: 'quran' | 'hadith';
+  quranRef?: GuideQuranRef;
+  hadithRef?: GuideHadithLocator;
+  whyCited: {
+    en: string;
+    ur: string;
+    romanUr?: string;
+  };
+}
+
+export interface GuideScholarSource {
+  scholar: string;
+  work: string;
+  locator?: string;
+  note?: string;
+}
+
+export interface GuideDifference {
+  school: GuideSchool;
+  position: {
+    en: string;
+    ur: string;
+    romanUr?: string;
+  };
+  evidenceUsed?: {
+    en: string;
+    ur: string;
+  };
+  source: {
+    scholar?: string;
+    work: string;
+  };
+}
+
+export interface GuideStep {
+  id: string;
+  order: number;
+  title: {
+    en: string;
+    ur: string;
+    ar?: string;
+    romanUr?: string;
+  };
+  instruction: {
+    en: string;
+    ur: string;
+    romanUr?: string;
+  };
+  status: GuideStepStatus;
+  sourceNeeded?: boolean;
+  recitation?: GuideRecitation;
+  references: GuideReference[];
+  scholarSources?: GuideScholarSource[];
+  differences?: GuideDifference[];
+}
+
+export interface SunnatGuide {
+  id: string;
+  slug: string;
+  type: GuideType;
+  title: {
+    en: string;
+    ur: string;
+    ar: string;
+    romanUr?: string;
+  };
+  summary: {
+    en: string;
+    ur: string;
+    romanUr?: string;
+  };
+  estimatedMinutes: number;
+  prerequisites?: string[];
+  notes: {
+    notAFatwa: true;
+    learnFromTeacher: true;
+    followLocalLaw?: boolean;
+  };
+  conductYourself?: {
+    title: { en: string; ur: string; romanUr?: string };
+    requirements: Array<{ en: string; ur: string; romanUr?: string }>;
+    recommendations?: Array<{ en: string; ur: string; romanUr?: string }>;
+    localLawNote?: { en: string; ur: string; romanUr?: string };
+  };
+  steps: GuideStep[];
+  commonMistakes?: Array<{ en: string; ur: string; romanUr?: string }>;
+  faq?: Array<{ question: { en: string; ur: string }; answer: { en: string; ur: string } }>;
+  recap?: Array<{ en: string; ur: string; romanUr?: string }>;
+  relatedGuideSlugs?: string[];
+  reviewStatus: GuideReviewStatus;
+  allowPublicPreview?: boolean;
+  status: 'draft' | 'published';
+  todoVerify: string[];
+}
+
+export interface GuideIndexEntry {
+  id: string;
+  slug: string;
+  type: GuideType;
+  title: {
+    en: string;
+    ur: string;
+    ar: string;
+    romanUr?: string;
+  };
+  summary: {
+    en: string;
+    ur: string;
+    romanUr?: string;
+  };
+  estimatedMinutes: number;
+  stepCount: number;
+  stepTitlesEn?: string[];
+  stepTitlesUr?: string[];
+  reviewStatus: GuideReviewStatus;
+  allowPublicPreview?: boolean;
+  status: 'draft' | 'published';
+}
+
+export interface ResolvedGuideRecitation extends GuideRecitation {
+  arabicText: string;
+  hydratedEn?: string;
+  hydratedUr?: string;
+  duaSlug?: string;
+  duaReference?: string;
+}
+
+export interface ResolvedGuideStep extends Omit<GuideStep, 'recitation'> {
+  recitation?: ResolvedGuideRecitation;
+  resolvedAyat: ResolvedAyah[];
+  resolvedHadiths: TopicHadithRef[];
+}
+
+export interface ResolvedSunnatGuide extends Omit<SunnatGuide, 'steps'> {
+  steps: ResolvedGuideStep[];
+}

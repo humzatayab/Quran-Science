@@ -40,6 +40,15 @@ export interface BookmarkedDua {
   savedAt: number;
 }
 
+export interface BookmarkedGuide {
+  id: string;
+  slug: string;
+  type: string;
+  titleEn: string;
+  titleUr: string;
+  savedAt: number;
+}
+
 export const DEFAULT_AYAH_FOLDERS = [
   'General',
   'Favorites',
@@ -52,6 +61,7 @@ interface BookmarksState {
   topics: BookmarkedTopic[];
   ayat: BookmarkedAyah[];
   duas: BookmarkedDua[];
+  guides: BookmarkedGuide[];
   folders: string[];
   addTopicBookmark: (topic: BookmarkedTopic) => void;
   removeTopicBookmark: (slug: string) => void;
@@ -69,6 +79,10 @@ interface BookmarksState {
   removeDuaBookmark: (id: string) => void;
   isDuaBookmarked: (id: string) => boolean;
   toggleDuaBookmark: (dua: BookmarkedDua) => void;
+  addGuideBookmark: (guide: BookmarkedGuide) => void;
+  removeGuideBookmark: (slug: string) => void;
+  isGuideBookmarked: (slug: string) => boolean;
+  toggleGuideBookmark: (guide: BookmarkedGuide) => void;
   clearAllBookmarks: () => void;
   exportBookmarksJson: () => string;
   importBookmarksJson: (jsonStr: string) => boolean;
@@ -100,13 +114,14 @@ const getInitialBookmarks = () => {
         topics: parsed.topics || [],
         ayat: loadedAyat,
         duas: parsed.duas || [],
+        guides: Array.isArray(parsed.guides) ? parsed.guides : [],
         folders: Array.from(folderSet),
       };
     }
   } catch (e) {
     console.warn('Failed to parse bookmarks from localStorage', e);
   }
-  return { topics: [], ayat: [], duas: [], folders: DEFAULT_AYAH_FOLDERS };
+  return { topics: [], ayat: [], duas: [], guides: [], folders: DEFAULT_AYAH_FOLDERS };
 };
 
 export const useBookmarks = create<BookmarksState>((set, get) => {
@@ -116,10 +131,11 @@ export const useBookmarks = create<BookmarksState>((set, get) => {
     topics: BookmarkedTopic[],
     ayat: BookmarkedAyah[],
     duas: BookmarkedDua[],
-    folders: string[]
+    folders: string[],
+    guides: BookmarkedGuide[] = get().guides
   ) => {
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify({ topics, ayat, duas, folders }));
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({ topics, ayat, duas, guides, folders }));
     } catch (e) {
       console.warn('Failed to save bookmarks to localStorage', e);
     }
@@ -129,6 +145,7 @@ export const useBookmarks = create<BookmarksState>((set, get) => {
     topics: initial.topics,
     ayat: initial.ayat,
     duas: initial.duas,
+    guides: initial.guides,
     folders: initial.folders,
 
     addTopicBookmark: (topic) => {
@@ -263,9 +280,36 @@ export const useBookmarks = create<BookmarksState>((set, get) => {
       }
     },
 
+    addGuideBookmark: (guide) => {
+      const current = get().guides;
+      if (!current.some((g) => g.slug === guide.slug)) {
+        const next = [guide, ...current];
+        persist(get().topics, get().ayat, get().duas, get().folders, next);
+        set({ guides: next });
+      }
+    },
+
+    removeGuideBookmark: (slug) => {
+      const next = get().guides.filter((g) => g.slug !== slug);
+      persist(get().topics, get().ayat, get().duas, get().folders, next);
+      set({ guides: next });
+    },
+
+    isGuideBookmarked: (slug) => {
+      return get().guides.some((g) => g.slug === slug);
+    },
+
+    toggleGuideBookmark: (guide) => {
+      if (get().isGuideBookmarked(guide.slug)) {
+        get().removeGuideBookmark(guide.slug);
+      } else {
+        get().addGuideBookmark(guide);
+      }
+    },
+
     clearAllBookmarks: () => {
-      persist([], [], [], DEFAULT_AYAH_FOLDERS);
-      set({ topics: [], ayat: [], duas: [], folders: DEFAULT_AYAH_FOLDERS });
+      persist([], [], [], DEFAULT_AYAH_FOLDERS, []);
+      set({ topics: [], ayat: [], duas: [], guides: [], folders: DEFAULT_AYAH_FOLDERS });
     },
 
     exportBookmarksJson: () => {
@@ -274,6 +318,7 @@ export const useBookmarks = create<BookmarksState>((set, get) => {
           topics: get().topics,
           ayat: get().ayat,
           duas: get().duas,
+          guides: get().guides,
           folders: get().folders,
           pathProgress: exportPathProgressBackup(),
           userProfile: exportUserProfileBackup(),
@@ -288,6 +333,7 @@ export const useBookmarks = create<BookmarksState>((set, get) => {
         const data = JSON.parse(jsonStr);
         if (Array.isArray(data.topics) && Array.isArray(data.ayat)) {
           const importedDuas = Array.isArray(data.duas) ? data.duas : [];
+          const importedGuides = Array.isArray(data.guides) ? data.guides : [];
           const folderSet = new Set<string>(DEFAULT_AYAH_FOLDERS);
           if (Array.isArray(data.folders)) {
             data.folders.forEach((f: string) => {
@@ -303,7 +349,7 @@ export const useBookmarks = create<BookmarksState>((set, get) => {
           });
           const importedFolders = Array.from(folderSet);
 
-          persist(data.topics, loadedAyat, importedDuas, importedFolders);
+          persist(data.topics, loadedAyat, importedDuas, importedFolders, importedGuides);
           if (data.pathProgress) {
             importPathProgressBackup(data.pathProgress);
           }
@@ -314,6 +360,7 @@ export const useBookmarks = create<BookmarksState>((set, get) => {
             topics: data.topics,
             ayat: loadedAyat,
             duas: importedDuas,
+            guides: importedGuides,
             folders: importedFolders,
           });
           return true;

@@ -48,7 +48,10 @@ export const HadithCard: React.FC<HadithCardProps> = ({ hadith }) => {
             }`}
           >
             <ShieldCheck className="w-3.5 h-3.5" />
-            <span>{hadith.grade}</span>
+            <span>
+              {hadith.grade}
+              {hadith.gradedBy ? ` • ${hadith.gradedBy}` : ''}
+            </span>
           </span>
 
           <button

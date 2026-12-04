@@ -19,7 +19,7 @@ import {
   HeartHandshake,
 } from 'lucide-react';
 import { searchQuran, SearchAyahResult } from '../lib/quranSearch';
-import { searchOffline } from '../lib/searchIndex';
+import { searchOffline, searchGuides } from '../lib/searchIndex';
 import { getTopicsForAyah, getAllDuas } from '../lib/dataLoader';
 import { formatAyahWithEndMarker } from '../lib/arabicUtils';
 import { useSettings } from '../hooks/useSettings';
@@ -157,6 +157,12 @@ export const Search: React.FC = () => {
     return searchOffline(query.trim(), 'topic');
   }, [query]);
 
+  // 2.5 Sunnat Guides Search
+  const guideResults = useMemo(() => {
+    if (!query.trim()) return [];
+    return searchGuides(query.trim());
+  }, [query]);
+
   // 3. Islamic Duas Search (20 verified Masnoon & Quranic supplications)
   const allDuas = useMemo(() => getAllDuas(), []);
   const duaResults = useMemo(() => {
@@ -182,6 +188,7 @@ export const Search: React.FC = () => {
   const totalSurahs = quranResults?.matchingSurahs.length || 0;
   const totalAnnotations = quranResults?.matchingAnnotations.length || 0;
   const totalScienceTopics = scienceResults.length;
+  const totalGuides = guideResults.length;
   const totalDuas = duaResults.length;
   const quickJump = quranResults?.quickJump;
 
@@ -191,6 +198,7 @@ export const Search: React.FC = () => {
     totalSurahs +
     totalAnnotations +
     totalScienceTopics +
+    totalGuides +
     totalDuas;
 
   // Clipboard copy handler
@@ -529,6 +537,48 @@ export const Search: React.FC = () => {
                             <ArrowRight className="w-3.5 h-3.5" />
                           </span>
                         </div>
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {/* 3.5 Matching Sunnat Guides */}
+              {activeTab === 'all' && guideResults.length > 0 && (
+                <div className="space-y-3">
+                  <div className="flex items-center justify-between">
+                    <h2 className="text-xs font-bold uppercase tracking-wider text-text-mutedLight dark:text-text-mutedDark flex items-center gap-1.5">
+                      <BookOpen className="w-3.5 h-3.5 text-brand-green dark:text-emerald-400" />
+                      <span>Sunnat Guides ({guideResults.length})</span>
+                    </h2>
+                    <Link
+                      to="/guides"
+                      className="text-xs font-bold text-brand-green dark:text-emerald-400 hover:underline flex items-center gap-1"
+                    >
+                      <span>View All Guides</span>
+                      <ChevronRight className="w-3.5 h-3.5" />
+                    </Link>
+                  </div>
+
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                    {guideResults.map((g) => (
+                      <Link
+                        key={g.slug}
+                        to={`/guides/${g.slug}`}
+                        className="p-4 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark hover:border-brand-green transition-all flex items-center justify-between gap-3 group"
+                      >
+                        <div className="min-w-0 space-y-1">
+                          <span className="text-[10px] font-bold uppercase tracking-wider text-brand-green dark:text-emerald-400">
+                            {g.type.replace('-', ' ')} • {g.stepCount} Steps
+                          </span>
+                          <div className="text-sm font-bold text-text-light dark:text-text-dark group-hover:text-brand-green dark:group-hover:text-emerald-400 truncate">
+                            {g.title.en}
+                          </div>
+                          <p className="text-xs text-text-mutedLight dark:text-text-mutedDark line-clamp-1">
+                            {g.summary.en}
+                          </p>
+                        </div>
+                        <ArrowRight className="w-4 h-4 text-brand-green dark:text-emerald-400 shrink-0" />
                       </Link>
                     ))}
                   </div>

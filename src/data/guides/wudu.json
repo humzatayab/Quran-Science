@@ -1,0 +1,416 @@
+{
+  "id": "wudu",
+  "slug": "wudu",
+  "type": "purification",
+  "title": {
+    "en": "How to Perform Wudu (Ablution)",
+    "ur": "وضو کرنے کا مسنون طریقہ",
+    "romanUr": "Wudu Karne Ka Masnoon Tariqa",
+    "ar": "صفة الوضوء"
+  },
+  "summary": {
+    "en": "Step-by-step guide to performing Wudu based on Quran 5:6 and authentic Sahih al-Bukhari & Sahih Muslim narrations.",
+    "ur": "قرآنِ کریم (5:6) اور صحیح بخاری و صحیح مسلم کی مستند احادیث کی روشنی میں وضو کا مکمل مرحلہ وار طریقہ۔",
+    "romanUr": "Quran (5:6) aur Sahih Bukhari ki mustanad ahadees ki roshni mein Wudu karne ka mukammal aur asaan tariqa."
+  },
+  "estimatedMinutes": 5,
+  "prerequisites": [],
+  "notes": {
+    "notAFatwa": true,
+    "learnFromTeacher": true
+  },
+  "steps": [
+    {
+      "id": "wudu-step-1",
+      "order": 1,
+      "title": {
+        "en": "Intention in the Heart & Beginning with Bismillah",
+        "ur": "دل میں نیت اور بسم اللہ پڑھنا",
+        "romanUr": "Dil Mein Niyyat aur Bismillah Parhna",
+        "ar": "النية والتسمية"
+      },
+      "instruction": {
+        "en": "Form the intention in your heart to purify yourself for worship. Say Bismillah before starting; no verbal intention formula is required.",
+        "ur": "عبادت اور طہارت کے لیے دل میں نیت کریں اور وضو شروع کرنے سے پہلے بسم اللہ پڑھیں۔ زبان سے نیت کے مخصوص الفاظ کہنا ضروری نہیں۔",
+        "romanUr": "Namaz aur taharat ke liye dil mein niyyat karein aur wudu shuru karne se pehle Bismillah parhein. Zuban se niyyat ke khaas alfaz kehna zaroori nahi."
+      },
+      "status": "classification-differs",
+      "recitation": {
+        "kind": "dua-ref",
+        "masnoonDuaId": "dua-wudu-start",
+        "repeat": "1x",
+        "volume": "silent",
+        "meaning": {
+          "en": "In the name of Allah.",
+          "ur": "اللہ کے نام سے شروع کرتا ہوں۔",
+          "romanUr": "Allah ke naam se shuru karta hoon."
+        }
+      },
+      "references": [
+        {
+          "type": "quran",
+          "quranRef": { "surah": 5, "ayahStart": 6 },
+          "whyCited": {
+            "en": "Establishes the command of purification when standing for prayer.",
+            "ur": "نماز کے لیے کھڑے ہونے سے پہلے طہارت اور وضو کا قرآنی حکم۔"
+          }
+        }
+      ],
+      "differences": [
+        {
+          "school": "hanafi",
+          "position": {
+            "en": "Intention (niyyah) and saying Bismillah are Sunnah in Wudu, not conditions of validity.",
+            "ur": "وضو میں نیت اور بسم اللہ پڑھنا سنت ہے، فرض نہیں۔",
+            "romanUr": "Wudu mein niyyat aur Bismillah parhna Sunnat hai, fard nahi."
+          },
+          "source": { "work": "Al-Hidayah (al-Marghinani)" }
+        },
+        {
+          "school": "shafii",
+          "position": {
+            "en": "Intention in the heart at the first wash of the face is obligatory; Bismillah is Sunnah.",
+            "ur": "چہرہ دھوتے وقت دل میں نیت کرنا فرض ہے اور بسم اللہ سنت ہے۔",
+            "romanUr": "Chehra dhote waqt dil mein niyyat karna fard hai aur Bismillah Sunnat hai."
+          },
+          "source": { "work": "Al-Majmu' (an-Nawawi)" }
+        },
+        {
+          "school": "hanbali",
+          "position": {
+            "en": "Intention is a condition, and saying Bismillah is obligatory if remembered.",
+            "ur": "نیت شرط ہے اور یاد ہونے کی صورت میں بسم اللہ کہنا واجب ہے۔",
+            "romanUr": "Niyyat shart hai aur yaad hone par Bismillah kehna wajib hai."
+          },
+          "source": { "work": "Al-Mughni (Ibn Qudamah)" }
+        }
+      ]
+    },
+    {
+      "id": "wudu-step-2",
+      "order": 2,
+      "title": {
+        "en": "Wash Both Hands up to the Wrists",
+        "ur": "دونوں ہاتھ کلائیوں تک دھونا",
+        "romanUr": "Donon Haath Kalaiyon Tak Dhona (3x)",
+        "ar": "غسل الكفين"
+      },
+      "instruction": {
+        "en": "Pour water over both hands and wash them thoroughly up to the wrists three times, cleaning between the fingers.",
+        "ur": "دونوں ہاتھ کلائیوں تک تین بار اچھی طرح دھوئیں اور انگلیوں کے درمیان خلال کریں۔",
+        "romanUr": "Donon haath kalaiyon tak 3 martaba achhi tarah dhoyein aur unglion ke darmiyan khilal karein."
+      },
+      "status": "sunnah",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 159 },
+          "whyCited": {
+            "en": "Narrates Uthman's demonstration of the Prophet's ﷺ Wudu starting with washing both hands three times.",
+            "ur": "حضرت عثمان رضی اللہ عنہ کی روایت میں وضو کی ابتداء دونوں ہاتھ تین بار دھونے سے بیان ہوئی ہے۔"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wudu-step-3",
+      "order": 3,
+      "title": {
+        "en": "Rinse the Mouth and Nose",
+        "ur": "کلی کرنا اور ناک میں پانی ڈالنا",
+        "romanUr": "Kulli Karna aur Naak Saaf Karna (3x)",
+        "ar": "المضمضة والاستنشاق"
+      },
+      "instruction": {
+        "en": "Rinse the mouth (madmadah) and sniff water gently into the nostrils (istinshaq), then blow it out using the left hand, three times.",
+        "ur": "تین بار کلی کریں اور ناک میں ہلکا سا پانی چڑھا کر بائیں ہاتھ سے ناک صاف کریں۔",
+        "romanUr": "3 martaba kulli karein aur naak mein halka sa paani chadha kar bayein haath se saaf karein."
+      },
+      "status": "classification-differs",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 159 },
+          "whyCited": {
+            "en": "Documents rinsing the mouth and sniffing/blowing water from the nose after washing hands.",
+            "ur": "ہاتھ دھونے کے بعد کلی کرنے اور ناک میں پانی ڈال کر جھاڑنے کی صریح حدیث۔"
+          }
+        }
+      ],
+      "differences": [
+        {
+          "school": "hanafi",
+          "position": {
+            "en": "Rinsing the mouth and nose are emphasized Sunnah acts in Wudu (obligatory in Ghusl).",
+            "ur": "وضو میں کلی کرنا اور ناک میں پانی ڈالنا سنتِ مؤکدہ ہے (غسل میں فرض ہے)۔",
+            "romanUr": "Wudu mein kulli karna aur naak mein paani dalna Sunnat-e-Muakkadah hai (Ghusl mein fard hai)."
+          },
+          "source": { "work": "Al-Hidayah (al-Marghinani)" }
+        },
+        {
+          "school": "hanbali",
+          "position": {
+            "en": "Rinsing the mouth and nose are obligatory parts of washing the face.",
+            "ur": "کلی کرنا اور ناک میں پانی ڈالنا چہرہ دھونے کا واجب حصہ ہے۔",
+            "romanUr": "Kulli karna aur naak mein paani dalna chehra dhone ka wajib hissa hai."
+          },
+          "source": { "work": "Al-Mughni (Ibn Qudamah)" }
+        }
+      ]
+    },
+    {
+      "id": "wudu-step-4",
+      "order": 4,
+      "title": {
+        "en": "Wash the Entire Face",
+        "ur": "پورا چہرہ دھونا",
+        "romanUr": "Poora Chehra Dhona (3x)",
+        "ar": "غسل الوجه"
+      },
+      "instruction": {
+        "en": "Wash the entire face from the hairline to the bottom of the chin and from ear to ear three times (once is the obligatory minimum).",
+        "ur": "پیشانی کے بالوں سے ٹھوڑی کے نیچے تک اور ایک کان سے دوسرے کان تک پورا چہرہ تین بار دھوئیں۔",
+        "romanUr": "Peshani ke baalon se thodi ke neeche tak aur ek kaan se doosre kaan tak poora chehra 3 martaba dhoyein (1 baar fard, 3 baar Sunnat)."
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "quran",
+          "quranRef": { "surah": 5, "ayahStart": 6 },
+          "whyCited": {
+            "en": "Directly commands washing the face when standing for prayer.",
+            "ur": "نماز کے لیے کھڑے ہونے سے پہلے چہرہ دھونے کا صریح قرآنی حکم۔"
+          }
+        },
+        {
+          "type": "hadith",
+          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 159 },
+          "whyCited": {
+            "en": "Confirms washing the face three times in the Prophetic Wudu.",
+            "ur": "چہرہ تین بار دھونے کی مسنون تعداد کی دلیل۔"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wudu-step-5",
+      "order": 5,
+      "title": {
+        "en": "Wash Both Arms up to the Elbows",
+        "ur": "دونوں بازو کہنیوں سمیت دھونا",
+        "romanUr": "Donon Baazu Kohniyon Samait Dhona (3x)",
+        "ar": "غسل اليدين إلى المرفقين"
+      },
+      "instruction": {
+        "en": "Wash the right arm and then the left arm from the fingertips up to and including the elbows three times.",
+        "ur": "پہلے دایاں اور پھر بایاں بازو انگلیوں کے سروں سے لے کر کہنیوں سمیت تین تین بار دھوئیں۔",
+        "romanUr": "Pehle daayan aur phir baayan baazu unglion se kohniyon samait 3-3 martaba achhi tarah dhoyein."
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "quran",
+          "quranRef": { "surah": 5, "ayahStart": 6 },
+          "whyCited": {
+            "en": "Explicitly commands washing the hands and arms up to the elbows.",
+            "ur": "ہاتھوں اور بازوؤں کو کہنیوں تک دھونے کا واضح قرآنی حکم۔"
+          }
+        },
+        {
+          "type": "hadith",
+          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 159 },
+          "whyCited": {
+            "en": "Shows washing the right arm up to the elbow three times, then the left similarly.",
+            "ur": "دونوں بازو کہنیوں سمیت تین تین بار دھونے کی مسنون روایت۔"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wudu-step-6",
+      "order": 6,
+      "title": {
+        "en": "Wipe the Head (Masah) and Ears",
+        "ur": "سر اور کانوں کا مسح کرنا",
+        "romanUr": "Sar aur Kaanon ka Masah Karna (1x)",
+        "ar": "مسح الرأس والأذنين"
+      },
+      "instruction": {
+        "en": "Pass wet hands over the head once from front to back and back to front, then wipe the inside and outside of the ears.",
+        "ur": "بھیگے ہاتھوں سے ایک بار سر کے اگلے حصے سے گدی تک اور واپس آگے تک مسح کریں، پھر کانوں کے اندر اور باہر مسح کریں۔",
+        "romanUr": "Bheege haathon se 1 martaba sar ke aage se peeche gaddi tak aur wapas aage tak masah karein, phir kaanon ke andar aur bahar masah karein."
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "quran",
+          "quranRef": { "surah": 5, "ayahStart": 6 },
+          "whyCited": {
+            "en": "Commands wiping the head in Wudu.",
+            "ur": "وضو میں سر کے مسح کا قرآنی حکم۔"
+          }
+        },
+        {
+          "type": "hadith",
+          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 185 },
+          "whyCited": {
+            "en": "Describes wiping the entire head forward and backward with both hands.",
+            "ur": "دونوں ہاتھوں سے سر کا آگے سے پیچھے اور واپس مسح کرنے کی حدیث۔"
+          }
+        },
+        {
+          "type": "hadith",
+          "hadithRef": { "collection": "Sunan Abi Dawud", "number": 126 },
+          "whyCited": {
+            "en": "Records wiping the outer and inner parts of both ears.",
+            "ur": "دونوں کانوں کے بیرونی اور اندرونی حصے کا مسح بیان ہے۔"
+          }
+        }
+      ],
+      "differences": [
+        {
+          "school": "hanafi",
+          "position": {
+            "en": "Wiping at least one-fourth of the head fulfills the obligation; wiping the whole head is Sunnah.",
+            "ur": "چوتھائی سر کا مسح فرض ہے اور پورے سر کا مسح سنت ہے۔",
+            "romanUr": "Chauthai sar ka masah fard hai aur poore sar ka masah Sunnat hai."
+          },
+          "source": { "work": "Al-Hidayah (al-Marghinani)" }
+        },
+        {
+          "school": "maliki",
+          "position": {
+            "en": "Wiping the entire head is obligatory.",
+            "ur": "پورے سر کا مسح کرنا فرض ہے۔",
+            "romanUr": "Poore sar ka masah karna fard hai."
+          },
+          "source": { "work": "Bidayat al-Mujtahid (Ibn Rushd)" }
+        },
+        {
+          "school": "shafii",
+          "position": {
+            "en": "Wiping even a small portion of hair on the head fulfills the pillar; the full head is Sunnah.",
+            "ur": "سر کے کچھ حصے کا مسح فرض اور پورے سر کا مسح سنت ہے۔",
+            "romanUr": "Sar ke kuch hisse ka masah fard aur poore sar ka masah Sunnat hai."
+          },
+          "source": { "work": "Al-Majmu' (an-Nawawi)" }
+        }
+      ]
+    },
+    {
+      "id": "wudu-step-7",
+      "order": 7,
+      "title": {
+        "en": "Wash Both Feet up to the Ankles",
+        "ur": "دونوں پاؤں ٹخنوں سمیت دھونا",
+        "romanUr": "Donon Paon Takhnon Samait Dhona (3x)",
+        "ar": "غسل الرجلين إلى الكعبين"
+      },
+      "instruction": {
+        "en": "Wash the right foot and then the left foot up to and including the ankles three times, cleaning between the toes and checking the heels.",
+        "ur": "پہلے دایاں اور پھر بایاں پاؤں ٹخنوں سمیت تین تین بار دھوئیں، انگلیوں کے درمیان خلال کریں اور ایڑیوں کا خیال رکھیں۔",
+        "romanUr": "Pehle daayan aur phir baayan paon takhnon samait 3-3 martaba dhoyein, unglion ke darmiyan khilal karein aur ediyon ko khushk na chhodein."
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "quran",
+          "quranRef": { "surah": 5, "ayahStart": 6 },
+          "whyCited": {
+            "en": "Commands washing the feet up to the ankles.",
+            "ur": "پاؤں کو ٹخنوں تک دھونے کا قرآنی حکم۔"
+          }
+        },
+        {
+          "type": "hadith",
+          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 159 },
+          "whyCited": {
+            "en": "Shows washing the right foot up to the ankles three times, then the left.",
+            "ur": "دونوں پاؤں ٹخنوں سمیت تین تین بار دھونے کی مسنون روایت۔"
+          }
+        }
+      ],
+      "differences": [
+        {
+          "school": "hanafi",
+          "position": {
+            "en": "Following the exact sequence (tartib) and continuity (muwalat) are Sunnah, not conditions of validity.",
+            "ur": "وضو میں ترتیب اور پے در پے دھونا سنت ہے، فرض نہیں۔",
+            "romanUr": "Wudu mein tartib aur lagatar dhona Sunnat hai, fard nahi."
+          },
+          "source": { "work": "Al-Hidayah (al-Marghinani)" }
+        },
+        {
+          "school": "shafii",
+          "position": {
+            "en": "Maintaining the Quranic sequence (tartib) is obligatory.",
+            "ur": "قرآنی ترتیب کی پابندی کرنا فرض ہے۔",
+            "romanUr": "Qurani tartib ki pabandi karna fard hai."
+          },
+          "source": { "work": "Al-Majmu' (an-Nawawi)" }
+        }
+      ]
+    },
+    {
+      "id": "wudu-step-8",
+      "order": 8,
+      "title": {
+        "en": "Supplication After Completing Wudu",
+        "ur": "وضو کے بعد کی مسنون دعا",
+        "romanUr": "Wudu Ke Baad Ki Masnoon Dua",
+        "ar": "الدعاء بعد الوضوء"
+      },
+      "instruction": {
+        "en": "After finishing Wudu, recite the Shahadah and prophetic supplication recorded in Sahih Muslim.",
+        "ur": "وضو مکمل کرنے کے بعد مسنون کلمۂ شہادت اور دعا پڑھیں۔",
+        "romanUr": "Wudu mukammal karne ke baad Shahadah aur yeh masnoon dua parhein."
+      },
+      "status": "sunnah",
+      "recitation": {
+        "kind": "dua-ref",
+        "masnoonDuaId": "dua-after-wudu",
+        "repeat": "1x",
+        "volume": "not-specified",
+        "meaning": {
+          "en": "I bear witness that there is none worthy of worship except Allah alone without partner, and I bear witness that Muhammad is His servant and Messenger. O Allah, make me among those who repent and purify themselves.",
+          "ur": "میں گواہی دیتا ہوں کہ اللہ کے سوا کوئی معبود نہیں اور محمد ﷺ اس کے بندے اور رسول ہیں۔ اے اللہ مجھے توبہ کرنے والوں اور پاک رہنے والوں میں شامل فرما۔",
+          "romanUr": "Main gawahi deta hoon ke Allah ke siwa koi mabood nahi aur Muhammad ﷺ Uske bande aur Rasool hain. Aye Allah! Mujhe tauba karne walon aur paak rehne walon mein shamil farma."
+        }
+      },
+      "references": [
+        {
+          "type": "quran",
+          "quranRef": { "surah": 2, "ayahStart": 222 },
+          "whyCited": {
+            "en": "Affirms Allah's love for those who turn to Him and purify themselves.",
+            "ur": "توبہ کرنے والوں اور پاکیزگی اختیار کرنے والوں سے اللہ کی محبت کا بیان۔"
+          }
+        }
+      ]
+    }
+  ],
+  "commonMistakes": [
+    {
+      "en": "Leaving dry spots on the heels or elbows when washing quickly.",
+      "ur": "جلدی میں ایڑیاں یا کہنیاں خشک رہ جانا۔",
+      "romanUr": "Jaldi mein ediyan ya kohniyan khushk reh jana."
+    },
+    {
+      "en": "Wasting excessive water instead of using only what is needed.",
+      "ur": "ضرورت سے زیادہ پانی ضائع کرنا۔",
+      "romanUr": "Zaroorat se zyada paani zaya karna."
+    }
+  ],
+  "recap": [
+    {
+      "en": "Heart intention & Bismillah -> hands (3x) -> mouth & nose (3x) -> face (3x) -> arms with elbows (3x) -> head & ears (1x) -> feet with ankles (3x) -> after-wudu du'a.",
+      "ur": "نیت و بسم اللہ -> ہاتھ -> کلی و ناک -> چہرہ -> بازو کہنیوں سمیت -> سر و کان کا مسح -> پاؤں ٹخنوں سمیت -> بعد کی دعا۔",
+      "romanUr": "Niyyat & Bismillah -> haath (3x) -> kulli & naak (3x) -> chehra (3x) -> baazu kohniyon samait (3x) -> sar & kaan masah (1x) -> paon takhnon samait (3x) -> Wudu ke baad ki dua."
+    }
+  ],
+  "relatedGuideSlugs": ["salah"],
+  "reviewStatus": "internally-checked",
+  "allowPublicPreview": true,
+  "status": "published",
+  "todoVerify": []
+}

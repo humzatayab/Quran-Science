@@ -32,8 +32,10 @@ import { formatAyahWithEndMarker } from '../lib/arabicUtils';
 export const Bookmarks: React.FC = () => {
   const [searchParams] = useSearchParams();
   const initialTab = searchParams.get('tab');
-  const [activeTab, setActiveTab] = useState<'topics' | 'ayat' | 'duas' | 'notes'>(
-    initialTab === 'notes' || initialTab === 'ayat' || initialTab === 'duas' ? initialTab : 'topics'
+  const [activeTab, setActiveTab] = useState<'topics' | 'ayat' | 'duas' | 'guides' | 'notes'>(
+    initialTab === 'notes' || initialTab === 'ayat' || initialTab === 'duas' || initialTab === 'guides'
+      ? initialTab
+      : 'topics'
   );
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [selectedFolder, setSelectedFolder] = useState<string>('all');
@@ -63,6 +65,7 @@ export const Bookmarks: React.FC = () => {
     topics,
     ayat,
     duas = [],
+    guides = [],
     folders = [],
     createFolder,
     deleteFolder,
@@ -70,6 +73,7 @@ export const Bookmarks: React.FC = () => {
     removeTopicBookmark,
     removeAyahBookmark,
     removeDuaBookmark,
+    removeGuideBookmark,
     clearAllBookmarks,
   } = useBookmarks();
 
@@ -203,6 +207,18 @@ export const Bookmarks: React.FC = () => {
         >
           <HeartHandshake className="w-4 h-4" />
           <span>Saved Duas ({duas.length})</span>
+        </button>
+
+        <button
+          onClick={() => setActiveTab('guides')}
+          className={`pb-3 px-3 text-sm font-semibold flex items-center gap-2 border-b-2 shrink-0 transition-all ${
+            activeTab === 'guides'
+              ? 'border-brand-green text-brand-green dark:text-emerald-400'
+              : 'border-transparent text-text-mutedLight dark:text-text-mutedDark hover:text-text-light'
+          }`}
+        >
+          <BookOpen className="w-4 h-4" />
+          <span>Saved Guides ({guides.length})</span>
         </button>
 
         <button
@@ -676,6 +692,72 @@ export const Bookmarks: React.FC = () => {
                 >
                   <HeartHandshake className="w-4 h-4" />
                   <span>Browse Authentic Duas</span>
+                </Link>
+              </div>
+            </div>
+          )}
+        </div>
+      )}
+
+      {/* Tab: Saved Guides */}
+      {activeTab === 'guides' && (
+        <div className="space-y-4">
+          {guides.length > 0 ? (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {guides.map((g) => (
+                <div
+                  key={g.slug}
+                  className="p-4 sm:p-5 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark shadow-sm hover:border-brand-green transition-all flex flex-col justify-between group"
+                >
+                  <div className="space-y-2">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-[11px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-md bg-brand-green/10 text-brand-green dark:text-emerald-400">
+                        {g.type.replace('-', ' ')}
+                      </span>
+                      <button
+                        onClick={() => removeGuideBookmark(g.slug)}
+                        className="p-1 rounded-lg text-text-mutedLight dark:text-text-mutedDark hover:text-rose-500 hover:bg-black/5 dark:hover:bg-white/5 transition-colors"
+                        title="Remove guide bookmark"
+                      >
+                        <Trash2 className="w-3.5 h-3.5" />
+                      </button>
+                    </div>
+                    <h3 className="text-sm sm:text-base font-bold text-text-light dark:text-text-dark">
+                      {g.titleEn}
+                    </h3>
+                    <p className="font-urdu text-sm text-brand-green dark:text-emerald-400 leading-[2.4]" dir="rtl">
+                      {g.titleUr}
+                    </p>
+                  </div>
+                  <div className="pt-3 mt-3 border-t border-border-light dark:border-border-dark flex justify-end">
+                    <Link
+                      to={`/guides/${g.slug}`}
+                      className="inline-flex items-center gap-1 text-xs font-bold text-brand-green dark:text-emerald-400 hover:underline"
+                    >
+                      <span>Open Guide</span>
+                      <ArrowRight className="w-3.5 h-3.5" />
+                    </Link>
+                  </div>
+                </div>
+              ))}
+            </div>
+          ) : (
+            <div className="p-8 sm:p-12 text-center rounded-2xl border border-dashed border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark space-y-3">
+              <div className="w-12 h-12 rounded-full bg-brand-green/10 text-brand-green dark:text-emerald-400 mx-auto flex items-center justify-center">
+                <BookOpen className="w-6 h-6" />
+              </div>
+              <h3 className="text-base font-bold text-text-light dark:text-text-dark">
+                No Guides Saved Yet
+              </h3>
+              <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark max-w-sm mx-auto">
+                Click the bookmark button on any Sunnat Guide to save it here for quick offline access.
+              </p>
+              <div className="pt-2">
+                <Link
+                  to="/guides"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-green text-white text-xs font-semibold shadow-sm"
+                >
+                  <span>Browse Sunnat Guides</span>
                 </Link>
               </div>
             </div>

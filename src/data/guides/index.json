@@ -1,0 +1,166 @@
+[
+  {
+    "id": "wudu",
+    "slug": "wudu",
+    "type": "purification",
+    "title": {
+      "en": "How to Perform Wudu (Ablution)",
+      "ur": "وضو کرنے کا مسنون طریقہ",
+      "romanUr": "Wudu Karne Ka Masnoon Tariqa",
+      "ar": "صفة الوضوء"
+    },
+    "summary": {
+      "en": "Step-by-step guide to performing Wudu based on Quran 5:6 and authentic Sahih al-Bukhari & Sahih Muslim narrations.",
+      "ur": "قرآنِ کریم (5:6) اور صحیح بخاری و صحیح مسلم کی مستند احادیث کی روشنی میں وضو کا مکمل مرحلہ وار طریقہ۔",
+      "romanUr": "Quran (5:6) aur Sahih Bukhari ki mustanad ahadees ki roshni mein Wudu karne ka mukammal aur asaan tariqa."
+    },
+    "estimatedMinutes": 5,
+    "stepCount": 8,
+    "stepTitlesEn": [
+      "Intention in the Heart & Beginning with Bismillah",
+      "Wash Both Hands up to the Wrists",
+      "Rinse the Mouth and Nose",
+      "Wash the Entire Face",
+      "Wash Both Arms up to the Elbows",
+      "Wipe the Head (Masah) and Ears",
+      "Wash Both Feet up to the Ankles",
+      "Supplication After Completing Wudu"
+    ],
+    "stepTitlesUr": [
+      "دل میں نیت اور بسم اللہ پڑھنا",
+      "دونوں ہاتھ کلائیوں تک دھونا",
+      "کلی کرنا اور ناک میں پانی ڈالنا",
+      "پورا چہرہ دھونا",
+      "دونوں بازو کہنیوں سمیت دھونا",
+      "سر اور کانوں کا مسح کرنا",
+      "دونوں پاؤں ٹخنوں سمیت دھونا",
+      "وضو کے بعد کی مسنون دعا"
+    ],
+    "reviewStatus": "internally-checked",
+    "allowPublicPreview": true,
+    "status": "published"
+  },
+  {
+    "id": "salah",
+    "slug": "salah",
+    "type": "salah",
+    "title": {
+      "en": "How to Perform Salah (Daily Prayer)",
+      "ur": "نماز ادا کرنے کا مسنون طریقہ",
+      "romanUr": "Namaz (Salah) Ada Karne Ka Masnoon Tariqa",
+      "ar": "صفة الصلاة"
+    },
+    "summary": {
+      "en": "Step-by-step guide to performing Salah with every Arabic recitation, Sahih Bukhari & Muslim references, and respectful school differences.",
+      "ur": "صحیح بخاری و صحیح مسلم کی احادیث اور مکمل عربی اذکار کے ساتھ نماز ادا کرنے کا مرحلہ وار طریقہ۔",
+      "romanUr": "Har step ki mukammal Arabi duaon, Quran aur Sahih Bukhari/Muslim ke hawalon ke sath Namaz parhne ka asaan tariqa."
+    },
+    "estimatedMinutes": 10,
+    "stepCount": 11,
+    "stepTitlesEn": [
+      "Intention in the Heart & Facing the Qiblah",
+      "Takbirat al-Ihram (Opening Takbir)",
+      "Standing (Qiyam), Hand Placement & Sana",
+      "Recite Surah Al-Fatiha & an Additional Surah",
+      "Ruku (Bowing) & Tasbih",
+      "Rising from Ruku (Qawmah)",
+      "Two Sajdahs (Prostrations) & Sitting Between Them",
+      "Sitting for Tashahhud (At-Tahiyyat)",
+      "Salawat Upon the Prophet ﷺ (Durood-e-Ibrahim)",
+      "Du'a Before Salam",
+      "Ending with Salam & 2, 3, 4 Rak'ah Structure"
+    ],
+    "stepTitlesUr": [
+      "دل میں نیت اور قبلہ رخ کھڑا ہونا",
+      "تکبیرِ تحریمہ کہنا",
+      "قیام، ہاتھ باندھنا اور ثناء پڑھنا",
+      "سورۃ الفاتحہ اور کوئی سورت پڑھنا",
+      "رکوع کرنا اور تسبیح پڑھنا",
+      "رکوع سے سیدھا کھڑا ہونا (قومہ)",
+      "دو سجدے اور ان کے درمیان بیٹھنا",
+      "تشہد (التحیات) پڑھنا",
+      "درودِ ابراہیمی پڑھنا",
+      "سلام سے پہلے مسنون دعا",
+      "سلام پھیرنا اور رکعتوں کی ترتیب"
+    ],
+    "reviewStatus": "internally-checked",
+    "allowPublicPreview": true,
+    "status": "published"
+  },
+  {
+    "id": "salat-al-janazah",
+    "slug": "salat-al-janazah",
+    "type": "janazah",
+    "title": {
+      "en": "How to Perform Salat al-Janazah (Funeral Prayer)",
+      "ur": "نمازِ جنازہ ادا کرنے کا طریقہ",
+      "romanUr": "Namaz-e-Janazah Ada Karne Ka Tariqa",
+      "ar": "صفة صلاة الجنازة"
+    },
+    "summary": {
+      "en": "Step-by-step guide to the four-Takbir funeral prayer, standing positions, du'a for the deceased, and burial etiquette.",
+      "ur": "نمازِ جنازہ کی فرضِ کفایہ حیثیت، امام کے کھڑے ہونے کی جگہ، چار تکبیروں اور دعاؤں کا مرحلہ وار بیان۔",
+      "romanUr": "Namaz-e-Janazah ki ahmiyat, Imam ke khare hone ki jagah, 4 Takbiron aur mayyit ki dua ka mukammal tariqa."
+    },
+    "estimatedMinutes": 7,
+    "stepCount": 7,
+    "stepTitlesEn": [
+      "Communal Obligation & Preparation",
+      "Bier & Imam Standing Position",
+      "First Takbir & Opening Recitation",
+      "Second Takbir & Durood-e-Ibrahim",
+      "Third Takbir & Du'a for the Deceased",
+      "Fourth Takbir & Salam",
+      "Burial Etiquette, Haste & Condolence (Ta'ziyah)"
+    ],
+    "stepTitlesUr": [
+      "نمازِ جنازہ کی حیثیت اور تیاری",
+      "جنازہ رکھنے اور امام کے کھڑے ہونے کی جگہ",
+      "پہلی تکبیر اور ابتدائی قراءت",
+      "دوسری تکبیر اور درود شریف",
+      "تیسری تکبیر اور میت کے لیے دعا",
+      "چوتھی تکبیر اور سلام",
+      "تدفین میں جلدی اور تعزیت کے آداب"
+    ],
+    "reviewStatus": "internally-checked",
+    "allowPublicPreview": true,
+    "status": "published"
+  },
+  {
+    "id": "nikah",
+    "slug": "nikah",
+    "type": "nikah",
+    "title": {
+      "en": "How Nikah (Islamic Marriage Contract) Is Conducted",
+      "ur": "نکاح کا شرعی طریقہ اور بنیادی شرائط",
+      "romanUr": "Nikah Ka Sharai Tariqa aur Buniyadi Sharait",
+      "ar": "عقد النكاح وآدابه"
+    },
+    "summary": {
+      "en": "Step-by-step overview of the Islamic marriage contract based on Quran and authentic Hadith, including guidance if conducted without an imam.",
+      "ur": "قرآن اور صحیح احادیث کی روشنی میں نکاح کا مرحلہ وار طریقہ، خود نکاح کرانے کی شرائط، اور قانونی اندراج کی رہنمائی۔",
+      "romanUr": "Quran aur Sahih Hadith ki roshni mein Nikah ka marhala-war tariqa, khud Nikah karane ki sharait, aur qanooni registration ki rahnumai."
+    },
+    "estimatedMinutes": 8,
+    "stepCount": 6,
+    "stepTitlesEn": [
+      "Quranic Purpose & Mutual Consent",
+      "Role of the Guardian (Wali)",
+      "Witnesses & Public Announcement",
+      "Agreeing on Mahr (Bridal Gift)",
+      "Offer & Acceptance (Ijab-o-Qubool)",
+      "Walimah (Wedding Feast) & Legal Registration"
+    ],
+    "stepTitlesUr": [
+      "نکاح کا مقصد اور باہمی رضامندی",
+      "ولی کی اجازت اور کردار",
+      "گواہوں کی موجودگی اور نکاح کا اعلان",
+      "مہر مقرر کرنا",
+      "ایجاب و قبول",
+      "ولیمہ اور قانونی رجسٹریشن"
+    ],
+    "reviewStatus": "internally-checked",
+    "allowPublicPreview": true,
+    "status": "published"
+  }
+]

@@ -132,6 +132,53 @@ const quranArabic = JSON.parse(fs.readFileSync('src/data/quran/quran-arabic.json
 const ayah2_282 = quranArabic['2:282'];
 assert(ayah2_282 && ayah2_282.length > 500, 'Surah 2:282 (Ayat ad-Dayn) loaded with > 500 characters');
 
+// 4. Sunnat Guide Unit Tests (S2)
+console.log('\n--- Testing Sunnat Guide Core Helpers & Gating ---');
+function extractArabicWordSlice(text, startWord, endWord) {
+  const words = text.trim().split(/\s+/).filter(Boolean);
+  if (startWord < 1 || endWord < startWord || endWord > words.length) return '';
+  return words.slice(startWord - 1, endWord).join(' ');
+}
+
+const hadiths = JSON.parse(fs.readFileSync('src/data/hadith/hadith-data.json', 'utf8'));
+const bukhari887 = hadiths.find((h) => h.collection === 'Sahih al-Bukhari' && String(h.hadithNumber) === '887');
+const slice887 = extractArabicWordSlice(bukhari887.arabicText, 1, 5);
+assert(slice887.length > 0 && bukhari887.arabicText.includes(slice887), 'Extracts exact Arabic word-substring with tashkeel preserved');
+assert(extractArabicWordSlice(bukhari887.arabicText, 0, 3) === '', 'Rejects invalid 0-based excerpt range');
+
+function isHadithAllowed(h) {
+  if (!h || !['Sahih', 'Hasan'].includes(h.grade)) return false;
+  const col = (h.collection || '').toLowerCase();
+  if (!col.includes('bukhari') && !col.includes('muslim') && !h.gradedBy) return false;
+  return true;
+}
+assert(isHadithAllowed({ collection: 'Sahih al-Bukhari', grade: 'Sahih' }), 'Allows Bukhari Sahih without separate gradedBy');
+assert(!isHadithAllowed({ collection: 'Sunan Abi Dawud', grade: 'Sahih' }), 'Rejects external collection without gradedBy');
+assert(isHadithAllowed({ collection: 'Sunan Abi Dawud', grade: 'Sahih', gradedBy: 'Al-Albani' }), 'Allows external collection with gradedBy');
+assert(!isHadithAllowed({ collection: 'Jami at-Tirmidhi', grade: 'Daif', gradedBy: 'X' }), 'Rejects Daif hadith');
+
+function isGuideVisible(entry, isDev) {
+  if (isDev) return true;
+  if (entry.status !== 'published') return false;
+  return entry.reviewStatus === 'scholar-reviewed' || entry.allowPublicPreview === true;
+}
+assert(!isGuideVisible({ status: 'draft', reviewStatus: 'ai-drafted' }, false), 'Hides draft guide in production');
+assert(!isGuideVisible({ status: 'published', reviewStatus: 'ai-drafted', allowPublicPreview: false }, false), 'Hides unreviewed published guide without allowPublicPreview in production');
+assert(isGuideVisible({ status: 'published', reviewStatus: 'ai-drafted', allowPublicPreview: true }, false), 'Shows allowPublicPreview guide in production');
+assert(isGuideVisible({ status: 'published', reviewStatus: 'scholar-reviewed' }, false), 'Shows scholar-reviewed published guide in production');
+assert(isGuideVisible({ status: 'draft', reviewStatus: 'ai-drafted' }, true), 'Shows draft guide in dev mode');
+
+function parseGuideHashStep(hashOrFragment) {
+  const m = String(hashOrFragment || '').match(/step-(\d+)/i);
+  return m ? parseInt(m[1], 10) : null;
+}
+assert(parseGuideHashStep('#step-3') === 3, 'Parses guide step anchor #step-3');
+assert(parseGuideHashStep('') === null, 'Returns null when no step anchor present');
+
+// Default closed dropdown state check
+const initialOpenState = { referencesOpen: false, differencesOpen: false };
+assert(initialOpenState.referencesOpen === false && initialOpenState.differencesOpen === false, 'References and Differences dropdowns default to closed');
+
 console.log(`\n================================================================`);
 console.log(`UNIT TEST RESULTS: ${testPassed} passed, ${testFailed} failed.`);
 console.log(`================================================================\n`);

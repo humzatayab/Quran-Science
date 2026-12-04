@@ -1,6 +1,7 @@
 import Fuse from 'fuse.js';
 import { getAllTopics } from './dataLoader';
-import { ResolvedTopic } from '../types';
+import { getVisibleGuidesIndex } from './guideLoader';
+import { GuideIndexEntry, ResolvedTopic } from '../types';
 
 export interface SearchResultItem {
   type: 'topic' | 'ayah';
@@ -230,4 +231,34 @@ export function searchOffline(query: string, filterType?: 'all' | 'topic' | 'aya
   }
 
   return [];
+}
+
+/**
+ * Search visible Sunnat Guides by title, summary, or step titles.
+ */
+export function searchGuides(query: string): GuideIndexEntry[] {
+  const clean = query.trim().toLowerCase();
+  if (!clean) return [];
+  const guides = getVisibleGuidesIndex();
+  const direct = guides.filter((g) => {
+    const hay = [
+      g.title.en,
+      g.title.ur,
+      g.title.ar,
+      g.summary.en,
+      g.summary.ur,
+      ...(g.stepTitlesEn || []),
+      ...(g.stepTitlesUr || []),
+    ]
+      .join(' ')
+      .toLowerCase();
+    return hay.includes(clean);
+  });
+  if (direct.length > 0) return direct;
+
+  const fuse = new Fuse(guides, {
+    keys: ['title.en', 'title.ur', 'summary.en', 'stepTitlesEn'],
+    threshold: 0.35,
+  });
+  return fuse.search(clean).map((r) => r.item);
 }

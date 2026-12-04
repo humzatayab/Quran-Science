@@ -13,8 +13,10 @@
     "preview": "node node_modules/vite/bin/vite.js preview --host",
     "generate-logos": "node scripts/generate-brand-assets.mjs",
     "test": "node scripts/test-unit.mjs",
-    "validate": "node scripts/verify-quran.mjs",
-    "new-topic": "node scripts/new-topic.mjs"
+    "validate": "node scripts/verify-quran.mjs && node scripts/verify-guides.mjs",
+    "verify:guides": "node scripts/verify-guides.mjs",
+    "new-topic": "node scripts/new-topic.mjs",
+    "new-guide": "node scripts/new-guide.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",

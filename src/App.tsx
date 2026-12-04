@@ -26,6 +26,8 @@ const QuranSearchResults = lazy(() => import('./pages/QuranSearchResults').then(
 const Explore = lazy(() => import('./pages/Explore').then((m) => ({ default: m.Explore })));
 const Ikhtilaf = lazy(() => import('./pages/Ikhtilaf').then((m) => ({ default: m.Ikhtilaf })));
 const IkhtilafDetail = lazy(() => import('./pages/IkhtilafDetail').then((m) => ({ default: m.IkhtilafDetail })));
+const Guides = lazy(() => import('./pages/Guides').then((m) => ({ default: m.Guides })));
+const GuideDetail = lazy(() => import('./pages/GuideDetail').then((m) => ({ default: m.GuideDetail })));
 const Roadmap = lazy(() => import('./pages/Roadmap').then((m) => ({ default: m.Roadmap })));
 const Methodology = lazy(() => import('./pages/Methodology').then((m) => ({ default: m.Methodology })));
 const About = lazy(() => import('./pages/About').then((m) => ({ default: m.About })));
@@ -261,6 +263,22 @@ export const App: React.FC = () => {
             element={
               <Suspense fallback={<PageSkeleton />}>
                 <IkhtilafDetail />
+              </Suspense>
+            }
+          />
+          <Route
+            path="guides"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <Guides />
+              </Suspense>
+            }
+          />
+          <Route
+            path="guides/:slug"
+            element={
+              <Suspense fallback={<PageSkeleton />}>
+                <GuideDetail />
               </Suspense>
             }
           />
