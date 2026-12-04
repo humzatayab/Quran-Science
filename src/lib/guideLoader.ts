@@ -25,6 +25,7 @@ interface RawHadithRecord {
   arabicText?: string;
   englishText?: string;
   urduText?: string;
+  romanUrduText?: string;
 }
 
 interface RawDuaRecord {
@@ -137,6 +138,7 @@ function resolveStep(step: GuideStep): ResolvedGuideStep {
           arabicText: found.arabicText,
           englishText: found.englishText,
           urduText: found.urduText,
+          romanUrduText: found.romanUrduText,
           relevance: ref.whyCited,
         });
       }

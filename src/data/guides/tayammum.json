@@ -1,0 +1,231 @@
+{
+  "id": "tayammum",
+  "slug": "tayammum",
+  "type": "purification",
+  "title": {
+    "en": "How to Perform Tayammum (Dry Ablution)",
+    "ur": "تیمم کرنے کا مسنون طریقہ",
+    "romanUr": "Tayammum Karne Ka Masnoon Tariqa",
+    "ar": "صفة التيمم"
+  },
+  "summary": {
+    "en": "Step-by-step guide to Tayammum when water is unavailable or harmful to use, based on Quran 5:6 and Sahih al-Bukhari.",
+    "ur": "پانی نہ ملنے یا بیماری کی صورت میں قرآن (5:6) اور صحیح بخاری کے مطابق تیمم کرنے کا آسان طریقہ۔",
+    "romanUr": "Pani na milne ya bimari ki wajah se pani nuqsan-deh hone par Quran (5:6) aur Sahih Bukhari ke mutabiq Tayammum karne ka asaan tariqa."
+  },
+  "estimatedMinutes": 4,
+  "prerequisites": [
+    "wudu"
+  ],
+  "notes": {
+    "notAFatwa": true,
+    "learnFromTeacher": true,
+    "customNote": "Tayammum is valid only when water is genuinely unavailable after searching, or when using water would harm health/worsen illness."
+  },
+  "reviewStatus": "internally-checked",
+  "allowPublicPreview": true,
+  "status": "published",
+  "steps": [
+    {
+      "id": "tayammum-step-1",
+      "order": 1,
+      "title": {
+        "en": "Verify Valid Excuse & Make Intention (Niyyah)",
+        "ur": "عذر کی تصدیق اور دل میں نیت کرنا",
+        "romanUr": "Uzar Ki Tasdeeq aur Dil Mein Niyyat Karna",
+        "ar": "النية والتحقق من العذر"
+      },
+      "instruction": {
+        "en": "Ensure water is either unavailable or harmful due to illness/severe cold, then make a sincere intention in your heart for purification (for Wudu or Ghusl) and say \"Bismillah\".",
+        "ur": "اس بات کی تصدیق کریں کہ پانی موجود نہیں یا بیماری کے باعث نقصان دہ ہے، پھر دل میں پاکی کی نیت کریں اور بسم اللہ پڑھیں۔",
+        "romanUr": "Yaqeeni banayein ke pani maujood nahi ya bimari ki wajah se nuqsan-deh hai, phir dil mein paaki ki niyyat karein aur \"Bismillah\" parhein."
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "quran",
+          "quranRef": {
+            "surah": 5,
+            "ayahStart": 6,
+            "ayahEnd": 6
+          },
+          "whyCited": {
+            "en": "Permits Tayammum with clean earth when sick, travelling, or unable to find water.",
+            "ur": "بیماری، سفر یا پانی نہ ملنے کی صورت میں پاک مٹی سے تیمم کی اجازت دیتا ہے۔",
+            "romanUr": "Bimari, safar ya pani na milne par paak mitti se Tayammum ki ijazat deta hai."
+          }
+        },
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 1
+          },
+          "whyCited": {
+            "en": "Intention is required for every act of purification.",
+            "ur": "ہر عبادت و طہارت کے لیے نیت بنیادی شرط ہے۔",
+            "romanUr": "Har ibadat aur taharat ke liye niyyat buniyadi shart hai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tayammum-step-2",
+      "order": 2,
+      "title": {
+        "en": "Strike Both Palms Lightly on Clean Earth / Dust",
+        "ur": "دونوں ہتھیلیاں پاک مٹی پر مارنا",
+        "romanUr": "Dono Hatheliyan Paak Mitti Par Marna",
+        "ar": "ضرب الأرض باليدين"
+      },
+      "instruction": {
+        "en": "Place/strike both open palms lightly on clean earth, sand, stone, or any natural dusty surface.",
+        "ur": "اپنی دونوں کھلی ہتھیلیاں پاک مٹی، ریت یا پتھر وغیرہ پر ہلکے سے ماریں۔",
+        "romanUr": "Apni dono khuli hatheliyan paak mitti, rait ya patthar par halke se marein."
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 335
+          },
+          "whyCited": {
+            "en": "The Prophet ﷺ stated that the entire earth was made a place of prayer and purifier (Tahoor) for his Ummah.",
+            "ur": "نبی ﷺ نے فرمایا کہ تمام زمین میرے لیے مسجد اور پاکی حاصل کرنے کا ذریعہ بنا دی گئی ہے۔",
+            "romanUr": "Nabi (SAW) ne farmaya ke poori zameen masjid aur paaki (Tayammum) ka zariya bana di gayi hai."
+          }
+        },
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 338
+          },
+          "whyCited": {
+            "en": "Demonstrates striking the earth with both palms.",
+            "ur": "دونوں ہتھیلیاں زمین پر مارنے کا مسنون عمل بیان کرتا ہے۔",
+            "romanUr": "Dono hatheliyan zameen par marne ka masnoon amal bayan karta hai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tayammum-step-3",
+      "order": 3,
+      "title": {
+        "en": "Blow Off Excess Dust From the Palms",
+        "ur": "ہتھیلیوں پر پھونک مارنا یا جھاڑنا",
+        "romanUr": "Hatheliyon Par Phoonk Marna ya Jharna",
+        "ar": "النفخ في اليدين"
+      },
+      "instruction": {
+        "en": "Gently blow off any excess dust from your palms (or lightly shake them) so only light dust remains.",
+        "ur": "ہتھیلیوں پر لگی فالتو مٹی کو ہلکی پھونک مار کر یا جھاڑ کر کم کر لیں۔",
+        "romanUr": "Hatheliyon par lagi faltu mitti ko halki phoonk maar kar ya jhaar kar kam kar lein."
+      },
+      "status": "sunnah",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 338
+          },
+          "whyCited": {
+            "en": "The Prophet ﷺ blew into his palms after striking the earth.",
+            "ur": "نبی ﷺ نے زمین پر ہاتھ مارنے کے بعد ہتھیلیوں پر پھونک ماری۔",
+            "romanUr": "Nabi (SAW) ne zameen par haath marne ke baad hatheliyon par phoonk mari."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tayammum-step-4",
+      "order": 4,
+      "title": {
+        "en": "Wipe the Entire Face Once",
+        "ur": "پورے چہرے کا مسح کرنا",
+        "romanUr": "Poore Chehre Ka Masah Karna",
+        "ar": "مسح الوجه"
+      },
+      "instruction": {
+        "en": "Pass both palms gently over your entire face once, from the hairline to the chin and ear to ear.",
+        "ur": "دونوں ہتھیلیوں کو ایک بار اپنے پورے چہرے پر پھیر لیں (پیشانی کے بالوں سے ٹھوڑی تک اور ایک کان سے دوسرے کان تک)۔",
+        "romanUr": "Dono hatheliyon ko ek martaba poore chehre par pher lein (peshani se thori tak aur ek kaan se doosre kaan tak)."
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 338
+          },
+          "whyCited": {
+            "en": "The Prophet ﷺ wiped his face with his palms.",
+            "ur": "نبی ﷺ نے اپنی ہتھیلیوں سے چہرے کا مسح فرمایا۔",
+            "romanUr": "Nabi (SAW) ne apni hatheliyon se chehre ka masah farmaya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tayammum-step-5",
+      "order": 5,
+      "title": {
+        "en": "Wipe the Back of Both Hands (and Know School Differences on Elbows)",
+        "ur": "دونوں ہاتھوں کا مسح کرنا",
+        "romanUr": "Dono Haathon Ka Masah Karna",
+        "ar": "مسح الكفين"
+      },
+      "instruction": {
+        "en": "Wipe the back of your right hand with your left palm, and the back of your left hand with your right palm. (See school differences below regarding wiping up to the wrists vs elbows.)",
+        "ur": "بائیں ہتھیلی سے دائیں ہاتھ کی پشت اور دائیں ہتھیلی سے بائیں ہاتھ کی پشت کا مسح کریں۔ (کہنیوں تک مسح کے بارے میں فقہی آراء نیچے دیکھیں۔)",
+        "romanUr": "Bayein hatheli se dayein haath ki pusht aur dayein hatheli se bayein haath ki pusht ka masah karein. (Kohniyon tak masah ke bare mein fiqhi ikhtilaf neeche dekhein.)"
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 338
+          },
+          "whyCited": {
+            "en": "Describes wiping the face and both hands in one strike.",
+            "ur": "ایک ضرب میں چہرے اور دونوں ہاتھوں کے مسح کی دلیل۔",
+            "romanUr": "Ek zarb mein chehre aur dono haathon ke masah ki sahih daleel."
+          }
+        }
+      ],
+      "differences": [
+        {
+          "school": "hanafi",
+          "position": {
+            "en": "Hanafis (and Shafi'is) perform two strikes on the earth: one for the face, and a second strike to wipe both arms up to and including the elbows.",
+            "ur": "احناف اور شوافع کے نزدیک دو ضربیں لگائی جاتی ہیں: پہلی چہرے کے لیے اور دوسری کہنیوں سمیت بازوؤں کے مسح کے لیے۔",
+            "romanUr": "Hanafi aur Shafi'i fiqh mein do zarbein lagayi jati hain: pehli chehre ke liye aur doosri kohniyon samet bazuon ke masah ke liye."
+          },
+          "source": {
+            "scholar": "Al-Marghinani",
+            "work": "Al-Hidayah (Bab al-Tayammum)"
+          }
+        },
+        {
+          "school": "hanbali",
+          "position": {
+            "en": "Hanbalis and Ahl-e-Hadith follow the literal wording of Bukhari #338: one strike on the earth, wiping the face and the hands up to the wrists.",
+            "ur": "حنابلہ اور اہلِ حدیث بخاری #338 کے مطابق ایک ضرب سے چہرے اور گٹوں (کلائیوں) تک ہاتھوں کا مسح کافی سمجھتے ہیں۔",
+            "romanUr": "Hanbali aur Ahl-e-Hadith Bukhari #338 ke mutabiq ek zarb se chehre aur kalaiyon tak haathon ka masah kaafi samajhte hain."
+          },
+          "source": {
+            "scholar": "Ibn Qudamah",
+            "work": "Al-Mughni (Kitab al-Taharah)"
+          }
+        }
+      ]
+    }
+  ]
+}

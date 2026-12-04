@@ -16,8 +16,10 @@ import {
   HeartHandshake,
   Bookmark,
   StickyNote,
+  BookOpenCheck,
 } from 'lucide-react';
 import { getDuaBySlug, getAllDuas } from '../lib/dataLoader';
+import { getGuidesForDua } from '../lib/guideCrossLinks';
 import { ShareCardModal } from '../components/ShareCardModal';
 import { ShareCardAyah } from '../lib/shareCard';
 import { useSettings } from '../hooks/useSettings';
@@ -338,15 +340,27 @@ export const DuaDetail: React.FC = () => {
               )}
             </div>
 
-            {dua.source.surah && dua.source.ayah && (
-              <Link
-                to={`/quran/${dua.source.surah}/${dua.source.ayah}`}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-brand-green text-white text-xs font-bold hover:bg-brand-greenHover transition-all shadow-xs"
-              >
-                <span>Read in Quran Explorer</span>
-                <ExternalLink className="w-3.5 h-3.5" />
-              </Link>
-            )}
+            <div className="flex flex-wrap items-center gap-2">
+              {dua.source.surah && dua.source.ayah && (
+                <Link
+                  to={`/quran/${dua.source.surah}/${dua.source.ayah}`}
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-brand-green text-white text-xs font-bold hover:bg-brand-greenHover transition-all shadow-xs"
+                >
+                  <span>Read in Quran Explorer</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </Link>
+              )}
+              {getGuidesForDua(dua.slug).map((g) => (
+                <Link
+                  key={g.slug}
+                  to={`/guides/${g.slug}#step-${g.stepOrder}`}
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-500/10 text-emerald-800 dark:text-emerald-300 border border-emerald-500/30 hover:bg-brand-green hover:text-white text-xs font-bold transition-all shadow-xs"
+                >
+                  <BookOpenCheck className="w-3.5 h-3.5" />
+                  <span>Sunnat Guide: {g.titleRomanUr}</span>
+                </Link>
+              ))}
+            </div>
           </div>
 
           {/* Historical / Hadith Context */}

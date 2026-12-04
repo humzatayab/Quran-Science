@@ -49,7 +49,10 @@
       "references": [
         {
           "type": "quran",
-          "quranRef": { "surah": 5, "ayahStart": 6 },
+          "quranRef": {
+            "surah": 5,
+            "ayahStart": 6
+          },
           "whyCited": {
             "en": "Establishes the command of purification when standing for prayer.",
             "ur": "نماز کے لیے کھڑے ہونے سے پہلے طہارت اور وضو کا قرآنی حکم۔"
@@ -64,7 +67,9 @@
             "ur": "وضو میں نیت اور بسم اللہ پڑھنا سنت ہے، فرض نہیں۔",
             "romanUr": "Wudu mein niyyat aur Bismillah parhna Sunnat hai, fard nahi."
           },
-          "source": { "work": "Al-Hidayah (al-Marghinani)" }
+          "source": {
+            "work": "Al-Hidayah (al-Marghinani)"
+          }
         },
         {
           "school": "shafii",
@@ -73,7 +78,9 @@
             "ur": "چہرہ دھوتے وقت دل میں نیت کرنا فرض ہے اور بسم اللہ سنت ہے۔",
             "romanUr": "Chehra dhote waqt dil mein niyyat karna fard hai aur Bismillah Sunnat hai."
           },
-          "source": { "work": "Al-Majmu' (an-Nawawi)" }
+          "source": {
+            "work": "Al-Majmu' (an-Nawawi)"
+          }
         },
         {
           "school": "hanbali",
@@ -82,7 +89,9 @@
             "ur": "نیت شرط ہے اور یاد ہونے کی صورت میں بسم اللہ کہنا واجب ہے۔",
             "romanUr": "Niyyat shart hai aur yaad hone par Bismillah kehna wajib hai."
           },
-          "source": { "work": "Al-Mughni (Ibn Qudamah)" }
+          "source": {
+            "work": "Al-Mughni (Ibn Qudamah)"
+          }
         }
       ]
     },
@@ -104,7 +113,10 @@
       "references": [
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 159 },
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 159
+          },
           "whyCited": {
             "en": "Narrates Uthman's demonstration of the Prophet's ﷺ Wudu starting with washing both hands three times.",
             "ur": "حضرت عثمان رضی اللہ عنہ کی روایت میں وضو کی ابتداء دونوں ہاتھ تین بار دھونے سے بیان ہوئی ہے۔"
@@ -130,7 +142,10 @@
       "references": [
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 159 },
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 159
+          },
           "whyCited": {
             "en": "Documents rinsing the mouth and sniffing/blowing water from the nose after washing hands.",
             "ur": "ہاتھ دھونے کے بعد کلی کرنے اور ناک میں پانی ڈال کر جھاڑنے کی صریح حدیث۔"
@@ -145,7 +160,9 @@
             "ur": "وضو میں کلی کرنا اور ناک میں پانی ڈالنا سنتِ مؤکدہ ہے (غسل میں فرض ہے)۔",
             "romanUr": "Wudu mein kulli karna aur naak mein paani dalna Sunnat-e-Muakkadah hai (Ghusl mein fard hai)."
           },
-          "source": { "work": "Al-Hidayah (al-Marghinani)" }
+          "source": {
+            "work": "Al-Hidayah (al-Marghinani)"
+          }
         },
         {
           "school": "hanbali",
@@ -154,7 +171,9 @@
             "ur": "کلی کرنا اور ناک میں پانی ڈالنا چہرہ دھونے کا واجب حصہ ہے۔",
             "romanUr": "Kulli karna aur naak mein paani dalna chehra dhone ka wajib hissa hai."
           },
-          "source": { "work": "Al-Mughni (Ibn Qudamah)" }
+          "source": {
+            "work": "Al-Mughni (Ibn Qudamah)"
+          }
         }
       ]
     },
@@ -176,7 +195,10 @@
       "references": [
         {
           "type": "quran",
-          "quranRef": { "surah": 5, "ayahStart": 6 },
+          "quranRef": {
+            "surah": 5,
+            "ayahStart": 6
+          },
           "whyCited": {
             "en": "Directly commands washing the face when standing for prayer.",
             "ur": "نماز کے لیے کھڑے ہونے سے پہلے چہرہ دھونے کا صریح قرآنی حکم۔"
@@ -184,7 +206,10 @@
         },
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 159 },
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 159
+          },
           "whyCited": {
             "en": "Confirms washing the face three times in the Prophetic Wudu.",
             "ur": "چہرہ تین بار دھونے کی مسنون تعداد کی دلیل۔"
@@ -210,7 +235,10 @@
       "references": [
         {
           "type": "quran",
-          "quranRef": { "surah": 5, "ayahStart": 6 },
+          "quranRef": {
+            "surah": 5,
+            "ayahStart": 6
+          },
           "whyCited": {
             "en": "Explicitly commands washing the hands and arms up to the elbows.",
             "ur": "ہاتھوں اور بازوؤں کو کہنیوں تک دھونے کا واضح قرآنی حکم۔"
@@ -218,7 +246,10 @@
         },
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 159 },
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 159
+          },
           "whyCited": {
             "en": "Shows washing the right arm up to the elbow three times, then the left similarly.",
             "ur": "دونوں بازو کہنیوں سمیت تین تین بار دھونے کی مسنون روایت۔"
@@ -241,10 +272,22 @@
         "romanUr": "Bheege haathon se 1 martaba sar ke aage se peeche gaddi tak aur wapas aage tak masah karein, phir kaanon ke andar aur bahar masah karein."
       },
       "status": "pillar",
+      "relatedLinks": [
+        {
+          "type": "ikhtilaf",
+          "slug": "jurabon-par-masah",
+          "titleEn": "Wiping Over Socks (Masah)",
+          "titleUr": "جرابوں پر مسح",
+          "titleRomanUr": "Jurabon Par Masah Ka Masla"
+        }
+      ],
       "references": [
         {
           "type": "quran",
-          "quranRef": { "surah": 5, "ayahStart": 6 },
+          "quranRef": {
+            "surah": 5,
+            "ayahStart": 6
+          },
           "whyCited": {
             "en": "Commands wiping the head in Wudu.",
             "ur": "وضو میں سر کے مسح کا قرآنی حکم۔"
@@ -252,7 +295,10 @@
         },
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 185 },
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 185
+          },
           "whyCited": {
             "en": "Describes wiping the entire head forward and backward with both hands.",
             "ur": "دونوں ہاتھوں سے سر کا آگے سے پیچھے اور واپس مسح کرنے کی حدیث۔"
@@ -260,7 +306,10 @@
         },
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sunan Abi Dawud", "number": 126 },
+          "hadithRef": {
+            "collection": "Sunan Abi Dawud",
+            "number": 126
+          },
           "whyCited": {
             "en": "Records wiping the outer and inner parts of both ears.",
             "ur": "دونوں کانوں کے بیرونی اور اندرونی حصے کا مسح بیان ہے۔"
@@ -275,7 +324,9 @@
             "ur": "چوتھائی سر کا مسح فرض ہے اور پورے سر کا مسح سنت ہے۔",
             "romanUr": "Chauthai sar ka masah fard hai aur poore sar ka masah Sunnat hai."
           },
-          "source": { "work": "Al-Hidayah (al-Marghinani)" }
+          "source": {
+            "work": "Al-Hidayah (al-Marghinani)"
+          }
         },
         {
           "school": "maliki",
@@ -284,7 +335,9 @@
             "ur": "پورے سر کا مسح کرنا فرض ہے۔",
             "romanUr": "Poore sar ka masah karna fard hai."
           },
-          "source": { "work": "Bidayat al-Mujtahid (Ibn Rushd)" }
+          "source": {
+            "work": "Bidayat al-Mujtahid (Ibn Rushd)"
+          }
         },
         {
           "school": "shafii",
@@ -293,7 +346,9 @@
             "ur": "سر کے کچھ حصے کا مسح فرض اور پورے سر کا مسح سنت ہے۔",
             "romanUr": "Sar ke kuch hisse ka masah fard aur poore sar ka masah Sunnat hai."
           },
-          "source": { "work": "Al-Majmu' (an-Nawawi)" }
+          "source": {
+            "work": "Al-Majmu' (an-Nawawi)"
+          }
         }
       ]
     },
@@ -315,7 +370,10 @@
       "references": [
         {
           "type": "quran",
-          "quranRef": { "surah": 5, "ayahStart": 6 },
+          "quranRef": {
+            "surah": 5,
+            "ayahStart": 6
+          },
           "whyCited": {
             "en": "Commands washing the feet up to the ankles.",
             "ur": "پاؤں کو ٹخنوں تک دھونے کا قرآنی حکم۔"
@@ -323,7 +381,10 @@
         },
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 159 },
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 159
+          },
           "whyCited": {
             "en": "Shows washing the right foot up to the ankles three times, then the left.",
             "ur": "دونوں پاؤں ٹخنوں سمیت تین تین بار دھونے کی مسنون روایت۔"
@@ -338,7 +399,9 @@
             "ur": "وضو میں ترتیب اور پے در پے دھونا سنت ہے، فرض نہیں۔",
             "romanUr": "Wudu mein tartib aur lagatar dhona Sunnat hai, fard nahi."
           },
-          "source": { "work": "Al-Hidayah (al-Marghinani)" }
+          "source": {
+            "work": "Al-Hidayah (al-Marghinani)"
+          }
         },
         {
           "school": "shafii",
@@ -347,7 +410,9 @@
             "ur": "قرآنی ترتیب کی پابندی کرنا فرض ہے۔",
             "romanUr": "Qurani tartib ki pabandi karna fard hai."
           },
-          "source": { "work": "Al-Majmu' (an-Nawawi)" }
+          "source": {
+            "work": "Al-Majmu' (an-Nawawi)"
+          }
         }
       ]
     },
@@ -380,7 +445,10 @@
       "references": [
         {
           "type": "quran",
-          "quranRef": { "surah": 2, "ayahStart": 222 },
+          "quranRef": {
+            "surah": 2,
+            "ayahStart": 222
+          },
           "whyCited": {
             "en": "Affirms Allah's love for those who turn to Him and purify themselves.",
             "ur": "توبہ کرنے والوں اور پاکیزگی اختیار کرنے والوں سے اللہ کی محبت کا بیان۔"
@@ -408,7 +476,9 @@
       "romanUr": "Niyyat & Bismillah -> haath (3x) -> kulli & naak (3x) -> chehra (3x) -> baazu kohniyon samait (3x) -> sar & kaan masah (1x) -> paon takhnon samait (3x) -> Wudu ke baad ki dua."
     }
   ],
-  "relatedGuideSlugs": ["salah"],
+  "relatedGuideSlugs": [
+    "salah"
+  ],
   "reviewStatus": "internally-checked",
   "allowPublicPreview": true,
   "status": "published",

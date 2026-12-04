@@ -82,6 +82,21 @@ export const HadithCard: React.FC<HadithCardProps> = ({ hadith }) => {
         </div>
       )}
 
+      {/* Roman Urdu Translation (when available) */}
+      {hadith.romanUrduText && (
+        <div className="pt-2 border-t border-border-light dark:border-border-dark space-y-1">
+          <span className="text-[10px] font-bold uppercase tracking-wider text-brand-green dark:text-emerald-400">
+            Roman Urdu Translation
+          </span>
+          <p
+            className="text-text-light dark:text-text-dark leading-relaxed"
+            style={{ fontSize: `${translationFontSize}px` }}
+          >
+            "{hadith.romanUrduText}"
+          </p>
+        </div>
+      )}
+
       {/* English Translation */}
       {hadith.englishText && (
         <div className="pt-2 border-t border-border-light dark:border-border-dark space-y-1">

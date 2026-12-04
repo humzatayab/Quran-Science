@@ -163,9 +163,11 @@ export interface TopicHadithRef {
   arabicText?: string;
   englishText?: string;
   urduText?: string;
+  romanUrduText?: string;
   relevance: {
     en: string;
     ur: string;
+    romanUr?: string;
   };
 }
 
@@ -463,6 +465,13 @@ export interface GuideStep {
   references: GuideReference[];
   scholarSources?: GuideScholarSource[];
   differences?: GuideDifference[];
+  relatedLinks?: Array<{
+    type: 'ikhtilaf' | 'topic' | 'dua';
+    slug: string;
+    titleEn: string;
+    titleUr: string;
+    titleRomanUr: string;
+  }>;
 }
 
 export interface SunnatGuide {

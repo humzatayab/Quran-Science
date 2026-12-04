@@ -162,5 +162,359 @@
     "reviewStatus": "internally-checked",
     "allowPublicPreview": true,
     "status": "published"
+  },
+  {
+    "id": "ghusl",
+    "slug": "ghusl",
+    "type": "purification",
+    "title": {
+      "en": "How to Perform Ghusl (Ritual Bath)",
+      "ur": "غسل کرنے کا مسنون طریقہ",
+      "romanUr": "Ghusl Karne Ka Masnoon Tariqa",
+      "ar": "صفة الغسل"
+    },
+    "summary": {
+      "en": "Step-by-step guide to performing Ghusl (full ritual bath) according to Quran 5:6 and the authentic Sunnah of the Prophet ﷺ in Sahih al-Bukhari.",
+      "ur": "قرآنِ کریم (5:6) اور صحیح بخاری کی مستند احادیث کے مطابق غسل کرنے کا مکمل مرحلہ وار مسنون طریقہ۔",
+      "romanUr": "Quran (5:6) aur Sahih Bukhari ki mustanad ahadees ki roshni mein Ghusl karne ka mukammal marhala-war masnoon tariqa."
+    },
+    "estimatedMinutes": 7,
+    "stepCount": 7,
+    "stepTitlesEn": [
+      "Intention (Niyyah) in the Heart & Bismillah",
+      "Wash Both Hands Three Times",
+      "Wash the Private Parts & Any Impurity",
+      "Perform a Complete Wudu",
+      "Run Wet Fingers Through Hair Roots & Pour Water 3 Times Over Head",
+      "Pour Water Over the Entire Body (Right Side First, Then Left)",
+      "Wash Both Feet at the End (If Not Washed During Wudu)"
+    ],
+    "stepTitlesUr": [
+      "دل میں نیت اور بسم اللہ پڑھنا",
+      "دونوں ہاتھ کلائیوں تک دھونا",
+      "شرمگاہ اور نجاست دھونا",
+      "مکمل وضو کرنا",
+      "بالوں کی جڑوں کا خلال اور سر پر تین بار پانی ڈالنا",
+      "پورے جسم پر پانی بہانا (پہلے دائیں پھر بائیں)",
+      "آخر میں دونوں پاؤں دھونا"
+    ],
+    "reviewStatus": "internally-checked",
+    "allowPublicPreview": true,
+    "status": "published"
+  },
+  {
+    "id": "tayammum",
+    "slug": "tayammum",
+    "type": "purification",
+    "title": {
+      "en": "How to Perform Tayammum (Dry Ablution)",
+      "ur": "تیمم کرنے کا مسنون طریقہ",
+      "romanUr": "Tayammum Karne Ka Masnoon Tariqa",
+      "ar": "صفة التيمم"
+    },
+    "summary": {
+      "en": "Step-by-step guide to Tayammum when water is unavailable or harmful to use, based on Quran 5:6 and Sahih al-Bukhari.",
+      "ur": "پانی نہ ملنے یا بیماری کی صورت میں قرآن (5:6) اور صحیح بخاری کے مطابق تیمم کرنے کا آسان طریقہ۔",
+      "romanUr": "Pani na milne ya bimari ki wajah se pani nuqsan-deh hone par Quran (5:6) aur Sahih Bukhari ke mutabiq Tayammum karne ka asaan tariqa."
+    },
+    "estimatedMinutes": 4,
+    "stepCount": 5,
+    "stepTitlesEn": [
+      "Verify Valid Excuse & Make Intention (Niyyah)",
+      "Strike Both Palms Lightly on Clean Earth / Dust",
+      "Blow Off Excess Dust From the Palms",
+      "Wipe the Entire Face Once",
+      "Wipe the Back of Both Hands (and Know School Differences on Elbows)"
+    ],
+    "stepTitlesUr": [
+      "عذر کی تصدیق اور دل میں نیت کرنا",
+      "دونوں ہتھیلیاں پاک مٹی پر مارنا",
+      "ہتھیلیوں پر پھونک مارنا یا جھاڑنا",
+      "پورے چہرے کا مسح کرنا",
+      "دونوں ہاتھوں کا مسح کرنا"
+    ],
+    "reviewStatus": "internally-checked",
+    "allowPublicPreview": true,
+    "status": "published"
+  },
+  {
+    "id": "fasting-ramadan",
+    "slug": "fasting-ramadan",
+    "type": "fasting",
+    "title": {
+      "en": "How to Observe Fasting (Sawm) & Iftar",
+      "ur": "روزہ رکھنے اور افطار کرنے کا مسنون طریقہ",
+      "romanUr": "Roza Rakhne aur Iftar Karne Ka Masnoon Tariqa",
+      "ar": "صفة الصيام والإفطار"
+    },
+    "summary": {
+      "en": "Step-by-step Prophetic guide to fasting in Ramadan and voluntary fasts: Suhoor, Niyyah, guarding conduct, Iftar, and Qiyam al-Layl.",
+      "ur": "سحری، نیت، روزے کے آداب، افطار کی دعا اور قیامِ رمضان (تراویح) کا قرآن و صحیح بخاری کی روشنی میں مسنون طریقہ۔",
+      "romanUr": "Sehri, niyyat, roze ke aadab, Iftar ki dua aur Qiyam-e-Ramadan (Taraweeh) ka Quran aur Sahih Bukhari ki roshni mein masnoon tariqa."
+    },
+    "estimatedMinutes": 6,
+    "stepCount": 6,
+    "stepTitlesEn": [
+      "Eat Suhoor (Pre-Dawn Meal) Before Fajr",
+      "Make Sincere Intention (Niyyah) in the Heart",
+      "Abstain From Food, Drink & Guard Tongue and Conduct",
+      "Hasten to Break the Fast (Iftar) at Sunset",
+      "Recite the Sunnah Dua After Breaking the Fast",
+      "Pray Taraweeh / Qiyam al-Layl in Ramadan"
+    ],
+    "stepTitlesUr": [
+      "فجر سے پہلے سحری کھانا",
+      "دل میں روزے کی نیت کرنا",
+      "کھانے پینے، جھوٹ اور برے اخلاق سے بچنا",
+      "غروبِ آفتاب پر فوراً افطار کرنا",
+      "افطار کے وقت مسنون دعا پڑھنا",
+      "رمضان کی راتوں میں قیام (تراویح) کرنا"
+    ],
+    "reviewStatus": "internally-checked",
+    "allowPublicPreview": true,
+    "status": "published"
+  },
+  {
+    "id": "umrah",
+    "slug": "umrah",
+    "type": "hajj-umrah",
+    "title": {
+      "en": "How to Perform Umrah (Minor Pilgrimage)",
+      "ur": "عمرہ ادا کرنے کا مسنون طریقہ",
+      "romanUr": "Umrah Ada Karne Ka Masnoon Tariqa",
+      "ar": "صفة العمرة"
+    },
+    "summary": {
+      "en": "Step-by-step guide to Umrah: Ihram at the Miqat, Talbiyah, Tawaf of the Ka'bah, 2 Rak'at at Maqam Ibrahim, Sa'i between Safa & Marwah, and Halq/Taqsir.",
+      "ur": "میقات سے احرام، تلبیہ، طوافِ کعبہ، مقامِ ابراہیم پر دو رکعت، صفا و مروہ کی سعی اور حلق یا قصر کا قرآن و صحیح بخاری کی روشنی میں مکمل طریقہ۔",
+      "romanUr": "Miqat se Ihram, Talbiyah, Tawaf-e-Ka'bah, Maqam-e-Ibrahim par 2 rak'at, Safa wa Marwah ki Sa'i aur Halq/Taqsir ka mukammal masnoon tariqa."
+    },
+    "estimatedMinutes": 9,
+    "stepCount": 6,
+    "stepTitlesEn": [
+      "Enter State of Ihram at or Before the Miqat",
+      "Recite the Talbiyah Frequently Until Reaching Makkah",
+      "Perform 7 Circuits of Tawaf Around the Ka'bah",
+      "Pray 2 Rak'at Behind Maqam Ibrahim",
+      "Perform 7 Laps of Sa'i Between Safa and Marwah",
+      "Shave the Head (Halq) or Trim Hair (Taqsir) to Exit Ihram"
+    ],
+    "stepTitlesUr": [
+      "میقات سے احرام باندھنا اور نیت کرنا",
+      "مکہ پہنچنے تک کثرت سے تلبیہ پڑھنا",
+      "بیت اللہ کے سات چکروں کا طواف کرنا",
+      "مقامِ ابراہیم کے پیچھے دو رکعت نماز پڑھنا",
+      "صفا اور مروہ کے درمیان سات چکر (سعی) لگانا",
+      "حلق (سر منڈوانا) یا قصر (بال کترانا) کر کے احرام کھولنا"
+    ],
+    "reviewStatus": "internally-checked",
+    "allowPublicPreview": true,
+    "status": "published"
+  },
+  {
+    "id": "zakat",
+    "slug": "zakat",
+    "type": "zakat",
+    "title": {
+      "en": "How to Calculate & Pay Zakat",
+      "ur": "زکوٰۃ حساب کرنے اور ادا کرنے کا طریقہ",
+      "romanUr": "Zakat Hisab Karne aur Ada Karne Ka Tariqa",
+      "ar": "كيفية حساب وإخراج الزكاة"
+    },
+    "summary": {
+      "en": "Clear step-by-step guide to Zakat: checking Nisab and one lunar year (Hawl), calculating 2.5%, verifying the 8 Quranic recipients (9:60), and paying with dignity.",
+      "ur": "نصاب اور سال گزرنے (حول) کی جانچ، 2.5 فیصد حساب، قرآن (9:60) کے آٹھ مصارف اور عزت و اخلاص کے ساتھ زکوٰۃ ادا کرنے کا مرحلہ وار طریقہ۔",
+      "romanUr": "Nisab aur ek qamari saal (Hawl) ki jaanch, 2.5% hisab, Quran (9:60) ke 8 masarif aur izzat wa ikhlas ke saath Zakat ada karne ka asaan tariqa."
+    },
+    "estimatedMinutes": 7,
+    "stepCount": 5,
+    "stepTitlesEn": [
+      "Check Eligibility: Nisab Threshold & One Lunar Year (Hawl)",
+      "Calculate 2.5% (1/40th) of Net Zakatable Assets",
+      "Make Intention (Niyyah) Specifically for Zakat",
+      "Distribute to the 8 Quranic Categories of Recipients",
+      "Give With Sincerity, Humility & Respect"
+    ],
+    "stepTitlesUr": [
+      "نصاب اور ایک قمری سال (حول) مکمل ہونے کی جانچ",
+      "کل قابلِ زکوٰۃ مال کا 2.5 فیصد (چالیسواں حصہ) نکالنا",
+      "زکوٰۃ ادا کرنے کی نیت کرنا",
+      "قرآنِ کریم میں بیان کردہ 8 مستحقین کو زکوٰۃ دینا",
+      "اخلاص، عاجزی اور عزتِ نفس کے احترام کے ساتھ دینا"
+    ],
+    "reviewStatus": "internally-checked",
+    "allowPublicPreview": true,
+    "status": "published"
+  },
+  {
+    "id": "qurbani",
+    "slug": "qurbani",
+    "type": "other",
+    "title": {
+      "en": "How to Perform Qurbani (Udhiyah Sacrifice)",
+      "ur": "قربانی کرنے کا مسنون طریقہ",
+      "romanUr": "Qurbani (Udhiyah) Karne Ka Masnoon Tariqa",
+      "ar": "صفة الأضحية"
+    },
+    "summary": {
+      "en": "Step-by-step Prophetic guide to Eid al-Adha sacrifice: eligibility, timing after Eid prayer, kindness & sharpening the blade, Bismillah & Takbir, and sharing the meat.",
+      "ur": "عید الاضحیٰ کی قربانی کا مکمل مسنون طریقہ: وقت، جانور سے نرمی اور چھری تیز کرنا، بسم اللہ و تکبیر، اور گوشت کی تقسیم۔",
+      "romanUr": "Eid-ul-Adha ki Qurbani ka mukammal masnoon tariqa: sahi waqt, janwar ke saath ihsan, Bismillah Wallahu Akbar aur gosht ki taqseem."
+    },
+    "estimatedMinutes": 6,
+    "stepCount": 5,
+    "stepTitlesEn": [
+      "Sincere Intention & Selecting a Healthy Animal",
+      "Wait Until After the Eid al-Adha Prayer",
+      "Sharpen the Knife & Show Kindness (Ihsan) to the Animal",
+      "Say \"Bismillahi Wallahu Akbar\" & Slaughter Swiftly",
+      "Eat From It, Share With Relatives & Give to the Poor"
+    ],
+    "stepTitlesUr": [
+      "خالص نیت اور صحت مند جانور کا انتخاب",
+      "عید الاضحیٰ کی نماز کے بعد قربانی کرنا",
+      "چھری تیز کرنا اور جانور کے ساتھ نرمی برتنا",
+      "بسم اللہ واللہ اکبر پڑھ کر ذبح کرنا",
+      "خود کھانا، رشتہ داروں اور غریبوں میں تقسیم کرنا"
+    ],
+    "reviewStatus": "internally-checked",
+    "allowPublicPreview": true,
+    "status": "published"
+  },
+  {
+    "id": "azaan-response",
+    "slug": "azaan-response",
+    "type": "salah",
+    "title": {
+      "en": "How to Respond When Hearing the Azaan",
+      "ur": "اذان سننے اور جواب دینے کا مسنون طریقہ",
+      "romanUr": "Azaan Sunne aur Jawab Dene Ka Masnoon Tariqa",
+      "ar": "إجابة المؤذن والدعاء بعد الأذان"
+    },
+    "summary": {
+      "en": "Step-by-step Prophetic practice when the Azaan is called: listening respectfully, repeating the words, saying La hawla at Hayya 'alas-Salah, Durood, Azaan Dua, and personal Dua.",
+      "ur": "اذان سن کر خاموشی سے جواب دینے، حی علی الصلاۃ پر لاحول پڑھنے، درودِ ابراہیمی، مسنون دعائے اذان اور اذان و اقامت کے درمیان دعا مانگنے کا طریقہ۔",
+      "romanUr": "Azaan sun kar jawab dene, Hayya 'alas-Salah par La hawla parhne, Durood, Azaan ke baad ki dua aur Azaan-o-Iqamat ke darmiyan dua mangne ka masnoon tariqa."
+    },
+    "estimatedMinutes": 4,
+    "stepCount": 5,
+    "stepTitlesEn": [
+      "Pause Conversation & Repeat the Mu'adhdhin's Words",
+      "Say \"La hawla wa la quwwata illa billah\" at Hayya 'alas-Salah & Hayya 'alal-Falah",
+      "Send Salawat (Durood) Upon the Prophet ﷺ After Azaan Ends",
+      "Recite the Masnoon Dua After Azaan (for Wasilah & Intercession)",
+      "Make Personal Dua Between Azaan & Iqamah"
+    ],
+    "stepTitlesUr": [
+      "گفتگو روک کر مؤذن کے الفاظ دہرانا",
+      "حی علی الصلاۃ اور حی علی الفلاح پر لاحول پڑھنا",
+      "اذان کے بعد نبی ﷺ پر درود بھیجنا",
+      "اذان کے بعد کی مسنون دعا پڑھنا",
+      "اذان اور اقامت کے درمیان دعا مانگنا"
+    ],
+    "reviewStatus": "internally-checked",
+    "allowPublicPreview": true,
+    "status": "published"
+  },
+  {
+    "id": "istikhara",
+    "slug": "istikhara",
+    "type": "salah",
+    "title": {
+      "en": "How to Perform Salat al-Istikhara (Seeking Guidance)",
+      "ur": "نمازِ استخارہ ادا کرنے کا مسنون طریقہ",
+      "romanUr": "Namaz-e-Istikhara Ada Karne Ka Masnoon Tariqa",
+      "ar": "صلاة الاستخارة"
+    },
+    "summary": {
+      "en": "Step-by-step Prophetic guide to Istikhara for important life decisions: 2 Rak'at Nafl Salah, reciting Dua-e-Istikhara, consulting wise people, and trusting Allah—without waiting for dreams.",
+      "ur": "اہم فیصلوں میں اللہ سے خیر طلب کرنے کا مسنون طریقہ: دو رکعت نفل، دعائے استخارہ، مشورہ اور توکل (خواب دیکھنا ضروری نہیں)۔",
+      "romanUr": "Aham faislon mein Allah se khair mangne ka masnoon tariqa: 2 rak'at nafl, Dua-e-Istikhara, mashwarah aur tawakkul (khwab dekhna zaroori nahi)."
+    },
+    "estimatedMinutes": 5,
+    "stepCount": 4,
+    "stepTitlesEn": [
+      "Make Wudu & Keep Your Matter Clearly in Mind",
+      "Offer 2 Rak'at Voluntary (Nafl) Salah",
+      "Recite Dua-e-Istikhara After Salam & Mention Your Need",
+      "Consult Wise People (Mashwarah) & Trust Allah—No Dream Required"
+    ],
+    "stepTitlesUr": [
+      "وضو کرنا اور اپنا معاملہ ذہن میں رکھنا",
+      "دو رکعت نفل نماز پڑھنا",
+      "سلام کے بعد دعائے استخارہ پڑھنا",
+      "مشورہ کرنا اور توکل رکھنا (خواب ضروری نہیں)"
+    ],
+    "reviewStatus": "internally-checked",
+    "allowPublicPreview": true,
+    "status": "published"
+  },
+  {
+    "id": "aqiqah",
+    "slug": "aqiqah",
+    "type": "family-life",
+    "title": {
+      "en": "Aqiqah & Sunnah Practices for a Newborn",
+      "ur": "نومولود بچے کے مسنون آداب اور عقیقہ کا طریقہ",
+      "romanUr": "Naye Bachche Ke Masnoon Aadaab aur Aqiqah Ka Tariqa",
+      "ar": "أحكام المولود والعقيقة"
+    },
+    "summary": {
+      "en": "Authentic Prophetic Sunnahs upon the birth of a child: Tahneek with a date, giving a good name, shaving the head on the 7th day, and offering the Aqiqah sacrifice.",
+      "ur": "بچے کی پیدائش پر تحنیک، اچھا نام رکھنا، ساتویں دن سر منڈوانا اور عقیقہ کرنے کا صحیح بخاری و سنن کی روشنی میں مسنون طریقہ۔",
+      "romanUr": "Bachche ki paidaish par Tahneek, achha naam rakhna, saatwein din sar mundwana aur Aqiqah karne ka Sahih Ahadees ki roshni mein masnoon tariqa."
+    },
+    "estimatedMinutes": 5,
+    "stepCount": 4,
+    "stepTitlesEn": [
+      "Perform Tahneek (Rubbing a Softened Date on the Palate) & Make Dua",
+      "Choose a Good, Meaningful Name",
+      "Offer Aqiqah Sacrifice on the 7th Day",
+      "Shave the Newborn's Head & Give Silver Weight in Charity"
+    ],
+    "stepTitlesUr": [
+      "کھجور سے تحنیک کرنا اور برکت کی دعا دینا",
+      "اچھا اور با معنی نام رکھنا",
+      "ساتویں دن عقیقہ کی قربانی کرنا",
+      "بچے کا سر منڈوانا اور بالوں کے وزن کے برابر چاندی صدقہ کرنا"
+    ],
+    "reviewStatus": "internally-checked",
+    "allowPublicPreview": true,
+    "status": "published"
+  },
+  {
+    "id": "eid-salah",
+    "slug": "eid-salah",
+    "type": "salah",
+    "title": {
+      "en": "How to Perform Eid Salah (Eid-ul-Fitr & Eid-ul-Adha)",
+      "ur": "عید الفطر اور عید الاضحیٰ کی نماز کا مسنون طریقہ",
+      "romanUr": "Eid-ul-Fitr aur Eid-ul-Adha Ki Namaz Ka Masnoon Tariqa",
+      "ar": "صفة صلاة العيدين"
+    },
+    "summary": {
+      "en": "Step-by-step Prophetic guide to Eid day: Ghusl & best clothes, eating odd dates before Eid-ul-Fitr, Takbeerat, 2 Rak'at Eid prayer without Adhan/Iqamah, Khutbah, and returning by a different route.",
+      "ur": "عید کے دن غسل اور عمدہ لباس، عید الفطر پر طاق کھجوریں کھانا، تکبیرات، بغیر اذان و اقامت دو رکعت نمازِ عید، خطبہ اور واپسی پر راستہ بدلنے کا مسنون طریقہ۔",
+      "romanUr": "Eid ke din ghusl aur achha libas, Eid-ul-Fitr par taaq khajoorein khana, Takbeerat, baghair Azaan/Iqamat 2 rak'at namaz-e-Eid, Khutbah aur wapsi par rasta badalne ka masnoon tariqa."
+    },
+    "estimatedMinutes": 6,
+    "stepCount": 5,
+    "stepTitlesEn": [
+      "Perform Ghusl & Wear Your Best Clean Clothes",
+      "Eat Odd Number of Dates Before Eid-ul-Fitr (After Prayer on Eid-ul-Adha)",
+      "Recite Takbeer on the Way to the Eidgah",
+      "Pray 2 Rak'at Eid Salah (No Adhan or Iqamah) & Listen to Khutbah",
+      "Return Home by a Different Route"
+    ],
+    "stepTitlesUr": [
+      "غسل کرنا اور عمدہ صاف لباس پہننا",
+      "عید الفطر پر نماز سے پہلے کھجوریں کھانا (عید الاضحیٰ پر نماز کے بعد)",
+      "عیدگاہ جاتے ہوئے تکبیرات پڑھنا",
+      "بغیر اذان و اقامت دو رکعت نمازِ عید پڑھنا اور خطبہ سننا",
+      "واپسی پر دوسرا راستہ اختیار کرنا"
+    ],
+    "reviewStatus": "internally-checked",
+    "allowPublicPreview": true,
+    "status": "published"
   }
 ]

@@ -75,10 +75,29 @@
         "romanUr": "Nikah ek mazboot ahad (Mithaqan Ghaliza) hai jiski buniyad sukoon, mohabbat aur rehmat par hai. Dulha aur dulhan dono ki azadana razamandi lazim hai."
       },
       "status": "pillar",
+      "relatedLinks": [
+        {
+          "type": "topic",
+          "slug": "choosing-righteous-partner-nikah",
+          "titleEn": "Choosing a Righteous Partner",
+          "titleUr": "نیک شریکِ حیات کا انتخاب",
+          "titleRomanUr": "Naik Shareek-e-Hayat Ka Intikhab"
+        },
+        {
+          "type": "topic",
+          "slug": "nikah-sakoon-mawaddah-rahmah",
+          "titleEn": "Nikah: Sakoon, Mawaddah & Rahmah",
+          "titleUr": "نکاح: سکون، محبت اور رحمت",
+          "titleRomanUr": "Nikah: Sakoon, Mawaddah aur Rahmat"
+        }
+      ],
       "references": [
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 5136 },
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 5136
+          },
           "whyCited": {
             "en": "Establishes that neither a previously married woman nor a virgin may be married without her consent.",
             "ur": "عورت کی اجازت اور رضامندی کے بغیر نکاح نہ کرنے کا واضح نبوی حکم۔"
@@ -86,7 +105,10 @@
         },
         {
           "type": "quran",
-          "quranRef": { "surah": 30, "ayahStart": 21 },
+          "quranRef": {
+            "surah": 30,
+            "ayahStart": 21
+          },
           "whyCited": {
             "en": "Describes tranquility, affection, and mercy as signs in marriage.",
             "ur": "ازدواجی زندگی میں سکون، محبت اور رحمت کو اللہ کی نشانی قرار دیا گیا۔"
@@ -94,7 +116,10 @@
         },
         {
           "type": "quran",
-          "quranRef": { "surah": 4, "ayahStart": 21 },
+          "quranRef": {
+            "surah": 4,
+            "ayahStart": 21
+          },
           "whyCited": {
             "en": "Calls the marriage bond a solemn covenant (mithaqan ghaliza).",
             "ur": "نکاح کو ایک مضبوط عہد قرار دیا گیا۔"
@@ -120,7 +145,10 @@
       "references": [
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Jami at-Tirmidhi", "number": 1101 },
+          "hadithRef": {
+            "collection": "Jami at-Tirmidhi",
+            "number": 1101
+          },
           "whyCited": {
             "en": "Narrates: 'There is no marriage without a guardian (Wali).'",
             "ur": "ولی کی اجازت کے بغیر نکاح نہ ہونے کی معروف حدیث۔"
@@ -135,7 +163,9 @@
             "ur": "ولی کی اجازت اور شمولیت نکاح کے صحیح ہونے کی بنیادی شرط ہے۔",
             "romanUr": "Wali ki ijazat aur shamuliyat Nikah ke sahih hone ki buniyadi shart hai."
           },
-          "source": { "work": "Al-Majmu' (an-Nawawi)" }
+          "source": {
+            "work": "Al-Majmu' (an-Nawawi)"
+          }
         },
         {
           "school": "hanafi",
@@ -144,7 +174,9 @@
             "ur": "عاقل بالغ عورت کا نکاح اپنی رضامندی سے منعقد ہو جاتا ہے، تاہم ولی کی شمولیت مستحب اور بہتر ہے۔",
             "romanUr": "Aaqil baligh aurat ka Nikah apni razamandi se ho jata hai, taham Wali ki shamuliyat mustahab aur behtar hai."
           },
-          "source": { "work": "Al-Hidayah (al-Marghinani)" }
+          "source": {
+            "work": "Al-Hidayah (al-Marghinani)"
+          }
         }
       ]
     },
@@ -166,7 +198,10 @@
       "references": [
         {
           "type": "quran",
-          "quranRef": { "surah": 4, "ayahStart": 24 },
+          "quranRef": {
+            "surah": 4,
+            "ayahStart": 24
+          },
           "whyCited": {
             "en": "Establishes lawful marriage in uprightness rather than secret immorality.",
             "ur": "علانیہ اور پاکیزہ نکاح کا قرآنی حکم۔"
@@ -181,7 +216,9 @@
             "ur": "دو عاقل بالغ مسلمان مرد (یا ایک مرد اور دو عورتیں) ایجاب و قبول کے گواہ ہوں۔",
             "romanUr": "2 aaqil baligh Musalman mard (ya 1 mard aur 2 aurtein) Ijab-o-Qubool ke gawah hon."
           },
-          "source": { "work": "Al-Hidayah (al-Marghinani)" }
+          "source": {
+            "work": "Al-Hidayah (al-Marghinani)"
+          }
         },
         {
           "school": "maliki",
@@ -190,7 +227,9 @@
             "ur": "نکاح کا اعلان شرطِ اساسی ہے اور رخصتی سے پہلے گواہی ضروری ہے۔",
             "romanUr": "Nikah ka elan shart-e-asasi hai aur rukhsati se pehle gawahi zaroori hai."
           },
-          "source": { "work": "Bidayat al-Mujtahid (Ibn Rushd)" }
+          "source": {
+            "work": "Bidayat al-Mujtahid (Ibn Rushd)"
+          }
         }
       ]
     },
@@ -212,7 +251,10 @@
       "references": [
         {
           "type": "quran",
-          "quranRef": { "surah": 4, "ayahStart": 4 },
+          "quranRef": {
+            "surah": 4,
+            "ayahStart": 4
+          },
           "whyCited": {
             "en": "Commands giving women their bridal gifts (saduqat) graciously as an obligation.",
             "ur": "عورتوں کو ان کا مہر خوش دلی سے بطورِ فرض دینے کا قرآنی حکم۔"
@@ -238,7 +280,10 @@
       "references": [
         {
           "type": "quran",
-          "quranRef": { "surah": 4, "ayahStart": 21 },
+          "quranRef": {
+            "surah": 4,
+            "ayahStart": 21
+          },
           "whyCited": {
             "en": "Affirms the solemn verbal covenant establishing marriage.",
             "ur": "نکاح کے مضبوط عہد و پیمان کا بیان۔"
@@ -261,10 +306,22 @@
         "romanUr": "Nikah ke baad istitaat ke mutabiq sadgi se Walimah karna Sunnat hai. Apne mulk ke qanoon ke mutabiq sarkari registration zaroor karwayein."
       },
       "status": "sunnah",
+      "relatedLinks": [
+        {
+          "type": "topic",
+          "slug": "mutual-rights-respect-spouses",
+          "titleEn": "Mutual Rights & Respect of Spouses",
+          "titleUr": "میاں بیوی کے باہمی حقوق و احترام",
+          "titleRomanUr": "Miyan Biwi Ke Bahami Huqooq"
+        }
+      ],
       "references": [
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 5167 },
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 5167
+          },
           "whyCited": {
             "en": "The Prophet ﷺ instructed: 'Host a Walimah even if with a single sheep.'",
             "ur": "نبی کریم ﷺ کا ارشاد: ولیمہ کرو خواہ ایک بکری ہی سے ہو۔"
@@ -272,7 +329,10 @@
         },
         {
           "type": "quran",
-          "quranRef": { "surah": 4, "ayahStart": 19 },
+          "quranRef": {
+            "surah": 4,
+            "ayahStart": 19
+          },
           "whyCited": {
             "en": "Commands living with spouses in kindness and fairness.",
             "ur": "بیویوں کے ساتھ بھلائی اور حسنِ سلوک سے رہنے کا حکم۔"
@@ -300,7 +360,9 @@
       "romanUr": "Bahami razamandi -> Wali -> 2 gawah -> Mahr -> Ijab & Qubool -> Walimah aur sarkari registration."
     }
   ],
-  "relatedGuideSlugs": ["salah"],
+  "relatedGuideSlugs": [
+    "salah"
+  ],
   "reviewStatus": "internally-checked",
   "allowPublicPreview": true,
   "status": "published",

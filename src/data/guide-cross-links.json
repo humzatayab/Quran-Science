@@ -1,0 +1,794 @@
+{
+  "bySurah": {
+    "1": [
+      {
+        "slug": "salah",
+        "titleEn": "How to Perform Salah (Daily Prayer)",
+        "titleUr": "نماز ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz (Salah) Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 4
+      }
+    ],
+    "2": [
+      {
+        "slug": "wudu",
+        "titleEn": "How to Perform Wudu (Ablution)",
+        "titleUr": "وضو کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Wudu Karne Ka Masnoon Tariqa",
+        "stepOrder": 8
+      },
+      {
+        "slug": "salah",
+        "titleEn": "How to Perform Salah (Daily Prayer)",
+        "titleUr": "نماز ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz (Salah) Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 1
+      },
+      {
+        "slug": "salat-al-janazah",
+        "titleEn": "How to Perform Salat al-Janazah (Funeral Prayer)",
+        "titleUr": "نمازِ جنازہ ادا کرنے کا طریقہ",
+        "titleRomanUr": "Namaz-e-Janazah Ada Karne Ka Tariqa",
+        "stepOrder": 7
+      },
+      {
+        "slug": "fasting-ramadan",
+        "titleEn": "How to Observe Fasting (Sawm) & Iftar",
+        "titleUr": "روزہ رکھنے اور افطار کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Roza Rakhne aur Iftar Karne Ka Masnoon Tariqa",
+        "stepOrder": 1
+      },
+      {
+        "slug": "umrah",
+        "titleEn": "How to Perform Umrah (Minor Pilgrimage)",
+        "titleUr": "عمرہ ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Umrah Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 1
+      },
+      {
+        "slug": "zakat",
+        "titleEn": "How to Calculate & Pay Zakat",
+        "titleUr": "زکوٰۃ حساب کرنے اور ادا کرنے کا طریقہ",
+        "titleRomanUr": "Zakat Hisab Karne aur Ada Karne Ka Tariqa",
+        "stepOrder": 3
+      },
+      {
+        "slug": "eid-salah",
+        "titleEn": "How to Perform Eid Salah (Eid-ul-Fitr & Eid-ul-Adha)",
+        "titleUr": "عید الفطر اور عید الاضحیٰ کی نماز کا مسنون طریقہ",
+        "titleRomanUr": "Eid-ul-Fitr aur Eid-ul-Adha Ki Namaz Ka Masnoon Tariqa",
+        "stepOrder": 1
+      }
+    ],
+    "3": [
+      {
+        "slug": "salat-al-janazah",
+        "titleEn": "How to Perform Salat al-Janazah (Funeral Prayer)",
+        "titleUr": "نمازِ جنازہ ادا کرنے کا طریقہ",
+        "titleRomanUr": "Namaz-e-Janazah Ada Karne Ka Tariqa",
+        "stepOrder": 1
+      },
+      {
+        "slug": "istikhara",
+        "titleEn": "How to Perform Salat al-Istikhara (Seeking Guidance)",
+        "titleUr": "نمازِ استخارہ ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz-e-Istikhara Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 4
+      }
+    ],
+    "4": [
+      {
+        "slug": "nikah",
+        "titleEn": "How Nikah (Islamic Marriage Contract) Is Conducted",
+        "titleUr": "نکاح کا شرعی طریقہ اور بنیادی شرائط",
+        "titleRomanUr": "Nikah Ka Sharai Tariqa aur Buniyadi Sharait",
+        "stepOrder": 1
+      }
+    ],
+    "5": [
+      {
+        "slug": "wudu",
+        "titleEn": "How to Perform Wudu (Ablution)",
+        "titleUr": "وضو کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Wudu Karne Ka Masnoon Tariqa",
+        "stepOrder": 1
+      },
+      {
+        "slug": "ghusl",
+        "titleEn": "How to Perform Ghusl (Ritual Bath)",
+        "titleUr": "غسل کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Ghusl Karne Ka Masnoon Tariqa",
+        "stepOrder": 6
+      },
+      {
+        "slug": "tayammum",
+        "titleEn": "How to Perform Tayammum (Dry Ablution)",
+        "titleUr": "تیمم کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Tayammum Karne Ka Masnoon Tariqa",
+        "stepOrder": 1
+      }
+    ],
+    "9": [
+      {
+        "slug": "zakat",
+        "titleEn": "How to Calculate & Pay Zakat",
+        "titleUr": "زکوٰۃ حساب کرنے اور ادا کرنے کا طریقہ",
+        "titleRomanUr": "Zakat Hisab Karne aur Ada Karne Ka Tariqa",
+        "stepOrder": 4
+      }
+    ],
+    "22": [
+      {
+        "slug": "qurbani",
+        "titleEn": "How to Perform Qurbani (Udhiyah Sacrifice)",
+        "titleUr": "قربانی کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Qurbani (Udhiyah) Karne Ka Masnoon Tariqa",
+        "stepOrder": 1
+      }
+    ],
+    "30": [
+      {
+        "slug": "nikah",
+        "titleEn": "How Nikah (Islamic Marriage Contract) Is Conducted",
+        "titleUr": "نکاح کا شرعی طریقہ اور بنیادی شرائط",
+        "titleRomanUr": "Nikah Ka Sharai Tariqa aur Buniyadi Sharait",
+        "stepOrder": 1
+      }
+    ],
+    "33": [
+      {
+        "slug": "salah",
+        "titleEn": "How to Perform Salah (Daily Prayer)",
+        "titleUr": "نماز ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz (Salah) Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 9
+      },
+      {
+        "slug": "salat-al-janazah",
+        "titleEn": "How to Perform Salat al-Janazah (Funeral Prayer)",
+        "titleUr": "نمازِ جنازہ ادا کرنے کا طریقہ",
+        "titleRomanUr": "Namaz-e-Janazah Ada Karne Ka Tariqa",
+        "stepOrder": 4
+      }
+    ],
+    "59": [
+      {
+        "slug": "salat-al-janazah",
+        "titleEn": "How to Perform Salat al-Janazah (Funeral Prayer)",
+        "titleUr": "نمازِ جنازہ ادا کرنے کا طریقہ",
+        "titleRomanUr": "Namaz-e-Janazah Ada Karne Ka Tariqa",
+        "stepOrder": 5
+      }
+    ],
+    "73": [
+      {
+        "slug": "salah",
+        "titleEn": "How to Perform Salah (Daily Prayer)",
+        "titleUr": "نماز ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz (Salah) Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 4
+      }
+    ],
+    "108": [
+      {
+        "slug": "qurbani",
+        "titleEn": "How to Perform Qurbani (Udhiyah Sacrifice)",
+        "titleUr": "قربانی کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Qurbani (Udhiyah) Karne Ka Masnoon Tariqa",
+        "stepOrder": 1
+      }
+    ]
+  },
+  "byAyah": {
+    "5:6": [
+      {
+        "slug": "wudu",
+        "titleEn": "How to Perform Wudu (Ablution)",
+        "titleUr": "وضو کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Wudu Karne Ka Masnoon Tariqa",
+        "stepOrder": 1
+      },
+      {
+        "slug": "ghusl",
+        "titleEn": "How to Perform Ghusl (Ritual Bath)",
+        "titleUr": "غسل کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Ghusl Karne Ka Masnoon Tariqa",
+        "stepOrder": 6
+      },
+      {
+        "slug": "tayammum",
+        "titleEn": "How to Perform Tayammum (Dry Ablution)",
+        "titleUr": "تیمم کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Tayammum Karne Ka Masnoon Tariqa",
+        "stepOrder": 1
+      }
+    ],
+    "2:222": [
+      {
+        "slug": "wudu",
+        "titleEn": "How to Perform Wudu (Ablution)",
+        "titleUr": "وضو کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Wudu Karne Ka Masnoon Tariqa",
+        "stepOrder": 8
+      }
+    ],
+    "2:144": [
+      {
+        "slug": "salah",
+        "titleEn": "How to Perform Salah (Daily Prayer)",
+        "titleUr": "نماز ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz (Salah) Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 1
+      }
+    ],
+    "73:20": [
+      {
+        "slug": "salah",
+        "titleEn": "How to Perform Salah (Daily Prayer)",
+        "titleUr": "نماز ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz (Salah) Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 4
+      }
+    ],
+    "1:1": [
+      {
+        "slug": "salah",
+        "titleEn": "How to Perform Salah (Daily Prayer)",
+        "titleUr": "نماز ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz (Salah) Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 4
+      }
+    ],
+    "1:2": [
+      {
+        "slug": "salah",
+        "titleEn": "How to Perform Salah (Daily Prayer)",
+        "titleUr": "نماز ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz (Salah) Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 4
+      }
+    ],
+    "1:3": [
+      {
+        "slug": "salah",
+        "titleEn": "How to Perform Salah (Daily Prayer)",
+        "titleUr": "نماز ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz (Salah) Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 4
+      }
+    ],
+    "1:4": [
+      {
+        "slug": "salah",
+        "titleEn": "How to Perform Salah (Daily Prayer)",
+        "titleUr": "نماز ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz (Salah) Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 4
+      }
+    ],
+    "1:5": [
+      {
+        "slug": "salah",
+        "titleEn": "How to Perform Salah (Daily Prayer)",
+        "titleUr": "نماز ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz (Salah) Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 4
+      }
+    ],
+    "1:6": [
+      {
+        "slug": "salah",
+        "titleEn": "How to Perform Salah (Daily Prayer)",
+        "titleUr": "نماز ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz (Salah) Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 4
+      }
+    ],
+    "1:7": [
+      {
+        "slug": "salah",
+        "titleEn": "How to Perform Salah (Daily Prayer)",
+        "titleUr": "نماز ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz (Salah) Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 4
+      }
+    ],
+    "33:56": [
+      {
+        "slug": "salah",
+        "titleEn": "How to Perform Salah (Daily Prayer)",
+        "titleUr": "نماز ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz (Salah) Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 9
+      },
+      {
+        "slug": "salat-al-janazah",
+        "titleEn": "How to Perform Salat al-Janazah (Funeral Prayer)",
+        "titleUr": "نمازِ جنازہ ادا کرنے کا طریقہ",
+        "titleRomanUr": "Namaz-e-Janazah Ada Karne Ka Tariqa",
+        "stepOrder": 4
+      }
+    ],
+    "2:286": [
+      {
+        "slug": "salah",
+        "titleEn": "How to Perform Salah (Daily Prayer)",
+        "titleUr": "نماز ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz (Salah) Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 10
+      }
+    ],
+    "3:185": [
+      {
+        "slug": "salat-al-janazah",
+        "titleEn": "How to Perform Salat al-Janazah (Funeral Prayer)",
+        "titleUr": "نمازِ جنازہ ادا کرنے کا طریقہ",
+        "titleRomanUr": "Namaz-e-Janazah Ada Karne Ka Tariqa",
+        "stepOrder": 1
+      }
+    ],
+    "59:10": [
+      {
+        "slug": "salat-al-janazah",
+        "titleEn": "How to Perform Salat al-Janazah (Funeral Prayer)",
+        "titleUr": "نمازِ جنازہ ادا کرنے کا طریقہ",
+        "titleRomanUr": "Namaz-e-Janazah Ada Karne Ka Tariqa",
+        "stepOrder": 5
+      }
+    ],
+    "2:156": [
+      {
+        "slug": "salat-al-janazah",
+        "titleEn": "How to Perform Salat al-Janazah (Funeral Prayer)",
+        "titleUr": "نمازِ جنازہ ادا کرنے کا طریقہ",
+        "titleRomanUr": "Namaz-e-Janazah Ada Karne Ka Tariqa",
+        "stepOrder": 7
+      }
+    ],
+    "30:21": [
+      {
+        "slug": "nikah",
+        "titleEn": "How Nikah (Islamic Marriage Contract) Is Conducted",
+        "titleUr": "نکاح کا شرعی طریقہ اور بنیادی شرائط",
+        "titleRomanUr": "Nikah Ka Sharai Tariqa aur Buniyadi Sharait",
+        "stepOrder": 1
+      }
+    ],
+    "4:21": [
+      {
+        "slug": "nikah",
+        "titleEn": "How Nikah (Islamic Marriage Contract) Is Conducted",
+        "titleUr": "نکاح کا شرعی طریقہ اور بنیادی شرائط",
+        "titleRomanUr": "Nikah Ka Sharai Tariqa aur Buniyadi Sharait",
+        "stepOrder": 1
+      }
+    ],
+    "4:24": [
+      {
+        "slug": "nikah",
+        "titleEn": "How Nikah (Islamic Marriage Contract) Is Conducted",
+        "titleUr": "نکاح کا شرعی طریقہ اور بنیادی شرائط",
+        "titleRomanUr": "Nikah Ka Sharai Tariqa aur Buniyadi Sharait",
+        "stepOrder": 3
+      }
+    ],
+    "4:4": [
+      {
+        "slug": "nikah",
+        "titleEn": "How Nikah (Islamic Marriage Contract) Is Conducted",
+        "titleUr": "نکاح کا شرعی طریقہ اور بنیادی شرائط",
+        "titleRomanUr": "Nikah Ka Sharai Tariqa aur Buniyadi Sharait",
+        "stepOrder": 4
+      }
+    ],
+    "4:19": [
+      {
+        "slug": "nikah",
+        "titleEn": "How Nikah (Islamic Marriage Contract) Is Conducted",
+        "titleUr": "نکاح کا شرعی طریقہ اور بنیادی شرائط",
+        "titleRomanUr": "Nikah Ka Sharai Tariqa aur Buniyadi Sharait",
+        "stepOrder": 6
+      }
+    ],
+    "2:187": [
+      {
+        "slug": "fasting-ramadan",
+        "titleEn": "How to Observe Fasting (Sawm) & Iftar",
+        "titleUr": "روزہ رکھنے اور افطار کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Roza Rakhne aur Iftar Karne Ka Masnoon Tariqa",
+        "stepOrder": 1
+      }
+    ],
+    "2:183": [
+      {
+        "slug": "fasting-ramadan",
+        "titleEn": "How to Observe Fasting (Sawm) & Iftar",
+        "titleUr": "روزہ رکھنے اور افطار کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Roza Rakhne aur Iftar Karne Ka Masnoon Tariqa",
+        "stepOrder": 2
+      }
+    ],
+    "2:185": [
+      {
+        "slug": "fasting-ramadan",
+        "titleEn": "How to Observe Fasting (Sawm) & Iftar",
+        "titleUr": "روزہ رکھنے اور افطار کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Roza Rakhne aur Iftar Karne Ka Masnoon Tariqa",
+        "stepOrder": 6
+      },
+      {
+        "slug": "eid-salah",
+        "titleEn": "How to Perform Eid Salah (Eid-ul-Fitr & Eid-ul-Adha)",
+        "titleUr": "عید الفطر اور عید الاضحیٰ کی نماز کا مسنون طریقہ",
+        "titleRomanUr": "Eid-ul-Fitr aur Eid-ul-Adha Ki Namaz Ka Masnoon Tariqa",
+        "stepOrder": 1
+      }
+    ],
+    "2:196": [
+      {
+        "slug": "umrah",
+        "titleEn": "How to Perform Umrah (Minor Pilgrimage)",
+        "titleUr": "عمرہ ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Umrah Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 1
+      }
+    ],
+    "2:125": [
+      {
+        "slug": "umrah",
+        "titleEn": "How to Perform Umrah (Minor Pilgrimage)",
+        "titleUr": "عمرہ ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Umrah Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 4
+      }
+    ],
+    "2:158": [
+      {
+        "slug": "umrah",
+        "titleEn": "How to Perform Umrah (Minor Pilgrimage)",
+        "titleUr": "عمرہ ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Umrah Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 5
+      }
+    ],
+    "2:43": [
+      {
+        "slug": "zakat",
+        "titleEn": "How to Calculate & Pay Zakat",
+        "titleUr": "زکوٰۃ حساب کرنے اور ادا کرنے کا طریقہ",
+        "titleRomanUr": "Zakat Hisab Karne aur Ada Karne Ka Tariqa",
+        "stepOrder": 3
+      }
+    ],
+    "9:60": [
+      {
+        "slug": "zakat",
+        "titleEn": "How to Calculate & Pay Zakat",
+        "titleUr": "زکوٰۃ حساب کرنے اور ادا کرنے کا طریقہ",
+        "titleRomanUr": "Zakat Hisab Karne aur Ada Karne Ka Tariqa",
+        "stepOrder": 4
+      }
+    ],
+    "2:264": [
+      {
+        "slug": "zakat",
+        "titleEn": "How to Calculate & Pay Zakat",
+        "titleUr": "زکوٰۃ حساب کرنے اور ادا کرنے کا طریقہ",
+        "titleRomanUr": "Zakat Hisab Karne aur Ada Karne Ka Tariqa",
+        "stepOrder": 5
+      }
+    ],
+    "9:103": [
+      {
+        "slug": "zakat",
+        "titleEn": "How to Calculate & Pay Zakat",
+        "titleUr": "زکوٰۃ حساب کرنے اور ادا کرنے کا طریقہ",
+        "titleRomanUr": "Zakat Hisab Karne aur Ada Karne Ka Tariqa",
+        "stepOrder": 5
+      }
+    ],
+    "22:37": [
+      {
+        "slug": "qurbani",
+        "titleEn": "How to Perform Qurbani (Udhiyah Sacrifice)",
+        "titleUr": "قربانی کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Qurbani (Udhiyah) Karne Ka Masnoon Tariqa",
+        "stepOrder": 1
+      }
+    ],
+    "108:2": [
+      {
+        "slug": "qurbani",
+        "titleEn": "How to Perform Qurbani (Udhiyah Sacrifice)",
+        "titleUr": "قربانی کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Qurbani (Udhiyah) Karne Ka Masnoon Tariqa",
+        "stepOrder": 1
+      }
+    ],
+    "22:34": [
+      {
+        "slug": "qurbani",
+        "titleEn": "How to Perform Qurbani (Udhiyah Sacrifice)",
+        "titleUr": "قربانی کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Qurbani (Udhiyah) Karne Ka Masnoon Tariqa",
+        "stepOrder": 4
+      }
+    ],
+    "3:159": [
+      {
+        "slug": "istikhara",
+        "titleEn": "How to Perform Salat al-Istikhara (Seeking Guidance)",
+        "titleUr": "نمازِ استخارہ ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz-e-Istikhara Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 4
+      }
+    ]
+  },
+  "byIkhtilaf": {
+    "jurabon-par-masah": [
+      {
+        "slug": "wudu",
+        "titleEn": "How to Perform Wudu (Ablution)",
+        "titleUr": "وضو کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Wudu Karne Ka Masnoon Tariqa",
+        "stepOrder": 6
+      }
+    ],
+    "rafa-ul-yadain": [
+      {
+        "slug": "salah",
+        "titleEn": "How to Perform Salah (Daily Prayer)",
+        "titleUr": "نماز ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz (Salah) Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 2
+      }
+    ],
+    "hath-bandhna-qiyam": [
+      {
+        "slug": "salah",
+        "titleEn": "How to Perform Salah (Daily Prayer)",
+        "titleUr": "نماز ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz (Salah) Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 3
+      }
+    ],
+    "qiraat-khalaf-al-imam": [
+      {
+        "slug": "salah",
+        "titleEn": "How to Perform Salah (Daily Prayer)",
+        "titleUr": "نماز ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz (Salah) Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 4
+      }
+    ],
+    "ameen-bil-jahr": [
+      {
+        "slug": "salah",
+        "titleEn": "How to Perform Salah (Daily Prayer)",
+        "titleUr": "نماز ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz (Salah) Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 4
+      }
+    ],
+    "bismillah-jahri-ya-sirri": [
+      {
+        "slug": "salah",
+        "titleEn": "How to Perform Salah (Daily Prayer)",
+        "titleUr": "نماز ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz (Salah) Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 4
+      }
+    ],
+    "masbooq-ruku-rakah": [
+      {
+        "slug": "salah",
+        "titleEn": "How to Perform Salah (Daily Prayer)",
+        "titleUr": "نماز ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz (Salah) Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 5
+      }
+    ],
+    "witr-ka-tareeqa": [
+      {
+        "slug": "salah",
+        "titleEn": "How to Perform Salah (Daily Prayer)",
+        "titleUr": "نماز ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz (Salah) Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 11
+      }
+    ],
+    "farz-namaz-ijtimai-dua": [
+      {
+        "slug": "salah",
+        "titleEn": "How to Perform Salah (Daily Prayer)",
+        "titleUr": "نماز ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz (Salah) Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 11
+      }
+    ],
+    "qabron-par-dua-waseela": [
+      {
+        "slug": "salat-al-janazah",
+        "titleEn": "How to Perform Salat al-Janazah (Funeral Prayer)",
+        "titleUr": "نمازِ جنازہ ادا کرنے کا طریقہ",
+        "titleRomanUr": "Namaz-e-Janazah Ada Karne Ka Tariqa",
+        "stepOrder": 7
+      }
+    ],
+    "taraweeh-8-ya-20": [
+      {
+        "slug": "fasting-ramadan",
+        "titleEn": "How to Observe Fasting (Sawm) & Iftar",
+        "titleUr": "روزہ رکھنے اور افطار کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Roza Rakhne aur Iftar Karne Ka Masnoon Tariqa",
+        "stepOrder": 6
+      }
+    ]
+  },
+  "byTopic": {
+    "choosing-righteous-partner-nikah": [
+      {
+        "slug": "nikah",
+        "titleEn": "How Nikah (Islamic Marriage Contract) Is Conducted",
+        "titleUr": "نکاح کا شرعی طریقہ اور بنیادی شرائط",
+        "titleRomanUr": "Nikah Ka Sharai Tariqa aur Buniyadi Sharait",
+        "stepOrder": 1
+      }
+    ],
+    "nikah-sakoon-mawaddah-rahmah": [
+      {
+        "slug": "nikah",
+        "titleEn": "How Nikah (Islamic Marriage Contract) Is Conducted",
+        "titleUr": "نکاح کا شرعی طریقہ اور بنیادی شرائط",
+        "titleRomanUr": "Nikah Ka Sharai Tariqa aur Buniyadi Sharait",
+        "stepOrder": 1
+      }
+    ],
+    "mutual-rights-respect-spouses": [
+      {
+        "slug": "nikah",
+        "titleEn": "How Nikah (Islamic Marriage Contract) Is Conducted",
+        "titleUr": "نکاح کا شرعی طریقہ اور بنیادی شرائط",
+        "titleRomanUr": "Nikah Ka Sharai Tariqa aur Buniyadi Sharait",
+        "stepOrder": 6
+      }
+    ],
+    "power-of-niyyah-sincere-intention": [
+      {
+        "slug": "ghusl",
+        "titleEn": "How to Perform Ghusl (Ritual Bath)",
+        "titleUr": "غسل کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Ghusl Karne Ka Masnoon Tariqa",
+        "stepOrder": 1
+      }
+    ],
+    "guarding-tongue-avoiding-backbiting": [
+      {
+        "slug": "fasting-ramadan",
+        "titleEn": "How to Observe Fasting (Sawm) & Iftar",
+        "titleUr": "روزہ رکھنے اور افطار کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Roza Rakhne aur Iftar Karne Ka Masnoon Tariqa",
+        "stepOrder": 3
+      }
+    ],
+    "lunar-calendar-twelve-months": [
+      {
+        "slug": "zakat",
+        "titleEn": "How to Calculate & Pay Zakat",
+        "titleUr": "زکوٰۃ حساب کرنے اور ادا کرنے کا طریقہ",
+        "titleRomanUr": "Zakat Hisab Karne aur Ada Karne Ka Tariqa",
+        "stepOrder": 1
+      }
+    ],
+    "helping-others-sadaqah-jariyah": [
+      {
+        "slug": "zakat",
+        "titleEn": "How to Calculate & Pay Zakat",
+        "titleUr": "زکوٰۃ حساب کرنے اور ادا کرنے کا طریقہ",
+        "titleRomanUr": "Zakat Hisab Karne aur Ada Karne Ka Tariqa",
+        "stepOrder": 4
+      }
+    ],
+    "raising-children-prophetic-tarbiyat": [
+      {
+        "slug": "aqiqah",
+        "titleEn": "Aqiqah & Sunnah Practices for a Newborn",
+        "titleUr": "نومولود بچے کے مسنون آداب اور عقیقہ کا طریقہ",
+        "titleRomanUr": "Naye Bachche Ke Masnoon Aadaab aur Aqiqah Ka Tariqa",
+        "stepOrder": 4
+      }
+    ]
+  },
+  "byDua": {
+    "dua-wudu-start": [
+      {
+        "slug": "wudu",
+        "titleEn": "How to Perform Wudu (Ablution)",
+        "titleUr": "وضو کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Wudu Karne Ka Masnoon Tariqa",
+        "stepOrder": 1
+      }
+    ],
+    "dua-after-wudu": [
+      {
+        "slug": "wudu",
+        "titleEn": "How to Perform Wudu (Ablution)",
+        "titleUr": "وضو کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Wudu Karne Ka Masnoon Tariqa",
+        "stepOrder": 8
+      }
+    ],
+    "dua-tashahhud-abu-bakr": [
+      {
+        "slug": "salah",
+        "titleEn": "How to Perform Salah (Daily Prayer)",
+        "titleUr": "نماز ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz (Salah) Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 10
+      }
+    ],
+    "dua-visiting-graveyard": [
+      {
+        "slug": "salat-al-janazah",
+        "titleEn": "How to Perform Salat al-Janazah (Funeral Prayer)",
+        "titleUr": "نمازِ جنازہ ادا کرنے کا طریقہ",
+        "titleRomanUr": "Namaz-e-Janazah Ada Karne Ka Tariqa",
+        "stepOrder": 7
+      }
+    ],
+    "wudu-ke-baad-ki-dua": [
+      {
+        "slug": "ghusl",
+        "titleEn": "How to Perform Ghusl (Ritual Bath)",
+        "titleUr": "غسل کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Ghusl Karne Ka Masnoon Tariqa",
+        "stepOrder": 4
+      }
+    ],
+    "roza-iftar-ki-dua": [
+      {
+        "slug": "fasting-ramadan",
+        "titleEn": "How to Observe Fasting (Sawm) & Iftar",
+        "titleUr": "روزہ رکھنے اور افطار کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Roza Rakhne aur Iftar Karne Ka Masnoon Tariqa",
+        "stepOrder": 5
+      }
+    ],
+    "safar-ki-dua": [
+      {
+        "slug": "umrah",
+        "titleEn": "How to Perform Umrah (Minor Pilgrimage)",
+        "titleUr": "عمرہ ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Umrah Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 1
+      }
+    ],
+    "azaan-ke-baad-ki-dua": [
+      {
+        "slug": "azaan-response",
+        "titleEn": "How to Respond When Hearing the Azaan",
+        "titleUr": "اذان سننے اور جواب دینے کا مسنون طریقہ",
+        "titleRomanUr": "Azaan Sunne aur Jawab Dene Ka Masnoon Tariqa",
+        "stepOrder": 4
+      }
+    ],
+    "istikhara-ki-dua": [
+      {
+        "slug": "istikhara",
+        "titleEn": "How to Perform Salat al-Istikhara (Seeking Guidance)",
+        "titleUr": "نمازِ استخارہ ادا کرنے کا مسنون طریقہ",
+        "titleRomanUr": "Namaz-e-Istikhara Ada Karne Ka Masnoon Tariqa",
+        "stepOrder": 3
+      }
+    ],
+    "nek-aulad-aur-sharik-e-hayat-ki-dua": [
+      {
+        "slug": "aqiqah",
+        "titleEn": "Aqiqah & Sunnah Practices for a Newborn",
+        "titleUr": "نومولود بچے کے مسنون آداب اور عقیقہ کا طریقہ",
+        "titleRomanUr": "Naye Bachche Ke Masnoon Aadaab aur Aqiqah Ka Tariqa",
+        "stepOrder": 4
+      }
+    ]
+  }
+}

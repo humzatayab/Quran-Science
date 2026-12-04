@@ -439,6 +439,40 @@ export const GuideDetail: React.FC = () => {
                 </div>
               )}
 
+              {/* Related Ikhtilaf / Topics / Duas Links for this Step */}
+              {step.relatedLinks && step.relatedLinks.length > 0 && (
+                <div className="flex flex-wrap items-center gap-2 pt-1">
+                  <span className="text-[11px] font-bold text-text-mutedLight dark:text-text-mutedDark">
+                    {isUrdu ? 'مزید مطالعہ:' : langMode === 'en' ? 'Connected Studies:' : 'Mazeed Tafseel:'}
+                  </span>
+                  {step.relatedLinks.map((lnk) => {
+                    const to =
+                      lnk.type === 'ikhtilaf'
+                        ? `/ikhtilaf/${lnk.slug}`
+                        : lnk.type === 'dua'
+                        ? `/duas/${lnk.slug}`
+                        : `/topics/${lnk.slug}`;
+                    const label =
+                      langMode === 'ur'
+                        ? lnk.titleUr
+                        : langMode === 'en'
+                        ? lnk.titleEn
+                        : lnk.titleRomanUr;
+                    return (
+                      <Link
+                        key={`${lnk.type}-${lnk.slug}`}
+                        to={to}
+                        className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg border border-brand-green/30 bg-brand-green/10 text-[11px] font-bold text-brand-green dark:text-emerald-400 hover:bg-brand-green/20 transition-colors"
+                      >
+                        <span className="uppercase text-[9px] opacity-80">{lnk.type}:</span>
+                        <span>{label}</span>
+                        <ExternalLink className="w-3 h-3" />
+                      </Link>
+                    );
+                  })}
+                </div>
+              )}
+
               {/* Closed-by-Default Dropdowns */}
               <div className="space-y-2.5 pt-1 no-print">
                 {hasRefs && (

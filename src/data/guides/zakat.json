@@ -1,0 +1,261 @@
+{
+  "id": "zakat",
+  "slug": "zakat",
+  "type": "zakat",
+  "title": {
+    "en": "How to Calculate & Pay Zakat",
+    "ur": "زکوٰۃ حساب کرنے اور ادا کرنے کا طریقہ",
+    "romanUr": "Zakat Hisab Karne aur Ada Karne Ka Tariqa",
+    "ar": "كيفية حساب وإخراج الزكاة"
+  },
+  "summary": {
+    "en": "Clear step-by-step guide to Zakat: checking Nisab and one lunar year (Hawl), calculating 2.5%, verifying the 8 Quranic recipients (9:60), and paying with dignity.",
+    "ur": "نصاب اور سال گزرنے (حول) کی جانچ، 2.5 فیصد حساب، قرآن (9:60) کے آٹھ مصارف اور عزت و اخلاص کے ساتھ زکوٰۃ ادا کرنے کا مرحلہ وار طریقہ۔",
+    "romanUr": "Nisab aur ek qamari saal (Hawl) ki jaanch, 2.5% hisab, Quran (9:60) ke 8 masarif aur izzat wa ikhlas ke saath Zakat ada karne ka asaan tariqa."
+  },
+  "estimatedMinutes": 7,
+  "notes": {
+    "notAFatwa": true,
+    "learnFromTeacher": true,
+    "customNote": "For complex business inventory, shares, or agricultural/livestock Zakat, consult a qualified scholar or certified Zakat calculator."
+  },
+  "reviewStatus": "internally-checked",
+  "allowPublicPreview": true,
+  "status": "published",
+  "steps": [
+    {
+      "id": "zakat-step-1",
+      "order": 1,
+      "title": {
+        "en": "Check Eligibility: Nisab Threshold & One Lunar Year (Hawl)",
+        "ur": "نصاب اور ایک قمری سال (حول) مکمل ہونے کی جانچ",
+        "romanUr": "Nisab aur Ek Qamari Saal (Hawl) Ki Jaanch",
+        "ar": "التحقق من النصاب والحول"
+      },
+      "instruction": {
+        "en": "Verify that your net zakatable wealth (cash, bank savings, gold, silver, trade inventory minus immediate debts) equals or exceeds the Nisab threshold (value of 87.48g gold or 612.36g silver) and has been held for one full Islamic lunar year (Hawl).",
+        "ur": "دیکھیں کہ آپ کا قابلِ زکوٰۃ مال (نقدی، بینک بیلنس، سونا، چاندی، تجارتی مال منہا فوری قرض) نصاب (تقریباً 612.36 گرام چاندی یا 87.48 گرام سونے کی قیمت) تک پہنچتا ہے اور اس پر ایک پورا قمری سال گزر چکا ہے۔",
+        "romanUr": "Check karein ke aap ka qabil-e-Zakat maal (cash, bank savings, sona, chandi, tijarti maal minus fori qarz) Nisab (612.36g chandi ya 87.48g sone ki qeemat) ke barabar ya zyada hai aur us par ek poora qamari saal guzar chuka hai."
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 1447
+          },
+          "whyCited": {
+            "en": "Establishes that no Zakat is obligatory below the Nisab threshold (e.g., 5 Awaq / 200 Dirhams of silver).",
+            "ur": "نصاب (مثلاً 200 درہم چاندی) سے کم مال پر زکوٰۃ واجب نہ ہونے کی دلیل۔",
+            "romanUr": "Nisab (200 dirham chandi) se kam maal par Zakat wajib na hone ki daleel."
+          }
+        }
+      ],
+      "differences": [
+        {
+          "school": "hanafi",
+          "position": {
+            "en": "Hanafis generally recommend using the silver Nisab (612.36g) for mixed cash/savings because it benefits more poor recipients.",
+            "ur": "احناف عموماً نقدی اور ملے جلے مال میں چاندی کے نصاب کو ترجیح دیتے ہیں کیونکہ اس میں غریبوں کا زیادہ فائدہ ہے۔",
+            "romanUr": "Hanafi ulama aam taur par cash aur mixed savings mein chandi ke Nisab ko tarjeeh dete hain taake zyada ghareebon ka faida ho."
+          },
+          "source": {
+            "scholar": "Al-Kasani",
+            "work": "Bada'i al-Sana'i (Kitab al-Zakah)"
+          }
+        },
+        {
+          "school": "shafii",
+          "position": {
+            "en": "Many Shafi'i and contemporary scholars evaluate cash against the gold Nisab (85–87.48g) when gold reflects stable purchasing power.",
+            "ur": "کئی شوافع اور معاصر علماء نقدی کے لیے سونے کے نصاب (85 گرام) کو معیار قرار دیتے ہیں۔",
+            "romanUr": "Kayi Shafi'i aur contemporary ulama cash ke liye sone ke Nisab (85-87.48g) ko miyar qarar dete hain."
+          },
+          "source": {
+            "scholar": "Yusuf al-Qaradawi",
+            "work": "Fiqh al-Zakah"
+          }
+        }
+      ],
+      "relatedLinks": [
+        {
+          "type": "topic",
+          "slug": "lunar-calendar-twelve-months",
+          "titleEn": "The Islamic Lunar Calendar",
+          "titleUr": "اسلامی قمری کیلنڈر",
+          "titleRomanUr": "Islami Qamari Calendar (12 Maheene)"
+        }
+      ]
+    },
+    {
+      "id": "zakat-step-2",
+      "order": 2,
+      "title": {
+        "en": "Calculate 2.5% (1/40th) of Net Zakatable Assets",
+        "ur": "کل قابلِ زکوٰۃ مال کا 2.5 فیصد (چالیسواں حصہ) نکالنا",
+        "romanUr": "Kul Maal Ka 2.5% (Chaliswan Hissa) Hisab Karna",
+        "ar": "حساب ربع العشر (٢.٥٪)"
+      },
+      "instruction": {
+        "en": "Add up all zakatable assets on your annual Zakat date, subtract due short-term debts, and divide the net amount by 40 (i.e., multiply by 0.025 = 2.5%).",
+        "ur": "اپنی مقررہ تاریخ پر تمام قابلِ زکوٰۃ مال جمع کریں، واجب الادا قرض منہا کریں، اور باقی رقم کو 40 پر تقسیم کریں (یعنی 2.5 فیصد نکالیں)۔",
+        "romanUr": "Apni muqarrar Zakat date par tamam qabil-e-Zakat maal jama karein, fori qarz minus karein, aur baaqi raqam ko 40 par taqseem karein (yani 2.5% nikalein)."
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 1454
+          },
+          "whyCited": {
+            "en": "Specifies that Zakat on silver/currency is one-fortieth (2.5%).",
+            "ur": "نقدی و چاندی میں زکوٰۃ کی شرح چالیسواں حصہ (2.5 فیصد) مقرر کرتی ہے۔",
+            "romanUr": "Chandi aur naqdi mein Zakat ki sharah chaliswan hissa (2.5%) muqarrar karti hai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "zakat-step-3",
+      "order": 3,
+      "title": {
+        "en": "Make Intention (Niyyah) Specifically for Zakat",
+        "ur": "زکوٰۃ ادا کرنے کی نیت کرنا",
+        "romanUr": "Zakat Ada Karne Ki Niyyat Karna",
+        "ar": "نية إخراج الزكاة"
+      },
+      "instruction": {
+        "en": "Before handing over or transferring the amount, make a clear intention in your heart that this money is your obligatory Zakat (not general charity/Sadaqah).",
+        "ur": "رقم دینے سے پہلے دل میں واضح نیت کریں کہ یہ آپ کی فرض زکوٰۃ ہے، محض نفلی صدقہ نہیں۔",
+        "romanUr": "Raqam dene se pehle dil mein wazeh niyyat karein ke yeh aap ki farz Zakat hai, sirf nafli sadaqah nahi."
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "quran",
+          "quranRef": {
+            "surah": 2,
+            "ayahStart": 43,
+            "ayahEnd": 43
+          },
+          "whyCited": {
+            "en": "Pairs establishing Salah with paying Zakat as core obligations.",
+            "ur": "نماز قائم کرنے کے ساتھ زکوٰۃ ادا کرنے کا بنیادی حکم دیتا ہے۔",
+            "romanUr": "Namaz qaim karne ke saath Zakat ada karne ka buniyadi hukm deta hai."
+          }
+        },
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 1
+          },
+          "whyCited": {
+            "en": "Intention distinguishes obligatory Zakat from voluntary charity.",
+            "ur": "نیت فرض زکوٰۃ کو نفلی صدقے سے ممتاز کرتی ہے۔",
+            "romanUr": "Niyyat farz Zakat ko nafli sadaqe se alag karti hai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "zakat-step-4",
+      "order": 4,
+      "title": {
+        "en": "Distribute to the 8 Quranic Categories of Recipients",
+        "ur": "قرآنِ کریم میں بیان کردہ 8 مستحقین کو زکوٰۃ دینا",
+        "romanUr": "Quran Ke Bataye Hue 8 Mustahiqeen Ko Zakat Dena",
+        "ar": "مصارف الزكاة الثمانية"
+      },
+      "instruction": {
+        "en": "Give Zakat directly to eligible recipients listed in Surah At-Tawbah (9:60): the poor (Fuqara), the needy (Masakin), Zakat administrators, those whose hearts are reconciled, freeing captives, those in debt, in the path of Allah, and the stranded traveller. Avoid giving Zakat to parents, children, or spouse.",
+        "ur": "زکوٰۃ سورۃ التوبہ (9:60) کے مستحقین (فقراء، مساکین، عاملین، تالیفِ قلب، غلام آزاد کرانے، مقروض، فی سبیل اللہ اور مسافر) کو دیں۔ والدین، اولاد اور بیوی کو زکوٰۃ نہیں دی جا سکتی۔",
+        "romanUr": "Zakat Surah At-Tawbah (9:60) mein bataye gaye 8 mustahiqeen (ghareeb, miskeen, maqrooz, musafir waghera) ko dein. Walidain, aulad aur biwi ko Zakat nahi di ja sakti."
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "quran",
+          "quranRef": {
+            "surah": 9,
+            "ayahStart": 60,
+            "ayahEnd": 60
+          },
+          "whyCited": {
+            "en": "Lists the exact eight categories eligible to receive Zakat.",
+            "ur": "زکوٰۃ کے آٹھ شرعی مصارف کی صریح فہرست بیان کرتا ہے۔",
+            "romanUr": "Zakat ke aath (8) shar'i masarif ki mukammal fehrist bayan karta hai."
+          }
+        },
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 1395
+          },
+          "whyCited": {
+            "en": "Zakat is taken from the wealthy and returned to the poor among them.",
+            "ur": "زکوٰۃ مالداروں سے لے کر فقیروں کو دی جاتی ہے۔",
+            "romanUr": "Zakat maaldaron se le kar ghareebon ko di jati hai."
+          }
+        }
+      ],
+      "relatedLinks": [
+        {
+          "type": "topic",
+          "slug": "helping-others-sadaqah-jariyah",
+          "titleEn": "Helping Others & Sadaqah Jariyah",
+          "titleUr": "دوسروں کی مدد اور صدقہ جاریہ",
+          "titleRomanUr": "Doosron Ki Madad aur Sadaqah Jariyah"
+        }
+      ]
+    },
+    {
+      "id": "zakat-step-5",
+      "order": 5,
+      "title": {
+        "en": "Give With Sincerity, Humility & Respect",
+        "ur": "اخلاص، عاجزی اور عزتِ نفس کے احترام کے ساتھ دینا",
+        "romanUr": "Ikhlas, Aajizi aur Izzat Ke Saath Dena",
+        "ar": "الإخلاص وعدم المن والأذى"
+      },
+      "instruction": {
+        "en": "Give Zakat quietly without reminding the recipient of your favour or hurting their dignity, knowing that Zakat purifies your wealth and soul.",
+        "ur": "زکوٰۃ دیتے وقت احسان جتلانے یا دل آزاری سے بچیں؛ خاموشی اور عزت کے ساتھ دیں، کیونکہ زکوٰۃ آپ کے مال اور نفس کو پاک کرتی ہے۔",
+        "romanUr": "Zakat dete waqt ehsan jatlana ya kisi ki izzat-e-nafs majrooh karne se bachein; khamoshi aur izzat se dein kyunki Zakat aap ke maal aur dil ko paak karti hai."
+      },
+      "status": "adab",
+      "references": [
+        {
+          "type": "quran",
+          "quranRef": {
+            "surah": 2,
+            "ayahStart": 264,
+            "ayahEnd": 264
+          },
+          "whyCited": {
+            "en": "Warns against invalidating charity with reminders (mann) and hurt (adha).",
+            "ur": "احسان جتلانے اور تکلیف پہنچانے سے صدقہ ضائع ہونے سے خبردار کرتا ہے۔",
+            "romanUr": "Ehsan jatlana aur takleef pahunchane se sadaqah zaya hone se khabardar karta hai."
+          }
+        },
+        {
+          "type": "quran",
+          "quranRef": {
+            "surah": 9,
+            "ayahStart": 103,
+            "ayahEnd": 103
+          },
+          "whyCited": {
+            "en": "Explains that Zakat purifies and cleanses the giver's wealth and soul.",
+            "ur": "بتاتا ہے کہ زکوٰۃ مال اور نفس کو پاک و صاف کرتی ہے۔",
+            "romanUr": "Batata hai ke Zakat dene wale ke maal aur nafs ko paak karti hai."
+          }
+        }
+      ]
+    }
+  ]
+}

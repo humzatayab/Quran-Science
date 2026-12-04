@@ -1,0 +1,204 @@
+{
+  "id": "qurbani",
+  "slug": "qurbani",
+  "type": "other",
+  "title": {
+    "en": "How to Perform Qurbani (Udhiyah Sacrifice)",
+    "ur": "قربانی کرنے کا مسنون طریقہ",
+    "romanUr": "Qurbani (Udhiyah) Karne Ka Masnoon Tariqa",
+    "ar": "صفة الأضحية"
+  },
+  "summary": {
+    "en": "Step-by-step Prophetic guide to Eid al-Adha sacrifice: eligibility, timing after Eid prayer, kindness & sharpening the blade, Bismillah & Takbir, and sharing the meat.",
+    "ur": "عید الاضحیٰ کی قربانی کا مکمل مسنون طریقہ: وقت، جانور سے نرمی اور چھری تیز کرنا، بسم اللہ و تکبیر، اور گوشت کی تقسیم۔",
+    "romanUr": "Eid-ul-Adha ki Qurbani ka mukammal masnoon tariqa: sahi waqt, janwar ke saath ihsan, Bismillah Wallahu Akbar aur gosht ki taqseem."
+  },
+  "estimatedMinutes": 6,
+  "notes": {
+    "notAFatwa": true,
+    "learnFromTeacher": true,
+    "customNote": "Animal age and defect rules (teeth, eyes, health) should be checked carefully before purchase."
+  },
+  "reviewStatus": "internally-checked",
+  "allowPublicPreview": true,
+  "status": "published",
+  "steps": [
+    {
+      "id": "qurbani-step-1",
+      "order": 1,
+      "title": {
+        "en": "Sincere Intention & Selecting a Healthy Animal",
+        "ur": "خالص نیت اور صحت مند جانور کا انتخاب",
+        "romanUr": "Khalis Niyyat aur Sehatmand Janwar Ka Intikhab",
+        "ar": "النية واختيار الأضحية"
+      },
+      "instruction": {
+        "en": "Make a sincere intention solely for Allah's pleasure (since neither the meat nor blood reaches Allah, only your Taqwa does), and select a healthy, defect-free sacrificial animal (goat, sheep, cow, or camel).",
+        "ur": "خالص اللہ کی رضا کے لیے نیت کریں (کیونکہ اللہ تک گوشت یا خون نہیں بلکہ تقویٰ پہنچتا ہے) اور عیبوں سے پاک صحت مند جانور منتخب کریں۔",
+        "romanUr": "Khalis Allah ki raza ke liye niyyat karein (kyunki Allah tak gosht ya khoon nahi balke sirf taqwa pahunchta hai) aur aib se paak sehatmand janwar chunein."
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "quran",
+          "quranRef": {
+            "surah": 22,
+            "ayahStart": 37,
+            "ayahEnd": 37
+          },
+          "whyCited": {
+            "en": "Reminds believers that neither meat nor blood reaches Allah, only their Taqwa (piety).",
+            "ur": "واضح کرتا ہے کہ اللہ تک قربانی کا گوشت یا خون نہیں بلکہ تقویٰ پہنچتا ہے۔",
+            "romanUr": "Wazeh karta hai ke Allah tak gosht ya khoon nahi balke sirf tumhara taqwa pahunchta hai."
+          }
+        },
+        {
+          "type": "quran",
+          "quranRef": {
+            "surah": 108,
+            "ayahStart": 2,
+            "ayahEnd": 2
+          },
+          "whyCited": {
+            "en": "Commands praying to your Lord and offering sacrifice.",
+            "ur": "اپنے رب کے لیے نماز پڑھنے اور قربانی کرنے کا حکم دیتا ہے۔",
+            "romanUr": "Apne Rab ke liye namaz parhne aur qurbani karne ka hukm deta hai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "qurbani-step-2",
+      "order": 2,
+      "title": {
+        "en": "Wait Until After the Eid al-Adha Prayer",
+        "ur": "عید الاضحیٰ کی نماز کے بعد قربانی کرنا",
+        "romanUr": "Eid-ul-Adha Ki Namaz Ke Baad Qurbani Karna",
+        "ar": "الذبح بعد صلاة العيد"
+      },
+      "instruction": {
+        "en": "Perform the sacrifice only after the Eid al-Adha prayer is completed (during the 10th, 11th, or 12th/13th of Dhul-Hijjah). Any slaughter before the Eid prayer counts only as ordinary meat.",
+        "ur": "قربانی عید الاضحیٰ کی نماز ادا ہونے کے بعد کریں (10، 11، 12 ذوالحجہ)۔ عید کی نماز سے پہلے ذبح کرنے سے قربانی ادا نہیں ہوتی۔",
+        "romanUr": "Qurbani Eid-ul-Adha ki namaz ke baad hi karein (10, 11, 12 Dhul-Hijjah). Eid ki namaz se pehle zabah karne se qurbani nahi hoti."
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 5545
+          },
+          "whyCited": {
+            "en": "States explicitly that Eid prayer comes first and sacrifice follows it.",
+            "ur": "صریح حکم ہے کہ پہلے نمازِ عید اور اس کے بعد قربانی کی جائے۔",
+            "romanUr": "Wazeh hukm hai ke pehle Eid ki namaz parhi jaye aur phir qurbani ki jaye."
+          }
+        }
+      ]
+    },
+    {
+      "id": "qurbani-step-3",
+      "order": 3,
+      "title": {
+        "en": "Sharpen the Knife & Show Kindness (Ihsan) to the Animal",
+        "ur": "چھری تیز کرنا اور جانور کے ساتھ نرمی برتنا",
+        "romanUr": "Chhuri Tez Karna aur Janwar Se Narmi Baratna",
+        "ar": "إحداد الشفرة والإحسان إلى الذبيحة"
+      },
+      "instruction": {
+        "en": "Sharpen your knife well out of the animal's sight, give it water, lay it gently on its left side facing the Qiblah, and avoid slaughtering one animal in front of another.",
+        "ur": "جانور کی نظروں سے اوجھل رہ کر چھری خوب تیز کریں، اسے پانی پلائیں، نرمی سے بائیں پہلو پر قبلہ رخ لٹائیں اور ایک جانور کو دوسرے کے سامنے ذبح نہ کریں۔",
+        "romanUr": "Janwar ke samne chhuri tez na karein balke pehle se tez kar lein, pani pilayein, narmi se bayein pehlu par Qiblah rukh litayein aur ek janwar ke samne doosre ko zabah na karein."
+      },
+      "status": "obligatory",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih Muslim",
+            "number": 1955
+          },
+          "whyCited": {
+            "en": "Commands excellence (Ihsan) in slaughter, sharpening the blade, and sparing the animal suffering.",
+            "ur": "ذبح میں احسان، چھری تیز کرنے اور جانور کو آرام دینے کا حکم دیتا ہے۔",
+            "romanUr": "Zabah mein ihsan karne, chhuri tez karne aur janwar ko takleef se bachane ka hukm deta hai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "qurbani-step-4",
+      "order": 4,
+      "title": {
+        "en": "Say \"Bismillahi Wallahu Akbar\" & Slaughter Swiftly",
+        "ur": "بسم اللہ واللہ اکبر پڑھ کر ذبح کرنا",
+        "romanUr": "Bismillahi Wallahu Akbar Parh Kar Zabah Karna",
+        "ar": "التسمية والتكبير عند الذبح"
+      },
+      "instruction": {
+        "en": "Mention Allah's name clearly by saying \"Bismillahi Wallahu Akbar\" (In the name of Allah, Allah is the Greatest) and swiftly cut the throat vessels without severing the spinal cord until movement stops.",
+        "ur": "\"بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ\" کہہ کر تیزی سے رگیں کاٹیں، اور جب تک جانور ٹھنڈا نہ ہو جائے گردن الگ نہ کریں۔",
+        "romanUr": "\"Bismillahi Wallahu Akbar\" parh kar tezi se gale ki ragein kaatein, aur jab tak janwar poori tarah thanda na ho jaye khal ya gardan alag na karein."
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "quran",
+          "quranRef": {
+            "surah": 22,
+            "ayahStart": 34,
+            "ayahEnd": 34
+          },
+          "whyCited": {
+            "en": "Commands pronouncing the name of Allah over sacrificial livestock.",
+            "ur": "قربانی کے جانوروں پر اللہ کا نام لینے کا حکم دیتا ہے۔",
+            "romanUr": "Qurbani ke janwaron par Allah ka naam lene ka hukm deta hai."
+          }
+        },
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 5558
+          },
+          "whyCited": {
+            "en": "Records the Prophet ﷺ saying Bismillah and Allahu Akbar while sacrificing.",
+            "ur": "نبی ﷺ کے بسم اللہ اور اللہ اکبر کہہ کر ذبح کرنے کا بیان۔",
+            "romanUr": "Nabi (SAW) ke Bismillah aur Allahu Akbar keh kar zabah karne ki sahih riwayat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "qurbani-step-5",
+      "order": 5,
+      "title": {
+        "en": "Eat From It, Share With Relatives & Give to the Poor",
+        "ur": "خود کھانا، رشتہ داروں اور غریبوں میں تقسیم کرنا",
+        "romanUr": "Khud Khana, Rishtedaron aur Ghareebon Mein Taqseem Karna",
+        "ar": "الأكل والإطعام والادخار"
+      },
+      "instruction": {
+        "en": "Eat from the sacrificial meat yourself, gift a portion to relatives/neighbours, and give generously to the poor and needy (commonly divided into three equal thirds). Never pay the butcher with the meat or hide as wages.",
+        "ur": "قربانی کے گوشت میں سے خود بھی کھائیں، رشتہ داروں اور پڑوسیوں کو ہدیہ دیں، اور غریبوں و مسکینوں میں تقسیم کریں (مستحب ہے کہ تین حصے کیے جائیں)۔ قصائی کو اجرت میں گوشت یا کھال نہ دیں۔",
+        "romanUr": "Qurbani ke gosht mein se khud khayein, rishtedaron/padosiyon ko dein aur ghareebon mein taqseem karein (3 hisse karna mustahab hai). Qasai ko ujrat mein gosht ya khaal na dein."
+      },
+      "status": "recommended",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 5569
+          },
+          "whyCited": {
+            "en": "Establishes eating, feeding others, and storing from the sacrificial meat.",
+            "ur": "خود کھانے، دوسروں کو کھلانے اور ذخیرہ کرنے کی مسنون اجازت۔",
+            "romanUr": "Khud khane, doosron ko khilane aur jama karne ki masnoon hidayat."
+          }
+        }
+      ]
+    }
+  ]
+}

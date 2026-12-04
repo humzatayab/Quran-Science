@@ -1,0 +1,174 @@
+{
+  "id": "aqiqah",
+  "slug": "aqiqah",
+  "type": "family-life",
+  "title": {
+    "en": "Aqiqah & Sunnah Practices for a Newborn",
+    "ur": "نومولود بچے کے مسنون آداب اور عقیقہ کا طریقہ",
+    "romanUr": "Naye Bachche Ke Masnoon Aadaab aur Aqiqah Ka Tariqa",
+    "ar": "أحكام المولود والعقيقة"
+  },
+  "summary": {
+    "en": "Authentic Prophetic Sunnahs upon the birth of a child: Tahneek with a date, giving a good name, shaving the head on the 7th day, and offering the Aqiqah sacrifice.",
+    "ur": "بچے کی پیدائش پر تحنیک، اچھا نام رکھنا، ساتویں دن سر منڈوانا اور عقیقہ کرنے کا صحیح بخاری و سنن کی روشنی میں مسنون طریقہ۔",
+    "romanUr": "Bachche ki paidaish par Tahneek, achha naam rakhna, saatwein din sar mundwana aur Aqiqah karne ka Sahih Ahadees ki roshni mein masnoon tariqa."
+  },
+  "estimatedMinutes": 5,
+  "notes": {
+    "notAFatwa": true,
+    "learnFromTeacher": true
+  },
+  "reviewStatus": "internally-checked",
+  "allowPublicPreview": true,
+  "status": "published",
+  "steps": [
+    {
+      "id": "aqiqah-step-1",
+      "order": 1,
+      "title": {
+        "en": "Perform Tahneek (Rubbing a Softened Date on the Palate) & Make Dua",
+        "ur": "کھجور سے تحنیک کرنا اور برکت کی دعا دینا",
+        "romanUr": "Khajoor Se Tahneek Karna aur Barkat Ki Dua Dena",
+        "ar": "التحنيك والدعاء بالبركة"
+      },
+      "instruction": {
+        "en": "Soften a small piece of date (chewed or mashed cleanly) and gently rub a tiny bit on the newborn's upper palate, then make dua for the child's blessing and righteousness.",
+        "ur": "ایک کھجور کو نرم کر کے (یا چبا کر) اس کا ہلکا سا حصہ نومولود بچے کے تالو پر لگائیں اور بچے کے لیے برکت و نیکی کی دعا کریں۔",
+        "romanUr": "Ek khajoor ko narm kar ke us ka zara sa hissa naye bachche ke talu par lagayein (Tahneek) aur bachche ke liye barkat aur neki ki dua karein."
+      },
+      "status": "sunnah",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 5469
+          },
+          "whyCited": {
+            "en": "Records the Prophet ﷺ performing Tahneek with a date and praying for blessing.",
+            "ur": "نبی ﷺ کے کھجور سے تحنیک اور برکت کی دعا فرمانے کا مستند واقعہ۔",
+            "romanUr": "Nabi (SAW) ke khajoor se Tahneek karne aur barkat ki dua dene ki sahih riwayat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "aqiqah-step-2",
+      "order": 2,
+      "title": {
+        "en": "Choose a Good, Meaningful Name",
+        "ur": "اچھا اور با معنی نام رکھنا",
+        "romanUr": "Achha aur Ba-Ma'ni Naam Rakhna",
+        "ar": "تسمية المولود"
+      },
+      "instruction": {
+        "en": "Give the newborn a noble, meaningful Islamic name (such as Abdullah, Abdur-Rahman, names of Prophets, or righteous companions), either on the day of birth or on the 7th day.",
+        "ur": "بچے کا اچھا اور بامعنی اسلامی نام رکھیں (مثلاً عبداللہ، عبدالرحمٰن، انبیاء یا صحابہ کے نام)، پیدائش کے دن یا ساتویں دن۔",
+        "romanUr": "Bachche ka achha aur ba-ma'ni Islami naam rakhein (jaise Abdullah, Abdur-Rahman, Ambiya ya Sahaba ke naam), paidaish ke din ya saatwein din."
+      },
+      "status": "sunnah",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Jami at-Tirmidhi",
+            "number": 1522
+          },
+          "whyCited": {
+            "en": "Mentions naming the child on the seventh day.",
+            "ur": "ساتویں دن بچے کا نام رکھنے کی مسنون ہدایت۔",
+            "romanUr": "Saatwein din bachche ka naam rakhne ki masnoon hidayat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "aqiqah-step-3",
+      "order": 3,
+      "title": {
+        "en": "Offer Aqiqah Sacrifice on the 7th Day",
+        "ur": "ساتویں دن عقیقہ کی قربانی کرنا",
+        "romanUr": "Saatwein Din Aqiqah Ki Qurbani Karna",
+        "ar": "ذبح العقيقة يوم السابع"
+      },
+      "instruction": {
+        "en": "On the 7th day after birth (if able), sacrifice two sheep/goats for a baby boy or one sheep/goat for a baby girl, thanking Allah for the blessing of a child.",
+        "ur": "پیدائش کے ساتویں دن (استطاعت ہونے پر) اللہ کے شکرانے کے طور پر لڑکے کی طرف سے دو بکرے/مینڈھے اور لڑکی کی طرف سے ایک بکرا/مینڈھا ذبح کریں۔",
+        "romanUr": "Paidaish ke saatwein din (agar gunjaish ho) Allah ke shukrane mein bete ki taraf se 2 bakre aur beti ki taraf se 1 bakra zabah karein."
+      },
+      "status": "sunnah",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 5472
+          },
+          "whyCited": {
+            "en": "Establishes offering Aqiqah for the newborn.",
+            "ur": "نومولود کی طرف سے عقیقہ کرنے کی صحیح دلیل۔",
+            "romanUr": "Naye bachche ki taraf se Aqiqah karne ki sahih daleel."
+          }
+        },
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Jami at-Tirmidhi",
+            "number": 1522
+          },
+          "whyCited": {
+            "en": "Specifies performing Aqiqah on the 7th day.",
+            "ur": "ساتویں دن عقیقہ کرنے کی تصریح۔",
+            "romanUr": "Saatwein din Aqiqah karne ki sahih riwayat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "aqiqah-step-4",
+      "order": 4,
+      "title": {
+        "en": "Shave the Newborn's Head & Give Silver Weight in Charity",
+        "ur": "بچے کا سر منڈوانا اور بالوں کے وزن کے برابر چاندی صدقہ کرنا",
+        "romanUr": "Bachche Ka Sar Mundwana aur Chandi Sadaqah Karna",
+        "ar": "حلق رأس المولود والصدقة بوزنه"
+      },
+      "instruction": {
+        "en": "On the 7th day, shave the newborn's head (both boy and girl) and give charity to the poor equal to the weight of the shaved hair in silver, while praying for the child's righteous upbringing.",
+        "ur": "ساتویں دن بچے (لڑکا ہو یا لڑکی) کے سر کے بال منڈوائیں اور ان بالوں کے وزن کے برابر چاندی (یا اس کی قیمت) فقراء میں صدقہ کریں۔",
+        "romanUr": "Saatwein din bachche (larka ho ya larki) ka sar mundwayein aur un baalon ke wazan ke barabar chandi (ya us ki qeemat) ghareebon mein sadaqah karein."
+      },
+      "status": "sunnah",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Jami at-Tirmidhi",
+            "number": 1522
+          },
+          "whyCited": {
+            "en": "Directs shaving the newborn's head on the 7th day.",
+            "ur": "ساتویں دن بچے کا سر منڈوانے کی مسنون ہدایت۔",
+            "romanUr": "Saatwein din bachche ka sar mundwane ki masnoon hidayat."
+          }
+        }
+      ],
+      "relatedLinks": [
+        {
+          "type": "topic",
+          "slug": "raising-children-prophetic-tarbiyat",
+          "titleEn": "Raising Children: Prophetic Tarbiyat",
+          "titleUr": "بچوں کی نبوی تربیت",
+          "titleRomanUr": "Bachchon Ki Nabawi Tarbiyat"
+        },
+        {
+          "type": "dua",
+          "slug": "nek-aulad-aur-sharik-e-hayat-ki-dua",
+          "titleEn": "Quranic Dua for Righteous Children",
+          "titleUr": "نیک اولاد کے لیے قرآنی دعا",
+          "titleRomanUr": "Naik Aulad Ki Qurani Dua"
+        }
+      ]
+    }
+  ]
+}

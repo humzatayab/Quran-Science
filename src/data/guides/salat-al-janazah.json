@@ -14,7 +14,9 @@
     "romanUr": "Namaz-e-Janazah ki ahmiyat, Imam ke khare hone ki jagah, 4 Takbiron aur mayyit ki dua ka mukammal tariqa."
   },
   "estimatedMinutes": 7,
-  "prerequisites": ["wudu"],
+  "prerequisites": [
+    "wudu"
+  ],
   "notes": {
     "notAFatwa": true,
     "learnFromTeacher": true,
@@ -39,7 +41,10 @@
       "references": [
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 1325 },
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 1325
+          },
           "whyCited": {
             "en": "States the great reward (Qirat) for attending the funeral prayer and burial.",
             "ur": "نمازِ جنازہ اور تدفین میں شرکت کے عظیم ثواب کی حدیث۔"
@@ -47,7 +52,10 @@
         },
         {
           "type": "quran",
-          "quranRef": { "surah": 3, "ayahStart": 185 },
+          "quranRef": {
+            "surah": 3,
+            "ayahStart": 185
+          },
           "whyCited": {
             "en": "Reminds every soul of mortality and returning to Allah.",
             "ur": "ہر جان کے موت کا ذائقہ چکھنے اور اللہ کی طرف لوٹنے کی یاددہانی۔"
@@ -73,7 +81,10 @@
       "references": [
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 1335 },
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 1335
+          },
           "whyCited": {
             "en": "Documents the congregational practice of Salat al-Janazah behind the Imam.",
             "ur": "امام کے پیچھے باجماعت نمازِ جنازہ کی صحیح بخاری کی روایت۔"
@@ -99,7 +110,10 @@
       "references": [
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 1335 },
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 1335
+          },
           "whyCited": {
             "en": "Ibn Abbas recited Surah Al-Fatiha in Salat al-Janazah so people would know it is Sunnah.",
             "ur": "حضرت ابن عباس رضی اللہ عنہما نے نمازِ جنازہ میں سورۃ الفاتحہ پڑھی تاکہ لوگ جان لیں کہ یہ سنت ہے۔"
@@ -114,7 +128,9 @@
             "ur": "پہلی تکبیر کے بعد ثناء ('سبحانک اللھم') پڑھی جاتی ہے؛ نمازِ جنازہ میں بطورِ قراءت فاتحہ نہیں پڑھی جاتی۔",
             "romanUr": "Pehli Takbir ke baad Sana parhi jati hai; Janazah mein bataur-e-qiraat Fatiha nahi parhi jati."
           },
-          "source": { "work": "Al-Hidayah (al-Marghinani)" }
+          "source": {
+            "work": "Al-Hidayah (al-Marghinani)"
+          }
         },
         {
           "school": "shafii",
@@ -123,7 +139,9 @@
             "ur": "پہلی تکبیر کے بعد سورۃ الفاتحہ پڑھنا نمازِ جنازہ کا رکن ہے۔",
             "romanUr": "Pehli Takbir ke baad Surah Al-Fatiha parhna Namaz-e-Janazah ka rukn hai."
           },
-          "source": { "work": "Al-Majmu' (an-Nawawi)" }
+          "source": {
+            "work": "Al-Majmu' (an-Nawawi)"
+          }
         }
       ]
     },
@@ -144,8 +162,14 @@
       "status": "pillar",
       "recitation": {
         "kind": "hadith-excerpt",
-        "sourceRef": { "collection": "Sahih al-Bukhari", "number": 3370 },
-        "excerpt": { "startWord": 1, "endWord": 34 },
+        "sourceRef": {
+          "collection": "Sahih al-Bukhari",
+          "number": 3370
+        },
+        "excerpt": {
+          "startWord": 1,
+          "endWord": 34
+        },
         "repeat": "1x",
         "volume": "silent",
         "meaning": {
@@ -157,7 +181,10 @@
       "references": [
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 3370 },
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 3370
+          },
           "whyCited": {
             "en": "Preserves the verified wording of Durood-e-Ibrahim.",
             "ur": "مسنون درودِ ابراہیمی کے صحیح بخاری میں مروی الفاظ۔"
@@ -165,7 +192,10 @@
         },
         {
           "type": "quran",
-          "quranRef": { "surah": 33, "ayahStart": 56 },
+          "quranRef": {
+            "surah": 33,
+            "ayahStart": 56
+          },
           "whyCited": {
             "en": "Commands invoking blessings upon the Prophet ﷺ.",
             "ur": "نبی کریم ﷺ پر درود بھیجنے کا قرآنی حکم۔"
@@ -190,8 +220,14 @@
       "status": "pillar",
       "recitation": {
         "kind": "hadith-excerpt",
-        "sourceRef": { "collection": "Sahih Muslim", "number": 963 },
-        "excerpt": { "startWord": 1, "endWord": 11 },
+        "sourceRef": {
+          "collection": "Sahih Muslim",
+          "number": 963
+        },
+        "excerpt": {
+          "startWord": 1,
+          "endWord": 11
+        },
         "repeat": "1x",
         "volume": "silent",
         "meaning": {
@@ -203,7 +239,10 @@
       "references": [
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih Muslim", "number": 963 },
+          "hadithRef": {
+            "collection": "Sahih Muslim",
+            "number": 963
+          },
           "whyCited": {
             "en": "Narrates the Prophet's ﷺ supplication for the deceased in Salat al-Janazah.",
             "ur": "نمازِ جنازہ میں میت کے لیے نبی کریم ﷺ کی مسنون دعا۔"
@@ -211,7 +250,10 @@
         },
         {
           "type": "quran",
-          "quranRef": { "surah": 59, "ayahStart": 10 },
+          "quranRef": {
+            "surah": 59,
+            "ayahStart": 10
+          },
           "whyCited": {
             "en": "Teaches believers to ask Allah to forgive those who preceded them in faith.",
             "ur": "ایمان کے ساتھ گزر جانے والے مسلمانوں کے لیے مغفرت کی دعا۔"
@@ -236,8 +278,14 @@
       "status": "classification-differs",
       "recitation": {
         "kind": "hadith-excerpt",
-        "sourceRef": { "collection": "Sahih Muslim", "number": 582 },
-        "excerpt": { "startWord": 1, "endWord": 4 },
+        "sourceRef": {
+          "collection": "Sahih Muslim",
+          "number": 582
+        },
+        "excerpt": {
+          "startWord": 1,
+          "endWord": 4
+        },
         "repeat": "1x or 2x per school",
         "volume": "aloud",
         "meaning": {
@@ -249,7 +297,10 @@
       "references": [
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih Muslim", "number": 582 },
+          "hadithRef": {
+            "collection": "Sahih Muslim",
+            "number": 582
+          },
           "whyCited": {
             "en": "Words of Salam concluding the prayer.",
             "ur": "نماز مکمل کرنے کے لیے سلام کے الفاظ۔"
@@ -264,7 +315,9 @@
             "ur": "چوتھی تکبیر کے بعد دائیں اور بائیں دونوں طرف سلام پھیرا جاتا ہے۔",
             "romanUr": "Chauthi Takbir ke baad dayein aur bayein dono taraf Salam phera jata hai."
           },
-          "source": { "work": "Al-Hidayah (al-Marghinani)" }
+          "source": {
+            "work": "Al-Hidayah (al-Marghinani)"
+          }
         },
         {
           "school": "hanbali",
@@ -273,7 +326,9 @@
             "ur": "چوتھی تکبیر کے بعد دائیں طرف ایک سلام پھیرنا مسنون ہے۔",
             "romanUr": "Chauthi Takbir ke baad dayein taraf ek Salam pherna Masnoon hai."
           },
-          "source": { "work": "Al-Mughni (Ibn Qudamah)" }
+          "source": {
+            "work": "Al-Mughni (Ibn Qudamah)"
+          }
         }
       ]
     },
@@ -292,10 +347,29 @@
         "romanUr": "Janaze ko waqar ke sath baghair dair ke le jayein, ghamzada khandan se taziyat karein aur apne mulk ke qawaneen ki pabandi karein."
       },
       "status": "adab",
+      "relatedLinks": [
+        {
+          "type": "ikhtilaf",
+          "slug": "qabron-par-dua-waseela",
+          "titleEn": "Supplication & Waseelah at Graves",
+          "titleUr": "قبروں پر دعا اور وسیلہ",
+          "titleRomanUr": "Qabron Par Dua aur Waseela"
+        },
+        {
+          "type": "dua",
+          "slug": "dua-visiting-graveyard",
+          "titleEn": "Dua When Visiting the Graveyard",
+          "titleUr": "قبرستان میں داخل ہونے کی دعا",
+          "titleRomanUr": "Qabristan Mein Dakhil Hone Ki Dua"
+        }
+      ],
       "references": [
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 1315 },
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 1315
+          },
           "whyCited": {
             "en": "Instructs hastening respectfully with the funeral procession.",
             "ur": "جنازے کو جلدی لے جانے کا نبوی حکم۔"
@@ -303,7 +377,10 @@
         },
         {
           "type": "quran",
-          "quranRef": { "surah": 2, "ayahStart": 156 },
+          "quranRef": {
+            "surah": 2,
+            "ayahStart": 156
+          },
           "whyCited": {
             "en": "Words of patience and return to Allah upon bereavement.",
             "ur": "مصیبت اور وفات کے وقت صبر اور اللہ کی طرف رجوع کے کلمات۔"
@@ -326,7 +403,10 @@
       "romanUr": "Ba-wudu Qibla rukh Qiyam -> 1st Takbir (Sana/Fatiha) -> 2nd Takbir (Durood) -> 3rd Takbir (Mayyit ki Dua) -> 4th Takbir -> Salam."
     }
   ],
-  "relatedGuideSlugs": ["wudu", "salah"],
+  "relatedGuideSlugs": [
+    "wudu",
+    "salah"
+  ],
   "reviewStatus": "internally-checked",
   "allowPublicPreview": true,
   "status": "published",

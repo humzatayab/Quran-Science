@@ -1,0 +1,170 @@
+{
+  "id": "istikhara",
+  "slug": "istikhara",
+  "type": "salah",
+  "title": {
+    "en": "How to Perform Salat al-Istikhara (Seeking Guidance)",
+    "ur": "نمازِ استخارہ ادا کرنے کا مسنون طریقہ",
+    "romanUr": "Namaz-e-Istikhara Ada Karne Ka Masnoon Tariqa",
+    "ar": "صلاة الاستخارة"
+  },
+  "summary": {
+    "en": "Step-by-step Prophetic guide to Istikhara for important life decisions: 2 Rak'at Nafl Salah, reciting Dua-e-Istikhara, consulting wise people, and trusting Allah—without waiting for dreams.",
+    "ur": "اہم فیصلوں میں اللہ سے خیر طلب کرنے کا مسنون طریقہ: دو رکعت نفل، دعائے استخارہ، مشورہ اور توکل (خواب دیکھنا ضروری نہیں)۔",
+    "romanUr": "Aham faislon mein Allah se khair mangne ka masnoon tariqa: 2 rak'at nafl, Dua-e-Istikhara, mashwarah aur tawakkul (khwab dekhna zaroori nahi)."
+  },
+  "estimatedMinutes": 5,
+  "prerequisites": [
+    "wudu",
+    "salah"
+  ],
+  "notes": {
+    "notAFatwa": true,
+    "learnFromTeacher": true,
+    "customNote": "Istikhara is done for permissible (mubah) or recommended matters where you face a choice—never for obligatory duties or sinful acts."
+  },
+  "reviewStatus": "internally-checked",
+  "allowPublicPreview": true,
+  "status": "published",
+  "steps": [
+    {
+      "id": "istikhara-step-1",
+      "order": 1,
+      "title": {
+        "en": "Make Wudu & Keep Your Matter Clearly in Mind",
+        "ur": "وضو کرنا اور اپنا معاملہ ذہن میں رکھنا",
+        "romanUr": "Wudu Karna aur Apna Maamla Zehn Mein Rakhna",
+        "ar": "الوضوء واستحضار الحاجة"
+      },
+      "instruction": {
+        "en": "Perform Wudu properly and keep your specific decision (e.g., marriage, job, travel, business) clearly in mind with a heart open to whatever Allah decrees as best.",
+        "ur": "اچھی طرح وضو کریں اور جس معاملے (مثلاً نکاح، ملازمت، سفر یا کاروبار) میں رہنمائی مطلوب ہے اسے ذہن میں رکھیں، اس یقین کے ساتھ کہ اللہ کا فیصلہ ہی بہتر ہوگا۔",
+        "romanUr": "Achhi tarah wudu karein aur jis faisle (nikah, job, safar, karobar) mein rahnumai chahiye use zehn mein rakhein, is yaqeen ke saath ke Allah jo behtar samjhe wahi ho."
+      },
+      "status": "sunnah",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 1
+          },
+          "whyCited": {
+            "en": "Sincere intention in turning to Allah for guidance.",
+            "ur": "خالص نیت کے ساتھ اللہ سے خیر طلب کرنے کی بنیاد۔",
+            "romanUr": "Khalis niyyat ke saath Allah ki taraf ruju karne ki buniyad."
+          }
+        }
+      ]
+    },
+    {
+      "id": "istikhara-step-2",
+      "order": 2,
+      "title": {
+        "en": "Offer 2 Rak'at Voluntary (Nafl) Salah",
+        "ur": "دو رکعت نفل نماز پڑھنا",
+        "romanUr": "Do Rak'at Nafl Namaz Parhna",
+        "ar": "صلاة ركعتين من غير الفريضة"
+      },
+      "instruction": {
+        "en": "Pray two Rak'at of voluntary (Nafl) prayer (other than obligatory Salah), outside the disliked prayer times. Any Surahs may be recited after Surah Al-Fatiha.",
+        "ur": "مکروہ اوقات کے علاوہ دو رکعت نفل نماز ادا کریں؛ سورۃ الفاتحہ کے بعد کوئی بھی سورت پڑھ سکتے ہیں۔",
+        "romanUr": "Makrooh auqat ke ilawa 2 rak'at nafl namaz parhein; Surah Al-Fatiha ke baad koi bhi surah parhi ja sakti hai."
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 6382
+          },
+          "whyCited": {
+            "en": "The Prophet ﷺ instructed offering 2 Rak'at other than the obligatory prayer.",
+            "ur": "نبی ﷺ نے فرض کے علاوہ دو رکعت نماز پڑھنے کا حکم فرمایا۔",
+            "romanUr": "Nabi (SAW) ne farz ke ilawa 2 rak'at namaz parhne ki hidayat farmayi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "istikhara-step-3",
+      "order": 3,
+      "title": {
+        "en": "Recite Dua-e-Istikhara After Salam & Mention Your Need",
+        "ur": "سلام کے بعد دعائے استخارہ پڑھنا",
+        "romanUr": "Salam Ke Baad Dua-e-Istikhara Parhna",
+        "ar": "دعاء الاستخارة"
+      },
+      "instruction": {
+        "en": "After ending the prayer with Salam, raise your hands and recite the authentic Dua-e-Istikhara taught by the Prophet ﷺ, mentioning your specific matter where \"hadhal-amr\" appears.",
+        "ur": "سلام پھیرنے کے بعد ہاتھ اٹھا کر مسنون دعائے استخارہ پڑھیں، اور \"هَذَا الأَمْرَ\" کی جگہ اپنے معاملے کا تصور یا ذکر کریں۔",
+        "romanUr": "Salam pherne ke baad haath utha kar masnoon Dua-e-Istikhara parhein, aur \"hadhal-amr\" ki jagah apne maamle ka zikr ya tasawwur karein."
+      },
+      "status": "pillar",
+      "recitation": {
+        "kind": "dua-ref",
+        "masnoonDuaId": "istikhara-ki-dua",
+        "sayWhen": {
+          "en": "Immediately after completing the 2 Rak'at Nafl Salah",
+          "ur": "دو رکعت نفل کے سلام پھیرنے کے بعد",
+          "romanUr": "2 rak'at nafl ke salam ke foran baad"
+        }
+      },
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 6382
+          },
+          "whyCited": {
+            "en": "Contains the complete Istikhara instruction and supplication.",
+            "ur": "استخارہ کی مکمل مسنون دعا اور طریقہ بیان کرتی ہے۔",
+            "romanUr": "Istikhara ki mukammal masnoon dua aur tariqa bayan karti hai."
+          }
+        }
+      ],
+      "relatedLinks": [
+        {
+          "type": "dua",
+          "slug": "istikhara-ki-dua",
+          "titleEn": "Full Dua-e-Istikhara",
+          "titleUr": "مکمل دعائے استخارہ",
+          "titleRomanUr": "Mukammal Dua-e-Istikhara"
+        }
+      ]
+    },
+    {
+      "id": "istikhara-step-4",
+      "order": 4,
+      "title": {
+        "en": "Consult Wise People (Mashwarah) & Trust Allah—No Dream Required",
+        "ur": "مشورہ کرنا اور توکل رکھنا (خواب ضروری نہیں)",
+        "romanUr": "Mashwarah Karna aur Allah Par Bharosa Rakhna",
+        "ar": "الاستشارة والتوكل على الله"
+      },
+      "instruction": {
+        "en": "Consult trustworthy, knowledgeable people (Istisharah), then proceed with what feels sound and accessible. Seeing a dream or colour is NOT a condition of Istikhara—Allah opens ease in what is good and turns away what is harmful.",
+        "ur": "تجربہ کار اور امانت دار لوگوں سے مشورہ کریں، پھر جس طرف دل مطمئن ہو اور اسباب آسان ہوں وہ قدم اٹھائیں۔ استخارہ میں خواب دیکھنا یا کوئی رنگ نظر آنا شرط نہیں ہے۔",
+        "romanUr": "Samajhdar aur amanatdar logon se mashwarah karein, phir jis taraf rasta asaan ho aur dil mutmain ho woh qadam uthayein. Istikhara ke liye khwab aana zaroori nahi hota."
+      },
+      "status": "adab",
+      "references": [
+        {
+          "type": "quran",
+          "quranRef": {
+            "surah": 3,
+            "ayahStart": 159,
+            "ayahEnd": 159
+          },
+          "whyCited": {
+            "en": "Commands consulting in affairs and then placing complete trust (Tawakkul) in Allah.",
+            "ur": "معاملات میں مشورہ کرنے اور پھر اللہ پر بھروسہ کرنے کا حکم دیتا ہے۔",
+            "romanUr": "Maamlat mein mashwarah karne aur phir Allah par tawakkul karne ka hukm deta hai."
+          }
+        }
+      ]
+    }
+  ]
+}

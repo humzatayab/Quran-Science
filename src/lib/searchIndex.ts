@@ -244,9 +244,11 @@ export function searchGuides(query: string): GuideIndexEntry[] {
     const hay = [
       g.title.en,
       g.title.ur,
+      g.title.romanUr || '',
       g.title.ar,
       g.summary.en,
       g.summary.ur,
+      g.summary.romanUr || '',
       ...(g.stepTitlesEn || []),
       ...(g.stepTitlesUr || []),
     ]
@@ -257,7 +259,7 @@ export function searchGuides(query: string): GuideIndexEntry[] {
   if (direct.length > 0) return direct;
 
   const fuse = new Fuse(guides, {
-    keys: ['title.en', 'title.ur', 'summary.en', 'stepTitlesEn'],
+    keys: ['title.en', 'title.ur', 'title.romanUr', 'summary.en', 'summary.romanUr', 'stepTitlesEn'],
     threshold: 0.35,
   });
   return fuse.search(clean).map((r) => r.item);

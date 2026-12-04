@@ -1,0 +1,267 @@
+{
+  "id": "umrah",
+  "slug": "umrah",
+  "type": "hajj-umrah",
+  "title": {
+    "en": "How to Perform Umrah (Minor Pilgrimage)",
+    "ur": "عمرہ ادا کرنے کا مسنون طریقہ",
+    "romanUr": "Umrah Ada Karne Ka Masnoon Tariqa",
+    "ar": "صفة العمرة"
+  },
+  "summary": {
+    "en": "Step-by-step guide to Umrah: Ihram at the Miqat, Talbiyah, Tawaf of the Ka'bah, 2 Rak'at at Maqam Ibrahim, Sa'i between Safa & Marwah, and Halq/Taqsir.",
+    "ur": "میقات سے احرام، تلبیہ، طوافِ کعبہ، مقامِ ابراہیم پر دو رکعت، صفا و مروہ کی سعی اور حلق یا قصر کا قرآن و صحیح بخاری کی روشنی میں مکمل طریقہ۔",
+    "romanUr": "Miqat se Ihram, Talbiyah, Tawaf-e-Ka'bah, Maqam-e-Ibrahim par 2 rak'at, Safa wa Marwah ki Sa'i aur Halq/Taqsir ka mukammal masnoon tariqa."
+  },
+  "estimatedMinutes": 9,
+  "prerequisites": [
+    "wudu"
+  ],
+  "notes": {
+    "notAFatwa": true,
+    "learnFromTeacher": true,
+    "customNote": "Before travelling for Umrah, review Ihram prohibitions (perfume, stitched clothes for men, cutting hair/nails) with a qualified scholar."
+  },
+  "reviewStatus": "internally-checked",
+  "allowPublicPreview": true,
+  "status": "published",
+  "steps": [
+    {
+      "id": "umrah-step-1",
+      "order": 1,
+      "title": {
+        "en": "Enter State of Ihram at or Before the Miqat",
+        "ur": "میقات سے احرام باندھنا اور نیت کرنا",
+        "romanUr": "Miqat Se Ihram Bandhna aur Niyyat Karna",
+        "ar": "الإحرام من الميقات"
+      },
+      "instruction": {
+        "en": "Perform Ghusl, wear the two unstitched white Ihram sheets (for men; women wear modest regular clothing), and upon reaching the Miqat make the intention for Umrah saying: \"Labbayk Allahumma Umrah\".",
+        "ur": "غسل کر کے احرام کی دو چادریں پہنیں (خواتین اپنا سادہ شرعی لباس پہنیں)، اور میقات پر پہنچ کر عمرے کی نیت کرتے ہوئے \"لَبَّيْكَ اللَّهُمَّ عُمْرَةً\" کہیں۔",
+        "romanUr": "Ghusl kar ke Ihram ki do chadarein pehnein (khawateen apna saada shar'i libas pehnein), aur Miqat par pahunch kar Umrah ki niyyat karte hue \"Labbayk Allahumma Umrah\" kahein."
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "quran",
+          "quranRef": {
+            "surah": 2,
+            "ayahStart": 196,
+            "ayahEnd": 196
+          },
+          "whyCited": {
+            "en": "Commands completing Hajj and Umrah sincerely for Allah.",
+            "ur": "اللہ کے لیے حج اور عمرہ مکمل کرنے کا حکم دیتا ہے۔",
+            "romanUr": "Allah ke liye Hajj aur Umrah mukammal karne ka hukm deta hai."
+          }
+        }
+      ],
+      "relatedLinks": [
+        {
+          "type": "dua",
+          "slug": "safar-ki-dua",
+          "titleEn": "Dua for Travelling (Safar Ki Dua)",
+          "titleUr": "سفر کی دعا",
+          "titleRomanUr": "Safar Ki Dua"
+        }
+      ]
+    },
+    {
+      "id": "umrah-step-2",
+      "order": 2,
+      "title": {
+        "en": "Recite the Talbiyah Frequently Until Reaching Makkah",
+        "ur": "مکہ پہنچنے تک کثرت سے تلبیہ پڑھنا",
+        "romanUr": "Makkah Pahunchne Tak Kasrat Se Talbiyah Parhna",
+        "ar": "التلبية"
+      },
+      "instruction": {
+        "en": "Continuously recite the Prophetic Talbiyah from the Miqat until you begin Tawaf at Masjid al-Haram (men recite aloud moderately, women softly).",
+        "ur": "میقات سے مسجدِ حرام میں طواف شروع کرنے تک کثرت سے مسنون تلبیہ پڑھتے رہیں (مرد درمیانی بلند آواز سے اور خواتین آہستہ پڑھیں)۔",
+        "romanUr": "Miqat se Masjid-ul-Haram mein Tawaf shuru karne tak kasrat se masnoon Talbiyah parhte rahein (mard darmiyani buland awaz se aur khawateen aahista parhein)."
+      },
+      "status": "sunnah",
+      "recitation": {
+        "kind": "hadith-excerpt",
+        "sourceRef": {
+          "collection": "Sahih al-Bukhari",
+          "number": 1549
+        },
+        "excerpt": {
+          "startWord": 31,
+          "endWord": 47
+        },
+        "translation": {
+          "en": "Here I am, O Allah, here I am. Here I am, You have no partner, here I am. Verily all praise, grace, and sovereignty belong to You; You have no partner.",
+          "ur": "حاضر ہوں اے اللہ میں حاضر ہوں، تیرا کوئی شریک نہیں، بے شک تمام تعریفیں، نعمتیں اور بادشاہت تیری ہی ہے، تیرا کوئی شریک نہیں۔",
+          "romanUr": "Hazir hoon Ae Allah mein hazir hoon, Tera koi shareek nahi; beshak tamam tareefein, ne'matein aur badshahat Teri hi hai, Tera koi shareek nahi."
+        },
+        "sayWhen": {
+          "en": "Throughout the journey from Miqat until starting Tawaf",
+          "ur": "میقات سے لے کر طواف شروع کرنے تک",
+          "romanUr": "Miqat se le kar Tawaf shuru karne tak"
+        }
+      },
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 1549
+          },
+          "whyCited": {
+            "en": "Records the exact Talbiyah of the Prophet ﷺ.",
+            "ur": "نبی کریم ﷺ کے مسنون تلبیہ کے عین الفاظ بیان کرتی ہے۔",
+            "romanUr": "Nabi Kareem (SAW) ke masnoon Talbiyah ke exact alfaz bayan karti hai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "umrah-step-3",
+      "order": 3,
+      "title": {
+        "en": "Perform 7 Circuits of Tawaf Around the Ka'bah",
+        "ur": "بیت اللہ کے سات چکروں کا طواف کرنا",
+        "romanUr": "Baitullah Ke Saat Chakkaron Ka Tawaf Karna",
+        "ar": "الطواف سبعة أشواط"
+      },
+      "instruction": {
+        "en": "In a state of Wudu, begin at the Black Stone (Hajr-e-Aswad) with the Ka'bah on your left and complete 7 counter-clockwise circuits. Men uncover the right shoulder (Idtiba) and walk briskly (Ramal) in the first 3 circuits.",
+        "ur": "باوضو ہو کر حجرِ اسود سے طواف شروع کریں (کعبہ بائیں جانب رہے) اور سات چکر مکمل کریں۔ مرد پہلے تین چکروں میں دایاں کندھا کھلا رکھیں (اضطباع) اور تیز قدم (رمل) چلیں۔",
+        "romanUr": "Ba-wudu ho kar Hajr-e-Aswad se Tawaf shuru karein (Ka'bah bayein taraf rahe) aur saat chakkar mukammal karein. Mard pehle teen chakkaron mein dayein kandhe ko khula rakhein (Idtiba) aur tez qadam (Ramal) chalein."
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 1603
+          },
+          "whyCited": {
+            "en": "Describes starting at the Black Stone and doing Ramal in the first 3 of the 7 circuits.",
+            "ur": "حجرِ اسود سے آغاز اور سات میں سے پہلے تین چکروں میں رمل کا ثبوت۔",
+            "romanUr": "Hajr-e-Aswad se aghaz aur 7 mein se pehle 3 chakkaron mein Ramal ki sahih daleel."
+          }
+        }
+      ]
+    },
+    {
+      "id": "umrah-step-4",
+      "order": 4,
+      "title": {
+        "en": "Pray 2 Rak'at Behind Maqam Ibrahim",
+        "ur": "مقامِ ابراہیم کے پیچھے دو رکعت نماز پڑھنا",
+        "romanUr": "Maqam-e-Ibrahim Ke Peeche 2 Rak'at Namaz Parhna",
+        "ar": "صلاة ركعتين خلف مقام إبراهيم"
+      },
+      "instruction": {
+        "en": "After completing Tawaf, cover both shoulders (men), go behind Maqam Ibrahim (or anywhere in the Haram if crowded), and pray 2 Rak'at Salah.",
+        "ur": "طواف مکمل کرنے کے بعد مرد اپنا کندھا ڈھانپ لیں اور مقامِ ابراہیم کے پیچھے (یا رش کی صورت میں مسجدِ حرام میں کہیں بھی) دو رکعت نماز ادا کریں۔",
+        "romanUr": "Tawaf mukammal karne ke baad mard apna kandha dhaanp lein aur Maqam-e-Ibrahim ke peeche (ya bheer mein Masjid mein kahin bhi) 2 rak'at namaz ada karein."
+      },
+      "status": "sunnah",
+      "references": [
+        {
+          "type": "quran",
+          "quranRef": {
+            "surah": 2,
+            "ayahStart": 125,
+            "ayahEnd": 125
+          },
+          "whyCited": {
+            "en": "Commands taking Maqam Ibrahim as a place of prayer.",
+            "ur": "مقامِ ابراہیم کو نماز کی جگہ بنانے کا حکم دیتا ہے۔",
+            "romanUr": "Maqam-e-Ibrahim ko namaz ki jagah banane ka hukm deta hai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "umrah-step-5",
+      "order": 5,
+      "title": {
+        "en": "Perform 7 Laps of Sa'i Between Safa and Marwah",
+        "ur": "صفا اور مروہ کے درمیان سات چکر (سعی) لگانا",
+        "romanUr": "Safa aur Marwah Ke Darmiyan Saat Chakkar (Sa'i) Lagana",
+        "ar": "السعي بين الصفا والمروة"
+      },
+      "instruction": {
+        "en": "Go to Mount Safa, face the Qiblah and make dua, then walk to Marwah (lap 1), and back to Safa (lap 2), completing 7 laps ending at Marwah. Men jog lightly between the green markers.",
+        "ur": "صفا پہاڑی پر چڑھ کر قبلہ رخ دعا کریں، پھر مروہ کی طرف چلیں (1 چکر) اور مروہ سے صفا آئیں (2 چکر)؛ یوں 7 چکر مروہ پر مکمل کریں۔ مرد سبز نشانوں کے درمیان ہلکی دوڑ لگائیں۔",
+        "romanUr": "Safa pahari par Qiblah rukh ho kar dua karein, phir Marwah ki taraf chalein (1 chakkar) aur wapas Safa (2 chakkar); yun 7 chakkar Marwah par mukammal karein. Mard sabz nishanon ke darmiyan halki daud lagayein."
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "quran",
+          "quranRef": {
+            "surah": 2,
+            "ayahStart": 158,
+            "ayahEnd": 158
+          },
+          "whyCited": {
+            "en": "Declares Safa and Marwah among the symbols of Allah for Hajj and Umrah.",
+            "ur": "صفا اور مروہ کو اللہ کی نشانیوں میں سے قرار دیتا ہے۔",
+            "romanUr": "Safa aur Marwah ko Allah ki nishaniyon mein se qarar deta hai."
+          }
+        },
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 1643
+          },
+          "whyCited": {
+            "en": "Aishah (RA) clarified that the Prophet ﷺ established Sa'i between Safa and Marwah as an essential rite.",
+            "ur": "حضرت عائشہؓ نے واضح فرمایا کہ نبی ﷺ نے صفا و مروہ کی سعی کو لازم سنت قرار دیا۔",
+            "romanUr": "Hazrat Aishah (RA) ne wazeh farmaya ke Nabi (SAW) ne Safa wa Marwah ki Sa'i ko zaroori rukn qarar diya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "umrah-step-6",
+      "order": 6,
+      "title": {
+        "en": "Shave the Head (Halq) or Trim Hair (Taqsir) to Exit Ihram",
+        "ur": "حلق (سر منڈوانا) یا قصر (بال کترانا) کر کے احرام کھولنا",
+        "romanUr": "Halq ya Taqsir Kar Ke Ihram Kholna",
+        "ar": "الحلق أو التقصير"
+      },
+      "instruction": {
+        "en": "Men shave the entire head (Halq, which carries greater reward) or trim hair evenly from all sides (Taqsir). Women trim a fingertip's length from the ends of their hair. Your Umrah is now complete!",
+        "ur": "مرد پورا سر منڈوائیں (حلق، جو زیادہ افضل ہے) یا پورے سر سے برابر بال کترائیں (قصر)۔ خواتین اپنے بالوں کے سروں سے ایک پورے کے برابر کاٹیں۔ اس کے ساتھ عمرہ مکمل ہو گیا۔",
+        "romanUr": "Mard poora sar mundwayein (Halq, jo zyada afzal hai) ya poore sar se barabar baal katarwayein (Taqsir). Khawateen apne baalon ke siron se ek pore ke barabar kaatein. Is ke saath Umrah mukammal ho gaya!"
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 1727
+          },
+          "whyCited": {
+            "en": "The Prophet ﷺ made dua three times for those who shave (Halq) and once for those who trim (Taqsir).",
+            "ur": "نبی ﷺ نے سر منڈوانے والوں کے لیے تین بار اور بال کترانے والوں کے لیے ایک بار دعا فرمائی۔",
+            "romanUr": "Nabi (SAW) ne Halq karwane walon ke liye teen baar aur Taqsir karwane walon ke liye ek baar dua farmayi."
+          }
+        },
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 1773
+          },
+          "whyCited": {
+            "en": "Umrah to Umrah is an expiation for the sins committed between them.",
+            "ur": "ایک عمرہ دوسرے عمرے تک کے گناہوں کا کفارہ ہے۔",
+            "romanUr": "Ek Umrah doosre Umrah tak ke darmiyani gunahon ka kaffarah hai."
+          }
+        }
+      ]
+    }
+  ]
+}

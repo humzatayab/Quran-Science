@@ -1,0 +1,297 @@
+{
+  "id": "ghusl",
+  "slug": "ghusl",
+  "type": "purification",
+  "title": {
+    "en": "How to Perform Ghusl (Ritual Bath)",
+    "ur": "غسل کرنے کا مسنون طریقہ",
+    "romanUr": "Ghusl Karne Ka Masnoon Tariqa",
+    "ar": "صفة الغسل"
+  },
+  "summary": {
+    "en": "Step-by-step guide to performing Ghusl (full ritual bath) according to Quran 5:6 and the authentic Sunnah of the Prophet ﷺ in Sahih al-Bukhari.",
+    "ur": "قرآنِ کریم (5:6) اور صحیح بخاری کی مستند احادیث کے مطابق غسل کرنے کا مکمل مرحلہ وار مسنون طریقہ۔",
+    "romanUr": "Quran (5:6) aur Sahih Bukhari ki mustanad ahadees ki roshni mein Ghusl karne ka mukammal marhala-war masnoon tariqa."
+  },
+  "estimatedMinutes": 7,
+  "prerequisites": [
+    "wudu"
+  ],
+  "notes": {
+    "notAFatwa": true,
+    "learnFromTeacher": true,
+    "customNote": "This guide outlines the Prophetic method of Ghusl. Specific rulings regarding menstruation (Hayd) or postpartum (Nifas) may be checked with a scholar."
+  },
+  "reviewStatus": "internally-checked",
+  "allowPublicPreview": true,
+  "status": "published",
+  "steps": [
+    {
+      "id": "ghusl-step-1",
+      "order": 1,
+      "title": {
+        "en": "Intention (Niyyah) in the Heart & Bismillah",
+        "ur": "دل میں نیت اور بسم اللہ پڑھنا",
+        "romanUr": "Dil Mein Niyyat aur Bismillah Parhna",
+        "ar": "النية والتسمية"
+      },
+      "instruction": {
+        "en": "Make a sincere intention in your heart to purify yourself from major ritual impurity (Janabah) or for Jumu'ah/worship, and say \"Bismillah\" quietly before entering the washroom (or in your heart inside).",
+        "ur": "دل میں پاکی حاصل کرنے (غسلِ جنابت یا جمعہ وغیرہ) کی نیت کریں اور بیت الخلاء میں داخل ہونے سے پہلے بسم اللہ پڑھیں۔",
+        "romanUr": "Dil mein paaki hasil karne (ghusl-e-janabat ya Jumu'ah waghera) ki niyyat karein aur washroom mein jane se pehle \"Bismillah\" parhein."
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 1
+          },
+          "whyCited": {
+            "en": "Actions are judged by intentions; Niyyah distinguishes worship from a normal shower.",
+            "ur": "اعمال کا دارومدار نیت پر ہے، نیت ہی غسل کو عبادت بناتی ہے۔",
+            "romanUr": "Aamaal ka daromadar niyyat par hai; niyyat hi ghusl ko aam nahane se alag ibadat banati hai."
+          }
+        }
+      ],
+      "relatedLinks": [
+        {
+          "type": "topic",
+          "slug": "power-of-niyyah-sincere-intention",
+          "titleEn": "The Power of Niyyah (Sincere Intention)",
+          "titleUr": "نیت کی طاقت اور اخلاص",
+          "titleRomanUr": "Niyyat Ki Taqat aur Ikhlas"
+        }
+      ]
+    },
+    {
+      "id": "ghusl-step-2",
+      "order": 2,
+      "title": {
+        "en": "Wash Both Hands Three Times",
+        "ur": "دونوں ہاتھ کلائیوں تک دھونا",
+        "romanUr": "Dono Haath Kalaiyon Tak Dhona",
+        "ar": "غسل اليدين"
+      },
+      "instruction": {
+        "en": "Begin by washing both hands up to the wrists before dipping them into any water container.",
+        "ur": "سب سے پہلے اپنے دونوں ہاتھ کلائیوں تک دھوئیں۔",
+        "romanUr": "Sab se pehle apne dono haath kalaiyon tak teen martaba dho lein."
+      },
+      "status": "sunnah",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 248
+          },
+          "whyCited": {
+            "en": "Aishah (RA) narrated that the Prophet ﷺ always began his Ghusl by washing both hands.",
+            "ur": "حضرت عائشہؓ فرماتی ہیں کہ نبی ﷺ غسل کی ابتدا دونوں ہاتھ دھونے سے فرماتے تھے۔",
+            "romanUr": "Hazrat Aishah (RA) ki riwayat ke mutabiq Nabi (SAW) ghusl ki shuruat dono haath dhone se farmate the."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ghusl-step-3",
+      "order": 3,
+      "title": {
+        "en": "Wash the Private Parts & Any Impurity",
+        "ur": "شرمگاہ اور نجاست دھونا",
+        "romanUr": "Sharmgah aur Gandagi Dhona",
+        "ar": "غسل الفرج وإزالة الأذى"
+      },
+      "instruction": {
+        "en": "Using your left hand, thoroughly wash the private parts and clean any physical impurity on the body.",
+        "ur": "بائیں ہاتھ سے شرمگاہ کو دھوئیں اور جسم پر لگی کسی بھی نجاست کو صاف کریں۔",
+        "romanUr": "Bayein haath se sharmgah ko achhi tarah dho lein aur jism par lagi kisi bhi gandagi ko saaf kar lein."
+      },
+      "status": "sunnah",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 249
+          },
+          "whyCited": {
+            "en": "Maimunah (RA) narrated that the Prophet ﷺ washed his private parts and whatever impurity had touched him.",
+            "ur": "حضرت میمونہؓ فرماتی ہیں کہ آپ ﷺ نے شرمگاہ اور جہاں گندگی لگی تھی اسے دھویا۔",
+            "romanUr": "Hazrat Maimunah (RA) ki riwayat mein hai ke Aap (SAW) ne sharmgah aur jism ki gandagi ko pehle dhoya."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ghusl-step-4",
+      "order": 4,
+      "title": {
+        "en": "Perform a Complete Wudu",
+        "ur": "مکمل وضو کرنا",
+        "romanUr": "Mukammal Wudu Karna",
+        "ar": "الوضوء الكامل"
+      },
+      "instruction": {
+        "en": "Perform a complete Wudu just as for Salah (including rinsing the mouth and nose thoroughly). You may either wash your feet now or leave them until the end of Ghusl.",
+        "ur": "نماز جیسا مکمل وضو کریں (کلی کرنا اور ناک میں پانی ڈالنا شامل ہے)۔ پاؤں چاہیں تو ابھی دھو لیں یا غسل کے آخر میں دھو لیں۔",
+        "romanUr": "Namaz jaisa mukammal wudu karein (kulli aur naak mein pani daalna zaroori hai). Paaon chahein to abhi dho lein ya ghusl ke aakhir mein."
+      },
+      "status": "sunnah",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 248
+          },
+          "whyCited": {
+            "en": "The Prophet ﷺ performed Wudu like that for prayer during Ghusl.",
+            "ur": "نبی ﷺ غسل کے دوران نماز جیسا وضو فرماتے تھے۔",
+            "romanUr": "Nabi (SAW) ghusl ke dauran namaz jaisa wudu farmate the."
+          }
+        }
+      ],
+      "differences": [
+        {
+          "school": "hanafi",
+          "position": {
+            "en": "Rinsing the mouth (madmadah) and nose (istinshaq) are obligatory (fard) in Ghusl according to Hanafis.",
+            "ur": "احناف کے نزدیک غسل میں کلی کرنا اور ناک میں پانی ڈالنا فرض ہے۔",
+            "romanUr": "Hanafi fiqh mein ghusl ke dauran kulli karna aur naak ke narm hisse tak pani pahunchana farz hai."
+          },
+          "source": {
+            "scholar": "Al-Marghinani",
+            "work": "Al-Hidayah (Kitab al-Taharah)"
+          }
+        },
+        {
+          "school": "shafii",
+          "position": {
+            "en": "Rinsing the mouth and nose are strongly recommended Sunnahs in Ghusl, while washing all outer skin and hair is obligatory.",
+            "ur": "شوافع کے نزدیک کلی اور ناک میں پانی ڈالنا سنتِ مؤکدہ ہے جبکہ پورے ظاہری جسم پر پانی بہانا فرض ہے۔",
+            "romanUr": "Shafi'i fiqh mein kulli aur naak mein pani daalna sunnat hai aur poore zahiri jism par pani bahana farz hai."
+          },
+          "source": {
+            "scholar": "Imam al-Nawawi",
+            "work": "Al-Majmu' Sharh al-Muhadhdhab"
+          }
+        }
+      ],
+      "relatedLinks": [
+        {
+          "type": "dua",
+          "slug": "wudu-ke-baad-ki-dua",
+          "titleEn": "Dua After Wudu / Purification",
+          "titleUr": "وضو کے بعد کی دعا",
+          "titleRomanUr": "Wudu Ke Baad Ki Dua"
+        }
+      ]
+    },
+    {
+      "id": "ghusl-step-5",
+      "order": 5,
+      "title": {
+        "en": "Run Wet Fingers Through Hair Roots & Pour Water 3 Times Over Head",
+        "ur": "بالوں کی جڑوں کا خلال اور سر پر تین بار پانی ڈالنا",
+        "romanUr": "Baalon Ki Jaron Ka Khilal aur Sar Par 3 Baar Pani Daalna",
+        "ar": "تخليل أصول الشعر وإفاضة الماء على الرأس ثلاثاً"
+      },
+      "instruction": {
+        "en": "Dip your fingers in water and massage the roots of your hair until the scalp is thoroughly wet, then pour three handfuls of water over your head.",
+        "ur": "پانی میں انگلیاں ڈبو کر سر کے بالوں کی جڑوں کا خلال کریں تاکہ کھال تر ہو جائے، پھر سر پر تین چلو پانی ڈالیں۔",
+        "romanUr": "Ungliyan pani mein bhigo kar sar ke baalon ki jaron mein khilal karein taake jild tar ho jaye, phir sar par teen martaba pani daalein."
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 248
+          },
+          "whyCited": {
+            "en": "Explicitly describes running wet fingers through hair roots and pouring three handfuls over the head.",
+            "ur": "اس حدیث میں بالوں کی جڑوں کا خلال اور سر پر تین چلو پانی ڈالنے کا صریح ذکر ہے۔",
+            "romanUr": "Is hadees mein baalon ki jaron ka khilal aur sar par teen chullu pani daalne ka wazeh zikr hai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ghusl-step-6",
+      "order": 6,
+      "title": {
+        "en": "Pour Water Over the Entire Body (Right Side First, Then Left)",
+        "ur": "پورے جسم پر پانی بہانا (پہلے دائیں پھر بائیں)",
+        "romanUr": "Poore Jism Par Pani Bahana (Pehle Dayein Phir Bayein)",
+        "ar": "إفاضة الماء على سائر الجسد"
+      },
+      "instruction": {
+        "en": "Pour water over your entire body so that not even a hair's breadth remains dry—starting with the right side, then the left, rubbing the body with your hands (including navel, armpits, and behind the knees).",
+        "ur": "پورے جسم پر اس طرح پانی بہائیں کہ بال برابر جگہ بھی خشک نہ رہے؛ پہلے دائیں جانب پھر بائیں جانب پانی بہائیں اور ہاتھوں سے جسم کو ملیں۔",
+        "romanUr": "Poore jism par is tarah pani bahayein ke baal barabar jagah bhi khushk na rahe—pehle dayein taraf phir bayein taraf, aur haathon se jism ko achhi tarah malein."
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "quran",
+          "quranRef": {
+            "surah": 5,
+            "ayahStart": 6,
+            "ayahEnd": 6
+          },
+          "whyCited": {
+            "en": "Allah commands complete purification when in a state of Janabah: \"If you are in a state of janabah, then purify yourselves.\"",
+            "ur": "اللہ تعالیٰ کا حکم ہے کہ اگر تم جنابت کی حالت میں ہو تو خوب پاک ہو جاؤ۔",
+            "romanUr": "Quran 5:6 mein Allah ne janabat ki halat mein poori tarah paak hone ka hukm diya hai."
+          }
+        },
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 248
+          },
+          "whyCited": {
+            "en": "Confirms pouring water over the entire skin.",
+            "ur": "تمام جسم کی جلد پر پانی بہانے کی دلیل۔",
+            "romanUr": "Poore jism par pani bahane ki sahih daleel."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ghusl-step-7",
+      "order": 7,
+      "title": {
+        "en": "Wash Both Feet at the End (If Not Washed During Wudu)",
+        "ur": "آخر میں دونوں پاؤں دھونا",
+        "romanUr": "Aakhir Mein Dono Paaon Dhona",
+        "ar": "غسل الرجلين في النهاية"
+      },
+      "instruction": {
+        "en": "Step aside slightly from the water runoff and wash both feet thoroughly up to the ankles (if you did not already wash them during Step 4).",
+        "ur": "اگر وضو کے وقت پاؤں نہیں دھوئے تھے تو آخر میں پانی جمع ہونے کی جگہ سے ذرا ہٹ کر دونوں پاؤں ٹخنوں سمیت دھو لیں۔",
+        "romanUr": "Agar wudu ke waqt paaon nahi dhoye the to aakhir mein thoda hat kar dono paaon takhnon samet achhi tarah dho lein."
+      },
+      "status": "sunnah",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 249
+          },
+          "whyCited": {
+            "en": "Maimunah (RA) narrated that the Prophet ﷺ stepped aside and washed his feet at the end of Ghusl.",
+            "ur": "حضرت میمونہؓ کی حدیث میں غسل کے آخر میں پاؤں دھونے کا ذکر ہے۔",
+            "romanUr": "Hazrat Maimunah (RA) ki riwayat mein ghusl ke aakhir mein hat kar paaon dhone ka zikr hai."
+          }
+        }
+      ]
+    }
+  ]
+}

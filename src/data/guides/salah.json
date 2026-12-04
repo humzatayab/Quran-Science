@@ -14,7 +14,9 @@
     "romanUr": "Har step ki mukammal Arabi duaon, Quran aur Sahih Bukhari/Muslim ke hawalon ke sath Namaz parhne ka asaan tariqa."
   },
   "estimatedMinutes": 10,
-  "prerequisites": ["wudu"],
+  "prerequisites": [
+    "wudu"
+  ],
   "notes": {
     "notAFatwa": true,
     "learnFromTeacher": true
@@ -38,7 +40,10 @@
       "references": [
         {
           "type": "quran",
-          "quranRef": { "surah": 2, "ayahStart": 144 },
+          "quranRef": {
+            "surah": 2,
+            "ayahStart": 144
+          },
           "whyCited": {
             "en": "Commands turning one's face toward al-Masjid al-Haram during prayer.",
             "ur": "نماز میں مسجد حرام (قبلہ) کی طرف رخ کرنے کا قرآنی حکم۔"
@@ -53,7 +58,9 @@
             "ur": "نیت دل کے ارادے کا نام ہے؛ بعض متأخرین نے توجہ جمانے کے لیے زبان سے کہنے کی اجازت دی ہے، مگر یہ لازم نہیں۔",
             "romanUr": "Niyyat dil ke irade ko kehte hain; baaz ulama ne tawajjuh ke liye aahista kehne ki ijazat di hai, magar zaroori nahi."
           },
-          "source": { "work": "Al-Hidayah / Radd al-Muhtar" }
+          "source": {
+            "work": "Al-Hidayah / Radd al-Muhtar"
+          }
         },
         {
           "school": "hanbali",
@@ -62,7 +69,9 @@
             "ur": "نیت صرف دل کا عمل ہے اور زبان سے الفاظ ادا کرنا مسنون نہیں۔",
             "romanUr": "Niyyat sirf dil ka amal hai aur zuban se alfaz kehna Masnoon nahi."
           },
-          "source": { "work": "Al-Mughni (Ibn Qudamah)" }
+          "source": {
+            "work": "Al-Mughni (Ibn Qudamah)"
+          }
         }
       ]
     },
@@ -81,10 +90,22 @@
         "romanUr": "Donon haath utha kar 'Allahu Akbar' keh kar namaz shuru karein."
       },
       "status": "pillar",
+      "relatedLinks": [
+        {
+          "type": "ikhtilaf",
+          "slug": "rafa-ul-yadain",
+          "titleEn": "Raising Hands (Rafa-ul-Yadain)",
+          "titleUr": "نماز میں رفع الیدین",
+          "titleRomanUr": "Namaz Mein Rafa-ul-Yadain"
+        }
+      ],
       "references": [
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 757 },
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 757
+          },
           "whyCited": {
             "en": "The Prophet ﷺ instructed: 'When you stand for prayer, say Takbir (Allahu Akbar)...'",
             "ur": "نبی کریم ﷺ نے فرمایا: جب تم نماز کے لیے کھڑے ہو تو تکبیر (اللہ اکبر) کہو۔"
@@ -92,7 +113,10 @@
         },
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 735 },
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 735
+          },
           "whyCited": {
             "en": "Narrates raising both hands to shoulder level when beginning prayer.",
             "ur": "نماز شروع کرتے وقت دونوں ہاتھ کندھوں کے برابر اٹھانے کی روایت۔"
@@ -107,7 +131,9 @@
             "ur": "مرد کانوں کی لو تک اور خواتین کندھوں تک ہاتھ اٹھاتی ہیں۔",
             "romanUr": "Mard kaanon ki lau tak aur khawateen kandhon tak haath uthati hain."
           },
-          "source": { "work": "Al-Hidayah (al-Marghinani)" }
+          "source": {
+            "work": "Al-Hidayah (al-Marghinani)"
+          }
         },
         {
           "school": "shafii",
@@ -116,7 +142,9 @@
             "ur": "تکبیرِ تحریمہ، رکوع سے پہلے اور رکوع سے اٹھتے وقت کندھوں یا کانوں تک رفع الیدین کیا جاتا ہے۔",
             "romanUr": "Takbir-e-Tahrimah, Ruku se pehle aur Ruku se uthte waqt kandhon ya kaanon tak Rafa-ul-Yadain kiya jata hai."
           },
-          "source": { "work": "Al-Majmu' (an-Nawawi)" }
+          "source": {
+            "work": "Al-Majmu' (an-Nawawi)"
+          }
         }
       ]
     },
@@ -135,10 +163,25 @@
         "romanUr": "Daayan haath bayein par rakh kar aahista se Sana (Subhanaka Allahumma...), Ta'awwuz aur Bismillah parhein."
       },
       "status": "classification-differs",
+      "relatedLinks": [
+        {
+          "type": "ikhtilaf",
+          "slug": "hath-bandhna-qiyam",
+          "titleEn": "Where to Fold Hands in Qiyam",
+          "titleUr": "قیام میں ہاتھ کہاں باندھیں",
+          "titleRomanUr": "Qiyam Mein Haath Kahan Bandhein"
+        }
+      ],
       "recitation": {
         "kind": "hadith-excerpt",
-        "sourceRef": { "collection": "Sunan Abi Dawud", "number": 775 },
-        "excerpt": { "startWord": 1, "endWord": 10 },
+        "sourceRef": {
+          "collection": "Sunan Abi Dawud",
+          "number": 775
+        },
+        "excerpt": {
+          "startWord": 1,
+          "endWord": 10
+        },
         "repeat": "1x",
         "volume": "silent",
         "meaning": {
@@ -150,7 +193,10 @@
       "references": [
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 740 },
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 740
+          },
           "whyCited": {
             "en": "Records placing the right hand over the left forearm during prayer.",
             "ur": "نماز میں دایاں ہاتھ بائیں کلائی پر رکھنے کی روایت۔"
@@ -158,7 +204,10 @@
         },
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sunan Abi Dawud", "number": 775 },
+          "hadithRef": {
+            "collection": "Sunan Abi Dawud",
+            "number": 775
+          },
           "whyCited": {
             "en": "Preserves the opening supplication (Sana) recited after Takbirat al-Ihram.",
             "ur": "تکبیرِ تحریمہ کے بعد پڑھی جانے والی ثناء کی مستند حدیث۔"
@@ -173,7 +222,9 @@
             "ur": "مرد ناف کے نیچے اور خواتین سینے پر ہاتھ باندھتی ہیں؛ 'سبحانک اللھم' پڑھی جاتی ہے۔",
             "romanUr": "Mard naaf ke neeche aur khawateen seene par haath bandhti hain; Sana parhi jati hai."
           },
-          "source": { "work": "Al-Hidayah (al-Marghinani)" }
+          "source": {
+            "work": "Al-Hidayah (al-Marghinani)"
+          }
         },
         {
           "school": "maliki",
@@ -182,7 +233,9 @@
             "ur": "مالکی فقہ میں ہاتھ کھلے چھوڑنا (ارسالِ یدین) معروف طریقہ ہے۔",
             "romanUr": "Maliki fiqh mein haath khule chhodna (sadl) maroof tariqa hai."
           },
-          "source": { "work": "Al-Mudawwanah" }
+          "source": {
+            "work": "Al-Mudawwanah"
+          }
         },
         {
           "school": "shafii",
@@ -191,7 +244,9 @@
             "ur": "سینے اور ناف کے درمیان ہاتھ باندھتے ہیں اور 'وجہت وجہي' پڑھی جاتی ہے۔",
             "romanUr": "Seene aur naaf ke darmiyan haath bandhte hain aur 'Wajjahtu wajhiya' parhi jati hai."
           },
-          "source": { "work": "Al-Majmu' (an-Nawawi)" }
+          "source": {
+            "work": "Al-Majmu' (an-Nawawi)"
+          }
         }
       ]
     },
@@ -210,9 +265,36 @@
         "romanUr": "Surah Al-Fatiha itminan se parhein aur pehli 2 rakaton mein uske baad koi Surah ya chand ayat parhein."
       },
       "status": "classification-differs",
+      "relatedLinks": [
+        {
+          "type": "ikhtilaf",
+          "slug": "qiraat-khalaf-al-imam",
+          "titleEn": "Reciting Fatiha Behind the Imam",
+          "titleUr": "امام کے پیچھے سورہ فاتحہ",
+          "titleRomanUr": "Imam Ke Peeche Surah Fatiha"
+        },
+        {
+          "type": "ikhtilaf",
+          "slug": "ameen-bil-jahr",
+          "titleEn": "Saying Ameen Aloud vs Silently",
+          "titleUr": "آمین بالجہر یا آہستہ",
+          "titleRomanUr": "Ameen Zor Se Ya Aahista"
+        },
+        {
+          "type": "ikhtilaf",
+          "slug": "bismillah-jahri-ya-sirri",
+          "titleEn": "Bismillah Aloud vs Silently",
+          "titleUr": "بسم اللہ جہری یا سری",
+          "titleRomanUr": "Bismillah Zor Se Ya Aahista"
+        }
+      ],
       "recitation": {
         "kind": "quran",
-        "quranRef": { "surah": 1, "ayahStart": 1, "ayahEnd": 7 },
+        "quranRef": {
+          "surah": 1,
+          "ayahStart": 1,
+          "ayahEnd": 7
+        },
         "repeat": "1x per rak'ah",
         "volume": "not-specified",
         "meaning": {
@@ -224,7 +306,10 @@
       "references": [
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 756 },
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 756
+          },
           "whyCited": {
             "en": "States: 'There is no prayer for the one who does not recite Al-Fatiha.'",
             "ur": "فرمانِ نبوی ﷺ: جس نے سورۃ الفاتحہ نہ پڑھی اس کی نماز نہیں۔"
@@ -232,10 +317,13 @@
         },
         {
           "type": "quran",
-          "quranRef": { "surah": 1, "ayahStart": 1, "ayahEnd": 7 },
+          "quranRef": {
+            "surah": 73,
+            "ayahStart": 20
+          },
           "whyCited": {
-            "en": "The Opening Chapter recited in Salah.",
-            "ur": "نماز میں پڑھی جانے والی بنیادی سورت۔"
+            "en": "Commands reciting what is easy from the Quran in Salah.",
+            "ur": "نماز میں قرآن میں سے جو میسر ہو پڑھنے کا حکم۔"
           }
         }
       ],
@@ -247,7 +335,9 @@
             "ur": "مقتدی جہری اور سری دونوں نمازوں میں امام کے پیچھے خاموش رہتا ہے اور آمین آہستہ کہی جاتی ہے۔",
             "romanUr": "Muqtadi jahri aur sirri dono namazon mein Imam ke peeche khamosh rehta hai aur Ameen aahista kahi jati hai."
           },
-          "source": { "work": "Al-Hidayah (al-Marghinani)" }
+          "source": {
+            "work": "Al-Hidayah (al-Marghinani)"
+          }
         },
         {
           "school": "shafii",
@@ -256,7 +346,9 @@
             "ur": "امام اور مقتدی دونوں پر ہر رکعت میں سورۃ الفاتحہ پڑھنا فرض ہے اور جہری نماز میں آمین بآوازِ بلند کہی جاتی ہے۔",
             "romanUr": "Imam aur muqtadi dono par har rakat mein Surah Fatiha parhna fard hai aur jahri namaz mein Ameen unchi awaz se kahi jati hai."
           },
-          "source": { "work": "Al-Majmu' (an-Nawawi)" }
+          "source": {
+            "work": "Al-Majmu' (an-Nawawi)"
+          }
         }
       ]
     },
@@ -275,10 +367,25 @@
         "romanUr": "'Allahu Akbar' keh kar kamar seedhi rakhte hue Ruku mein jayein, haath ghutnon par rakhein aur kam az kam 3 baar 'Subhana Rabbiyal-Azim' parhein."
       },
       "status": "pillar",
+      "relatedLinks": [
+        {
+          "type": "ikhtilaf",
+          "slug": "masbooq-ruku-rakah",
+          "titleEn": "Catching Ruku (Is Rakah Counted?)",
+          "titleUr": "رکوع ملنے سے رکعت کا شمار",
+          "titleRomanUr": "Ruku Mein Milne Se Rakat Ka Masla"
+        }
+      ],
       "recitation": {
         "kind": "hadith-excerpt",
-        "sourceRef": { "collection": "Sahih Muslim", "number": 772 },
-        "excerpt": { "startWord": 1, "endWord": 3 },
+        "sourceRef": {
+          "collection": "Sahih Muslim",
+          "number": 772
+        },
+        "excerpt": {
+          "startWord": 1,
+          "endWord": 3
+        },
         "repeat": "3x",
         "volume": "silent",
         "meaning": {
@@ -290,7 +397,10 @@
       "references": [
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 757 },
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 757
+          },
           "whyCited": {
             "en": "Establishes bowing with stillness (tuma'ninah) as a pillar of Salah.",
             "ur": "رکوع میں اطمینان کے ساتھ ٹھہرنے کا نبوی حکم۔"
@@ -298,7 +408,10 @@
         },
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih Muslim", "number": 772 },
+          "hadithRef": {
+            "collection": "Sahih Muslim",
+            "number": 772
+          },
           "whyCited": {
             "en": "Records the Prophetic glorification recited in Ruku.",
             "ur": "رکوع میں پڑھی جانے والی تسبیح کی صحیح مسلم کی روایت۔"
@@ -323,8 +436,14 @@
       "status": "pillar",
       "recitation": {
         "kind": "hadith-excerpt",
-        "sourceRef": { "collection": "Sahih al-Bukhari", "number": 795 },
-        "excerpt": { "startWord": 1, "endWord": 7 },
+        "sourceRef": {
+          "collection": "Sahih al-Bukhari",
+          "number": 795
+        },
+        "excerpt": {
+          "startWord": 1,
+          "endWord": 7
+        },
         "repeat": "1x",
         "volume": "not-specified",
         "meaning": {
@@ -336,7 +455,10 @@
       "references": [
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 795 },
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 795
+          },
           "whyCited": {
             "en": "Preserves the exact wording recited when rising from Ruku.",
             "ur": "رکوع سے اٹھتے وقت اور سیدھے کھڑے ہو کر پڑھے جانے والے الفاظ۔"
@@ -361,8 +483,14 @@
       "status": "pillar",
       "recitation": {
         "kind": "hadith-excerpt",
-        "sourceRef": { "collection": "Sahih Muslim", "number": 772 },
-        "excerpt": { "startWord": 4, "endWord": 6 },
+        "sourceRef": {
+          "collection": "Sahih Muslim",
+          "number": 772
+        },
+        "excerpt": {
+          "startWord": 4,
+          "endWord": 6
+        },
         "repeat": "3x in each Sajdah",
         "volume": "silent",
         "meaning": {
@@ -374,7 +502,10 @@
       "references": [
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih Muslim", "number": 772 },
+          "hadithRef": {
+            "collection": "Sahih Muslim",
+            "number": 772
+          },
           "whyCited": {
             "en": "Records the Prophetic glorification recited in Sajdah.",
             "ur": "سجدے میں پڑھی جانے والی تسبیح کی صحیح مسلم کی روایت۔"
@@ -382,7 +513,10 @@
         },
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sunan Abi Dawud", "number": 850 },
+          "hadithRef": {
+            "collection": "Sunan Abi Dawud",
+            "number": 850
+          },
           "whyCited": {
             "en": "Preserves 'Rabbighfir li, Rabbighfir li' recited while sitting between the two prostrations.",
             "ur": "دونوں سجدوں کے درمیان بیٹھ کر 'رب اغفر لی' پڑھنے کی حدیث۔"
@@ -407,8 +541,14 @@
       "status": "classification-differs",
       "recitation": {
         "kind": "hadith-excerpt",
-        "sourceRef": { "collection": "Sahih al-Bukhari", "number": 831 },
-        "excerpt": { "startWord": 1, "endWord": 28 },
+        "sourceRef": {
+          "collection": "Sahih al-Bukhari",
+          "number": 831
+        },
+        "excerpt": {
+          "startWord": 1,
+          "endWord": 28
+        },
         "repeat": "1x",
         "volume": "silent",
         "meaning": {
@@ -420,7 +560,10 @@
       "references": [
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 831 },
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 831
+          },
           "whyCited": {
             "en": "Ibn Mas'ud's verified narration of the Tashahhud taught by the Prophet ﷺ.",
             "ur": "حضرت ابن مسعود رضی اللہ عنہ سے مروی مسنون تشہد کی صحیح بخاری کی حدیث۔"
@@ -435,7 +578,9 @@
             "ur": "ہر قعدے میں افتراش کی حالت میں بیٹھتے ہیں؛ 'لا الہ' پر شہادت کی انگلی اٹھاتے اور 'الا اللہ' پر گرا دیتے ہیں۔",
             "romanUr": "Har qa'de mein iftirash ki halat mein baithte hain; 'La ilaha' par shahadat ki ungli uthate aur 'illallah' par gira dete hain."
           },
-          "source": { "work": "Al-Hidayah (al-Marghinani)" }
+          "source": {
+            "work": "Al-Hidayah (al-Marghinani)"
+          }
         },
         {
           "school": "shafii",
@@ -444,7 +589,9 @@
             "ur": "آخری قعدے میں تورک کی حالت میں بیٹھتے ہیں اور 'الا اللہ' پر انگلی سے اشارہ کرتے ہیں۔",
             "romanUr": "Aakhri qa'de mein tawarruk ki halat mein baithte hain aur 'illallah' par ungli se ishara karte hain."
           },
-          "source": { "work": "Al-Majmu' (an-Nawawi)" }
+          "source": {
+            "work": "Al-Majmu' (an-Nawawi)"
+          }
         }
       ]
     },
@@ -465,8 +612,14 @@
       "status": "classification-differs",
       "recitation": {
         "kind": "hadith-excerpt",
-        "sourceRef": { "collection": "Sahih al-Bukhari", "number": 3370 },
-        "excerpt": { "startWord": 1, "endWord": 34 },
+        "sourceRef": {
+          "collection": "Sahih al-Bukhari",
+          "number": 3370
+        },
+        "excerpt": {
+          "startWord": 1,
+          "endWord": 34
+        },
         "repeat": "1x",
         "volume": "silent",
         "meaning": {
@@ -478,7 +631,10 @@
       "references": [
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih al-Bukhari", "number": 3370 },
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 3370
+          },
           "whyCited": {
             "en": "Records the exact wording of Durood-e-Ibrahim taught by the Prophet ﷺ.",
             "ur": "نبی کریم ﷺ کا سکھایا ہوا درودِ ابراہیمی صحیح بخاری میں مروی ہے۔"
@@ -486,7 +642,10 @@
         },
         {
           "type": "quran",
-          "quranRef": { "surah": 33, "ayahStart": 56 },
+          "quranRef": {
+            "surah": 33,
+            "ayahStart": 56
+          },
           "whyCited": {
             "en": "Commands believers to invoke blessings and peace upon the Prophet ﷺ.",
             "ur": "نبی کریم ﷺ پر درود و سلام بھیجنے کا قرآنی حکم۔"
@@ -523,7 +682,10 @@
       "references": [
         {
           "type": "quran",
-          "quranRef": { "surah": 2, "ayahStart": 286 },
+          "quranRef": {
+            "surah": 2,
+            "ayahStart": 286
+          },
           "whyCited": {
             "en": "Quranic supplication seeking Allah's pardon and mercy.",
             "ur": "اللہ سے مغفرت اور رحمت مانگنے کی قرآنی دعا۔"
@@ -546,10 +708,32 @@
         "romanUr": "Dayein aur bayein taraf rukh kar ke 'As-salamu alaykum wa rahmatullah' kahein. Fajr mein 2 rakat, Maghrib mein 2 ke baad Tashahhud phir 1 rakat, aur Zuhr/Asr/Isha mein 2 ke baad Tashahhud phir 2 rakat parhein."
       },
       "status": "pillar",
+      "relatedLinks": [
+        {
+          "type": "ikhtilaf",
+          "slug": "witr-ka-tareeqa",
+          "titleEn": "How to Pray Witr",
+          "titleUr": "نماز وتر کا طریقہ",
+          "titleRomanUr": "Namaz-e-Witr Ka Tareeqa"
+        },
+        {
+          "type": "ikhtilaf",
+          "slug": "farz-namaz-ijtimai-dua",
+          "titleEn": "Collective Dua After Fard Salah",
+          "titleUr": "فرض نماز کے بعد اجتماعی دعا",
+          "titleRomanUr": "Farz Namaz Ke Baad Ijtimai Dua"
+        }
+      ],
       "recitation": {
         "kind": "hadith-excerpt",
-        "sourceRef": { "collection": "Sahih Muslim", "number": 582 },
-        "excerpt": { "startWord": 1, "endWord": 4 },
+        "sourceRef": {
+          "collection": "Sahih Muslim",
+          "number": 582
+        },
+        "excerpt": {
+          "startWord": 1,
+          "endWord": 4
+        },
         "repeat": "Right & Left",
         "volume": "aloud",
         "meaning": {
@@ -561,7 +745,10 @@
       "references": [
         {
           "type": "hadith",
-          "hadithRef": { "collection": "Sahih Muslim", "number": 582 },
+          "hadithRef": {
+            "collection": "Sahih Muslim",
+            "number": 582
+          },
           "whyCited": {
             "en": "Records ending Salah by turning right and left with Salam.",
             "ur": "دائیں اور بائیں سلام پھیر کر نماز مکمل کرنے کی صحیح مسلم کی حدیث۔"
@@ -576,7 +763,9 @@
             "ur": "وتر کی تیسری رکعت میں رکوع سے پہلے دعائے قنوت پڑھی جاتی ہے؛ فجر میں معمول کا قنوت نہیں۔",
             "romanUr": "Witr ki 3rd rakat mein Ruku se pehle Dua-e-Qunoot parhi jati hai; Fajr mein mamool ka Qunoot nahi."
           },
-          "source": { "work": "Al-Hidayah (al-Marghinani)" }
+          "source": {
+            "work": "Al-Hidayah (al-Marghinani)"
+          }
         },
         {
           "school": "shafii",
@@ -585,7 +774,9 @@
             "ur": "فجر کی دوسری رکعت میں رکوع کے بعد قنوت پڑھنا سنت ہے۔",
             "romanUr": "Fajr ki 2nd rakat mein Ruku ke baad Qunoot parhna Sunnat hai."
           },
-          "source": { "work": "Al-Majmu' (an-Nawawi)" }
+          "source": {
+            "work": "Al-Majmu' (an-Nawawi)"
+          }
         }
       ]
     }
@@ -604,7 +795,10 @@
       "romanUr": "Qibla rukh niyyat -> Takbir -> Qiyam (Sana & Fatiha) -> Ruku -> Qawmah -> 2 Sajday -> Tashahhud, Durood, Dua -> Salam."
     }
   ],
-  "relatedGuideSlugs": ["wudu", "salat-al-janazah"],
+  "relatedGuideSlugs": [
+    "wudu",
+    "salat-al-janazah"
+  ],
   "reviewStatus": "internally-checked",
   "allowPublicPreview": true,
   "status": "published",

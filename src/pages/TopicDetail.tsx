@@ -19,8 +19,10 @@ import {
   UserCheck,
   Layers,
   StickyNote,
+  BookOpenCheck,
 } from 'lucide-react';
 import { getTopicBySlug as getTopic, getLearningPath } from '../lib/dataLoader';
+import { getGuidesForTopic } from '../lib/guideCrossLinks';
 import { AyahCard } from '../components/AyahCard';
 import { HadithCard } from '../components/HadithCard';
 import { DiscoveryTimeline } from '../components/DiscoveryTimeline';
@@ -671,6 +673,32 @@ export const TopicDetail: React.FC = () => {
           </div>
         </section>
       )}
+
+      {/* Related Sunnat Guides Cross Links */}
+      {(() => {
+        const linkedGuides = getGuidesForTopic(topic.slug);
+        if (linkedGuides.length === 0) return null;
+        return (
+          <section className="space-y-3 no-print pt-2">
+            <h3 className="text-sm font-bold text-text-light dark:text-text-dark flex items-center gap-2">
+              <BookOpenCheck className="w-4 h-4 text-brand-green dark:text-emerald-400" />
+              <span>Related Sunnat Guides (Masnoon Tariqa)</span>
+            </h3>
+            <div className="flex flex-wrap gap-2">
+              {linkedGuides.map((g) => (
+                <Link
+                  key={g.slug}
+                  to={`/guides/${g.slug}#step-${g.stepOrder}`}
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-emerald-500/30 bg-emerald-500/10 hover:bg-brand-green hover:text-white text-xs font-semibold text-emerald-800 dark:text-emerald-300 transition-all group"
+                >
+                  <span>{g.titleRomanUr}</span>
+                  <ChevronRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+                </Link>
+              ))}
+            </div>
+          </section>
+        );
+      })()}
         </div>
       )}
 

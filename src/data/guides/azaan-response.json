@@ -1,0 +1,194 @@
+{
+  "id": "azaan-response",
+  "slug": "azaan-response",
+  "type": "salah",
+  "title": {
+    "en": "How to Respond When Hearing the Azaan",
+    "ur": "اذان سننے اور جواب دینے کا مسنون طریقہ",
+    "romanUr": "Azaan Sunne aur Jawab Dene Ka Masnoon Tariqa",
+    "ar": "إجابة المؤذن والدعاء بعد الأذان"
+  },
+  "summary": {
+    "en": "Step-by-step Prophetic practice when the Azaan is called: listening respectfully, repeating the words, saying La hawla at Hayya 'alas-Salah, Durood, Azaan Dua, and personal Dua.",
+    "ur": "اذان سن کر خاموشی سے جواب دینے، حی علی الصلاۃ پر لاحول پڑھنے، درودِ ابراہیمی، مسنون دعائے اذان اور اذان و اقامت کے درمیان دعا مانگنے کا طریقہ۔",
+    "romanUr": "Azaan sun kar jawab dene, Hayya 'alas-Salah par La hawla parhne, Durood, Azaan ke baad ki dua aur Azaan-o-Iqamat ke darmiyan dua mangne ka masnoon tariqa."
+  },
+  "estimatedMinutes": 4,
+  "notes": {
+    "notAFatwa": true,
+    "learnFromTeacher": true
+  },
+  "reviewStatus": "internally-checked",
+  "allowPublicPreview": true,
+  "status": "published",
+  "steps": [
+    {
+      "id": "azaan-step-1",
+      "order": 1,
+      "title": {
+        "en": "Pause Conversation & Repeat the Mu'adhdhin's Words",
+        "ur": "گفتگو روک کر مؤذن کے الفاظ دہرانا",
+        "romanUr": "Baat Rok Kar Mu'azzin Ke Alfaaz Dohrana",
+        "ar": "الإنصات ومتابعة المؤذن"
+      },
+      "instruction": {
+        "en": "When you hear the Azaan, pause casual talk and repeat each phrase softly right after the Mu'adhdhin (e.g., \"Allahu Akbar\", \"Ash-hadu an la ilaha illallah\", \"Ash-hadu anna Muhammadan Rasulullah\").",
+        "ur": "اذان کی آواز سنتے ہی دنیاوی گفتگو روک دیں اور مؤذن کے ہر جملے کے بعد آہستہ سے وہی الفاظ دہرائیں۔",
+        "romanUr": "Azaan sunte hi baat-cheet rok dein aur mu'azzin ke har jumle ke baad wahi alfaaz aahista se dohraein."
+      },
+      "status": "sunnah",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 611
+          },
+          "whyCited": {
+            "en": "Direct command from the Prophet ﷺ to say what the Mu'adhdhin says.",
+            "ur": "نبی ﷺ کا واضح حکم کہ جب اذان سنو تو مؤذن کی طرح کہو۔",
+            "romanUr": "Nabi (SAW) ka wazeh hukm ke jab Azaan suno to wahi kaho jo mu'azzin kehta hai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "azaan-step-2",
+      "order": 2,
+      "title": {
+        "en": "Say \"La hawla wa la quwwata illa billah\" at Hayya 'alas-Salah & Hayya 'alal-Falah",
+        "ur": "حی علی الصلاۃ اور حی علی الفلاح پر لاحول پڑھنا",
+        "romanUr": "Hayya 'alas-Salah aur Hayya 'alal-Falah Par La Hawla Parhna",
+        "ar": "الحوقلة عند الحيعلة"
+      },
+      "instruction": {
+        "en": "When the Mu'adhdhin calls \"Hayya 'alas-Salah\" (Come to prayer) and \"Hayya 'alal-Falah\" (Come to success), respond with: \"La hawla wa la quwwata illa billah\" (There is no power nor strength except through Allah).",
+        "ur": "جب مؤذن \"حَیَّ عَلَی الصَّلَاة\" اور \"حَیَّ عَلَی الْفَلَاح\" کہے تو جواب میں \"لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ\" کہیں۔",
+        "romanUr": "Jab mu'azzin \"Hayya 'alas-Salah\" aur \"Hayya 'alal-Falah\" kahe to jawab mein \"La hawla wa la quwwata illa billah\" parhein."
+      },
+      "status": "sunnah",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih Muslim",
+            "number": 385
+          },
+          "whyCited": {
+            "en": "Specifies saying La hawla wa la quwwata illa billah during these two calls.",
+            "ur": "ان دو کلمات کے جواب میں لاحول پڑھنے کی صریح حدیث۔",
+            "romanUr": "In dono kalimaat ke jawab mein La hawla parhne ki sahih hadees."
+          }
+        }
+      ]
+    },
+    {
+      "id": "azaan-step-3",
+      "order": 3,
+      "title": {
+        "en": "Send Salawat (Durood) Upon the Prophet ﷺ After Azaan Ends",
+        "ur": "اذان کے بعد نبی ﷺ پر درود بھیجنا",
+        "romanUr": "Azaan Ke Baad Nabi (SAW) Par Durood Bhejna",
+        "ar": "الصلاة على النبي ﷺ بعد الأذان"
+      },
+      "instruction": {
+        "en": "After completing the final \"La ilaha illallah\", send Salawat (Durood) upon the Prophet Muhammad ﷺ.",
+        "ur": "اذان مکمل ہونے پر نبی کریم ﷺ پر درودِ پاک پڑھیں۔",
+        "romanUr": "Azaan mukammal hone par Nabi Kareem (SAW) par Durood Shareef parhein."
+      },
+      "status": "sunnah",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih Muslim",
+            "number": 384
+          },
+          "whyCited": {
+            "en": "Narrated by Abdullah bin Amr: the Prophet ﷺ instructed sending Salawat upon him after answering the Azaan.",
+            "ur": "اذان کا جواب دینے کے بعد نبی ﷺ پر درود بھیجنے کا مسنون حکم۔",
+            "romanUr": "Azaan ka jawab dene ke baad Nabi (SAW) par Durood bhejne ki sahih hadees."
+          }
+        }
+      ]
+    },
+    {
+      "id": "azaan-step-4",
+      "order": 4,
+      "title": {
+        "en": "Recite the Masnoon Dua After Azaan (for Wasilah & Intercession)",
+        "ur": "اذان کے بعد کی مسنون دعا پڑھنا",
+        "romanUr": "Azaan Ke Baad Ki Masnoon Dua Parhna",
+        "ar": "دعاء الوسيلة بعد الأذان"
+      },
+      "instruction": {
+        "en": "Recite the authentic Azaan supplication asking Allah to grant the Prophet ﷺ al-Wasilah and Maqam Mahmud—the Prophet ﷺ promised his intercession on the Day of Judgment for whoever recites it.",
+        "ur": "اذان کے بعد مسنون دعا (اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ...) پڑھیں؛ اس کے پڑھنے والے کے لیے قیامت کے دن نبی ﷺ کی شفاعت کی بشارت ہے۔",
+        "romanUr": "Azaan ke baad masnoon dua (Allahumma Rabba hadhihid-da'watit-tammah...) parhein; is ke parhne wale ke liye Qayamat ke din Nabi (SAW) ki shafa'at ki basharat hai."
+      },
+      "status": "sunnah",
+      "recitation": {
+        "kind": "dua-ref",
+        "masnoonDuaId": "azaan-ke-baad-ki-dua",
+        "sayWhen": {
+          "en": "Immediately after Azaan and Durood",
+          "ur": "اذان اور درود کے فوراً بعد",
+          "romanUr": "Azaan aur Durood ke foran baad"
+        }
+      },
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 614
+          },
+          "whyCited": {
+            "en": "Promises the Prophet's intercession for reciting this exact supplication after Azaan.",
+            "ur": "اس دعا کے پڑھنے پر شفاعتِ نبوی ﷺ کی بشارت بیان کرتی ہے۔",
+            "romanUr": "Is dua ke parhne par shafa'at ki basharat bayan karti hai."
+          }
+        }
+      ],
+      "relatedLinks": [
+        {
+          "type": "dua",
+          "slug": "azaan-ke-baad-ki-dua",
+          "titleEn": "Masnoon Dua After Azaan",
+          "titleUr": "اذان کے بعد کی دعا",
+          "titleRomanUr": "Azaan Ke Baad Ki Dua"
+        }
+      ]
+    },
+    {
+      "id": "azaan-step-5",
+      "order": 5,
+      "title": {
+        "en": "Make Personal Dua Between Azaan & Iqamah",
+        "ur": "اذان اور اقامت کے درمیان دعا مانگنا",
+        "romanUr": "Azaan aur Iqamat Ke Darmiyan Dua Mangna",
+        "ar": "الدعاء بين الأذان والإقامة"
+      },
+      "instruction": {
+        "en": "Use the blessed window between Azaan and Iqamah to make sincere personal Dua for yourself, your family, and the Ummah, as Dua during this time is not rejected.",
+        "ur": "اذان اور اقامت کے درمیان کے قیمتی وقت میں اپنے اور اپنے اہلِ خانہ کے لیے دل سے دعا مانگیں کیونکہ اس وقت دعا رد نہیں ہوتی۔",
+        "romanUr": "Azaan aur Iqamat ke darmiyan ke qeemti waqt mein apne aur ghar walon ke liye dil se dua mangein kyunki is waqt dua rad nahi hoti."
+      },
+      "status": "recommended",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sunan Abi Dawud",
+            "number": 521
+          },
+          "whyCited": {
+            "en": "Confirms that supplication between Adhan and Iqamah is not rejected.",
+            "ur": "اذان اور اقامت کے درمیان دعا قبول ہونے کی دلیل۔",
+            "romanUr": "Azaan aur Iqamat ke darmiyan dua qabool hone ki sahih daleel."
+          }
+        }
+      ]
+    }
+  ]
+}

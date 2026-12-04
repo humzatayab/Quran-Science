@@ -1,0 +1,282 @@
+{
+  "id": "fasting-ramadan",
+  "slug": "fasting-ramadan",
+  "type": "fasting",
+  "title": {
+    "en": "How to Observe Fasting (Sawm) & Iftar",
+    "ur": "روزہ رکھنے اور افطار کرنے کا مسنون طریقہ",
+    "romanUr": "Roza Rakhne aur Iftar Karne Ka Masnoon Tariqa",
+    "ar": "صفة الصيام والإفطار"
+  },
+  "summary": {
+    "en": "Step-by-step Prophetic guide to fasting in Ramadan and voluntary fasts: Suhoor, Niyyah, guarding conduct, Iftar, and Qiyam al-Layl.",
+    "ur": "سحری، نیت، روزے کے آداب، افطار کی دعا اور قیامِ رمضان (تراویح) کا قرآن و صحیح بخاری کی روشنی میں مسنون طریقہ۔",
+    "romanUr": "Sehri, niyyat, roze ke aadab, Iftar ki dua aur Qiyam-e-Ramadan (Taraweeh) ka Quran aur Sahih Bukhari ki roshni mein masnoon tariqa."
+  },
+  "estimatedMinutes": 6,
+  "notes": {
+    "notAFatwa": true,
+    "learnFromTeacher": true,
+    "customNote": "Exemptions for travellers, the sick, pregnant/nursing mothers, and menstruating women are established in Quran 2:184-185."
+  },
+  "reviewStatus": "internally-checked",
+  "allowPublicPreview": true,
+  "status": "published",
+  "steps": [
+    {
+      "id": "fasting-step-1",
+      "order": 1,
+      "title": {
+        "en": "Eat Suhoor (Pre-Dawn Meal) Before Fajr",
+        "ur": "فجر سے پہلے سحری کھانا",
+        "romanUr": "Fajr Se Pehle Sehri Khana",
+        "ar": "السحور"
+      },
+      "instruction": {
+        "en": "Wake up before Fajr and eat Suhoor—even if only a few dates and water—as it carries Prophetic blessing, and stop eating when Fajr time enters.",
+        "ur": "فجر سے پہلے اٹھ کر سحری کھائیں چاہے چند کھجوریں اور پانی ہی ہو، کیونکہ اس میں برکت ہے، اور فجر کا وقت داخل ہوتے ہی کھانا پینا بند کر دیں۔",
+        "romanUr": "Fajr se pehle uth kar Sehri khayein chahe chand khajoor aur pani hi ho, kyunki is mein barkat hai, aur Fajr ka waqt shuru hote hi khana peena band kar dein."
+      },
+      "status": "sunnah",
+      "references": [
+        {
+          "type": "quran",
+          "quranRef": {
+            "surah": 2,
+            "ayahStart": 187,
+            "ayahEnd": 187
+          },
+          "whyCited": {
+            "en": "Defines the eating window until the white thread of dawn becomes distinct from the black thread.",
+            "ur": "سحری کے وقت کی حد (طلوعِ فجر) بیان کرتا ہے۔",
+            "romanUr": "Sehri ke waqt ki hadd (tulu-e-fajr) bayan karta hai."
+          }
+        },
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 1923
+          },
+          "whyCited": {
+            "en": "The Prophet ﷺ commanded eating Suhoor because there is blessing in it.",
+            "ur": "نبی ﷺ نے سحری کھانے کی ترغیب دی کہ اس میں برکت ہے۔",
+            "romanUr": "Nabi (SAW) ne Sehri khane ki takeed farmayi ke is mein barkat hai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fasting-step-2",
+      "order": 2,
+      "title": {
+        "en": "Make Sincere Intention (Niyyah) in the Heart",
+        "ur": "دل میں روزے کی نیت کرنا",
+        "romanUr": "Dil Mein Roze Ki Niyyat Karna",
+        "ar": "نية الصيام"
+      },
+      "instruction": {
+        "en": "Make the intention in your heart before Fajr that you are fasting purely for the sake of Allah. There is no prescribed Arabic formula to utter aloud—intention is an act of the heart.",
+        "ur": "فجر سے پہلے دل میں خالص اللہ کی رضا کے لیے روزہ رکھنے کی نیت کریں۔ نیت دل کے ارادے کا نام ہے، زبان سے خاص الفاظ دہرانا ضروری نہیں۔",
+        "romanUr": "Fajr se pehle dil mein khalis Allah ki raza ke liye roza rakhne ki niyyat karein. Niyyat dil ke irade ka naam hai."
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "quran",
+          "quranRef": {
+            "surah": 2,
+            "ayahStart": 183,
+            "ayahEnd": 183
+          },
+          "whyCited": {
+            "en": "Establishes fasting as prescribed for believers so they may attain Taqwa (God-consciousness).",
+            "ur": "روزے کی فرضیت اور اس کا مقصد (تقویٰ) بیان کرتا ہے۔",
+            "romanUr": "Roze ki farziyat aur us ka maqsad (taqwa) bayan karta hai."
+          }
+        },
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 1
+          },
+          "whyCited": {
+            "en": "Deeds are only by intentions.",
+            "ur": "اعمال کا دارومدار نیتوں پر ہے۔",
+            "romanUr": "Aamaal ka daromadar niyyaton par hai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fasting-step-3",
+      "order": 3,
+      "title": {
+        "en": "Abstain From Food, Drink & Guard Tongue and Conduct",
+        "ur": "کھانے پینے، جھوٹ اور برے اخلاق سے بچنا",
+        "romanUr": "Khane Peene, Jhoot aur Bure Akhlaq Se Bachna",
+        "ar": "الإمساك وحفظ اللسان"
+      },
+      "instruction": {
+        "en": "From Fajr until sunset (Maghrib), abstain from all food, drink, and marital relations, and strictly guard your tongue from lying, backbiting, and anger.",
+        "ur": "فجر سے غروبِ آفتاب (مغرب) تک کھانے پینے اور ازدواجی تعلق سے رکے رہیں، اور اپنی زبان کو جھوٹ، غیبت اور غصے سے بچائیں۔",
+        "romanUr": "Fajr se Maghrib tak khane peene se rukein aur apni zaban ko jhoot, gheebat aur ghusse se bachayein."
+      },
+      "status": "pillar",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 1903
+          },
+          "whyCited": {
+            "en": "Allah has no need for someone to leave food and drink if they do not leave false speech and evil deeds.",
+            "ur": "جھوٹ اور برے کام نہ چھوڑنے والے کے بھوکا پیاسا رہنے کی اللہ کو کوئی حاجت نہیں۔",
+            "romanUr": "Jhoot aur bure kaam na chhorne wale ke bhooka pyasa rehne ki Allah ko koi hajat nahi."
+          }
+        }
+      ],
+      "relatedLinks": [
+        {
+          "type": "topic",
+          "slug": "guarding-tongue-avoiding-backbiting",
+          "titleEn": "Guarding the Tongue & Avoiding Backbiting",
+          "titleUr": "زبان کی حفاظت اور غیبت سے بچنا",
+          "titleRomanUr": "Zaban Ki Hifazat aur Gheebat Se Bachao"
+        }
+      ]
+    },
+    {
+      "id": "fasting-step-4",
+      "order": 4,
+      "title": {
+        "en": "Hasten to Break the Fast (Iftar) at Sunset",
+        "ur": "غروبِ آفتاب پر فوراً افطار کرنا",
+        "romanUr": "Suraj Doobte Hi Foran Iftar Karna",
+        "ar": "تعجيل الإفطار"
+      },
+      "instruction": {
+        "en": "As soon as the sun sets (Maghrib time enters), break your fast promptly with fresh dates (or dry dates/water) before praying Maghrib.",
+        "ur": "جیسے ہی سورج غروب ہو (مغرب کا وقت ہو)، نمازِ مغرب سے پہلے کھجور یا پانی سے فوراً روزہ افطار کریں۔",
+        "romanUr": "Jaise hi suraj ghuroob ho (Maghrib ka waqt ho), namaz-e-Maghrib se pehle khajoor ya pani se foran roza iftar karein."
+      },
+      "status": "sunnah",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 1957
+          },
+          "whyCited": {
+            "en": "People remain upon goodness as long as they hasten to break the fast.",
+            "ur": "جب تک لوگ افطار میں جلدی کریں گے بھلائی پر رہیں گے۔",
+            "romanUr": "Jab tak log Iftar mein jaldi karenge bhalai par rahenge."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fasting-step-5",
+      "order": 5,
+      "title": {
+        "en": "Recite the Sunnah Dua After Breaking the Fast",
+        "ur": "افطار کے وقت مسنون دعا پڑھنا",
+        "romanUr": "Iftar Ke Waqt Masnoon Dua Parhna",
+        "ar": "دعاء الإفطار"
+      },
+      "instruction": {
+        "en": "Upon breaking your fast and quenching your thirst, recite the authentic prophetic supplication for Iftar.",
+        "ur": "روزہ افطار کرتے وقت پیاس بجھنے پر نبی ﷺ کی مسنون دعا پڑھیں۔",
+        "romanUr": "Roza iftar karte waqt pyaas bujhne par Nabi (SAW) ki masnoon dua parhein."
+      },
+      "status": "sunnah",
+      "recitation": {
+        "kind": "dua-ref",
+        "masnoonDuaId": "roza-iftar-ki-dua",
+        "sayWhen": {
+          "en": "Right after breaking the fast with dates/water",
+          "ur": "کھجور یا پانی سے افطار کرنے کے فوراً بعد",
+          "romanUr": "Khajoor ya pani se iftar karne ke foran baad"
+        }
+      },
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sunan Abi Dawud",
+            "number": 2357
+          },
+          "whyCited": {
+            "en": "Records the authentic wording \"Dhahaba az-zama'u wabtallatil-'urooq wa thabatal-ajru in sha Allah\".",
+            "ur": "افطار کی مسنون دعا کے مستند الفاظ بیان کرتی ہے۔",
+            "romanUr": "Iftar ki masnoon dua ke mustanad alfaz bayan karti hai."
+          }
+        }
+      ],
+      "relatedLinks": [
+        {
+          "type": "dua",
+          "slug": "roza-iftar-ki-dua",
+          "titleEn": "Masnoon Dua for Iftar",
+          "titleUr": "روزہ افطار کی مسنون دعا",
+          "titleRomanUr": "Roza Iftar Ki Masnoon Dua"
+        }
+      ]
+    },
+    {
+      "id": "fasting-step-6",
+      "order": 6,
+      "title": {
+        "en": "Pray Taraweeh / Qiyam al-Layl in Ramadan",
+        "ur": "رمضان کی راتوں میں قیام (تراویح) کرنا",
+        "romanUr": "Ramadan Ki Raaton Mein Qiyam (Taraweeh) Karna",
+        "ar": "قيام رمضان (التراويح)"
+      },
+      "instruction": {
+        "en": "In Ramadan, offer Taraweeh / Qiyam al-Layl after Isha prayer with sincerity and devotion, seeking Allah's forgiveness and mercy.",
+        "ur": "رمضان میں عشاء کے بعد اخلاص اور ثواب کی نیت سے نمازِ تراویح / قیام اللیل ادا کریں۔",
+        "romanUr": "Ramadan mein Isha ke baad ikhlas aur sawab ki niyyat se Taraweeh / Qiyam-ul-Layl ada karein."
+      },
+      "status": "recommended",
+      "references": [
+        {
+          "type": "quran",
+          "quranRef": {
+            "surah": 2,
+            "ayahStart": 185,
+            "ayahEnd": 185
+          },
+          "whyCited": {
+            "en": "Highlights the month of Ramadan as the month in which the Quran was revealed.",
+            "ur": "ماہِ رمضان میں نزولِ قرآن کی عظمت بیان کرتا ہے۔",
+            "romanUr": "Mah-e-Ramadan mein nuzool-e-Quran ki azmat bayan karta hai."
+          }
+        },
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 2009
+          },
+          "whyCited": {
+            "en": "Promises forgiveness of past sins for whoever stands in Ramadan prayer with faith and hope for reward.",
+            "ur": "ایمان و احتساب کے ساتھ قیامِ رمضان پر پچھلے گناہوں کی مغفرت کی بشارت ہے۔",
+            "romanUr": "Iman aur ihtisab ke saath Qiyam-e-Ramadan par pichle gunahon ki maghfirat ki basharat hai."
+          }
+        }
+      ],
+      "relatedLinks": [
+        {
+          "type": "ikhtilaf",
+          "slug": "taraweeh-8-ya-20",
+          "titleEn": "Taraweeh: 8 vs 20 Rak'at",
+          "titleUr": "نمازِ تراویح 8 یا 20 رکعت",
+          "titleRomanUr": "Namaz-e-Taraweeh: 8 ya 20 Rakat"
+        }
+      ]
+    }
+  ]
+}

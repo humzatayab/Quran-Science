@@ -117,7 +117,8 @@
     "grade": "Sahih",
     "arabicText": "تَوَضَّأَ عُثْمَانُ فَأَفْرَغَ عَلَى كَفَّيْهِ ثَلاَثًا، ثُمَّ تَمَضْمَضَ وَاسْتَنْشَقَ وَاسْتَنْثَرَ، ثُمَّ غَسَلَ وَجْهَهُ ثَلاَثًا، ثُمَّ غَسَلَ يَدَهُ الْيُمْنَى إِلَى الْمِرْفَقِ ثَلاَثًا، ثُمَّ الْيُسْرَى مِثْلَ ذَلِكَ، ثُمَّ مَسَحَ بِرَأْسِهِ، ثُمَّ غَسَلَ رِجْلَهُ الْيُمْنَى إِلَى الْكَعْبَيْنِ ثَلاَثًا، ثُمَّ الْيُسْرَى مِثْلَ ذَلِكَ",
     "englishText": "Uthman performed ablution: he poured water on his hands three times, rinsed his mouth and nose, washed his face three times, washed his right forearm up to the elbow three times and the left likewise, wiped his head, and washed his right foot up to the ankles three times and the left likewise.",
-    "urduText": "حضرت عثمان رضی اللہ عنہ نے وضو کیا: تین بار ہاتھ دھوئے، کلی کی اور ناک میں پانی ڈال کر صاف کیا، تین بار چہرہ دھویا، تین بار دایاں بازو کہنی سمیت اور تین بار بایاں بازو دھویا، سر کا مسح کیا، پھر تین بار دایاں پاؤں ٹخنوں سمیت اور تین بار بایاں پاؤں دھویا۔"
+    "urduText": "حضرت عثمان رضی اللہ عنہ نے وضو کیا: تین بار ہاتھ دھوئے، کلی کی اور ناک میں پانی ڈال کر صاف کیا، تین بار چہرہ دھویا، تین بار دایاں بازو کہنی سمیت اور تین بار بایاں بازو دھویا، سر کا مسح کیا، پھر تین بار دایاں پاؤں ٹخنوں سمیت اور تین بار بایاں پاؤں دھویا۔",
+    "romanUrduText": "Hazrat Uthman (RA) ne wudu kiya: 3 baar haath dhoye, kulli ki aur naak mein paani daal kar saaf kiya, 3 baar chehra dhoya, 3 baar daayan baazu kohni samait aur 3 baar baayan baazu dhoya, sar ka masah kiya, phir 3 baar daayan paon takhnon samait aur 3 baar baayan paon dhoya."
   },
   {
     "id": "bukhari-185",
@@ -127,7 +128,8 @@
     "grade": "Sahih",
     "arabicText": "فَمَسَحَ رَأْسَهُ بِيَدَيْهِ فَأَقْبَلَ بِهِمَا وَأَدْبَرَ، بَدَأَ بِمُقَدَّمِ رَأْسِهِ حَتَّى ذَهَبَ بِهِمَا إِلَى قَفَاهُ ثُمَّ رَدَّهُمَا إِلَى الْمَكَانِ الَّذِي بَدَأَ مِنْهُ",
     "englishText": "He wiped his head with both hands, moving them forward and backward: he started from the front of his head until he reached the nape of his neck, then brought them back to where he began.",
-    "urduText": "آپ ﷺ نے دونوں ہاتھوں سے سر کا مسح کیا؛ سر کے اگلے حصے سے شروع کر کے گدی تک لے گئے اور پھر واپس اسی جگہ لے آئے جہاں سے شروع کیا تھا۔"
+    "urduText": "آپ ﷺ نے دونوں ہاتھوں سے سر کا مسح کیا؛ سر کے اگلے حصے سے شروع کر کے گدی تک لے گئے اور پھر واپس اسی جگہ لے آئے جہاں سے شروع کیا تھا۔",
+    "romanUrduText": "Aap ﷺ ne dono haathon se sar ka masah kiya; sar ke aage wale hisse se shuru kar ke gaddi tak le gaye aur phir wapas wahin le aaye jahan se shuru kiya tha."
   },
   {
     "id": "abudawud-126",
@@ -138,7 +140,8 @@
     "gradedBy": "Al-Albani (Sahih)",
     "arabicText": "ثُمَّ مَسَحَ بِرَأْسِهِ وَأُذُنَيْهِ ظَاهِرِهِمَا وَبَاطِنِهِمَا",
     "englishText": "Then he wiped his head and his ears, their outer and inner parts.",
-    "urduText": "پھر آپ ﷺ نے اپنے سر اور دونوں کانوں کے بیرونی اور اندرونی حصے کا مسح فرمایا۔"
+    "urduText": "پھر آپ ﷺ نے اپنے سر اور دونوں کانوں کے بیرونی اور اندرونی حصے کا مسح فرمایا۔",
+    "romanUrduText": "Phir Aap ﷺ ne apne sar aur dono kaanon ke bahari aur andarooni hisse ka masah farmaya."
   },
   {
     "id": "bukhari-735",
@@ -148,7 +151,8 @@
     "grade": "Sahih",
     "arabicText": "أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ يَرْفَعُ يَدَيْهِ حَذْوَ مَنْكِبَيْهِ إِذَا افْتَتَحَ الصَّلاَةَ، وَإِذَا كَبَّرَ لِلرُّكُوعِ، وَإِذَا رَفَعَ رَأْسَهُ مِنَ الرُّكُوعِ رَفَعَهُمَا كَذَلِكَ أَيْضًا",
     "englishText": "Allah’s Messenger ﷺ used to raise both hands to the level of his shoulders when starting prayer, when saying Takbir for Ruku, and when raising his head from Ruku.",
-    "urduText": "رسول اللہ ﷺ جب نماز شروع کرتے، جب رکوع کے لیے تکبیر کہتے اور جب رکوع سے سر اٹھاتے تو اپنے دونوں ہاتھ کندھوں کے برابر اٹھاتے تھے۔"
+    "urduText": "رسول اللہ ﷺ جب نماز شروع کرتے، جب رکوع کے لیے تکبیر کہتے اور جب رکوع سے سر اٹھاتے تو اپنے دونوں ہاتھ کندھوں کے برابر اٹھاتے تھے۔",
+    "romanUrduText": "Rasoolullah ﷺ jab namaz shuru karte, jab Ruku ke liye Takbir kehte aur jab Ruku se sar uthate to apne dono haath kandhon ke barabar uthate thay."
   },
   {
     "id": "bukhari-757",
@@ -158,7 +162,8 @@
     "grade": "Sahih",
     "arabicText": "إِذَا قُمْتَ إِلَى الصَّلاَةِ فَكَبِّرْ، ثُمَّ اقْرَأْ مَا تَيَسَّرَ مَعَكَ مِنَ الْقُرْآنِ، ثُمَّ ارْكَعْ حَتَّى تَطْمَئِنَّ رَاكِعًا، ثُمَّ ارْفَعْ حَتَّى تَعْتَدِلَ قَائِمًا، ثُمَّ اسْجُدْ حَتَّى تَطْمَئِنَّ سَاجِدًا، ثُمَّ ارْفَعْ حَتَّى تَطْمَئِنَّ جَالِسًا",
     "englishText": "When you stand for prayer, say Allahu Akbar (Takbir), then recite what is easy for you from the Quran, then bow until you are at ease in Ruku, then rise until you stand straight, then prostrate until you are at ease in Sajdah, then sit until you are at ease sitting.",
-    "urduText": "جب تم نماز کے لیے کھڑے ہو تو تکبیر (اللہ اکبر) کہو، پھر قرآن میں سے جو آسان ہو پڑھو، پھر رکوع کرو یہاں تک کہ رکوع میں اطمینان ہو جائے، پھر سر اٹھاؤ یہاں تک کہ سیدھے کھڑے ہو جاؤ، پھر سجدہ کرو یہاں تک کہ سجدے میں اطمینان ہو جائے، پھر بیٹھو یہاں تک کہ اطمینان سے بیٹھ جاؤ۔"
+    "urduText": "جب تم نماز کے لیے کھڑے ہو تو تکبیر (اللہ اکبر) کہو، پھر قرآن میں سے جو آسان ہو پڑھو، پھر رکوع کرو یہاں تک کہ رکوع میں اطمینان ہو جائے، پھر سر اٹھاؤ یہاں تک کہ سیدھے کھڑے ہو جاؤ، پھر سجدہ کرو یہاں تک کہ سجدے میں اطمینان ہو جائے، پھر بیٹھو یہاں تک کہ اطمینان سے بیٹھ جاؤ۔",
+    "romanUrduText": "Jab tum namaz ke liye khare ho to Takbir (Allahu Akbar) kaho, phir Quran mein se jo asaan ho parho, phir itminan se Ruku karo, phir seedhe khare ho jao, phir itminan se Sajdah karo, phir itminan se beech mein baitho."
   },
   {
     "id": "bukhari-740",
@@ -168,7 +173,8 @@
     "grade": "Sahih",
     "arabicText": "كَانَ النَّاسُ يُؤْمَرُونَ أَنْ يَضَعَ الرَّجُلُ الْيَدَ الْيُمْنَى عَلَى ذِرَاعِهِ الْيُسْرَى فِي الصَّلاَةِ",
     "englishText": "The people were ordered to place the right hand on the left forearm in the prayer.",
-    "urduText": "لوگوں کو حکم دیا جاتا تھا کہ نماز میں مرد اپنا دایاں ہاتھ بائیں کلائی پر رکھے۔"
+    "urduText": "لوگوں کو حکم دیا جاتا تھا کہ نماز میں مرد اپنا دایاں ہاتھ بائیں کلائی پر رکھے۔",
+    "romanUrduText": "Logon ko hukm diya jata tha ke namaz mein mard apna daayan haath bayein kalai par rakhe."
   },
   {
     "id": "abudawud-775",
@@ -179,7 +185,8 @@
     "gradedBy": "Al-Albani (Sahih)",
     "arabicText": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ وَتَبَارَكَ اسْمُكَ وَتَعَالَى جَدُّكَ وَلاَ إِلَهَ غَيْرُكَ",
     "englishText": "Glory be to You, O Allah, and praise be to You. Blessed is Your Name and exalted is Your majesty, and there is no deity worthy of worship except You.",
-    "urduText": "اے اللہ! تو پاک ہے اپنی تعریف کے ساتھ، تیرا نام بابرکت ہے، تیری شان بلند ہے، اور تیرے سوا کوئی معبود نہیں۔"
+    "urduText": "اے اللہ! تو پاک ہے اپنی تعریف کے ساتھ، تیرا نام بابرکت ہے، تیری شان بلند ہے، اور تیرے سوا کوئی معبود نہیں۔",
+    "romanUrduText": "Aye Allah! Tu paak hai apni tareef ke sath, Tera naam ba-barkat hai, Teri shaan buland hai, aur Tere siwa koi mabood nahi."
   },
   {
     "id": "bukhari-756",
@@ -189,7 +196,8 @@
     "grade": "Sahih",
     "arabicText": "لاَ صَلاَةَ لِمَنْ لَمْ يَقْرَأْ بِفَاتِحَةِ الْكِتَابِ",
     "englishText": "There is no prayer for the one who does not recite the Opening of the Book (Al-Fatiha).",
-    "urduText": "اس شخص کی نماز نہیں ہوتی جس نے سورۃ الفاتحہ نہ پڑھی۔"
+    "urduText": "اس شخص کی نماز نہیں ہوتی جس نے سورۃ الفاتحہ نہ پڑھی۔",
+    "romanUrduText": "Us shakhs ki namaz nahi hoti jisne Surah Al-Fatiha na parhi."
   },
   {
     "id": "muslim-772",
@@ -199,7 +207,8 @@
     "grade": "Sahih",
     "arabicText": "سُبْحَانَ رَبِّيَ الْعَظِيمِ سُبْحَانَ رَبِّيَ الأَعْلَى",
     "englishText": "Glory be to my Lord, the Almighty (in Ruku); Glory be to my Lord, the Most High (in Sajdah).",
-    "urduText": "پاک ہے میرا رب عظمت والا (رکوع میں)؛ پاک ہے میرا رب سب سے بلند (سجدے میں)۔"
+    "urduText": "پاک ہے میرا رب عظمت والا (رکوع میں)؛ پاک ہے میرا رب سب سے بلند (سجدے میں)۔",
+    "romanUrduText": "Paak hai mera Rabb azmat wala (Ruku mein: Subhana Rabbiyal-Azim); Paak hai mera Rabb sab se buland (Sajdah mein: Subhana Rabbiyal-Ala)."
   },
   {
     "id": "bukhari-795",
@@ -209,7 +218,8 @@
     "grade": "Sahih",
     "arabicText": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا وَلَكَ الْحَمْدُ",
     "englishText": "Allah hears the one who praises Him; Our Lord, to You belongs all praise.",
-    "urduText": "اللہ نے اس کی سن لی جس نے اس کی حمد بیان کی؛ اے ہمارے رب، تیرے ہی لیے تمام تعریف ہے۔"
+    "urduText": "اللہ نے اس کی سن لی جس نے اس کی حمد بیان کی؛ اے ہمارے رب، تیرے ہی لیے تمام تعریف ہے۔",
+    "romanUrduText": "Allah ne uski sun li jisne Uski hamd ki (SamiAllahu liman hamidah); Aye hamare Rabb, Tere hi liye tamam tareef hai (Rabbana wa lakal-hamd)."
   },
   {
     "id": "abudawud-850",
@@ -220,7 +230,8 @@
     "gradedBy": "Al-Albani (Sahih)",
     "arabicText": "رَبِّ اغْفِرْ لِي رَبِّ اغْفِرْ لِي",
     "englishText": "My Lord, forgive me; my Lord, forgive me (between the two prostrations).",
-    "urduText": "اے میرے رب مجھے بخش دے، اے میرے رب مجھے بخش دے (دونوں سجدوں کے درمیان)۔"
+    "urduText": "اے میرے رب مجھے بخش دے، اے میرے رب مجھے بخش دے (دونوں سجدوں کے درمیان)۔",
+    "romanUrduText": "Aye mere Rabb mujhe bakhsh de, Aye mere Rabb mujhe bakhsh de (dono Sajdon ke darmiyan: Rabbighfir li)."
   },
   {
     "id": "bukhari-831",
@@ -230,7 +241,8 @@
     "grade": "Sahih",
     "arabicText": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلاَمُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلاَمُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
     "englishText": "All verbal, physical, and financial acts of worship belong to Allah. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah. I bear witness that there is no deity worthy of worship except Allah, and I bear witness that Muhammad is His servant and Messenger.",
-    "urduText": "تمام قولی، بدنی اور مالی عبادتیں اللہ ہی کے لیے ہیں۔ اے نبی ﷺ آپ پر سلامتی، اللہ کی رحمت اور اس کی برکتیں ہوں۔ ہم پر اور اللہ کے نیک بندوں پر سلامتی ہو۔ میں گواہی دیتا ہوں کہ اللہ کے سوا کوئی معبود نہیں اور گواہی دیتا ہوں کہ محمد ﷺ اللہ کے بندے اور رسول ہیں۔"
+    "urduText": "تمام قولی، بدنی اور مالی عبادتیں اللہ ہی کے لیے ہیں۔ اے نبی ﷺ آپ پر سلامتی، اللہ کی رحمت اور اس کی برکتیں ہوں۔ ہم پر اور اللہ کے نیک بندوں پر سلامتی ہو۔ میں گواہی دیتا ہوں کہ اللہ کے سوا کوئی معبود نہیں اور گواہی دیتا ہوں کہ محمد ﷺ اللہ کے بندے اور رسول ہیں۔",
+    "romanUrduText": "Tamam qawli, badani aur maali ibadatein Allah hi ke liye hain. Aye Nabi ﷺ aap par salamti, Allah ki rehmat aur barkatein hon. Ham par aur Allah ke nek bandon par salamti ho. Main gawahi deta hoon ke Allah ke siwa koi mabood nahi aur Muhammad ﷺ Uske bande aur Rasool hain."
   },
   {
     "id": "bukhari-3370",
@@ -240,7 +252,8 @@
     "grade": "Sahih",
     "arabicText": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ",
     "englishText": "O Allah, send blessings upon Muhammad and upon the family of Muhammad as You sent blessings upon Ibrahim and upon the family of Ibrahim; indeed You are Praiseworthy and Glorious. O Allah, bless Muhammad and the family of Muhammad as You blessed Ibrahim and the family of Ibrahim; indeed You are Praiseworthy and Glorious.",
-    "urduText": "اے اللہ! رحمت نازل فرما محمد ﷺ پر اور آلِ محمد پر جس طرح تو نے رحمت نازل فرمائی ابراہیم علیہ السلام پر اور آلِ ابراہیم پر، بے شک تو تعریف کے لائق اور بزرگی والا ہے۔ اے اللہ! برکت نازل فرما محمد ﷺ پر اور آلِ محمد پر جس طرح تو نے برکت نازل فرمائی ابراہیم علیہ السلام پر اور آلِ ابراہیم پر، بے شک تو تعریف کے لائق اور بزرگی والا ہے۔"
+    "urduText": "اے اللہ! رحمت نازل فرما محمد ﷺ پر اور آلِ محمد پر جس طرح تو نے رحمت نازل فرمائی ابراہیم علیہ السلام پر اور آلِ ابراہیم پر، بے شک تو تعریف کے لائق اور بزرگی والا ہے۔ اے اللہ! برکت نازل فرما محمد ﷺ پر اور آلِ محمد پر جس طرح تو نے برکت نازل فرمائی ابراہیم علیہ السلام پر اور آلِ ابراہیم پر، بے شک تو تعریف کے لائق اور بزرگی والا ہے۔",
+    "romanUrduText": "Aye Allah! Rehmat nazil farma Muhammad ﷺ par aur Aal-e-Muhammad par jaise Tu ne Ibrahim (AS) aur Aal-e-Ibrahim par rehmat nazil farmai; beshak Tu tareef ke laiq aur buzurgi wala hai. Aye Allah! Barkat nazil farma Muhammad ﷺ par aur Aal-e-Muhammad par jaise Tu ne Ibrahim (AS) aur Aal-e-Ibrahim par barkat nazil farmai."
   },
   {
     "id": "muslim-582",
@@ -250,7 +263,8 @@
     "grade": "Sahih",
     "arabicText": "السَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ",
     "englishText": "Peace be upon you and the mercy of Allah (said when turning right and left to conclude Salah).",
-    "urduText": "تم پر سلامتی اور اللہ کی رحمت ہو (دائیں اور بائیں سلام پھیرتے ہوئے)۔"
+    "urduText": "تم پر سلامتی اور اللہ کی رحمت ہو (دائیں اور بائیں سلام پھیرتے ہوئے)۔",
+    "romanUrduText": "Tum par salamti aur Allah ki rehmat ho (dayein aur bayein Salam pherte hue: As-salamu alaykum wa rahmatullah)."
   },
   {
     "id": "bukhari-1325",
@@ -260,7 +274,8 @@
     "grade": "Sahih",
     "arabicText": "مَنْ شَهِدَ الْجَنَازَةَ حَتَّى يُصَلِّيَ فَلَهُ قِيرَاطٌ، وَمَنْ شَهِدَ حَتَّى تُدْفَنَ كَانَ لَهُ قِيرَاطَانِ",
     "englishText": "Whoever attends a funeral until the prayer is offered will have one Qirat of reward, and whoever remains until the burial is completed will have two Qirats.",
-    "urduText": "جو شخص جنازے میں شریک ہوا یہاں تک کہ نماز پڑھی جائے تو اس کے لیے ایک قیراط ثواب ہے، اور جو تدفین تک ساتھ رہا اس کے لیے دو قیراط ثواب ہے۔"
+    "urduText": "جو شخص جنازے میں شریک ہوا یہاں تک کہ نماز پڑھی جائے تو اس کے لیے ایک قیراط ثواب ہے، اور جو تدفین تک ساتھ رہا اس کے لیے دو قیراط ثواب ہے۔",
+    "romanUrduText": "Jo shakhs janaze mein shareek hua yahan tak ke namaz parhi jaye to uske liye ek Qirat sawab hai, aur jo tadfeen tak sath raha uske liye do Qirat sawab hai."
   },
   {
     "id": "bukhari-1335",
@@ -270,7 +285,8 @@
     "grade": "Sahih",
     "arabicText": "صَلَّيْتُ خَلْفَ ابْنِ عَبَّاسٍ عَلَى جَنَازَةٍ فَقَرَأَ بِفَاتِحَةِ الْكِتَابِ، قَالَ: لِيَعْلَمُوا أَنَّهَا سُنَّةٌ",
     "englishText": "I prayed Salat al-Janazah behind Ibn Abbas and he recited Surah Al-Fatiha, saying: So that they may know it is Sunnah.",
-    "urduText": "میں نے حضرت ابن عباس رضی اللہ عنہما کے پیچھے نمازِ جنازہ پڑھی تو انہوں نے سورۃ الفاتحہ پڑھی اور فرمایا: تاکہ لوگ جان لیں کہ یہ سنت ہے۔"
+    "urduText": "میں نے حضرت ابن عباس رضی اللہ عنہما کے پیچھے نمازِ جنازہ پڑھی تو انہوں نے سورۃ الفاتحہ پڑھی اور فرمایا: تاکہ لوگ جان لیں کہ یہ سنت ہے۔",
+    "romanUrduText": "Maine Hazrat Ibn Abbas (RA) ke peeche Namaz-e-Janazah parhi to unhon ne Surah Al-Fatiha parhi aur farmaya: taake log jaan lein ke yeh Sunnat hai."
   },
   {
     "id": "muslim-963",
@@ -280,7 +296,8 @@
     "grade": "Sahih",
     "arabicText": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ",
     "englishText": "O Allah, forgive him and have mercy on him, grant him peace and pardon him, honor his reception, and widen his entrance.",
-    "urduText": "اے اللہ! اسے بخش دے اور اس پر رحم فرما، اسے عافیت دے اور معاف فرما، اس کی مہمانی عزت والی بنا اور اس کی قبر کو کشادہ کر دے۔"
+    "urduText": "اے اللہ! اسے بخش دے اور اس پر رحم فرما، اسے عافیت دے اور معاف فرما، اس کی مہمانی عزت والی بنا اور اس کی قبر کو کشادہ کر دے۔",
+    "romanUrduText": "Aye Allah! Ise bakhsh de aur is par reham farma, ise aafiyat de aur maaf farma, iski mehmandari izzat wali bana aur iski qabr kushadah kar de."
   },
   {
     "id": "bukhari-1315",
@@ -290,7 +307,8 @@
     "grade": "Sahih",
     "arabicText": "أَسْرِعُوا بِالْجِنَازَةِ، فَإِنْ تَكُ صَالِحَةً فَخَيْرٌ تُقَدِّمُونَهَا إِلَيْهِ",
     "englishText": "Hasten with the funeral procession, for if the deceased was righteous, it is good toward which you are hastening them.",
-    "urduText": "جنازے کو جلدی لے چلو، کیونکہ اگر میت نیک ہے تو تم اسے خیر کی طرف جلد پہنچا رہے ہو۔"
+    "urduText": "جنازے کو جلدی لے چلو، کیونکہ اگر میت نیک ہے تو تم اسے خیر کی طرف جلد پہنچا رہے ہو۔",
+    "romanUrduText": "Janaze ko jaldi le chalo, kyunke agar mayyit nek hai to tum use khair ki taraf jald pahuncha rahe ho."
   },
   {
     "id": "bukhari-5136",
@@ -300,7 +318,8 @@
     "grade": "Sahih",
     "arabicText": "لاَ تُنْكَحُ الأَيِّمُ حَتَّى تُسْتَأْمَرَ، وَلاَ تُنْكَحُ الْبِكْرُ حَتَّى تُسْتَأْذَنَ",
     "englishText": "A previously married woman must not be married until she is consulted and gives explicit consent, and a virgin must not be married until her permission is sought.",
-    "urduText": "بیوہ یا مطلقہ عورت کا نکاح اس کے مشورے اور صریح اجازت کے بغیر نہ کیا جائے، اور کنواری لڑکی کا نکاح بھی اس کی اجازت کے بغیر نہ کیا جائے۔"
+    "urduText": "بیوہ یا مطلقہ عورت کا نکاح اس کے مشورے اور صریح اجازت کے بغیر نہ کیا جائے، اور کنواری لڑکی کا نکاح بھی اس کی اجازت کے بغیر نہ کیا جائے۔",
+    "romanUrduText": "Bewah ya mutallaqa aurat ka nikah uske mashware aur saaf ijazat ke baghair na kiya jaye, aur kunwari ladki ka nikah bhi uski ijazat ke baghair na kiya jaye."
   },
   {
     "id": "tirmidhi-1101",
@@ -311,7 +330,8 @@
     "gradedBy": "Al-Albani (Sahih)",
     "arabicText": "لاَ نِكَاحَ إِلاَّ بِوَلِيٍّ",
     "englishText": "There is no valid marriage without a guardian (Wali).",
-    "urduText": "ولی کی اجازت کے بغیر نکاح نہیں ہوتا۔"
+    "urduText": "ولی کی اجازت کے بغیر نکاح نہیں ہوتا۔",
+    "romanUrduText": "Wali ki ijazat ke baghair nikah nahi hota."
   },
   {
     "id": "bukhari-5167",
@@ -321,6 +341,384 @@
     "grade": "Sahih",
     "arabicText": "أَوْلِمْ وَلَوْ بِشَاةٍ",
     "englishText": "Host a Walimah (wedding banquet), even if it is with a single sheep.",
-    "urduText": "ولیمہ کرو خواہ ایک بکری ہی سے کیوں نہ ہو۔"
+    "urduText": "ولیمہ کرو خواہ ایک بکری ہی سے کیوں نہ ہو۔",
+    "romanUrduText": "Walimah karo khwah ek bakri hi se kyun na ho."
+  },
+  {
+    "id": "bukhari-1",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 1,
+    "hadithNumber": 1,
+    "grade": "Sahih",
+    "arabicText": "حَدَّثَنَا الْحُمَيْدِيُّ عَبْدُ اللَّهِ بْنُ الزُّبَيْرِ، قَالَ حَدَّثَنَا سُفْيَانُ، قَالَ حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ الْأَنْصَارِيُّ، قَالَ أَخْبَرَنِي مُحَمَّدُ بْنُ إِبْرَاهِيمَ التَّيْمِيُّ، أَنَّهُ سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ اللَّيْثِيَّ، يَقُولُ سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ ـ رضى الله عنه ـ عَلَى الْمِنْبَرِ قَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى ‏\"‏",
+    "englishText": "Narrated Umar bin Al-Khattab: I heard Allah's Messenger (ﷺ) saying, \"The reward of deeds depends upon the intentions and every person will get the reward according to what he has intended.\"",
+    "urduText": "حضرت عمر بن خطاب رضی اللہ عنہ سے روایت ہے کہ میں نے رسول اللہ ﷺ کو فرماتے سنا: اعمال کا دارومدار نیتوں پر ہے اور ہر شخص کو وہی ملے گا جس کی اس نے نیت کی۔",
+    "romanUrduText": "Hazrat Umar bin Khattab (RA) se riwayat hai ke Rasoolullah (SAW) ne farmaya: \"Aamaal ka daromadar niyyaton par hai, aur har shakhs ko wahi milega jis ki usne niyyat ki.\""
+  },
+  {
+    "id": "bukhari-248",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 5,
+    "hadithNumber": 248,
+    "grade": "Sahih",
+    "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ أَخْبَرَنَا مَالِكٌ، عَنْ هِشَامٍ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، زَوْجِ النَّبِيِّ صلى الله عليه وسلم أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ إِذَا اغْتَسَلَ مِنَ الْجَنَابَةِ بَدَأَ فَغَسَلَ يَدَيْهِ، ثُمَّ يَتَوَضَّأُ كَمَا يَتَوَضَّأُ لِلصَّلاَةِ، ثُمَّ يُدْخِلُ أَصَابِعَهُ فِي الْمَاءِ، فَيُخَلِّلُ بِهَا أُصُولَ شَعَرِهِ ثُمَّ يَصُبُّ عَلَى رَأْسِهِ ثَلاَثَ غُرَفٍ بِيَدَيْهِ، ثُمَّ يُفِيضُ الْمَاءَ عَلَى جِلْدِهِ كُلِّهِ",
+    "englishText": "Narrated Aisha: Whenever the Prophet (ﷺ) took a bath after Janaba (major ritual impurity), he started by washing his hands and then performed ablution like that for the prayer. After that he would put his fingers in water and move the roots of his hair with them, and then pour three handfuls of water over his head and then pour water all over his body.",
+    "urduText": "حضرت عائشہ رضی اللہ عنہا فرماتی ہیں کہ نبی کریم ﷺ جب غسلِ جنابت فرماتے تو پہلے اپنے دونوں ہاتھ دھوتے، پھر نماز جیسا وضو فرماتے، پھر اپنی انگلیاں پانی میں ڈبو کر بالوں کی جڑوں کا خلال کرتے، پھر اپنے ہاتھوں سے تین چلو سر پر ڈالتے، اور پھر سارے جسم پر پانی بہاتے۔",
+    "romanUrduText": "Hazrat Aishah (RA) farmati hain ke Nabi Kareem (SAW) jab ghusl-e-janabat farmate to pehle apne dono haath dhote, phir namaz jaisa wudu farmate, phir apni ungliyan pani mein dubo kar baalon ki jaron ka khilal karte, phir dono haathon se teen chullu sar par daalte, aur phir poore jism par pani bahate."
+  },
+  {
+    "id": "bukhari-249",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 5,
+    "hadithNumber": 249,
+    "grade": "Sahih",
+    "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ يُوسُفَ، قَالَ حَدَّثَنَا سُفْيَانُ، عَنِ الأَعْمَشِ، عَنْ سَالِمِ بْنِ أَبِي الْجَعْدِ، عَنْ كُرَيْبٍ، عَنِ ابْنِ عَبَّاسٍ، عَنْ مَيْمُونَةَ، زَوْجِ النَّبِيِّ صلى الله عليه وسلم قَالَتْ تَوَضَّأَ رَسُولُ اللَّهِ صلى الله عليه وسلم وُضُوءَهُ لِلصَّلاَةِ غَيْرَ رِجْلَيْهِ، وَغَسَلَ فَرْجَهُ، وَمَا أَصَابَهُ مِنَ الأَذَى، ثُمَّ أَفَاضَ عَلَيْهِ الْمَاءَ، ثُمَّ نَحَّى رِجْلَيْهِ فَغَسَلَهُمَا، هَذِهِ غُسْلُهُ مِنَ الْجَنَابَةِ",
+    "englishText": "Narrated Maimuna: Allah's Messenger (ﷺ) performed ablution like that for the prayer but did not wash his feet. He washed off the discharge from his private parts and then poured water over his body. He withdrew his feet from that place and then washed them. And that was his way of taking the bath of Janaba.",
+    "urduText": "حضرت میمونہ رضی اللہ عنہا فرماتی ہیں کہ رسول اللہ ﷺ نے نماز جیسا وضو کیا سوائے پاؤں دھونے کے، شرمگاہ اور جہاں گندگی لگی تھی اسے دھویا، پھر اپنے جسم پر پانی بہایا، پھر اپنی جگہ سے ہٹ کر اپنے دونوں پاؤں دھوئے۔ یہی آپ ﷺ کا غسلِ جنابت تھا۔",
+    "romanUrduText": "Hazrat Maimunah (RA) farmati hain ke Rasoolullah (SAW) ne namaz jaisa wudu kiya siwaye paaon dhone ke, sharmgah aur jahan gandagi lagi thi use dhoya, phir poore jism par pani bahaya, phir us jagah se hat kar apne dono paaon dhoye. Yahi Aap (SAW) ka ghusl-e-janabat tha."
+  },
+  {
+    "id": "bukhari-335",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 7,
+    "hadithNumber": 335,
+    "grade": "Sahih",
+    "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ سِنَانٍ، قَالَ حَدَّثَنَا هُشَيْمٌ، قَالَ أَخْبَرَنَا سَيَّارٌ، قَالَ حَدَّثَنَا يَزِيدُ، قَالَ أَخْبَرَنَا جَابِرُ بْنُ عَبْدِ اللَّهِ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏ \"‏ أُعْطِيتُ خَمْسًا لَمْ يُعْطَهُنَّ أَحَدٌ قَبْلِي... وَجُعِلَتْ لِيَ الأَرْضُ مَسْجِدًا وَطَهُورًا، فَأَيُّمَا رَجُلٍ مِنْ أُمَّتِي أَدْرَكَتْهُ الصَّلاَةُ فَلْيُصَلِّ ‏\"‏",
+    "englishText": "Narrated Jabir bin Abdullah: The Prophet (ﷺ) said, \"I have been given five things which were not given to any one else before me... The earth has been made for me (and for my followers) a place for praying and a thing to perform Tayammum, therefore anyone of my followers can pray wherever the time of a prayer is due.\"",
+    "urduText": "حضرت جابر بن عبداللہ رضی اللہ عنہ سے روایت ہے کہ نبی ﷺ نے فرمایا: مجھے پانچ چیزیں ایسی دی گئی ہیں جو مجھ سے پہلے کسی کو نہیں دی گئیں... اور میرے لیے تمام زمین مسجد اور پاکی حاصل کرنے کا ذریعہ بنا دی گئی ہے، پس میری امت کا جو شخص جہاں نماز کا وقت پا لے وہیں نماز پڑھ لے۔",
+    "romanUrduText": "Hazrat Jabir bin Abdullah (RA) se riwayat hai ke Nabi (SAW) ne farmaya: \"Mujhe paanch cheezein aisi di gayi hain jo mujh se pehle kisi ko nahi di gayin... aur mere liye poori zameen masjid aur paaki hasil karne ka zariya bana di gayi hai, pas meri ummat ka jo shakhs jahan namaz ka waqt pa le wahin namaz parh le.\""
+  },
+  {
+    "id": "bukhari-338",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 7,
+    "hadithNumber": 338,
+    "grade": "Sahih",
+    "arabicText": "فَقَالَ عَمَّارُ بْنُ يَاسِرٍ لِعُمَرَ بْنِ الْخَطَّابِ أَمَا تَذْكُرُ أَنَّا كُنَّا فِي سَفَرٍ أَنَا وَأَنْتَ فَأَمَّا أَنْتَ فَلَمْ تُصَلِّ، وَأَمَّا أَنَا فَتَمَعَّكْتُ فَصَلَّيْتُ، فَذَكَرْتُ لِلنَّبِيِّ صلى الله عليه وسلم فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ إِنَّمَا كَانَ يَكْفِيكَ هَكَذَا ‏\"‏‏.‏ فَضَرَبَ النَّبِيُّ صلى الله عليه وسلم بِكَفَّيْهِ الأَرْضَ، وَنَفَخَ فِيهِمَا ثُمَّ مَسَحَ بِهِمَا وَجْهَهُ وَكَفَّيْهِ",
+    "englishText": "Ammar bin Yasir said to Umar bin Al-Khattab, \"Do you remember that you and I were together on a journey and you didn't pray, but I rolled myself on the ground and prayed? I informed the Prophet (ﷺ) about it and he said, 'It would have been sufficient for you to do like this.' The Prophet then stroked lightly the earth with his hands and then blew off the dust and passed his hands over his face and hands.\"",
+    "urduText": "حضرت عمار بن یاسر رضی اللہ عنہ نے حضرت عمر رضی اللہ عنہ سے کہا: میں نے نبی ﷺ سے عرض کیا تو آپ ﷺ نے فرمایا: تمہیں بس اتنا کافی تھا۔ چنانچہ نبی ﷺ نے اپنی دونوں ہتھیلیاں زمین پر ماریں، ان پر پھونک ماری اور پھر ان سے اپنے چہرے اور دونوں ہاتھوں کا مسح فرمایا۔",
+    "romanUrduText": "Hazrat Ammar bin Yasir (RA) ne bayan kiya ke Nabi (SAW) ne farmaya: \"Tumhein bas itna kaafi tha.\" Phir Nabi (SAW) ne apni dono hatheliyan zameen par marin, un par phoonk mari, aur phir un se apne chehre aur dono haathon ka masah farmaya."
+  },
+  {
+    "id": "bukhari-1923",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 30,
+    "hadithNumber": 1923,
+    "grade": "Sahih",
+    "arabicText": "حَدَّثَنَا آدَمُ بْنُ أَبِي إِيَاسٍ، حَدَّثَنَا شُعْبَةُ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ صُهَيْبٍ، قَالَ سَمِعْتُ أَنَسَ بْنَ مَالِكٍ ـ رضى الله عنه ـ قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ تَسَحَّرُوا فَإِنَّ فِي السَّحُورِ بَرَكَةً ‏\"‏",
+    "englishText": "Narrated Anas bin Malik: The Prophet (ﷺ) said, \"Take Suhur as there is a blessing in it.\"",
+    "urduText": "حضرت انس بن مالک رضی اللہ عنہ سے روایت ہے کہ نبی ﷺ نے فرمایا: سحری کھایا کرو کیونکہ سحری میں برکت ہے۔",
+    "romanUrduText": "Hazrat Anas bin Malik (RA) se riwayat hai ke Nabi (SAW) ne farmaya: \"Sehri khaya karo kyunki Sehri mein barkat hai.\""
+  },
+  {
+    "id": "bukhari-1903",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 30,
+    "hadithNumber": 1903,
+    "grade": "Sahih",
+    "arabicText": "حَدَّثَنَا آدَمُ بْنُ أَبِي إِيَاسٍ، حَدَّثَنَا ابْنُ أَبِي ذِئْبٍ، حَدَّثَنَا سَعِيدٌ الْمَقْبُرِيُّ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ لَمْ يَدَعْ قَوْلَ الزُّورِ وَالْعَمَلَ بِهِ فَلَيْسَ لِلَّهِ حَاجَةٌ فِي أَنْ يَدَعَ طَعَامَهُ وَشَرَابَهُ ‏\"‏",
+    "englishText": "Narrated Abu Huraira: The Prophet (ﷺ) said, \"Whoever does not give up forged speech and evil actions, Allah is not in need of his leaving his food and drink.\"",
+    "urduText": "حضرت ابوہریرہ رضی اللہ عنہ سے روایت ہے کہ رسول اللہ ﷺ نے فرمایا: جو شخص جھوٹ بولنا اور برے کام کرنا نہ چھوڑے تو اللہ کو اس کی کوئی حاجت نہیں کہ وہ اپنا کھانا پینا چھوڑ دے۔",
+    "romanUrduText": "Hazrat Abu Hurairah (RA) se riwayat hai ke Rasoolullah (SAW) ne farmaya: \"Jo shakhs jhoot bolna aur bure kaam karna na chhore to Allah ko is baat ki koi hajat nahi ke woh apna khana peena chhor de.\""
+  },
+  {
+    "id": "bukhari-1957",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 30,
+    "hadithNumber": 1957,
+    "grade": "Sahih",
+    "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنْ أَبِي حَازِمٍ، عَنْ سَهْلِ بْنِ سَعْدٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ لاَ يَزَالُ النَّاسُ بِخَيْرٍ مَا عَجَّلُوا الْفِطْرَ ‏\"‏",
+    "englishText": "Narrated Sahl bin Sa'd: Allah's Messenger (ﷺ) said, \"The people will remain on the right path as long as they hasten the breaking of the fast.\"",
+    "urduText": "حضرت سہل بن سعد رضی اللہ عنہ سے روایت ہے کہ رسول اللہ ﷺ نے فرمایا: لوگ اس وقت تک بھلائی پر رہیں گے جب تک افطار میں جلدی کرتے رہیں گے۔",
+    "romanUrduText": "Hazrat Sahl bin Sa'd (RA) se riwayat hai ke Rasoolullah (SAW) ne farmaya: \"Log us waqt tak bhalai par rahenge jab tak Iftar mein jaldi karte rahenge.\""
+  },
+  {
+    "id": "abudawud-2357",
+    "collection": "Sunan Abi Dawud",
+    "bookNumber": 14,
+    "hadithNumber": 2357,
+    "grade": "Hasan",
+    "gradedBy": "Shaykh al-Albani (Sahih Abi Dawud)",
+    "arabicText": "كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِذَا أَفْطَرَ قَالَ ‏ \"‏ ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الأَجْرُ إِنْ شَاءَ اللَّهُ ‏\"‏",
+    "englishText": "Narrated Abdullah ibn Umar: The Prophet (ﷺ) used to say when breaking his fast: \"Thirst has gone, the arteries are moist, and the reward is sure, if Allah wills.\"",
+    "urduText": "حضرت عبداللہ بن عمر رضی اللہ عنہما سے روایت ہے کہ رسول اللہ ﷺ جب روزہ افطار فرماتے تو فرماتے: پیاس بجھ گئی، رگیں تر ہو گئیں اور ان شاء اللہ اجر ثابت ہو گیا۔",
+    "romanUrduText": "Hazrat Abdullah bin Umar (RA) se riwayat hai ke Rasoolullah (SAW) jab roza iftar farmate to yeh dua parhte: \"Pyaas bujh gayi, ragein tar ho gayin, aur In sha Allah ajr sabit ho gaya.\""
+  },
+  {
+    "id": "bukhari-2009",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 31,
+    "hadithNumber": 2009,
+    "grade": "Sahih",
+    "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنِ ابْنِ شِهَابٍ، عَنْ حُمَيْدِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ مَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ ‏\"‏",
+    "englishText": "Narrated Abu Huraira: Allah's Messenger (ﷺ) said, \"Whoever prayed at night the whole month of Ramadan out of sincere Faith and hoping for a reward from Allah, then all his previous sins will be forgiven.\"",
+    "urduText": "حضرت ابوہریرہ رضی اللہ عنہ سے روایت ہے کہ رسول اللہ ﷺ نے فرمایا: جس نے ایمان اور ثواب کی نیت سے رمضان کی راتوں میں قیام (تراویح) کیا، اس کے پچھلے گناہ معاف کر دیے جائیں گے۔",
+    "romanUrduText": "Hazrat Abu Hurairah (RA) se riwayat hai ke Rasoolullah (SAW) ne farmaya: \"Jis ne iman aur sawab ki niyyat se Ramadan ki raaton mein qiyam (Taraweeh) kiya, us ke pichle gunah maaf kar diye jayenge.\""
+  },
+  {
+    "id": "bukhari-1549",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 25,
+    "hadithNumber": 1549,
+    "grade": "Sahih",
+    "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ ـ رضى الله عنهما ـ أَنَّ تَلْبِيَةَ رَسُولِ اللَّهِ صلى الله عليه وسلم كَانَتْ ‏ \"‏ لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لاَ شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لاَ شَرِيكَ لَكَ ‏\"‏",
+    "englishText": "Narrated Abdullah bin Umar: The Talbiya of Allah's Messenger (ﷺ) was: \"Labbaika Allahumma labbaik, labbaika la sharika laka labbaik, inna-l-hamda wan-ni'mata laka wal-mulk, la sharika lak.\"",
+    "urduText": "حضرت عبداللہ بن عمر رضی اللہ عنہما سے روایت ہے کہ رسول اللہ ﷺ کا تلبیہ یہ تھا: لبیک اللھم لبیک، لبیک لا شریک لک لبیک، ان الحمد والنعمۃ لک والملک، لا شریک لک۔",
+    "romanUrduText": "Hazrat Abdullah bin Umar (RA) se riwayat hai ke Rasoolullah (SAW) ka Talbiyah yeh tha: \"Hazir hoon Ae Allah mein hazir hoon, Tera koi shareek nahi, beshak tamam tareefein, ne'matein aur badshahat Teri hi hai, Tera koi shareek nahi.\""
+  },
+  {
+    "id": "bukhari-1603",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 25,
+    "hadithNumber": 1603,
+    "grade": "Sahih",
+    "arabicText": "حَدَّثَنَا أَصْبَغُ بْنُ الْفَرَجِ، أَخْبَرَنِي ابْنُ وَهْبٍ، عَنْ يُونُسَ، عَنِ ابْنِ شِهَابٍ، عَنْ سَالِمٍ، عَنْ أَبِيهِ ـ رضى الله عنه ـ قَالَ رَأَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم حِينَ يَقْدَمُ مَكَّةَ إِذَا اسْتَلَمَ الرُّكْنَ الأَسْوَدَ أَوَّلَ مَا يَطُوفُ يَخُبُّ ثَلاَثَةَ أَطْوَافٍ مِنَ السَّبْعِ",
+    "englishText": "Narrated Salim that his father said: \"I saw Allah's Messenger (ﷺ) arriving at Mecca; he kissed the Black Stone Corner first while doing Tawaf and did ramal (hurrying with small steps) in the first three rounds of the seven rounds.\"",
+    "urduText": "حضرت عبداللہ بن عمر رضی اللہ عنہما فرماتے ہیں: میں نے رسول اللہ ﷺ کو دیکھا کہ جب آپ مکہ تشریف لاتے تو طواف کی ابتدا میں حجرِ اسود کا استلام کرتے اور سات چکروں میں سے پہلے تین چکروں میں رمل (تیز قدم چلنا) فرماتے۔",
+    "romanUrduText": "Hazrat Abdullah bin Umar (RA) farmate hain: \"Maine Rasoolullah (SAW) ko dekha ke jab Aap Makkah tashreef late to Tawaf ki shuruat mein Hajr-e-Aswad ka istilam karte aur saat chakkaron mein se pehle teen chakkaron mein ramal (tez qadam) chalte.\""
+  },
+  {
+    "id": "bukhari-1643",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 25,
+    "hadithNumber": 1643,
+    "grade": "Sahih",
+    "arabicText": "عَنْ عَائِشَةَ ـ رضى الله عنها ـ زَوْجِ النَّبِيِّ صلى الله عليه وسلم قَالَتْ... وَلَقَدْ سَنَّ رَسُولُ اللَّهِ صلى الله عليه وسلم الطَّوَافَ بَيْنَهُمَا، فَلَيْسَ لأَحَدٍ أَنْ يَتْرُكَ الطَّوَافَ بَيْنَهُمَا",
+    "englishText": "Narrated Aisha (RA): \"Surely, Allah's Messenger (ﷺ) set the tradition of Tawaf (Sa'i) between As-Safa and Al-Marwa, so nobody is allowed to omit the Tawaf between them.\"",
+    "urduText": "حضرت عائشہ رضی اللہ عنہا فرماتی ہیں: رسول اللہ ﷺ نے صفا اور مروہ کے درمیان سعی کا طریقہ جاری فرمایا، لہٰذا کسی کے لیے جائز نہیں کہ ان دونوں کے درمیان سعی ترک کرے۔",
+    "romanUrduText": "Hazrat Aishah (RA) farmati hain: \"Rasoolullah (SAW) ne Safa aur Marwah ke darmiyan Sa'i ka tariqa jari farmaya, lihaza kisi ke liye jaiz nahi ke in dono ke darmiyan Sa'i chhore.\""
+  },
+  {
+    "id": "bukhari-1727",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 25,
+    "hadithNumber": 1727,
+    "grade": "Sahih",
+    "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ ـ رضى الله عنهما ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏\"‏ اللَّهُمَّ ارْحَمِ الْمُحَلِّقِينَ ‏\"‏‏.‏ قَالُوا وَالْمُقَصِّرِينَ يَا رَسُولَ اللَّهِ قَالَ ‏\"‏ اللَّهُمَّ ارْحَمِ الْمُحَلِّقِينَ ‏\"‏‏.‏ قَالُوا وَالْمُقَصِّرِينَ يَا رَسُولَ اللَّهِ قَالَ ‏\"‏ وَالْمُقَصِّرِينَ ‏\"‏",
+    "englishText": "Narrated Abdullah bin Umar: Allah's Messenger (ﷺ) said, \"O Allah! Be merciful to those who have their head shaved.\" The people said, \"O Allah's Apostle! And those who get their hair cut short.\" The Prophet said, \"O Allah! Be merciful to those who have their head shaved.\" They said, \"And those who get their hair cut short.\" The Prophet said (the third time), \"And to those who get their hair cut short.\"",
+    "urduText": "حضرت عبداللہ بن عمر رضی اللہ عنہما سے روایت ہے کہ رسول اللہ ﷺ نے فرمایا: اے اللہ! سر منڈوانے والوں پر رحم فرما۔ صحابہ نے عرض کیا: یا رسول اللہ! اور بال کترانے والوں پر بھی؟ آپ ﷺ نے دوبارہ فرمایا: اے اللہ! سر منڈوانے والوں پر رحم فرما۔ پھر تیسری بار فرمایا: اور بال کترانے والوں پر بھی۔",
+    "romanUrduText": "Hazrat Abdullah bin Umar (RA) se riwayat hai ke Rasoolullah (SAW) ne farmaya: \"Ae Allah! Sar mundwane walon (Halq) par raham farma.\" Sahaba ne arz kiya: Ya Rasoolullah aur baal katarwane walon (Taqsir) par bhi? Aap (SAW) ne teesri martaba farmaya: \"Aur baal katarwane walon par bhi.\""
+  },
+  {
+    "id": "bukhari-1773",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 26,
+    "hadithNumber": 1773,
+    "grade": "Sahih",
+    "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنْ سُمَيٍّ، عَنْ أَبِي صَالِحٍ السَّمَّانِ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏\"‏ الْعُمْرَةُ إِلَى الْعُمْرَةِ كَفَّارَةٌ لِمَا بَيْنَهُمَا، وَالْحَجُّ الْمَبْرُورُ لَيْسَ لَهُ جَزَاءٌ إِلاَّ الْجَنَّةُ ‏\"‏",
+    "englishText": "Narrated Abu Huraira: Allah's Messenger (ﷺ) said, \"(The performance of) Umra is an expiation for the sins committed (between it and the previous one). And the reward of Hajj Mabrur (the one accepted by Allah) is nothing except Paradise.\"",
+    "urduText": "حضرت ابوہریرہ رضی اللہ عنہ سے روایت ہے کہ رسول اللہ ﷺ نے فرمایا: ایک عمرہ دوسرے عمرے تک درمیان کے گناہوں کا کفارہ ہے، اور حجِ مبرور کا بدلہ جنت کے سوا کچھ نہیں۔",
+    "romanUrduText": "Hazrat Abu Hurairah (RA) se riwayat hai ke Rasoolullah (SAW) ne farmaya: \"Ek Umrah doosre Umrah tak darmiyan ke gunahon ka kaffarah hai, aur Hajj-e-Mabrur ka badla sirf Jannat hai.\""
+  },
+  {
+    "id": "bukhari-1395",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 24,
+    "hadithNumber": 1395,
+    "grade": "Sahih",
+    "arabicText": "أَنَّ النَّبِيَّ صلى الله عليه وسلم بَعَثَ مُعَاذًا ـ رضى الله عنه ـ إِلَى الْيَمَنِ فَقَالَ ‏\"‏ ...فَأَعْلِمْهُمْ أَنَّ اللَّهَ افْتَرَضَ عَلَيْهِمْ صَدَقَةً فِي أَمْوَالِهِمْ، تُؤْخَذُ مِنْ أَغْنِيَائِهِمْ وَتُرَدُّ عَلَى فُقَرَائِهِمْ ‏\"‏",
+    "englishText": "Narrated Ibn Abbas: The Prophet (ﷺ) sent Mu'adh to Yemen and said, \"...Teach them that Allah has made it obligatory for them to pay the Zakat from their property and it is to be taken from the wealthy among them and given to the poor.\"",
+    "urduText": "حضرت ابن عباس رضی اللہ عنہما سے روایت ہے کہ نبی ﷺ نے حضرت معاذ کو یمن بھیجا اور فرمایا: انہیں بتاؤ کہ اللہ نے ان کے مالوں میں زکوٰۃ فرض کی ہے جو ان کے مالداروں سے لی جائے گی اور ان کے فقیروں کو لوٹا دی جائے گی۔",
+    "romanUrduText": "Hazrat Ibn Abbas (RA) se riwayat hai ke Nabi (SAW) ne Hazrat Mu'adh ko Yaman bheja aur farmaya: \"Unhein batao ke Allah ne un ke maalon mein Zakat farz ki hai jo un ke maaldaron se li jayegi aur un ke faqiron ko di jayegi.\""
+  },
+  {
+    "id": "bukhari-1447",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 24,
+    "hadithNumber": 1447,
+    "grade": "Sahih",
+    "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنْ عَمْرِو بْنِ يَحْيَى الْمَازِنِيِّ، عَنْ أَبِيهِ، قَالَ سَمِعْتُ أَبَا سَعِيدٍ الْخُدْرِيَّ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ لَيْسَ فِيمَا دُونَ خَمْسِ ذَوْدٍ صَدَقَةٌ مِنَ الإِبِلِ، وَلَيْسَ فِيمَا دُونَ خَمْسِ أَوَاقٍ صَدَقَةٌ، وَلَيْسَ فِيمَا دُونَ خَمْسَةِ أَوْسُقٍ صَدَقَةٌ ‏\"‏",
+    "englishText": "Narrated Abu Sa'id Al-Khudri: Allah's Messenger (ﷺ) said, \"There is no Zakat on less than five camels and also there is no Zakat on less than five Awaq (of silver, i.e., 200 Dirhams). And there is no Zakat on less than five Awsuq (of grain).\"",
+    "urduText": "حضرت ابو سعید خدری رضی اللہ عنہ سے روایت ہے کہ رسول اللہ ﷺ نے فرمایا: پانچ اونٹوں سے کم پر زکوٰۃ نہیں، پانچ اوقیہ (200 درہم چاندی) سے کم پر زکوٰۃ نہیں، اور پانچ وسق (غلہ) سے کم پر زکوٰۃ نہیں۔",
+    "romanUrduText": "Hazrat Abu Sa'id Khudri (RA) se riwayat hai ke Rasoolullah (SAW) ne farmaya: \"Paanch oonton se kam par Zakat nahi, paanch awaq (200 dirham chandi) se kam par Zakat nahi, aur paanch awsuq (ghalla) se kam par Zakat nahi.\""
+  },
+  {
+    "id": "bukhari-1454",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 24,
+    "hadithNumber": 1454,
+    "grade": "Sahih",
+    "arabicText": "عَنْ أَنَسٍ، أَنَّ أَبَا بَكْرٍ ـ رضى الله عنه ـ كَتَبَ لَهُ هَذَا الْكِتَابَ لَمَّا وَجَّهَهُ إِلَى الْبَحْرَيْنِ... وَفِي الرِّقَّةِ رُبُعُ الْعُشْرِ، فَإِنْ لَمْ تَكُنْ إِلاَّ تِسْعِينَ وَمِائَةً فَلَيْسَ فِيهَا شَيْءٌ إِلاَّ أَنْ يَشَاءَ رَبُّهَا",
+    "englishText": "Narrated Anas: Abu Bakr wrote to me the orders for compulsory charity (Zakat) which Allah's Messenger (ﷺ) had made obligatory: \"...For silver the Zakat is one-fortieth (2.5%), and if its value is less than two-hundred Dirhams, Zakat is not required unless the owner wishes to give.\"",
+    "urduText": "حضرت انس رضی اللہ عنہ سے روایت ہے کہ حضرت ابوبکر رضی اللہ عنہ نے زکوٰۃ کے احکام لکھ کر دیے: چاندی میں چالیسواں حصہ (2.5 فیصد) زکوٰۃ ہے، اور اگر 190 درہم ہوں (یعنی 200 درہم سے کم) تو ان پر زکوٰۃ نہیں۔",
+    "romanUrduText": "Hazrat Anas (RA) se riwayat hai ke Hazrat Abu Bakr (RA) ne Zakat ke ahkam likh kar diye: \"Chandi mein chaliswan hissa (2.5%) Zakat hai, aur agar 200 dirham se kam ho to us par Zakat wajib nahi.\""
+  },
+  {
+    "id": "bukhari-5545",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 73,
+    "hadithNumber": 5545,
+    "grade": "Sahih",
+    "arabicText": "عَنِ الْبَرَاءِ ـ رضى الله عنه ـ قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ إِنَّ أَوَّلَ مَا نَبْدَأُ بِهِ فِي يَوْمِنَا هَذَا أَنْ نُصَلِّيَ ثُمَّ نَرْجِعَ فَنَنْحَرَ، مَنْ فَعَلَهُ فَقَدْ أَصَابَ سُنَّتَنَا، وَمَنْ ذَبَحَ قَبْلُ فَإِنَّمَا هُوَ لَحْمٌ قَدَّمَهُ لأَهْلِهِ، لَيْسَ مِنَ النُّسُكِ فِي شَىْءٍ ‏\"‏",
+    "englishText": "Narrated Al-Bara (RA): The Prophet (ﷺ) said (on the day of Eid al-Adha), \"The first thing we will do on this day of ours is to offer the Eid prayer and then return to slaughter the sacrifice. Whoever does so acted according to our Sunnah, and whoever slaughtered before the prayer, it was just meat he presented to his family and is not a sacrifice.\"",
+    "urduText": "حضرت براء رضی اللہ عنہ سے روایت ہے کہ نبی ﷺ نے عید الاضحیٰ کے دن فرمایا: آج کے دن سب سے پہلا کام جو ہم کریں گے وہ نماز پڑھنا ہے، پھر واپس آ کر قربانی کریں گے؛ جس نے ایسا کیا اس نے ہماری سنت کو پا لیا، اور جس نے نماز سے پہلے ذبح کیا وہ محض گوشت ہے جو اس نے اپنے گھر والوں کو کھلایا، قربانی نہیں۔",
+    "romanUrduText": "Hazrat Bara (RA) se riwayat hai ke Nabi (SAW) ne Eid-ul-Adha ke din farmaya: \"Aaj ke din sab se pehle ham Eid ki namaz parhenge, phir wapas aa kar qurbani karenge; jis ne aisa kiya us ne hamari sunnat ko pa liya, aur jis ne namaz se pehle zabah kiya woh sirf gosht hai, qurbani nahi.\""
+  },
+  {
+    "id": "bukhari-5558",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 73,
+    "hadithNumber": 5558,
+    "grade": "Sahih",
+    "arabicText": "حَدَّثَنَا آدَمُ بْنُ أَبِي إِيَاسٍ، حَدَّثَنَا شُعْبَةُ، حَدَّثَنَا قَتَادَةُ، عَنْ أَنَسٍ، قَالَ ضَحَّى النَّبِيُّ صلى الله عليه وسلم بِكَبْشَيْنِ أَمْلَحَيْنِ، فَرَأَيْتُهُ وَاضِعًا قَدَمَهُ عَلَى صِفَاحِهِمَا يُسَمِّي وَيُكَبِّرُ، فَذَبَحَهُمَا بِيَدِهِ",
+    "englishText": "Narrated Anas: The Prophet (ﷺ) slaughtered two rams, black and white in color (as sacrifices), and I saw him putting his foot on their sides and mentioning Allah's Name and Takbir (Allahu Akbar). Then he slaughtered them with his own hands.",
+    "urduText": "حضرت انس رضی اللہ عنہ فرماتے ہیں کہ نبی ﷺ نے دو چتکبرے مینڈھوں کی قربانی فرمائی، میں نے دیکھا کہ آپ ﷺ نے ان کے پہلو پر اپنا قدم رکھا، بسم اللہ اور اللہ اکبر کہا اور اپنے دستِ مبارک سے انہیں ذبح فرمایا۔",
+    "romanUrduText": "Hazrat Anas (RA) farmate hain ke Nabi (SAW) ne do chitkabre mendhon ki qurbani ki; maine dekha ke Aap (SAW) ne un ke pehlu par apna qadam rakha, Bismillah aur Allahu Akbar kaha aur apne haath se unhein zabah farmaya."
+  },
+  {
+    "id": "muslim-1955",
+    "collection": "Sahih Muslim",
+    "bookNumber": 34,
+    "hadithNumber": 1955,
+    "grade": "Sahih",
+    "arabicText": "عَنْ شَدَّادِ بْنِ أَوْسٍ، قَالَ ثِنْتَانِ حَفِظْتُهُمَا عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ إِنَّ اللَّهَ كَتَبَ الإِحْسَانَ عَلَى كُلِّ شَىْءٍ فَإِذَا قَتَلْتُمْ فَأَحْسِنُوا الْقِتْلَةَ وَإِذَا ذَبَحْتُمْ فَأَحْسِنُوا الذَّبْحَ وَلْيُحِدَّ أَحَدُكُمْ شَفْرَتَهُ فَلْيُرِحْ ذَبِيحَتَهُ ‏\"‏",
+    "englishText": "Shaddad bin Aus reported Allah's Messenger (ﷺ) as saying: \"Verily Allah has enjoined goodness (Ihsan) to everything; so when you kill, kill in a good way and when you slaughter, slaughter in a good way. So every one of you should sharpen his knife, and let the slaughtered animal die comfortably.\"",
+    "urduText": "حضرت شداد بن اوس رضی اللہ عنہ سے روایت ہے کہ رسول اللہ ﷺ نے فرمایا: بے شک اللہ نے ہر چیز پر احسان (اچھائی) فرض کی ہے، پس جب تم ذبح کرو تو اچھے طریقے سے ذبح کرو، اپنی چھری کو خوب تیز کر لو اور ذبیحہ کو آرام دو۔",
+    "romanUrduText": "Hazrat Shaddad bin Aws (RA) se riwayat hai ke Rasoolullah (SAW) ne farmaya: \"Beshak Allah ne har cheez par ihsan farz kiya hai; jab tum zabah karo to achhe tariqe se zabah karo, apni chhuri tez kar lo aur janwar ko takleef se bachao.\""
+  },
+  {
+    "id": "bukhari-5569",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 73,
+    "hadithNumber": 5569,
+    "grade": "Sahih",
+    "arabicText": "عَنْ سَلَمَةَ بْنِ الأَكْوَعِ، قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ كُلُوا وَأَطْعِمُوا وَادَّخِرُوا، فَإِنَّ ذَلِكَ الْعَامَ كَانَ بِالنَّاسِ جَهْدٌ، فَأَرَدْتُ أَنْ تُعِينُوا فِيهَا ‏\"‏",
+    "englishText": "Narrated Salama bin Al-Akwa': The Prophet (ﷺ) said regarding sacrificial meat, \"Eat of it and feed of it to others and store of it, for in that earlier year the people were having a hard time and I wanted you to help (the needy).\"",
+    "urduText": "حضرت سلمہ بن اکوع رضی اللہ عنہ سے روایت ہے کہ نبی ﷺ نے قربانی کے گوشت کے متعلق فرمایا: خود بھی کھاؤ، دوسروں کو بھی کھلاؤ اور ذخیرہ بھی کرو۔",
+    "romanUrduText": "Hazrat Salamah bin Akwa' (RA) se riwayat hai ke Nabi (SAW) ne qurbani ke gosht ke bare mein farmaya: \"Khud bhi khao, doosron (ghareebon/rishtedaron) ko bhi khilao aur jama bhi karo.\""
+  },
+  {
+    "id": "bukhari-611",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 10,
+    "hadithNumber": 611,
+    "grade": "Sahih",
+    "arabicText": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ أَخْبَرَنَا مَالِكٌ، عَنِ ابْنِ شِهَابٍ، عَنْ عَطَاءِ بْنِ يَزِيدَ اللَّيْثِيِّ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ إِذَا سَمِعْتُمُ النِّدَاءَ فَقُولُوا مِثْلَ مَا يَقُولُ الْمُؤَذِّنُ ‏\"‏",
+    "englishText": "Narrated Abu Sa'id Al-Khudri: Allah's Messenger (ﷺ) said, \"Whenever you hear the Adhan, say what the Mu'adhdhin is saying.\"",
+    "urduText": "حضرت ابو سعید خدری رضی اللہ عنہ سے روایت ہے کہ رسول اللہ ﷺ نے فرمایا: جب تم اذان سنو تو وہی کلمات کہو جو مؤذن کہتا ہے۔",
+    "romanUrduText": "Hazrat Abu Sa'id Khudri (RA) se riwayat hai ke Rasoolullah (SAW) ne farmaya: \"Jab tum Azaan suno to wahi alfaaz dohrao jo mu'azzin kehta hai.\""
+  },
+  {
+    "id": "muslim-385",
+    "collection": "Sahih Muslim",
+    "bookNumber": 4,
+    "hadithNumber": 385,
+    "grade": "Sahih",
+    "arabicText": "عَنْ عُمَرَ بْنِ الْخَطَّابِ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم... ثُمَّ قَالَ حَىَّ عَلَى الصَّلاَةِ ‏.‏ قَالَ لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ ‏.‏ ثُمَّ قَالَ حَىَّ عَلَى الْفَلاَحِ ‏.‏ قَالَ لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ",
+    "englishText": "Narrated Umar ibn al-Khattab: The Messenger of Allah (ﷺ) said: \"...When the Mu'adhdhin says: Hayya 'alas-Salah (Come to prayer), one should respond: La hawla wala quwwata illa billah. When he says: Hayya 'alal-Falah (Come to success), one should respond: La hawla wala quwwata illa billah.\"",
+    "urduText": "حضرت عمر بن خطاب رضی اللہ عنہ سے روایت ہے کہ رسول اللہ ﷺ نے فرمایا: جب مؤذن \"حی علی الصلاۃ\" اور \"حی علی الفلاح\" کہے تو سننے والا \"لا حول ولا قوۃ الا باللہ\" کہے۔",
+    "romanUrduText": "Hazrat Umar (RA) se riwayat hai ke Rasoolullah (SAW) ne farmaya: Jab mu'azzin \"Hayya 'alas-Salah\" aur \"Hayya 'alal-Falah\" kahe to jawab mein \"La hawla wa la quwwata illa billah\" kahein."
+  },
+  {
+    "id": "bukhari-614",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 10,
+    "hadithNumber": 614,
+    "grade": "Sahih",
+    "arabicText": "عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ مَنْ قَالَ حِينَ يَسْمَعُ النِّدَاءَ اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ وَالصَّلاَةِ الْقَائِمَةِ آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِي وَعَدْتَهُ، حَلَّتْ لَهُ شَفَاعَتِي يَوْمَ الْقِيَامَةِ ‏\"‏",
+    "englishText": "Narrated Jabir bin Abdullah: Allah's Messenger (ﷺ) said, \"Whoever after listening to the Adhan says: 'Allahumma Rabba hadhihi-d-da'watit-tammah, was-salatil-qa'imah, ati Muhammadan al-wasilata wal-fadilah, wab'ath-hu maqaman mahmudan-il-ladhi wa'adtahu', then my intercession for him will be allowed on the Day of Resurrection.\"",
+    "urduText": "حضرت جابر بن عبداللہ رضی اللہ عنہ سے روایت ہے کہ رسول اللہ ﷺ نے فرمایا: جو شخص اذان سن کر یہ دعا پڑھے: \"اللهم رب هذه الدعوة التامة والصلاة القائمة آت محمدا الوسيلة والفضيلة وابعثه مقاما محمودا الذي وعدته\"، تو قیامت کے دن اس کے لیے میری شفاعت حلال ہو جائے گی۔",
+    "romanUrduText": "Hazrat Jabir (RA) se riwayat hai ke Rasoolullah (SAW) ne farmaya: \"Jo shakhs Azaan sun kar 'Allahumma Rabba hadhihid-da'watit-tammah...' wali dua parhe, Qayamat ke din us ke liye meri shafa'at wajib ho jayegi.\""
+  },
+  {
+    "id": "abudawud-521",
+    "collection": "Sunan Abi Dawud",
+    "bookNumber": 2,
+    "hadithNumber": 521,
+    "grade": "Sahih",
+    "gradedBy": "Shaykh al-Albani (Sahih Abi Dawud)",
+    "arabicText": "حَدَّثَنَا مُحَمَّدُ بْنُ كَثِيرٍ، أَخْبَرَنَا سُفْيَانُ، عَنْ زَيْدٍ الْعَمِّيِّ، عَنْ أَبِي إِيَاسٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ لاَ يُرَدُّ الدُّعَاءُ بَيْنَ الأَذَانِ وَالإِقَامَةِ ‏\"‏",
+    "englishText": "Narrated Anas ibn Malik: The Messenger of Allah (ﷺ) said, \"The supplication made between the Adhan and the Iqamah is not rejected.\"",
+    "urduText": "حضرت انس بن مالک رضی اللہ عنہ سے روایت ہے کہ رسول اللہ ﷺ نے فرمایا: اذان اور اقامت کے درمیان مانگی جانے والی دعا رد نہیں کی جاتی۔",
+    "romanUrduText": "Hazrat Anas bin Malik (RA) se riwayat hai ke Rasoolullah (SAW) ne farmaya: \"Azaan aur Iqamat ke darmiyan maangi jane wali dua rad nahi ki jati.\""
+  },
+  {
+    "id": "bukhari-6382",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 80,
+    "hadithNumber": 6382,
+    "grade": "Sahih",
+    "arabicText": "عَنْ جَابِرٍ رَضِيَ اللَّهُ عَنْهُ، قَالَ كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُعَلِّمُنَا الِاسْتِخَارَةَ فِي الْأُمُورِ كُلِّهَا كَالسُّورَةِ مِنَ الْقُرْآنِ: «إِذَا هَمَّ بِالْأَمْرِ فَلْيَرْكَعْ رَكْعَتَيْنِ، ثُمَّ يَقُولُ: اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ، وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ...» وَيُسَمِّي حَاجَتَهُ",
+    "englishText": "Narrated Jabir: The Prophet (ﷺ) used to teach us the Istikhara for every matter as he used to teach us the Suras from the Holy Quran: \"If anyone of you intends to do something, he should offer a two-rak'at prayer other than the obligatory prayer, and then recite the Dua of Istikhara... and mention his specific need.\"",
+    "urduText": "حضرت جابر رضی اللہ عنہ فرماتے ہیں کہ نبی ﷺ ہمیں تمام کاموں میں استخارہ اس طرح سکھاتے تھے جیسے قرآن کی سورت سکھاتے: جب تم میں سے کوئی کسی کام کا ارادہ کرے تو فرض کے علاوہ دو رکعت نماز پڑھے، پھر دعائے استخارہ پڑھے اور اپنی حاجت کا ذکر کرے۔",
+    "romanUrduText": "Hazrat Jabir (RA) farmate hain ke Nabi (SAW) hamein har kaam mein Istikhara is tarah sikhate jaise Quran ki Surah: \"Jab koi kisi kaam ka irada kare to farz ke ilawa 2 rak'at namaz parhe, phir Dua-e-Istikhara parhe aur apni hajat ka zikr kare.\""
+  },
+  {
+    "id": "bukhari-5469",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 71,
+    "hadithNumber": 5469,
+    "grade": "Sahih",
+    "arabicText": "عَنْ أَسْمَاءَ بِنْتِ أَبِي بَكْرٍ ـ رضى الله عنهما ـ ... ثُمَّ أَتَيْتُ بِهِ رَسُولَ اللَّهِ صلى الله عليه وسلم فَوَضَعْتُهُ فِي حَجْرِهِ، ثُمَّ دَعَا بِتَمْرَةٍ فَمَضَغَهَا، ثُمَّ تَفَلَ فِي فِيهِ فَكَانَ أَوَّلَ شَىْءٍ دَخَلَ جَوْفَهُ رِيقُ رَسُولِ اللَّهِ صلى الله عليه وسلم ثُمَّ حَنَّكَهُ بِالتَّمْرَةِ، ثُمَّ دَعَا لَهُ فَبَرَّكَ عَلَيْهِ",
+    "englishText": "Narrated Asma' bint Abu Bakr: When she gave birth to Abdullah bin Az-Zubair, she brought the child to Allah's Messenger (ﷺ) and placed him on his lap. He asked for a date, chewed it, placed it in the child's mouth (Tahneek), and invoked Allah to bless him.",
+    "urduText": "حضرت اسماء بنت ابی بکر رضی اللہ عنہا فرماتی ہیں کہ جب عبداللہ بن زبیر پیدا ہوئے تو میں انہیں نبی ﷺ کی خدمت میں لائی، آپ ﷺ نے ایک کھجور منگوا کر چبائی اور بچے کے منہ میں ڈالی (تحنیک فرمائی) اور اس کے لیے برکت کی دعا فرمائی۔",
+    "romanUrduText": "Hazrat Asma bint Abi Bakr (RA) farmati hain ke jab Abdullah bin Zubair paida hue to woh unhein Nabi (SAW) ke paas layin; Aap (SAW) ne ek khajoor chaba kar bachche ke munh mein lagayi (Tahneek) aur us ke liye barkat ki dua farmayi."
+  },
+  {
+    "id": "bukhari-5472",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 71,
+    "hadithNumber": 5472,
+    "grade": "Sahih",
+    "arabicText": "عَنْ سَلْمَانَ بْنِ عَامِرٍ الضَّبِّيِّ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ مَعَ الْغُلاَمِ عَقِيقَةٌ، فَأَهْرِيقُوا عَنْهُ دَمًا، وَأَمِيطُوا عَنْهُ الأَذَى ‏\"‏",
+    "englishText": "Narrated Salman bin 'Amir Ad-Dabbi: I heard Allah's Messenger (ﷺ) saying, \"With a newborn boy there is an 'Aqiqah, so shed blood (slaughter an animal) for him, and remove the harm (shave hair) from him.\"",
+    "urduText": "حضرت سلمان بن عامر ضبی رضی اللہ عنہ سے روایت ہے کہ میں نے رسول اللہ ﷺ کو فرماتے سنا: بچے کی پیدائش پر عقیقہ ہے، پس اس کی طرف سے جانور ذبح کرو اور اس سے تکلیف (سر کے بال) دور کرو۔",
+    "romanUrduText": "Hazrat Salman bin Amir (RA) se riwayat hai ke Rasoolullah (SAW) ne farmaya: \"Bachche ke saath Aqiqah hai, pas us ki taraf se qurbani karo aur us ke sar se baal (takleef) door karo.\""
+  },
+  {
+    "id": "tirmidhi-1522",
+    "collection": "Jami at-Tirmidhi",
+    "bookNumber": 19,
+    "hadithNumber": 1522,
+    "grade": "Sahih",
+    "gradedBy": "Shaykh al-Albani (Sahih at-Tirmidhi)",
+    "arabicText": "عَنْ سَمُرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ الْغُلاَمُ مُرْتَهَنٌ بِعَقِيقَتِهِ يُذْبَحُ عَنْهُ يَوْمَ السَّابِعِ وَيُسَمَّى وَيُحْلَقُ رَأْسُهُ ‏\"‏",
+    "englishText": "Narrated Samurah: The Messenger of Allah (ﷺ) said: \"The boy is mortgaged by his 'Aqiqah; slaughtering should be done for him on the seventh day, he should be given a name, and his head should be shaved.\"",
+    "urduText": "حضرت سمرہ رضی اللہ عنہ سے روایت ہے کہ رسول اللہ ﷺ نے فرمایا: بچہ اپنے عقیقے کے ساتھ گروی ہوتا ہے؛ ساتویں دن اس کی طرف سے ذبح کیا جائے، اس کا نام رکھا جائے اور اس کا سر منڈوایا جائے۔",
+    "romanUrduText": "Hazrat Samurah (RA) se riwayat hai ke Rasoolullah (SAW) ne farmaya: \"Bachcha apne Aqiqah ke saath girwi hota hai; saatwein din us ki taraf se zabah kiya jaye, us ka naam rakha jaye aur us ka sar mundwaya jaye.\""
+  },
+  {
+    "id": "bukhari-953",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 13,
+    "hadithNumber": 953,
+    "grade": "Sahih",
+    "arabicText": "عَنْ أَنَسٍ، قَالَ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم لاَ يَغْدُو يَوْمَ الْفِطْرِ حَتَّى يَأْكُلَ تَمَرَاتٍ، وَيَأْكُلُهُنَّ وِتْرًا",
+    "englishText": "Narrated Anas bin Malik: Allah's Messenger (ﷺ) never proceeded for the prayer on the Day of Eid-ul-Fitr unless he had eaten some dates, and he used to eat them in odd numbers.",
+    "urduText": "حضرت انس بن مالک رضی اللہ عنہ فرماتے ہیں کہ رسول اللہ ﷺ عید الفطر کے دن نماز کے لیے نہ نکلتے جب تک چند کھجوریں نہ کھا لیتے، اور آپ ﷺ انہیں طاق تعداد (مثلاً 3 یا 5) میں کھاتے تھے۔",
+    "romanUrduText": "Hazrat Anas (RA) farmate hain ke Rasoolullah (SAW) Eid-ul-Fitr ke din namaz ke liye nahi nikalte the jab tak kuch khajoorein na kha lete, aur Aap (SAW) unhein taaq tadad (3, 5, 7) mein khate the."
+  },
+  {
+    "id": "bukhari-960",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 13,
+    "hadithNumber": 960,
+    "grade": "Sahih",
+    "arabicText": "عَنِ ابْنِ عَبَّاسٍ، وَعَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالاَ ‏ \"‏ لَمْ يَكُنْ يُؤَذَّنُ يَوْمَ الْفِطْرِ وَلاَ يَوْمَ الأَضْحَى ‏\"‏",
+    "englishText": "Ibn Abbas and Jabir bin Abdullah said: \"There was no Adhan for the prayer of Eid-ul-Fitr and Eid-ul-Adha.\"",
+    "urduText": "حضرت ابن عباس اور حضرت جابر بن عبداللہ رضی اللہ عنہم فرماتے ہیں کہ عید الفطر اور عید الاضحیٰ کی نماز کے لیے اذان (اور اقامت) نہیں کہی جاتی تھی۔",
+    "romanUrduText": "Hazrat Ibn Abbas aur Jabir (RA) farmate hain ke Eid-ul-Fitr aur Eid-ul-Adha ki namaz ke liye Azaan ya Iqamat nahi hoti thi."
+  },
+  {
+    "id": "bukhari-986",
+    "collection": "Sahih al-Bukhari",
+    "bookNumber": 13,
+    "hadithNumber": 986,
+    "grade": "Sahih",
+    "arabicText": "عَنْ جَابِرٍ، قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا كَانَ يَوْمُ عِيدٍ خَالَفَ الطَّرِيقَ",
+    "englishText": "Narrated Jabir bin Abdullah: On the Day of Eid, the Prophet (ﷺ) used to return (after offering the Eid prayer) through a way different from that by which he went.",
+    "urduText": "حضرت جابر بن عبداللہ رضی اللہ عنہ فرماتے ہیں کہ عید کے دن نبی کریم ﷺ (نمازِ عید کے لیے) ایک راستے سے جاتے اور واپسی پر دوسرا راستہ اختیار فرماتے۔",
+    "romanUrduText": "Hazrat Jabir (RA) farmate hain ke Eid ke din Nabi (SAW) ek raste se jate aur wapas aate waqt doosra rasta ikhtiyar farmate the."
+  },
+  {
+    "id": "muslim-384",
+    "collection": "Sahih Muslim",
+    "bookNumber": 4,
+    "hadithNumber": 384,
+    "grade": "Sahih",
+    "arabicText": "عَنْ عَبْدِ اللَّهِ بْنِ عَمْرِو بْنِ الْعَاصِ، أَنَّهُ سَمِعَ النَّبِيَّ صلى الله عليه وسلم يَقُولُ ‏ \"‏ إِذَا سَمِعْتُمُ الْمُؤَذِّنَ فَقُولُوا مِثْلَ مَا يَقُولُ ثُمَّ صَلُّوا عَلَىَّ فَإِنَّهُ مَنْ صَلَّى عَلَىَّ صَلاَةً صَلَّى اللَّهُ عَلَيْهِ بِهَا عَشْرًا ثُمَّ سَلُوا اللَّهَ لِيَ الْوَسِيلَةَ... فَمَنْ سَأَلَ لِيَ الْوَسِيلَةَ حَلَّتْ لَهُ الشَّفَاعَةُ ‏\"‏",
+    "englishText": "Abdullah bin Amr bin al-As reported Allah's Messenger (ﷺ) as saying: \"When you hear the Mu'adhdhin, repeat what he says, then invoke a blessing (Salawat) on me, for everyone who invokes a blessing on me will receive ten blessings from Allah; then beg from Allah al-Wasilah for me... Whoever asks that I be given the Wasilah will be assured of my intercession.\"",
+    "urduText": "حضرت عبداللہ بن عمرو بن العاص رضی اللہ عنہما سے روایت ہے کہ نبی ﷺ نے فرمایا: جب تم مؤذن کو سنو تو وہی کہو جو وہ کہتا ہے، پھر مجھ پر درود بھیجو، کیونکہ جو مجھ پر ایک بار درود بھیجتا ہے اللہ اس پر دس رحمتیں نازل فرماتا ہے، پھر اللہ سے میرے لیے وسیلہ مانگو۔",
+    "romanUrduText": "Hazrat Abdullah bin Amr (RA) se riwayat hai ke Nabi (SAW) ne farmaya: \"Jab tum mu'azzin ko suno to wahi kaho jo woh kehta hai, phir mujh par Durood bhejo, kyunki jo mujh par ek baar Durood bhejta hai Allah us par das rahmatein nazil farmata hai, phir Allah se mere liye Wasilah maango.\""
   }
 ]

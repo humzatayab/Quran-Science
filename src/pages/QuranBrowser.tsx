@@ -14,8 +14,10 @@ import {
   Clock,
   Trash2,
   StickyNote,
+  BookOpenCheck,
 } from 'lucide-react';
 import { getSurahs, getSurah, getSurahAyat, getTopicsForAyah, getTopicsForSurah } from '../lib/dataLoader';
+import { getGuidesForSurah, getGuidesForAyah } from '../lib/guideCrossLinks';
 import { useSettings } from '../hooks/useSettings';
 import { useBookmarks } from '../hooks/useBookmarks';
 import { useLastRead } from '../hooks/useLastRead';
@@ -173,6 +175,7 @@ export const QuranBrowser: React.FC = () => {
   const currentSurah = selectedSurahNumber ? getSurah(selectedSurahNumber) : null;
   const currentAyat = selectedSurahNumber ? getSurahAyat(selectedSurahNumber) : [];
   const linkedTopicsForCurrentSurah = selectedSurahNumber ? getTopicsForSurah(selectedSurahNumber) : [];
+  const linkedGuidesForCurrentSurah = selectedSurahNumber ? getGuidesForSurah(selectedSurahNumber) : [];
 
   const handleCopyAyah = (surah: number, ayah: number, arabic: string, en: string, ur: string) => {
     const key = `${surah}:${ayah}`;
@@ -355,6 +358,25 @@ export const QuranBrowser: React.FC = () => {
                 ))}
               </div>
             )}
+            {/* Sunnat Guide cross reference summary */}
+            {linkedGuidesForCurrentSurah.length > 0 && (
+              <div className="pt-2.5 border-t border-brand-green/20 flex flex-wrap items-center justify-center gap-2">
+                <span className="text-xs font-semibold text-brand-green dark:text-emerald-400 flex items-center gap-1">
+                  <BookOpenCheck className="w-3.5 h-3.5" />
+                  <span>Sunnat Guide (Masnoon Tariqa):</span>
+                </span>
+                {linkedGuidesForCurrentSurah.map((g) => (
+                  <Link
+                    key={g.slug}
+                    to={`/guides/${g.slug}`}
+                    className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20 hover:bg-brand-green hover:text-white text-xs font-bold transition-all"
+                  >
+                    <span>{g.titleRomanUr}</span>
+                    <ArrowRight className="w-3 h-3" />
+                  </Link>
+                ))}
+              </div>
+            )}
           </div>
 
           {/* Bismillah Header (for all Surahs except Al-Fatiha and At-Tawbah) */}
@@ -387,6 +409,7 @@ export const QuranBrowser: React.FC = () => {
           <div className="space-y-4">
             {currentAyat.map((ayah) => {
               const linkedTopics = getTopicsForAyah(currentSurah.number, ayah.ayah);
+              const linkedGuides = getGuidesForAyah(currentSurah.number, ayah.ayah);
               const annotations = getAyahAnnotations(currentSurah.number, ayah.ayah).filter(
                 (a) => a.type !== 'science' && a.type !== 'makki-madani'
               );
@@ -613,6 +636,28 @@ export const QuranBrowser: React.FC = () => {
                       </div>
                     </div>
                   )}
+                  {/* Linked Sunnat Guides Banner */}
+                  {linkedGuides.length > 0 && (
+                    <div className="mt-2.5 p-3 rounded-xl bg-emerald-500/10 border border-emerald-500/25 flex flex-wrap items-center justify-between gap-2">
+                      <div className="flex items-center gap-1.5 text-xs font-bold text-emerald-800 dark:text-emerald-300">
+                        <BookOpenCheck className="w-4 h-4 text-brand-green dark:text-emerald-400 shrink-0" />
+                        <span>Sunnat Guide Linked to this Ayah:</span>
+                      </div>
+
+                      <div className="flex flex-wrap gap-1.5">
+                        {linkedGuides.map((g) => (
+                          <Link
+                            key={g.slug}
+                            to={`/guides/${g.slug}#step-${g.stepOrder}`}
+                            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-brand-green text-white text-xs font-semibold hover:bg-brand-greenHover transition-all shadow-sm"
+                          >
+                            <span>{g.titleRomanUr}</span>
+                            <ArrowRight className="w-3 h-3" />
+                          </Link>
+                        ))}
+                      </div>
+                    </div>
+                  )}
                 </div>
               );
             })}
@@ -792,6 +837,17 @@ export const QuranBrowser: React.FC = () => {
                           +{extraBadgesCount}
                         </button>
                       )}
+                    </div>
+                  )}
+                  {getGuidesForSurah(surah.number).length > 0 && (
+                    <div className="mt-2 pt-2 border-t border-border-light/60 dark:border-border-dark/60 flex flex-wrap items-center gap-1.5">
+                      <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[10px] font-bold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20">
+                        <BookOpenCheck className="w-3 h-3" />
+                        <span>
+                          {getGuidesForSurah(surah.number).length} Sunnat Guide
+                          {getGuidesForSurah(surah.number).length > 1 ? 's' : ''}
+                        </span>
+                      </span>
                     </div>
                   )}
                 </div>

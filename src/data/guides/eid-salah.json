@@ -1,0 +1,209 @@
+{
+  "id": "eid-salah",
+  "slug": "eid-salah",
+  "type": "salah",
+  "title": {
+    "en": "How to Perform Eid Salah (Eid-ul-Fitr & Eid-ul-Adha)",
+    "ur": "عید الفطر اور عید الاضحیٰ کی نماز کا مسنون طریقہ",
+    "romanUr": "Eid-ul-Fitr aur Eid-ul-Adha Ki Namaz Ka Masnoon Tariqa",
+    "ar": "صفة صلاة العيدين"
+  },
+  "summary": {
+    "en": "Step-by-step Prophetic guide to Eid day: Ghusl & best clothes, eating odd dates before Eid-ul-Fitr, Takbeerat, 2 Rak'at Eid prayer without Adhan/Iqamah, Khutbah, and returning by a different route.",
+    "ur": "عید کے دن غسل اور عمدہ لباس، عید الفطر پر طاق کھجوریں کھانا، تکبیرات، بغیر اذان و اقامت دو رکعت نمازِ عید، خطبہ اور واپسی پر راستہ بدلنے کا مسنون طریقہ۔",
+    "romanUr": "Eid ke din ghusl aur achha libas, Eid-ul-Fitr par taaq khajoorein khana, Takbeerat, baghair Azaan/Iqamat 2 rak'at namaz-e-Eid, Khutbah aur wapsi par rasta badalne ka masnoon tariqa."
+  },
+  "estimatedMinutes": 6,
+  "prerequisites": [
+    "wudu",
+    "salah"
+  ],
+  "notes": {
+    "notAFatwa": true,
+    "learnFromTeacher": true,
+    "customNote": "Schools differ slightly on the exact number of extra Takbeers in Eid Salah (e.g., 3+3 in Hanafi vs 7+5 in Shafi'i/Hanbali)—follow your local mosque Imam calmly."
+  },
+  "reviewStatus": "internally-checked",
+  "allowPublicPreview": true,
+  "status": "published",
+  "steps": [
+    {
+      "id": "eid-step-1",
+      "order": 1,
+      "title": {
+        "en": "Perform Ghusl & Wear Your Best Clean Clothes",
+        "ur": "غسل کرنا اور عمدہ صاف لباس پہننا",
+        "romanUr": "Ghusl Karna aur Achha Saaf Libas Pehnna",
+        "ar": "الغسل والتجمل للعيد"
+      },
+      "instruction": {
+        "en": "On Eid morning, take a bath (Ghusl), apply pleasant fragrance (for men), and wear your best clean, modest attire in gratitude to Allah.",
+        "ur": "عید کی صبح غسل کریں، خوشبو لگائیں (مرد حضرات) اور اللہ کے شکرانے کے طور پر اپنا بہترین صاف ستھرا لباس پہنیں۔",
+        "romanUr": "Eid ki subah ghusl karein, khushboo lagayein (mard) aur Allah ke shukrane mein apna behtareen saaf libas pehnein."
+      },
+      "status": "sunnah",
+      "references": [
+        {
+          "type": "quran",
+          "quranRef": {
+            "surah": 2,
+            "ayahStart": 185,
+            "ayahEnd": 185
+          },
+          "whyCited": {
+            "en": "Calls believers to glorify Allah upon completing the month of fasting.",
+            "ur": "روزے مکمل ہونے پر اللہ کی کبریائی بیان کرنے کی تلقین کرتا ہے۔",
+            "romanUr": "Roze mukammal hone par Allah ki kibriyai (Takbeer) bayan karne ki talqeen karta hai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eid-step-2",
+      "order": 2,
+      "title": {
+        "en": "Eat Odd Number of Dates Before Eid-ul-Fitr (After Prayer on Eid-ul-Adha)",
+        "ur": "عید الفطر پر نماز سے پہلے کھجوریں کھانا (عید الاضحیٰ پر نماز کے بعد)",
+        "romanUr": "Eid-ul-Fitr Par Namaz Se Pehle Khajoor Khana",
+        "ar": "الأكل قبل الخروج في الفطر"
+      },
+      "instruction": {
+        "en": "Before leaving for Eid-ul-Fitr prayer, eat an odd number of dates (e.g., 3 or 5). On Eid-ul-Adha, delay eating until after returning from the Eid prayer (ideally from your Qurbani).",
+        "ur": "عید الفطر کی نماز کے لیے نکلنے سے پہلے طاق تعداد (مثلاً 3 یا 5) میں کھجوریں کھا کر نکلیں۔ عید الاضحیٰ پر نماز کے بعد کھانا مسنون ہے۔",
+        "romanUr": "Eid-ul-Fitr ki namaz ke liye nikalne se pehle taaq tadad (3 ya 5) khajoorein kha kar niklein. Eid-ul-Adha par namaz ke baad khana sunnat hai."
+      },
+      "status": "sunnah",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 953
+          },
+          "whyCited": {
+            "en": "Explicitly records the Prophet ﷺ eating odd-numbered dates before Eid-ul-Fitr prayer.",
+            "ur": "عید الفطر کی نماز سے پہلے طاق کھجوریں کھانے کی صریح سنت بیان کرتی ہے۔",
+            "romanUr": "Eid-ul-Fitr ki namaz se pehle taaq khajoorein khane ki sahih sunnat bayan karti hai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eid-step-3",
+      "order": 3,
+      "title": {
+        "en": "Recite Takbeer on the Way to the Eidgah",
+        "ur": "عیدگاہ جاتے ہوئے تکبیرات پڑھنا",
+        "romanUr": "Eidgah Jate Hue Takbeerat Parhna",
+        "ar": "التكبير في الطريق إلى المصلى"
+      },
+      "instruction": {
+        "en": "Walk to the Eid prayer ground (if feasible) while glorifying Allah with the Eid Takbeer: \"Allahu Akbar, Allahu Akbar, La ilaha illallah, Wallahu Akbar, Allahu Akbar, wa lillahil-hamd.\"",
+        "ur": "عیدگاہ جاتے ہوئے راستے میں تکبیرات پڑھتے جائیں: \"اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ لَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ وَلِلَّهِ الْحَمْدُ\"۔",
+        "romanUr": "Eidgah jate hue raste mein Takbeer parhte jayein: \"Allahu Akbar, Allahu Akbar, La ilaha illallah, Wallahu Akbar, Allahu Akbar, wa lillahil-hamd.\""
+      },
+      "status": "sunnah",
+      "references": [
+        {
+          "type": "quran",
+          "quranRef": {
+            "surah": 2,
+            "ayahStart": 185,
+            "ayahEnd": 185
+          },
+          "whyCited": {
+            "en": "Commands magnifying Allah (Takbeer) for His guidance.",
+            "ur": "ہدایت پر اللہ کی تکبیر و کبریائی بیان کرنے کا حکم دیتا ہے۔",
+            "romanUr": "Hidayat par Allah ki Takbeer aur kibriyai bayan karne ka hukm deta hai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eid-step-4",
+      "order": 4,
+      "title": {
+        "en": "Pray 2 Rak'at Eid Salah (No Adhan or Iqamah) & Listen to Khutbah",
+        "ur": "بغیر اذان و اقامت دو رکعت نمازِ عید پڑھنا اور خطبہ سننا",
+        "romanUr": "Baghair Azaan-o-Iqamat 2 Rak'at Namaz-e-Eid aur Khutbah Sunna",
+        "ar": "صلاة ركعتي العيد والخطبة"
+      },
+      "instruction": {
+        "en": "Eid Salah consists of 2 Rak'at led by the Imam with extra Takbeers—without any Adhan or Iqamah. After the 2 Rak'at, remain seated to listen attentively to the Eid Khutbah.",
+        "ur": "نمازِ عید بغیر اذان اور اقامت کے دو رکعت باجماعت ادا کی جاتی ہے (زائد تکبیرات کے ساتھ)، اور نماز کے بعد بیٹھ کر عید کا خطبہ غور سے سنا جاتا ہے۔",
+        "romanUr": "Namaz-e-Eid baghair Azaan aur Iqamat ke 2 rak'at ba-jama'at (zaid takbeerat ke saath) parhi jati hai, aur namaz ke baad baith kar Eid ka Khutbah suna jata hai."
+      },
+      "status": "obligatory",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 960
+          },
+          "whyCited": {
+            "en": "Confirms there is no Adhan or Iqamah for Eid-ul-Fitr or Eid-ul-Adha prayers.",
+            "ur": "نمازِ عید کے لیے اذان و اقامت نہ ہونے کی صحیح دلیل۔",
+            "romanUr": "Namaz-e-Eid ke liye Azaan aur Iqamat na hone ki sahih daleel."
+          }
+        }
+      ],
+      "differences": [
+        {
+          "school": "hanafi",
+          "position": {
+            "en": "Hanafis perform 3 extra Takbeers in the first Rak'ah (before Qira'ah) and 3 extra Takbeers in the second Rak'ah (after Qira'ah, before Ruku).",
+            "ur": "احناف پہلی رکعت میں قراءت سے پہلے 3 زائد تکبیریں اور دوسری رکعت میں قراءت کے بعد رکوع سے پہلے 3 زائد تکبیریں کہتے ہیں۔",
+            "romanUr": "Hanafi fiqh mein pehli rak'at mein qira'at se pehle 3 zaid takbeerein aur doosri rak'at mein ruku se pehle 3 zaid takbeerein kahi jati hain."
+          },
+          "source": {
+            "scholar": "Al-Marghinani",
+            "work": "Al-Hidayah (Bab Salat al-Eidayn)"
+          }
+        },
+        {
+          "school": "shafii",
+          "position": {
+            "en": "Shafi'is and Hanbalis perform 7 extra Takbeers in the first Rak'ah and 5 extra Takbeers in the second Rak'ah before Qira'ah.",
+            "ur": "شوافع اور حنابلہ پہلی رکعت میں 7 اور دوسری رکعت میں 5 زائد تکبیریں قراءت سے پہلے کہتے ہیں۔",
+            "romanUr": "Shafi'i aur Hanbali fiqh mein pehli rak'at mein 7 aur doosri rak'at mein 5 zaid takbeerein qira'at se pehle kahi jati hain."
+          },
+          "source": {
+            "scholar": "Ibn Qudamah",
+            "work": "Al-Mughni (Kitab al-Eidayn)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eid-step-5",
+      "order": 5,
+      "title": {
+        "en": "Return Home by a Different Route",
+        "ur": "واپسی پر دوسرا راستہ اختیار کرنا",
+        "romanUr": "Wapsi Par Doosra Rasta Ikhtiyar Karna",
+        "ar": "مخالفة الطريق عند الرجوع"
+      },
+      "instruction": {
+        "en": "After the Eid prayer and Khutbah, walk back home using a different route from the one you took to the Eidgah, greeting fellow Muslims along the way.",
+        "ur": "نماز اور خطبے کے بعد عیدگاہ سے گھر واپسی کے لیے جانے والے راستے سے مختلف راستہ اختیار کریں اور مسلمانوں کو سلام و مبارکباد دیں۔",
+        "romanUr": "Namaz aur Khutbe ke baad ghar wapas aate hue jaane wale raste se alag rasta ikhtiyar karein aur Musalmanon ko salam karein."
+      },
+      "status": "sunnah",
+      "references": [
+        {
+          "type": "hadith",
+          "hadithRef": {
+            "collection": "Sahih al-Bukhari",
+            "number": 986
+          },
+          "whyCited": {
+            "en": "Records the Prophet's consistent Sunnah of changing routes on Eid day.",
+            "ur": "عید کے دن واپسی پر راستہ بدلنے کی مسنون عادت بیان کرتی ہے۔",
+            "romanUr": "Eid ke din wapsi par rasta badalne ki masnoon aadat bayan karti hai."
+          }
+        }
+      ]
+    }
+  ]
+}

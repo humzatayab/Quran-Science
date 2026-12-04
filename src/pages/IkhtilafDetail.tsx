@@ -18,8 +18,10 @@ import {
   Globe,
   Library,
   StickyNote,
+  BookOpenCheck,
 } from 'lucide-react';
 import { getIkhtilafTopicBySlug } from '../data/ikhtilafTopics';
+import { getGuidesForIkhtilaf } from '../lib/guideCrossLinks';
 import { IkhtilafAudioPlayer } from '../components/IkhtilafAudioPlayer';
 import { useSettings } from '../hooks/useSettings';
 import { useReturnNavigation } from '../lib/useReturnNavigation';
@@ -223,6 +225,40 @@ export const IkhtilafDetail: React.FC = () => {
           </p>
         </div>
       </div>
+
+      {/* Linked Sunnat Guide(s) */}
+      {(() => {
+        const linkedGuides = getGuidesForIkhtilaf(topic.slug);
+        if (linkedGuides.length === 0) return null;
+        return (
+          <div className="p-3.5 sm:p-4 rounded-2xl border border-emerald-500/25 bg-emerald-500/5 dark:bg-emerald-500/10 flex flex-wrap items-center justify-between gap-3">
+            <div className="flex items-center gap-2 text-xs sm:text-sm font-bold text-emerald-800 dark:text-emerald-300">
+              <BookOpenCheck className="w-4 h-4 text-brand-green dark:text-emerald-400 shrink-0" />
+              <span>
+                {langMode === 'ur'
+                  ? 'متعلقہ مسنون طریقہ (سنت گائیڈ):'
+                  : langMode === 'en'
+                  ? 'Related Step-by-Step Sunnat Guide:'
+                  : 'Is Masle Ka Masnoon Tariqa (Sunnat Guide):'}
+              </span>
+            </div>
+            <div className="flex flex-wrap gap-2">
+              {linkedGuides.map((g) => (
+                <Link
+                  key={g.slug}
+                  to={`/guides/${g.slug}#step-${g.stepOrder}`}
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-brand-green text-white text-xs font-bold hover:opacity-95 transition-all shadow-xs"
+                >
+                  <span>
+                    {langMode === 'ur' ? g.titleUr : langMode === 'en' ? g.titleEn : g.titleRomanUr}
+                  </span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              ))}
+            </div>
+          </div>
+        );
+      })()}
 
       {/* Full Audio Explanation Player */}
       <IkhtilafAudioPlayer
