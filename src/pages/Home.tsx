@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import {
   Search,
   Sparkles,
@@ -25,11 +25,13 @@ import {
   Scale,
   Calendar,
   HeartHandshake,
+  Moon,
 } from 'lucide-react';
 import { getAllTopics, getCategories, getLearningPaths, getAllDuas } from '../lib/dataLoader';
 import { getPublishedGuidesCount } from '../lib/guideLoader';
 import { useSettings } from '../hooks/useSettings';
 import { TopicCard } from '../components/TopicCard';
+import { JumuahModeBanner } from '../components/JumuahModeBanner';
 import { getCategoryImage } from '../lib/categoryImages';
 import { usePathProgress } from '../hooks/usePathProgress';
 
@@ -157,6 +159,8 @@ const defaultTheme: CategoryTheme = {
 
 export const Home: React.FC = () => {
   const navigate = useNavigate();
+  const [searchParams] = useSearchParams();
+  const { fridayModeEnabled } = useSettings();
   const allTopics = getAllTopics();
   const allDuas = getAllDuas();
   const categories = getCategories();
@@ -164,6 +168,8 @@ export const Home: React.FC = () => {
 
   // Deterministic daily rotation based on local calendar date (updates every 24 hours)
   const now = new Date();
+  const isFridayMode =
+    fridayModeEnabled !== false && (now.getDay() === 5 || searchParams.get('friday') === '1');
   const dayIndex = Math.floor(
     new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime() / 86400000
   );
@@ -263,6 +269,12 @@ export const Home: React.FC = () => {
                 <ShieldCheck className="w-3.5 h-3.5" />
                 <span>Tanzil.net Verified Quran &amp; Authentic Hadith</span>
               </div>
+              {isFridayMode && (
+                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-400/20 text-amber-200 text-[11px] font-bold border border-amber-300/40 shadow-sm">
+                  <Moon className="w-3.5 h-3.5 text-amber-300 animate-pulse" />
+                  <span>Jumu&apos;ah Mubarak</span>
+                </div>
+              )}
             </div>
 
             <h1
@@ -456,6 +468,9 @@ export const Home: React.FC = () => {
           </div>
         </div>
       </section>
+
+      {/* Jumu'ah (Friday) Special Mode Banner & Sunnah Checklist */}
+      {isFridayMode && <JumuahModeBanner />}
 
       {/* Today on Aafaq — Daily Rotating Bento Digest */}
       {topicOfTheDay && (

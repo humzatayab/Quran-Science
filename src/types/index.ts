@@ -306,6 +306,7 @@ export interface AppSettings {
   showTranslations: boolean;
   showUrdu: boolean;
   showEnglish: boolean;
+  fridayModeEnabled?: boolean;
 }
 
 export interface DuaItem {

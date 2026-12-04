@@ -14,6 +14,7 @@ interface SettingsState extends AppSettings {
   setShowTranslations: (show: boolean) => void;
   setShowUrdu: (show: boolean) => void;
   setShowEnglish: (show: boolean) => void;
+  setFridayModeEnabled: (enabled: boolean) => void;
   resetDefaults: () => void;
 }
 
@@ -30,6 +31,7 @@ const DEFAULT_SETTINGS: AppSettings & { headerThemes: ThemeMode[] } = {
   showTranslations: true,
   showUrdu: true,
   showEnglish: true,
+  fridayModeEnabled: true,
 };
 
 const STORAGE_KEY = 'aafaq_settings_v3';
@@ -151,6 +153,7 @@ export const useSettings = create<SettingsState>((set, get) => {
         showTranslations: state.showTranslations ?? current.showTranslations,
         showUrdu: state.showUrdu ?? current.showUrdu,
         showEnglish: state.showEnglish ?? current.showEnglish,
+        fridayModeEnabled: state.fridayModeEnabled ?? current.fridayModeEnabled ?? true,
       };
       localStorage.setItem(STORAGE_KEY, JSON.stringify(nextSettings));
     } catch (e) {
@@ -215,6 +218,10 @@ export const useSettings = create<SettingsState>((set, get) => {
     setShowEnglish: (showEnglish: boolean) => {
       persistSettings({ showEnglish });
       set({ showEnglish });
+    },
+    setFridayModeEnabled: (fridayModeEnabled: boolean) => {
+      persistSettings({ fridayModeEnabled });
+      set({ fridayModeEnabled });
     },
     resetDefaults: () => {
       applyThemeToDocument(DEFAULT_SETTINGS.theme);

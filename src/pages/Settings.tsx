@@ -71,6 +71,8 @@ export const Settings: React.FC = () => {
     setShowTranslations,
     setShowUrdu,
     setShowEnglish,
+    fridayModeEnabled,
+    setFridayModeEnabled,
     resetDefaults,
   } = useSettings();
 
@@ -343,6 +345,26 @@ export const Settings: React.FC = () => {
               </label>
             </div>
           )}
+
+          {/* Jumu'ah (Friday) Special Mode Toggle */}
+          <div className="pt-3 mt-3 border-t border-border-light dark:border-border-dark">
+            <label className="flex items-center justify-between gap-4 cursor-pointer py-1">
+              <div className="space-y-0.5">
+                <span className="text-sm font-semibold text-text-light dark:text-text-dark block">
+                  Jumu'ah (Friday) Special Mode
+                </span>
+                <span className="text-xs text-text-mutedLight dark:text-text-mutedDark block">
+                  Har Friday ko Home page par Jumu'ah theme, chand animation aur Sunnah checklist dikhayein (Saturday ko khud normal ho jata hai).
+                </span>
+              </div>
+              <input
+                type="checkbox"
+                checked={fridayModeEnabled !== false}
+                onChange={(e) => setFridayModeEnabled(e.target.checked)}
+                className="w-5 h-5 accent-brand-green rounded shrink-0"
+              />
+            </label>
+          </div>
         </div>
       </section>
 
