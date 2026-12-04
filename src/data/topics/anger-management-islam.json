@@ -1,32 +1,50 @@
 {
   "id": "anger-management-islam",
   "slug": "anger-management-islam",
+  "topicType": "akhlaq-real-life",
   "category": "real-life",
+  "sectionTitles": {
+    "explanation": {
+      "en": "The Prophetic Example & Practical Steps",
+      "ur": "اسوۂ نبوی ﷺ اور عملی اقدامات",
+      "ar": "الهدي النبوي والخطوات العملية"
+    },
+    "scholarlyNote": {
+      "en": "Scholarly Guidance & Spiritual Wisdom",
+      "ur": "علماء کی رہنمائی اور حکمت",
+      "ar": "توجيه العلماء والحكمة"
+    },
+    "objections": {
+      "en": "Common Questions & When It Is Hard",
+      "ur": "عام سوالات اور عملی مشکلات",
+      "ar": "أسئلة شائعة وعند الصعوبة"
+    }
+  },
   "title": {
-    "en": "Controlling Anger: Neurological Hijack & Prophetic Discipline",
-    "ur": "غصے پر قابو: دماغی کنٹرول اور نبوی نظم و ضبط",
+    "en": "Controlling Anger: Prophetic Discipline & Self-Restraint",
+    "ur": "غصے پر قابو: نبوی نظم و ضبط اور بردباری",
     "ar": "السيطرة على الغضب والانضباط النبوي"
   },
   "summary": {
-    "en": "How unrestrained anger hijacks human logic in seconds, causes divorce and injustice, and the Prophetic physical reset protocol.",
-    "ur": "بے قابو غصہ چند سیکنڈ میں عقل کو مفلوج کر کے طلاق، ظلم اور تباہی کا سبب بنتا ہے، اور نبوی طریقے کے مطابق اسے جسمانی و ذہنی طور پر کیسے کنٹرول کیا جائے۔"
+    "en": "How unrestrained anger leads to injustice and broken families, and what the Quran and authentic Hadith teach about restraining anger in the moment.",
+    "ur": "بے قابو غصہ کیسے ظلم اور خاندانی ٹوٹ پھوٹ کا سبب بنتا ہے، اور قرآن و صحیح حدیث میں غصے پر قابو پانے کا کیا عملی طریقہ سکھایا گیا ہے۔"
   },
   "scienceExplanation": {
-    "en": "Acute anger floods the bloodstream with adrenaline and cortisol, causing an amygdala hijack that disables rational judgment for critical seconds. Changing body posture (sitting/lying down) and cold-water cooling (wudu) activate the parasympathetic nervous system to restore control.\n\nSin & Consequence (Gunah & Saza): Be-qaboo ghussa zulm, gaali-galoch, talaq aur qatal tak le jata hai; Sahih Bukhari (6116) aur Abu Dawud (4782) ke mutabiq jo ghussa peeta hai Allah Qiyamat ke din use pasandida Hoor aur izzat dega, aur jo zulm kare uske liye Jahannum ki aag hai.",
-    "ur": "شدید غصے میں دماغ کا جذباتی حصہ منطقی سوچ پر غالب آ جاتا ہے۔ بیٹھ جانا، لیٹ جانا اور ٹھنڈے پانی سے وضو کرنا اعصابی نظام کو پرسکون کر کے دماغی توازن بحال کرتا ہے۔\n\nگناہ اور سزا کی تنبیہ: بےقابو غصہ ظلم، گالی گلوچ، طلاق اور قتل تک لے جاتا ہے؛ صحیح بخاری (6116) اور ابو داؤد (4782) کے مطابق جو شخص غصہ پی جائے اللہ قیامت کے دن اسے پسندیدہ حور اور عزت عطا فرمائے گا، اور جو ظلم کرے اس کے لیے جہنم کی آگ ہے۔"
+    "en": "What the Quran says: Surah Ali 'Imran (3:134) describes the God-conscious (muttaqin) as those who restrain their anger and pardon people.\n\nWhat Hadith says & The Prophetic Example: In Sahih al-Bukhari (6114), the Prophet ﷺ redefined true strength as controlling oneself at the moment of anger. When a companion repeatedly asked for counsel, he ﷺ replied: 'Do not get angry' (Sahih al-Bukhari 6116). In Sunan Abi Dawud (4784), he ﷺ advised changing posture (sitting if standing, lying down if sitting) and performing wudu with water.\n\nPractical Steps:\n1. Pause immediately and seek refuge in Allah from Shaytan before speaking [Hadith: Sahih al-Bukhari 6115].\n2. Change your physical posture—sit down if standing, or lie down if seated [Hadith: Sunan Abi Dawud 4784].\n3. Perform wudu with cool water to calm your state [Hadith: Sunan Abi Dawud 4784].\n4. Remain silent during peak anger to avoid verbal abuse or hasty divorce [Quran 3:134; Scholar: Ibn Rajab al-Hanbali, Jami' al-'Ulum wal-Hikam].\n\nWhen It Is Hard: If chronic anger, trauma, or stress feels unmanageable or risks harming yourself or your family, safety comes first—please seek help from a qualified counsellor or healthcare professional.",
+    "ur": "قرآن کیا کہتا ہے: سورۃ آل عمران (3:134) میں متقین کی صفت یہ بیان کی گئی ہے کہ وہ غصے کو پی جاتے ہیں اور لوگوں کو معاف کرتے ہیں۔\n\nحدیث اور اسوۂ نبوی ﷺ: صحیح بخاری (6114) میں نبی کریم ﷺ نے فرمایا کہ اصل طاقتور وہ ہے جو غصے کے وقت خود پر قابو رکھے۔ ایک صحابی کے بار بار نصیحت مانگنے پر آپ ﷺ نے فرمایا: 'غصہ نہ کرو' (صحیح بخاری 6116)۔ سنن ابی داؤد (4784) میں آپ ﷺ نے غصے کی حالت میں بیٹھ جانے، لیٹ جانے اور وضو کرنے کی تلقین فرمائی۔\n\nعملی اقدامات:\n1. فوراً رک جائیں اور بولنے سے پہلے اعوذ باللہ پڑھیں [حدیث: صحیح بخاری 6115]۔\n2. اپنی حالت بدلیں—کھڑے ہوں تو بیٹھ جائیں، بیٹھے ہوں تو لیٹ جائیں [حدیث: سنن ابی داؤد 4784]۔\n3. ٹھنڈے پانی سے وضو کریں [حدیث: سنن ابی داؤد 4784]۔\n4. شدید غصے میں خاموش رہیں تاکہ گالی گلوچ یا جلد بازی کی طلاق سے بچ سکیں [قرآن 3:134]۔\n\nجب معاملہ مشکل ہو: اگر غصہ بار بار بے قابو ہو رہا ہو یا گھر والوں کی حفاظت کا خدشہ ہو تو حفاظت سب سے پہلے ہے—کسی مستند ماہرِ نفسیات یا کونسلر سے ضرور مشورہ کریں۔"
   },
   "confidenceNotes": {
-    "en": "Empirical psychology and social research explain the worldly damage, while the Quran and Sahih Hadith establish the binding moral accountability and Hereafter consequences.",
-    "ur": "جدید نفسیاتی و سماجی تحقیق دنیوی نقصان کی وضاحت کرتی ہے، جبکہ قرآن اور صحیح احادیث اس کی اخلاقی ذمہ داری اور آخرت کی سزا واضح کرتے ہیں۔"
+    "en": "Grounded in Quran 3:134 and Sahih al-Bukhari (6114, 6116). Guidance on posture and wudu is from Sunan Abi Dawud (4784).",
+    "ur": "یہ مضمون قرآن (3:134) اور صحیح بخاری (6114، 6116) کی مستند نصوص پر مبنی ہے۔"
   },
   "urduExplainer": {
-    "summaryRomanUr": "Log ghusse ko apni taqat aur ego samajhte hain, jabke science aur Islam dono ke mutabiq ghussa insaan ki sabse badi kamzori hai! Jab aapko tez ghussa aata hai, aapke dimagh ka amygdala aapke logical brain ko hijack kar leta hai — adrenaline aur cortisol khoon mein daudte hain aur aapki aql 10 second ke liye band ho jati hai. Isi 10 second mein log teen talaq de baithte hain, maa-baap se badtameezi karte hain, ya kisi ka qatal tak kar dete hain — aur phir poori zindagi jail ya pachtawe mein rote hain! Sahih Bukhari 6114 mein Nabi Sallallahu Alaihi Wasallam ne farmaya ke Pehlwan woh nahi jo kisi ko gira de, asli taqatwar woh hai jo ghusse ke waqt apne aap ko control kare. Aur jab ek sahabi ne bar-bar nasihat mangi to aap ne sirf ek jumla kaha: 'La taghdab' — ghussa mat karo (Bukhari 6116). Kyun? Kyunke Sunan Abu Dawud 4784 mein aap ne bataya ke ghussa Shaitan ki taraf se hai aur Shaitan aag se bana hai, is liye jab ghussa aaye to khade ho to baith jao, baithe ho to let jao, aur thande paani se wuzu karo — yaani physical posture aur temperature change kar ke dimagh ka hijack tod do! Jo shakhs ghusse mein kisi par zulm karta hai us par Allah ka ghazab aur Qiyamat ke din hisab hai.",
-    "summaryUrdu": "بے قابو غصہ چند سیکنڈ میں عقل کو مفلوج کر کے طلاق، ظلم اور تباہی کا سبب بنتا ہے، اور نبوی طریقے کے مطابق اسے جسمانی و ذہنی طور پر کیسے کنٹرول کیا جائے۔",
-    "summaryEn": "How unrestrained anger hijacks human logic in seconds, causes divorce and injustice, and the Prophetic physical reset protocol.",
+    "summaryRomanUr": "Log ghusse ko apni taqat aur ego samajhte hain, jabke Islam ke mutabiq asli taqat apne aap ko control karne mein hai. Tez ghusse ke 10 second mein log teen talaq de baithte hain, maa-baap se badtameezi karte hain, ya kisi par zulm kar dete hain — aur phir poori zindagi pachtawe mein rote hain! Sahih Bukhari 6114 mein Nabi Sallallahu Alaihi Wasallam ne farmaya ke pehlwan woh nahi jo kisi ko gira de, asli taqatwar woh hai jo ghusse ke waqt apne aap ko control kare. Aur jab ek sahabi ne bar-bar nasihat mangi to aap ne sirf ek jumla kaha: 'La taghdab' — ghussa mat karo (Bukhari 6116). Sunan Abu Dawud 4784 mein aap ne bataya ke jab ghussa aaye to khade ho to baith jao, baithe ho to let jao, aur thande paani se wuzu karo — yaani apni halat aur mahaul badal kar ghusse ko thanda karo.",
+    "summaryUrdu": "بے قابو غصہ کیسے ظلم اور خاندانی ٹوٹ پھوٹ کا سبب بنتا ہے، اور قرآن و صحیح حدیث میں غصے پر قابو پانے کا کیا عملی طریقہ سکھایا گیا ہے۔",
+    "summaryEn": "How unrestrained anger leads to injustice and broken families, and what the Quran and authentic Hadith teach about restraining anger in the moment.",
     "bulletPoints": [
       {
-        "en": "How unrestrained anger hijacks human logic in seconds, causes divorce and injustice, and the Prophetic physical reset protocol.",
-        "ur": "بے قابو غصہ چند سیکنڈ میں عقل کو مفلوج کر کے طلاق، ظلم اور تباہی کا سبب بنتا ہے، اور نبوی طریقے کے مطابق اسے جسمانی و ذہنی طور پر کیسے کنٹرول کیا جائے۔"
+        "en": "How unrestrained anger leads to injustice and broken families, and what the Quran and authentic Hadith teach about restraining anger in the moment.",
+        "ur": "بے قابو غصہ کیسے ظلم اور خاندانی ٹوٹ پھوٹ کا سبب بنتا ہے، اور قرآن و صحیح حدیث میں غصے پر قابو پانے کا کیا عملی طریقہ سکھایا گیا ہے۔"
       },
       {
         "en": "Sin & Warning: Be-qaboo ghussa zulm, gaali-galoch, talaq aur qatal tak le jata hai; Sahih Bukhari (6116) aur Abu Dawud (4782) ke mutabiq jo ghussa peeta hai Allah Qiyamat ke din use pasandida Hoor aur izzat dega, aur jo zulm kare uske liye Jahannum ki aag hai.",
@@ -34,18 +52,7 @@
       }
     ]
   },
-  "discovery": [
-    {
-      "scientist": "Daniel Goleman & Stanford Stress Neurobiology Lab",
-      "year": 1995,
-      "institution": "Peer-Reviewed Academic Research",
-      "description": {
-        "en": "Documented how anger surges override rational prefrontal judgment and how physiological cooling restores control.",
-        "ur": "وضح کیا کہ غصہ کیسے منطقی سوچ کو معطل کرتا ہے اور جسمانی سکون سے اسے کنٹرول کیا جاتا ہے۔"
-      },
-      "sourceTitle": "Emotional Intelligence: Amygdala Hijack & Autonomic Regulation"
-    }
-  ],
+  "discovery": [],
   "ayat": [
     {
       "surah": 3,
@@ -66,37 +73,36 @@
       "englishText": "The strong man is not the one who wrestles others down; the strong man is the one who controls himself when angry.",
       "urduText": "پہلوان وہ نہیں جو کسی کو پچھاڑ دے، اصل طاقتور وہ ہے جو غصے کے وقت خود پر قابو رکھے۔",
       "relevance": {
-        "en": "Redefines strength from physical aggression to neurological self-mastery.",
+        "en": "Redefines strength from physical dominance to moral and emotional self-restraint.",
         "ur": "طاقت کا معیار جسمانی غلبہ نہیں بلکہ غصے میں خود پر قابو قرار دیا۔"
       }
     }
   ],
   "scholarlyNote": {
-    "en": "Controlling anger prevents injustice, verbal abuse, and broken families.",
-    "ur": "ابن رجب کے مطابق غصہ پی جانا انسان کو ظلم، گالی گلوچ اور خاندانی تباہی سے بچاتا ہے۔"
+    "en": "In Jami' al-'Ulum wal-Hikam, Ibn Rajab al-Hanbali explains that the Prophetic command 'Do not get angry' encompasses both preventing the triggers of anger and restraining oneself from acting upon anger when it arises.",
+    "ur": "جامع العلوم والحکم میں ابن رجب الحنبلی رحمہ اللہ فرماتے ہیں کہ 'لا تغضب' میں غصے کے اسباب سے بچنا اور غصہ آنے پر اس کے تقاضوں پر عمل نہ کرنا دونوں شامل ہیں۔"
   },
-  "interpretationStrength": "explicit",
-  "scienceStatus": "established",
-  "tafsirSnippets": [
-    {
-      "scholar": "Ibn Rajab al-Hanbali",
-      "surah": 3,
-      "ayah": 134,
-      "text": {
-        "en": "Controlling anger prevents injustice, verbal abuse, and broken families.",
-        "ur": "ابن رجب کے مطابق غصہ پی جانا انسان کو ظلم، گالی گلوچ اور خاندانی تباہی سے بچاتا ہے۔"
-      }
-    }
-  ],
+  "interpretationStrength": "indicative",
+  "tafsirSnippets": [],
   "objections": [
     {
       "question": {
-        "en": "Is this merely optional advice or a binding Islamic duty?",
-        "ur": "کیا یہ محض اختیاری نصیحت ہے یا لازم دینی ذمہ داری؟"
+        "en": "Is feeling anger itself a sin in Islam?",
+        "ur": "کیا غصہ محسوس کرنا بذاتِ خود گناہ ہے؟"
       },
       "response": {
-        "en": "It is a binding Quranic and Prophetic obligation. Neglecting it brings both psychological/social decay in this world and explicit accountability in the Hereafter: Be-qaboo ghussa zulm, gaali-galoch, talaq aur qatal tak le jata hai; Sahih Bukhari (6116) aur Abu Dawud (4782) ke mutabiq jo ghussa peeta hai Allah Qiyamat ke din use pasandida Hoor aur izzat dega, aur jo zulm kare uske liye Jahannum ki aag hai.",
-        "ur": "یہ قرآن و سنت کا واضح حکم ہے؛ اس کی خلاف ورزی دنیا میں ذہنی و سماجی نقصان اور آخرت میں سخت حساب کا سبب بنتی ہے۔"
+        "en": "No. Anger is a natural human emotion; moral accountability lies in what a person says and does while angry. The righteous are praised in Surah 3:134 as those who restrain (kazimina) their anger rather than never feeling it.",
+        "ur": "نہیں، غصہ ایک فطری انسانی جذبہ ہے۔ اصل مواخذہ غصے میں کیے گئے ظلم، گالی گلوچ اور غلط فیصلوں پر ہے۔ قرآن (3:134) میں غصہ پینے والوں کی تعریف کی گئی ہے۔"
+      }
+    },
+    {
+      "question": {
+        "en": "What if anger repeatedly harms my relationships or feels uncontrollable?",
+        "ur": "اگر غصہ بار بار رشتوں کو نقصان پہنچا رہا ہو تو کیا کریں؟"
+      },
+      "response": {
+        "en": "Alongside spiritual remembrance, posture change, and wudu, seek support from a qualified counsellor or mental health professional. Safety of family members always comes first.",
+        "ur": "ذکرِ الٰہی، حالت بدلنے اور وضو کے ساتھ کسی مستند کونسلر یا ماہرِ نفسیات سے مدد لینے میں کوئی حرج نہیں۔ گھر والوں کی حفاظت سب سے مقدم ہے۔"
       }
     }
   ],
@@ -127,13 +133,13 @@
       },
       "options": [
         "For exercise",
-        "To cool down the physical and neurological anger surge",
+        "To calm the body and break the immediate surge of anger",
         "To waste time",
         "Only for prayer"
       ],
       "correctIndex": 1,
       "explanation": {
-        "en": "To cool down the physical and neurological anger surge",
+        "en": "To calm the body and break the immediate surge of anger",
         "ur": "بے قابو غصہ چند سیکنڈ میں عقل کو مفلوج کر کے طلاق، ظلم اور تباہی کا سبب بنتا ہے، اور نبوی طریقے کے مطابق اسے جسمانی و ذہنی طور پر کیسے کنٹرول کیا جائے۔"
       }
     },

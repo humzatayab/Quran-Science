@@ -1,23 +1,41 @@
 {
   "id": "honesty-amanat-character",
   "slug": "honesty-amanat-character",
+  "topicType": "akhlaq-real-life",
   "category": "real-life",
+  "sectionTitles": {
+    "explanation": {
+      "en": "The Prophetic Example & Practical Steps",
+      "ur": "اسوۂ نبوی ﷺ اور عملی اقدامات",
+      "ar": "الهدي النبوي والخطوات العملية"
+    },
+    "scholarlyNote": {
+      "en": "Scholarly Guidance & Spiritual Wisdom",
+      "ur": "علماء کی رہنمائی اور حکمت",
+      "ar": "توجيه العلماء والحكمة"
+    },
+    "objections": {
+      "en": "Common Questions & When It Is Hard",
+      "ur": "عام سوالات اور عملی مشکلات",
+      "ar": "أسئلة شائعة وعند الصعوبة"
+    }
+  },
   "title": {
-    "en": "Sidq & Amanah: Why Dishonesty Collapses Societies & Iman",
-    "ur": "سچائی اور امانت: بددیانتی کیوں ایمان اور معاشرے کو تباہ کرتی ہے",
+    "en": "Sidq & Amanah: Truthfulness, Trust & Guarding Against Nifaq",
+    "ur": "سچائی اور امانت: بددیانتی اور منافقت سے بچاؤ",
     "ar": "الصدق والأمانة وخطر النفاق"
   },
   "summary": {
-    "en": "Why lying and breaching trust (Khayanat) are explicit signs of hypocrisy (Nifaq) that collapse economies, families, and Akhirat.",
-    "ur": "جھوٹ اور خیانت محض چھوٹی برائیاں نہیں بلکہ حدیثِ نبوی ﷺ کے مطابق منافقت کی پکی نشانیاں ہیں جو معیشت، رشتوں اور آخرت کو تباہ کر دیتی ہیں۔"
+    "en": "Why truthfulness (Sidq) and fulfilling trusts (Amanah) are foundational traits of faith, and why lying and betrayal are warned against as signs of practical hypocrisy (Nifaq).",
+    "ur": "سچائی اور امانت داری ایمان کے بنیادی ستون ہیں، جبکہ جھوٹ، وعدہ خلافی اور خیانت کو حدیثِ نبوی ﷺ میں عملی منافقت کی نشانیاں قرار دیا گیا ہے۔"
   },
   "scienceExplanation": {
-    "en": "Institutional economics proves that low-trust societies suffer massive transaction costs, corruption, and economic collapse. Truthfulness (Sidq) and fiduciary integrity (Amanah) are the foundational software of thriving civilizations.\n\nSin & Consequence (Gunah & Saza): Jhoot bolna aur amanat mein khayanat karna Sahih Bukhari (33) ke mutabiq Munafiq ki pakki nishani hai; Surah An-Nisa (4:145) mein munafiqon ki saza Jahannum ka sabse nichla darja (Darkil-Asfal) bataya gaya hai.",
-    "ur": "معاشیات کے مطابق جس معاشرے میں امانت اور سچائی ختم ہو جائے وہاں اعتماد صفر ہو جاتا ہے اور معیشت و نظام تباہ ہو جاتا ہے۔\n\nگناہ اور سزا کی تنبیہ: جھوٹ بولنا اور امانت میں خیانت کرنا صحیح بخاری (33) کے مطابق منافق کی پکی نشانی ہے؛ سورۃ النساء (4:145) میں منافقین کی سزا جہنم کا سب سے نچلا درجہ (الدرک الأسفل) بتائی گئی ہے۔"
+    "en": "What the Quran says: Surah An-Nisa (4:145) warns of the severe consequence for hypocrisy in the Hereafter, while Surah Al-Ahzab (33:70) commands believers to speak straightforward, truthful words.\n\nWhat Hadith says & The Prophetic Example: Even before prophethood, the Prophet ﷺ was known among the Quraysh as As-Sadiq al-Amin (the Truthful, the Trustworthy). In Sahih al-Bukhari (33), he ﷺ identified three signs of practical hypocrisy: lying when speaking, breaking promises, and betraying a trust. In Sahih Muslim (2607), he ﷺ taught that truthfulness leads to righteousness and Paradise, whereas persistent lying leads to wickedness.\n\nPractical Steps:\n1. Speak truthfully even when honesty feels inconvenient or costly [Quran 33:70; Hadith: Sahih Muslim 2607].\n2. Keep promises and appointments, or apologize and inform others early if genuinely unable [Hadith: Sahih al-Bukhari 33].\n3. Treat workplace hours, client quality, and private secrets as sacred trusts (Amanah) [Hadith: Sahih al-Bukhari 33; Scholar: Ibn Kathir, Tafsir al-Qur'an al-'Azim].",
+    "ur": "قرآن کیا کہتا ہے: سورۃ النساء (4:145) میں منافقین کے سخت انجام کی تنبیہ ہے اور سورۃ الاحزاب (33:70) میں اہلِ ایمان کو سیدھی اور سچی بات کہنے کا حکم دیا گیا ہے۔\n\nحدیث اور اسوۂ نبوی ﷺ: نبوت سے پہلے بھی آپ ﷺ قریش میں الصادق الامین کے لقب سے مشہور تھے۔ صحیح بخاری (33) میں آپ ﷺ نے عملی منافقت کی تین نشانیاں بتائیں: جھوٹ بولنا، وعدہ خلافی کرنا اور امانت میں خیانت کرنا۔ صحیح مسلم (2607) میں فرمایا کہ سچائی نیکی اور جنت کی طرف لے جاتی ہے جبکہ جھوٹ گناہوں کی طرف۔\n\nعملی اقدامات:\n1. مشکل وقت میں بھی سچ بولیں [قرآن 33:70؛ حدیث: صحیح مسلم 2607]۔\n2. وعدہ پورا کریں اور وقت کی پابندی کریں [حدیث: صحیح بخاری 33]۔\n3. دفتر کے اوقات، کام کے معیار اور لوگوں کے راز کو امانت سمجھیں [حدیث: صحیح بخاری 33]۔"
   },
   "confidenceNotes": {
-    "en": "Empirical psychology and social research explain the worldly damage, while the Quran and Sahih Hadith establish the binding moral accountability and Hereafter consequences.",
-    "ur": "جدید نفسیاتی و سماجی تحقیق دنیوی نقصان کی وضاحت کرتی ہے، جبکہ قرآن اور صحیح احادیث اس کی اخلاقی ذمہ داری اور آخرت کی سزا واضح کرتے ہیں۔"
+    "en": "Grounded in Quran 4:145 and Sahih al-Bukhari (33) & Sahih Muslim (2607).",
+    "ur": "یہ مضمون قرآن (4:145) اور صحیح بخاری (33) و صحیح مسلم (2607) پر مبنی ہے۔"
   },
   "urduExplainer": {
     "summaryRomanUr": "Aaj hamare mulk aur business mein har koi kehta hai ke 'thoda jhoot aur milawat ke baghair kaam nahi chalta'. Yeh sabse bada dhoka hai! Logic dekhein: jis muashre mein amanat aur sachai khatam ho jaye, wahan trust zero ho jata hai — koi kisi par bharosa nahi karta, har cheez mein fraud hota hai, aur poori economy aur system baith jata hai. Sahih Bukhari hadees 33 mein Nabi Sallallahu Alaihi Wasallam ne saaf kaha ke Munafiq ki teen nishaniyan hain: jab bole jhoot bole, jab waada kare tode, aur jab amanat rakhi jaye to khayanat kare — chahe woh namaz parhe aur roza rakhe! Aur Quran mein Surah An-Nisa 4:145 mein munafiqon ka thikana Jahannum ka sabse nichla hissa bataya gaya hai! Sahih Muslim 2607 mein farmaya ke jhoot insaan ko fujoor (gunahon) aur phir Jahannum mein le jata hai yahan tak ke Allah ke haan woh 'Kazzab' (pakka jhoota) likh diya jata hai. Amanat ka matlab sirf paise nahi: office ka time chori karna, client ko ghalat cheez bechna, kisi ka raaz leak karna — yeh sab khayanat hai. Asli musalman woh hai jis par dushman bhi apni amanat rakh sake, jaise Makkah ke mushrik Nabi Sallallahu Alaihi Wasallam par rakhte thay.",
@@ -34,18 +52,7 @@
       }
     ]
   },
-  "discovery": [
-    {
-      "scientist": "Francis Fukuyama & Behavioral Economics Research",
-      "year": 1995,
-      "institution": "Peer-Reviewed Academic Research",
-      "description": {
-        "en": "Demonstrated that high-trust honesty norms directly drive societal prosperity and institutional stability.",
-        "ur": "ثابت کیا کہ سچائی اور اعتماد کسی بھی معاشرے کی ترقی کی بنیاد ہیں۔"
-      },
-      "sourceTitle": "Trust: The Social Virtues and the Creation of Prosperity"
-    }
-  ],
+  "discovery": [],
   "ayat": [
     {
       "surah": 4,
@@ -72,31 +79,30 @@
     }
   ],
   "scholarlyNote": {
-    "en": "Hypocrisy in speech and trust incurs the severest punishment because it deceives both Allah’s creation and society.",
-    "ur": "ابن کثیر کے مطابق گفتار اور امانت میں منافقت سخت ترین سزا کا سبب بنتی ہے۔"
+    "en": "In Sharh Sahih Muslim, Imam an-Nawawi explains that the signs mentioned in Sahih al-Bukhari (33) refer to practical hypocrisy (nifaq al-'amal)—traits that resemble hypocrites and require immediate repentance—distinct from hidden disbelief in the heart.",
+    "ur": "شرح صحیح مسلم میں امام نووی رحمہ اللہ واضح فرماتے ہیں کہ حدیث میں مذکور علامات عملی منافقت (نفاقِ عمل) کی نشانیاں ہیں جن سے فوری توبہ اور اصلاح لازم ہے، یہ دل کے کفر سے الگ ہیں۔"
   },
-  "interpretationStrength": "explicit",
-  "scienceStatus": "established",
-  "tafsirSnippets": [
-    {
-      "scholar": "Ibn Kathir",
-      "surah": 4,
-      "ayah": 145,
-      "text": {
-        "en": "Hypocrisy in speech and trust incurs the severest punishment because it deceives both Allah’s creation and society.",
-        "ur": "ابن کثیر کے مطابق گفتار اور امانت میں منافقت سخت ترین سزا کا سبب بنتی ہے۔"
-      }
-    }
-  ],
+  "interpretationStrength": "indicative",
+  "tafsirSnippets": [],
   "objections": [
     {
       "question": {
-        "en": "Is this merely optional advice or a binding Islamic duty?",
-        "ur": "کیا یہ محض اختیاری نصیحت ہے یا لازم دینی ذمہ داری؟"
+        "en": "Does having one of these flaws mean someone has left Islam?",
+        "ur": "کیا ان میں سے کوئی خامی ہونے سے انسان دائرہ اسلام سے خارج ہو جاتا ہے؟"
       },
       "response": {
-        "en": "It is a binding Quranic and Prophetic obligation. Neglecting it brings both psychological/social decay in this world and explicit accountability in the Hereafter: Jhoot bolna aur amanat mein khayanat karna Sahih Bukhari (33) ke mutabiq Munafiq ki pakki nishani hai; Surah An-Nisa (4:145) mein munafiqon ki saza Jahannum ka sabse nichla darja (Darkil-Asfal) bataya gaya hai.",
-        "ur": "یہ قرآن و سنت کا واضح حکم ہے؛ اس کی خلاف ورزی دنیا میں ذہنی و سماجی نقصان اور آخرت میں سخت حساب کا سبب بنتی ہے۔"
+        "en": "Classical scholars like Imam an-Nawawi (Sharh Sahih Muslim) clarify that this refers to practical hypocrisy in character, not doctrinal disbelief—yet it remains a grave sin requiring sincere repentance and restitution.",
+        "ur": "امام نووی رحمہ اللہ کے مطابق اس سے مراد عملی کردار کی منافقت ہے، اعتقادی کفر نہیں؛ تاہم یہ کبیرہ گناہوں میں سے ہے جس سے سچی توبہ اور حق کی ادائیگی ضروری ہے۔"
+      }
+    },
+    {
+      "question": {
+        "en": "What counts as Amanah beyond guarding money?",
+        "ur": "پیسوں کے علاوہ امانت میں اور کیا چیزیں شامل ہیں؟"
+      },
+      "response": {
+        "en": "Amanah includes fulfilling work hours, delivering honest product quality, protecting confidential conversations, and exercising public or family responsibility fairly.",
+        "ur": "امانت میں ملازمت کے اوقات کی پابندی، کاروبار میں دیانت، لوگوں کے رازوں کی حفاظت اور خاندانی و سماجی ذمہ داریاں شامل ہیں۔"
       }
     }
   ],

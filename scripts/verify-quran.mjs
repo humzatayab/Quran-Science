@@ -122,10 +122,30 @@ for (const slug of topicSlugs) {
   assert(topic.title?.en && topic.title?.ur && topic.title?.ar, `Topic '${slug}' has titles in EN, UR, and AR`);
   assert(topic.summary?.en && topic.summary?.ur, `Topic '${slug}' has summary in EN and UR`);
   assert(topic.scienceExplanation?.en && topic.scienceExplanation?.ur, `Topic '${slug}' has science explanation in EN and UR`);
-  assert(
-    ['established', 'accepted-theory', 'active-research'].includes(topic.scienceStatus),
-    `Topic '${slug}' has valid scienceStatus (found '${topic.scienceStatus}')`
-  );
+  const validTopicTypes = [
+    'science-signs',
+    'health-sunnah',
+    'history-archaeology',
+    'math-time',
+    'family-fiqh',
+    'akhlaq-real-life',
+    'hadith-studies',
+    'ilm-learning',
+    'other',
+  ];
+  if (topic.topicType !== undefined) {
+    assert(
+      validTopicTypes.includes(topic.topicType),
+      `Topic '${slug}' has valid topicType (found '${topic.topicType}')`
+    );
+  }
+  const isScienceType = !topic.topicType || topic.topicType === 'science-signs';
+  if (isScienceType || topic.scienceStatus !== undefined) {
+    assert(
+      ['established', 'accepted-theory', 'active-research'].includes(topic.scienceStatus),
+      `Topic '${slug}' has valid scienceStatus (found '${topic.scienceStatus}')`
+    );
+  }
   assert(
     ['explicit', 'indicative', 'debated'].includes(topic.interpretationStrength),
     `Topic '${slug}' has valid interpretationStrength: ${topic.interpretationStrength}`
@@ -136,12 +156,12 @@ for (const slug of topicSlugs) {
     checkNoTodo(topic, `topic.${slug}`);
   }
 
-  // Check discoveries
-  assert(Array.isArray(topic.discovery) && topic.discovery.length > 0, `Topic '${slug}' has at least one scientific discovery`);
-  if (topic.interpretationStrength === 'explicit') {
-    assert(topic.discovery.length >= 1, `Topic '${slug}' with explicit correlation has at least 1 cited source`);
+  // Check discoveries (required for science-signs; optional for non-science topics)
+  const discoveries = Array.isArray(topic.discovery) ? topic.discovery : [];
+  if (isScienceType) {
+    assert(discoveries.length > 0, `Topic '${slug}' has at least one scientific discovery`);
   }
-  for (const disc of topic.discovery) {
+  for (const disc of discoveries) {
     totalDiscoveriesChecked++;
     assert(disc.scientist && disc.scientist.length > 0, `Topic '${slug}' discovery has scientist`);
     assert(disc.year, `Topic '${slug}' discovery has year`);

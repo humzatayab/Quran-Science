@@ -13,6 +13,7 @@ import {
   Filter,
   Clock,
   Trash2,
+  StickyNote,
 } from 'lucide-react';
 import { getSurahs, getSurah, getSurahAyat, getTopicsForAyah, getTopicsForSurah } from '../lib/dataLoader';
 import { useSettings } from '../hooks/useSettings';
@@ -25,6 +26,8 @@ import { BadgeGuideModal } from '../components/BadgeGuideModal';
 import { SurahBadgesPopover } from '../components/SurahBadgesPopover';
 import { ShareCardModal } from '../components/ShareCardModal';
 import { AyahFolderModal } from '../components/AyahFolderModal';
+import { NoteModal } from '../components/NoteModal';
+import { useNotes } from '../hooks/useNotes';
 import { PageHeroBanner } from '../components/PageHeroBanner';
 import { ShareCardAyah } from '../lib/shareCard';
 import { getSurahBadges, getAyahAnnotations, ANNOTATION_CONFIGS } from '../lib/linkIndex';
@@ -69,6 +72,13 @@ export const QuranBrowser: React.FC = () => {
 
   const { arabicFontSize, translationFontSize, showTranslations, showUrdu, showEnglish } = useSettings();
   const { isAyahBookmarked } = useBookmarks();
+  const allNotes = useNotes((s) => s.notes);
+  const [noteModalAyah, setNoteModalAyah] = useState<{
+    surah: number;
+    ayah: number;
+    surahName: string;
+    arabic: string;
+  } | null>(null);
   const { lastRead, setLastRead, clearLastRead, isLastRead } = useLastRead();
 
   const allSurahs = useMemo(() => getSurahs(), []);
@@ -489,6 +499,39 @@ export const QuranBrowser: React.FC = () => {
                         )}
                       </button>
 
+                      {/* Notes Button with Count */}
+                      {(() => {
+                        const ayahNoteCount = allNotes.filter(
+                          (n) => n.targetType === 'ayah' && n.targetId === `${currentSurah.number}:${ayah.ayah}`
+                        ).length;
+                        return (
+                          <button
+                            onClick={() =>
+                              setNoteModalAyah({
+                                surah: currentSurah.number,
+                                ayah: ayah.ayah,
+                                surahName: currentSurah.nameEnglish,
+                                arabic: ayah.arabic,
+                              })
+                            }
+                            className={`p-1.5 rounded-lg border text-xs inline-flex items-center gap-1 transition-colors ${
+                              ayahNoteCount > 0
+                                ? 'bg-brand-green/15 text-brand-green dark:text-emerald-400 border-brand-green/40 font-bold'
+                                : 'border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:text-brand-green dark:hover:text-emerald-400'
+                            }`}
+                            title="Add or view study notes on this Ayah"
+                            aria-label="Ayah notes"
+                          >
+                            <StickyNote className="w-3.5 h-3.5" />
+                            {ayahNoteCount > 0 && (
+                              <span className="px-1 rounded-full bg-brand-green text-white text-[10px] font-bold leading-tight">
+                                {ayahNoteCount}
+                              </span>
+                            )}
+                          </button>
+                        );
+                      })()}
+
                       {/* Bookmark Button (Opens Folder Modal) */}
                       <button
                         onClick={() =>
@@ -815,6 +858,19 @@ export const QuranBrowser: React.FC = () => {
           isOpen={!!folderModalAyah}
           onClose={() => setFolderModalAyah(null)}
           ayah={folderModalAyah}
+        />
+      )}
+
+      {/* Ayah Study Notes Modal */}
+      {noteModalAyah && (
+        <NoteModal
+          isOpen={!!noteModalAyah}
+          onClose={() => setNoteModalAyah(null)}
+          targetType="ayah"
+          targetId={`${noteModalAyah.surah}:${noteModalAyah.ayah}`}
+          targetTitle={`Surah ${noteModalAyah.surahName} (${noteModalAyah.surah}:${noteModalAyah.ayah})`}
+          targetSubtitle={noteModalAyah.arabic}
+          targetRoute={`/quran/${noteModalAyah.surah}?ayah=${noteModalAyah.ayah}`}
         />
       )}
     </div>

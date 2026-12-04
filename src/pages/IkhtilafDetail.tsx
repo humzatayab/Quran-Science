@@ -17,12 +17,15 @@ import {
   ListChecks,
   Globe,
   Library,
+  StickyNote,
 } from 'lucide-react';
 import { getIkhtilafTopicBySlug } from '../data/ikhtilafTopics';
 import { IkhtilafAudioPlayer } from '../components/IkhtilafAudioPlayer';
 import { useSettings } from '../hooks/useSettings';
 import { useReturnNavigation } from '../lib/useReturnNavigation';
 import { MarkAsReadButton } from '../components/MarkAsReadButton';
+import { NoteModal } from '../components/NoteModal';
+import { useNotes } from '../hooks/useNotes';
 
 const STEPS = [
   { num: 1, titleRoman: 'Ta’aruf & Masalik', titleEn: 'What & Who', titleUr: 'تعارف اور مسالک' },
@@ -43,6 +46,8 @@ export const IkhtilafDetail: React.FC = () => {
   );
   const [activeStep, setActiveStep] = useState<number>(1);
   const [viewAll, setViewAll] = useState<boolean>(false);
+  const [noteModalOpen, setNoteModalOpen] = useState<boolean>(false);
+  const ikhtilafNoteCount = useNotes((s) => (slug ? s.notes.filter((n) => n.targetType === 'ikhtilaf' && n.targetId === slug).length : 0));
 
   if (!topic) {
     return (
@@ -94,6 +99,25 @@ export const IkhtilafDetail: React.FC = () => {
 
         <div className="flex flex-col xs:flex-row sm:flex-row items-stretch xs:items-center gap-2">
           <MarkAsReadButton type="ikhtilaf" slug={topic.slug} />
+
+          <button
+            type="button"
+            onClick={() => setNoteModalOpen(true)}
+            className={`h-9 inline-flex items-center justify-center gap-1.5 px-3.5 rounded-full text-xs font-bold border transition-all whitespace-nowrap ${
+              ikhtilafNoteCount > 0
+                ? 'bg-brand-green/15 text-brand-green dark:text-emerald-400 border-brand-green/35'
+                : 'bg-surface-light dark:bg-surface-dark border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:border-brand-green/40 hover:text-brand-green dark:hover:text-emerald-400'
+            }`}
+            title="Add or view study notes on this masla"
+          >
+            <StickyNote className="w-3.5 h-3.5" />
+            <span>Notes</span>
+            {ikhtilafNoteCount > 0 && (
+              <span className="px-1.5 py-0.5 rounded-full bg-brand-green text-white text-[10px] font-bold leading-none">
+                {ikhtilafNoteCount}
+              </span>
+            )}
+          </button>
 
           {/* View All vs Step-by-Step Toggle */}
           <button
@@ -915,6 +939,16 @@ export const IkhtilafDetail: React.FC = () => {
           )}
         </div>
       )}
+
+      <NoteModal
+        isOpen={noteModalOpen}
+        onClose={() => setNoteModalOpen(false)}
+        targetType="ikhtilaf"
+        targetId={topic.slug}
+        targetTitle={topic.titleRomanUr}
+        targetSubtitle={topic.titleUr}
+        targetRoute={`/ikhtilaf/${topic.slug}`}
+      />
     </div>
   );
 };

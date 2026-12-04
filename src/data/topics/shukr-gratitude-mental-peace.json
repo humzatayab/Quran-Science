@@ -1,23 +1,41 @@
 {
   "id": "shukr-gratitude-mental-peace",
   "slug": "shukr-gratitude-mental-peace",
+  "topicType": "akhlaq-real-life",
   "category": "real-life",
+  "sectionTitles": {
+    "explanation": {
+      "en": "The Prophetic Example & Practical Steps",
+      "ur": "اسوۂ نبوی ﷺ اور عملی اقدامات",
+      "ar": "الهدي النبوي والخطوات العملية"
+    },
+    "scholarlyNote": {
+      "en": "Scholarly Guidance & Spiritual Wisdom",
+      "ur": "علماء کی رہنمائی اور حکمت",
+      "ar": "توجيه العلماء والحكمة"
+    },
+    "objections": {
+      "en": "Common Questions & When It Is Hard",
+      "ur": "عام سوالات اور عملی مشکلات",
+      "ar": "أسئلة شائعة وعند الصعوبة"
+    }
+  },
   "title": {
-    "en": "Shukr: The Psychology of Abundance vs. The Sin of Kufran-e-Nemat",
-    "ur": "شکر گزاری کی نفسیات اور کفرانِ نعمت کا انجام",
+    "en": "Shukr: Gratitude in Action & Guarding Against Ingratitude",
+    "ur": "شکر گزاری: نعمتوں کا صحیح استعمال اور ناشکری سے بچاؤ",
     "ar": "حقيقة الشكر وخطر كفران النعمة"
   },
   "summary": {
-    "en": "Why gratitude is an active economic and psychological duty, and why ingratitude (Kufran-e-Nemat) carries severe Quranic warning.",
-    "ur": "شکر محض زبانی کلمہ نہیں بلکہ نعمتوں کے درست استعمال کا نام ہے، جبکہ ناشکری (کفرانِ نعمت) پر قرآن و حدیث میں سخت عذاب اور محرومی کی وعید ہے۔"
+    "en": "Why Shukr in the Quran and Sunnah means recognizing Allah's blessings with the heart, tongue, and actions, and how Prophetic perspective cures constant comparison.",
+    "ur": "قرآن و سنت میں شکر کا مطلب محض زبانی کلمہ نہیں بلکہ دل، زبان اور عمل سے اللہ کی نعمتوں کی قدر کرنا اور ناشکری سے بچنا ہے۔"
   },
   "scienceExplanation": {
-    "en": "Neuroimaging studies show habitual gratitude rewires neural pathways toward dopamine/serotonin balance and reduces envy-driven cortisol. Conversely, chronic entitlement traps the brain in perpetual dissatisfaction and anxiety.\n\nSin & Consequence (Gunah & Saza): Na-shukri (Kufran-e-Nemat) par Surah Ibrahim (14:7) mein sakht waeed hai: 'Inna azabi lashadid' (Beshak Mera azab bada sakht hai); Sahih Bukhari (29) ke mutabiq shauhar ya nematon ki na-shukri Jahannum mein le jane wale bade asbab mein se hai.",
-    "ur": "جدید دماغی تحقیق ثابت کرتی ہے کہ شکر گزاری دماغ میں سکون کے کیمیکلز بڑھاتی ہے، جبکہ ناشکری حسد اور ذہنی بےچینی کو جنم دیتی ہے۔\n\nگناہ اور سزا کی تنبیہ: ناشکری (کفرانِ نعمت) پر سورۃ ابراہیم (14:7) میں سخت وعید ہے: «إِنَّ عَذَابِي لَشَدِيدٌ» (بےشک میرا عذاب بڑا سخت ہے)؛ صحیح بخاری (29) کے مطابق نعمتوں اور شوہر کی ناشکری جہنم میں لے جانے والے بڑے اسباب میں سے ہے۔"
+    "en": "What the Quran says: Surah Ibrahim (14:7) establishes a clear promise and warning: gratitude brings increase in Allah's favors, whereas ingratitude (kufran) carries severe consequence.\n\nWhat Hadith says & The Prophetic Example: In Sahih al-Bukhari (4837), when asked why he prayed until his feet swelled, the Prophet ﷺ replied: 'Should I not be a grateful servant?' In Sahih Muslim (2963), he ﷺ taught believers to look at those with fewer worldly means rather than those above them, so they do not belittle Allah's blessings.\n\nPractical Steps:\n1. Acknowledge blessings with the heart and praise Allah with the tongue [Quran 14:7].\n2. Use health, time, and wealth in obedience and generosity rather than waste [Scholar: Al-Qurtubi, Al-Jami' li-Ahkam al-Qur'an].\n3. Practice looking at those with fewer material comforts when envy or entitlement arises [Hadith: Sahih Muslim 2963].",
+    "ur": "قرآن کیا کہتا ہے: سورۃ ابراہیم (14:7) میں واضح اعلان ہے کہ شکر کرنے پر نعمتوں میں اضافہ ہوتا ہے جبکہ ناشکری پر سخت عذاب کی وعید ہے۔\n\nحدیث اور اسوۂ نبوی ﷺ: صحیح بخاری (4837) میں جب نبی کریم ﷺ سے اتنی طویل عبادت کی وجہ پوچھی گئی تو فرمایا: 'کیا میں شکر گزار بندہ نہ بنوں؟' صحیح مسلم (2963) میں فرمایا کہ دنیاوی معاملات میں اپنے سے نیچے والوں کو دیکھو تاکہ اللہ کی نعمتوں کی ناقدری نہ ہو۔\n\nعملی اقدامات:\n1. دل سے نعمت کا اعتراف اور زبان سے حمد کریں [قرآن 14:7]۔\n2. صحت، وقت اور رزق کو اللہ کی اطاعت اور بھلائی میں استعمال کریں [امام قرطبی، الجامع لاحکام القرآن]۔\n3. حسد یا بے اطمینانی کے وقت اپنے سے کم وسائل والوں کو دیکھیں [حدیث: صحیح مسلم 2963]۔"
   },
   "confidenceNotes": {
-    "en": "Empirical psychology and social research explain the worldly damage, while the Quran and Sahih Hadith establish the binding moral accountability and Hereafter consequences.",
-    "ur": "جدید نفسیاتی و سماجی تحقیق دنیوی نقصان کی وضاحت کرتی ہے، جبکہ قرآن اور صحیح احادیث اس کی اخلاقی ذمہ داری اور آخرت کی سزا واضح کرتے ہیں۔"
+    "en": "Grounded in Quran (14:7) and Sahih Muslim (2963) & Sahih al-Bukhari (4837).",
+    "ur": "یہ مضمون قرآن (14:7) اور صحیح مسلم (2963) و صحیح بخاری (4837) کی مستند نصوص پر مبنی ہے۔"
   },
   "urduExplainer": {
     "summaryRomanUr": "Aksar log samajhte hain ke Shukr ka matlab bas khane ke baad 'Alhamdulillah' bol dena hai. Bilkul nahi! Surah Ibrahim ayat 7 ko poora parhein: Allah ne farmaya 'La-in shakartum la-azidannakum' — agar shukr karoge to badha dunga — lekin aage kya kaha? 'Wa la-in kafartum inna azabi lashadid' — aur agar na-shukri ki to yaad rakhna Mera azab bada sakht hai! Yeh Allah ka direct qanoon hai. Logic samjhein: aapki aankh, aapki sehat, aapke paon, aapka dimagh — agar ek kidney fail ho jaye to lakhon rupay lagte hain, lekin jab tak salamat hai aap uska shukr nahi karte aur ek mehngi gaadi na milne par rote rehte hain! Modern neuroscience kehti hai ke na-shukra dimagh har waqt 'cortisol' aur 'envy' (hasad) mein rehta hai, jis se anxiety aur depression paida hota hai. Aur Sahih Bukhari hadees 29 mein Nabi Sallallahu Alaihi Wasallam ne bataya ke Jahannum mein aksar woh log honge jo na-shukri karte thay — saari umar ehsaan paate rahe aur ek kami dekh kar bol pade ke humne kabhi koi bhalai hi nahi dekhi! Asli shukr yeh hai ke Allah ki di hui sehat, waqt aur rizq ko halal kaam mein lagayein aur apni nazrein apne se neeche walon par rakhein (Sahih Muslim 2963).",
@@ -34,18 +52,7 @@
       }
     ]
   },
-  "discovery": [
-    {
-      "scientist": "Dr. Robert Emmons & UC Davis Gratitude Lab",
-      "year": 2003,
-      "institution": "Peer-Reviewed Academic Research",
-      "description": {
-        "en": "Empirical trials showing structured gratitude measurably reduces anxiety and increases resilience.",
-        "ur": "تجرباتی تحقیق سے ثابت ہوا کہ شکر گزاری ذہنی دباؤ کم کرتی ہے۔"
-      },
-      "sourceTitle": "Counting Blessings Versus Burdens: Gratitude & Psychological Well-being"
-    }
-  ],
+  "discovery": [],
   "ayat": [
     {
       "surah": 14,
@@ -72,31 +79,30 @@
     }
   ],
   "scholarlyNote": {
-    "en": "Gratitude means using every blessing in obedience to Allah, not merely uttering words.",
-    "ur": "امام قرطبی کے مطابق شکر کا مطلب اللہ کی دی ہوئی ہر نعمت کو اس کی اطاعت میں استعمال کرنا ہے۔"
+    "en": "In Al-Jami' li-Ahkam al-Qur'an, Imam al-Qurtubi explains that Shukr has three pillars: recognizing the blessing in the heart, praising Allah with the tongue, and using the blessing in obedience rather than sin.",
+    "ur": "الجامع لاحکام القرآن میں امام قرطبی رحمہ اللہ بیان فرماتے ہیں کہ شکر کے تین ارکان ہیں: دل سے اعتراف، زبان سے حمد، اور نعمت کو اللہ کی اطاعت میں خرچ کرنا۔"
   },
-  "interpretationStrength": "explicit",
-  "scienceStatus": "established",
-  "tafsirSnippets": [
-    {
-      "scholar": "Al-Qurtubi",
-      "surah": 14,
-      "ayah": 7,
-      "text": {
-        "en": "Gratitude means using every blessing in obedience to Allah, not merely uttering words.",
-        "ur": "امام قرطبی کے مطابق شکر کا مطلب اللہ کی دی ہوئی ہر نعمت کو اس کی اطاعت میں استعمال کرنا ہے۔"
-      }
-    }
-  ],
+  "interpretationStrength": "indicative",
+  "tafsirSnippets": [],
   "objections": [
     {
       "question": {
-        "en": "Is this merely optional advice or a binding Islamic duty?",
-        "ur": "کیا یہ محض اختیاری نصیحت ہے یا لازم دینی ذمہ داری؟"
+        "en": "Does looking at those with fewer worldly means mean giving up ambition?",
+        "ur": "کیا دنیاوی لحاظ سے اپنے سے نیچے والوں کو دیکھنے کا مطلب ترقی کی کوشش چھوڑ دینا ہے؟"
       },
       "response": {
-        "en": "It is a binding Quranic and Prophetic obligation. Neglecting it brings both psychological/social decay in this world and explicit accountability in the Hereafter: Na-shukri (Kufran-e-Nemat) par Surah Ibrahim (14:7) mein sakht waeed hai: 'Inna azabi lashadid' (Beshak Mera azab bada sakht hai); Sahih Bukhari (29) ke mutabiq shauhar ya nematon ki na-shukri Jahannum mein le jane wale bade asbab mein se hai.",
-        "ur": "یہ قرآن و سنت کا واضح حکم ہے؛ اس کی خلاف ورزی دنیا میں ذہنی و سماجی نقصان اور آخرت میں سخت حساب کا سبب بنتی ہے۔"
+        "en": "No. Islam encourages lawful work and excellence, while Sahih Muslim (2963) teaches contentment in material comparison so envy and ingratitude do not take root. In religious devotion, believers are encouraged to look upward to those who excel.",
+        "ur": "نہیں، حلال محنت کی ترغیب اپنی جگہ ہے؛ صحیح مسلم (2963) کا مقصد دنیاوی موازنے میں حسد اور ناشکری سے بچنا ہے، جبکہ نیکی میں آگے بڑھنے والوں سے مقابلہ کرنا چاہیے۔"
+      }
+    },
+    {
+      "question": {
+        "en": "How do you practice Shukr during difficult days?",
+        "ur": "مشکل حالات میں شکر کیسے ادا کیا جائے؟"
+      },
+      "response": {
+        "en": "Even in hardship, a believer recognizes remaining blessings—faith, breath, family, or guidance—and avoids complaining against Allah's decree.",
+        "ur": "مشکل میں بھی ایمان، صحت یا دیگر باقی نعمتوں کو یاد رکھنا اور اللہ کی تقدیر پر شکوے سے بچنا شکر کا حصہ ہے۔"
       }
     }
   ],

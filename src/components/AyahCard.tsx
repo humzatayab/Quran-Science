@@ -1,11 +1,13 @@
 import React, { useState } from 'react';
-import { Copy, Check, Bookmark, BookOpen, Info, Share2 } from 'lucide-react';
+import { Copy, Check, Bookmark, BookOpen, Info, Share2, StickyNote } from 'lucide-react';
 import { ResolvedAyah } from '../types';
 import { useSettings } from '../hooks/useSettings';
 import { useBookmarks } from '../hooks/useBookmarks';
+import { useNotes } from '../hooks/useNotes';
 import { formatAyahWithEndMarker } from '../lib/arabicUtils';
 import { ShareCardModal } from './ShareCardModal';
 import { AyahFolderModal } from './AyahFolderModal';
+import { NoteModal } from './NoteModal';
 
 interface AyahCardProps {
   ayah: ResolvedAyah;
@@ -17,8 +19,10 @@ export const AyahCard: React.FC<AyahCardProps> = ({ ayah, topicTitle, topicSlug 
   const [copied, setCopied] = useState(false);
   const [shareModalOpen, setShareModalOpen] = useState(false);
   const [folderModalOpen, setFolderModalOpen] = useState(false);
+  const [noteModalOpen, setNoteModalOpen] = useState(false);
   const { arabicFontSize, translationFontSize, showTranslations, showUrdu, showEnglish } = useSettings();
   const { isAyahBookmarked } = useBookmarks();
+  const noteCount = useNotes((s) => s.notes.filter((n) => n.targetType === 'ayah' && n.targetId === `${ayah.surah}:${ayah.ayah}`).length);
 
   const isBookmarked = isAyahBookmarked(ayah.surah, ayah.ayah);
 
@@ -83,6 +87,26 @@ export const AyahCard: React.FC<AyahCardProps> = ({ ayah, topicTitle, topicSlug 
           >
             {copied ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
             <span className="hidden sm:inline text-[11px]">{copied ? 'Copied' : 'Copy'}</span>
+          </button>
+
+          <button
+            onClick={() => setNoteModalOpen(true)}
+            className={`p-1.5 rounded-lg border text-xs font-medium flex items-center gap-1 transition-all ${
+              noteCount > 0
+                ? 'bg-brand-green/15 text-brand-green dark:text-emerald-400 border-brand-green/40 font-bold'
+                : 'border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:text-brand-green dark:hover:text-emerald-400 hover:bg-black/5 dark:hover:bg-white/5'
+            }`}
+            title="Add or view study notes on this ayah"
+            aria-label="Ayah notes"
+          >
+            <StickyNote className="w-4 h-4" />
+            {noteCount > 0 ? (
+              <span className="px-1.5 py-0.2 rounded-full bg-brand-green text-white text-[10px] font-bold">
+                {noteCount}
+              </span>
+            ) : (
+              <span className="hidden sm:inline text-[11px]">Note</span>
+            )}
           </button>
 
           <button
@@ -198,6 +222,17 @@ export const AyahCard: React.FC<AyahCardProps> = ({ ayah, topicTitle, topicSlug 
           topicSlug,
           topicTitle,
         }}
+      />
+
+      {/* Study Notes Modal */}
+      <NoteModal
+        isOpen={noteModalOpen}
+        onClose={() => setNoteModalOpen(false)}
+        targetType="ayah"
+        targetId={`${ayah.surah}:${ayah.ayah}`}
+        targetTitle={`Surah ${ayah.surahNameEnglish} (${ayah.surah}:${ayah.ayah})`}
+        targetSubtitle={ayah.arabic}
+        targetRoute={`/quran/${ayah.surah}?ayah=${ayah.ayah}`}
       />
     </div>
   );

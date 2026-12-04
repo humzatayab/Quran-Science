@@ -4,15 +4,18 @@ import { DiscoveryItem } from '../types';
 
 interface DiscoveryTimelineProps {
   discoveries: DiscoveryItem[];
+  title?: string;
 }
 
-export const DiscoveryTimeline: React.FC<DiscoveryTimelineProps> = ({ discoveries }) => {
+export const DiscoveryTimeline: React.FC<DiscoveryTimelineProps> = ({ discoveries, title }) => {
+  if (!discoveries || discoveries.length === 0) return null;
+
   return (
     <div className="space-y-4">
       <div className="flex items-center gap-2">
         <Calendar className="w-4 h-4 text-brand-gold" />
         <h2 className="text-base sm:text-lg font-bold text-text-light dark:text-text-dark">
-          Empirical Discoveries &amp; Scientific Milestones
+          {title || 'Empirical Discoveries & Scientific Milestones'}
         </h2>
       </div>
 

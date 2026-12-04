@@ -15,6 +15,7 @@ import {
   ArrowLeft,
   HeartHandshake,
   Bookmark,
+  StickyNote,
 } from 'lucide-react';
 import { getDuaBySlug, getAllDuas } from '../lib/dataLoader';
 import { ShareCardModal } from '../components/ShareCardModal';
@@ -23,6 +24,8 @@ import { useSettings } from '../hooks/useSettings';
 import { useBookmarks } from '../hooks/useBookmarks';
 import { useReturnNavigation } from '../lib/useReturnNavigation';
 import { MarkAsReadButton } from '../components/MarkAsReadButton';
+import { NoteModal } from '../components/NoteModal';
+import { useNotes } from '../hooks/useNotes';
 
 export const DuaDetail: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -31,6 +34,8 @@ export const DuaDetail: React.FC = () => {
   const dua = slug ? getDuaBySlug(slug) : undefined;
   const [copied, setCopied] = useState(false);
   const [shareTarget, setShareTarget] = useState<ShareCardAyah | null>(null);
+  const [noteModalOpen, setNoteModalOpen] = useState(false);
+  const duaNoteCount = useNotes((s) => (dua ? s.notes.filter((n) => n.targetType === 'dua' && n.targetId === dua.slug).length : 0));
 
   const { isDuaBookmarked, toggleDuaBookmark } = useBookmarks();
   const { backTo, backLabel } = useReturnNavigation('/duas', 'Back to All Duas (تمام دعائیں)');
@@ -205,6 +210,24 @@ export const DuaDetail: React.FC = () => {
 
           {/* Quick Actions */}
           <div className="absolute top-3 left-3 flex items-center gap-1.5" dir="ltr">
+            <button
+              type="button"
+              onClick={() => setNoteModalOpen(true)}
+              className={`p-2 rounded-xl border text-xs shadow-xs transition-all flex items-center gap-1.5 ${
+                duaNoteCount > 0
+                  ? 'bg-brand-green/15 text-brand-green dark:text-emerald-400 border-brand-green/40 font-bold'
+                  : 'bg-surface-light dark:bg-surface-dark border-border-light dark:border-border-dark text-text-mutedLight hover:text-brand-green'
+              }`}
+              title="Add or view study notes on this Dua"
+            >
+              <StickyNote className="w-4 h-4" />
+              {duaNoteCount > 0 && (
+                <span className="px-1.5 py-0.5 rounded-full bg-brand-green text-white text-[10px] font-bold leading-none">
+                  {duaNoteCount}
+                </span>
+              )}
+            </button>
+
             <button
               onClick={handleToggleBookmark}
               className={`p-2 rounded-xl border text-xs shadow-xs transition-all flex items-center gap-1.5 ${
@@ -461,6 +484,19 @@ export const DuaDetail: React.FC = () => {
           isOpen={!!shareTarget}
           onClose={() => setShareTarget(null)}
           ayah={shareTarget}
+        />
+      )}
+
+      {/* Study Notes Modal */}
+      {dua && (
+        <NoteModal
+          isOpen={noteModalOpen}
+          onClose={() => setNoteModalOpen(false)}
+          targetType="dua"
+          targetId={dua.slug}
+          targetTitle={dua.title.en}
+          targetSubtitle={dua.title.romanUr}
+          targetRoute={`/duas/${dua.slug}`}
         />
       )}
     </div>

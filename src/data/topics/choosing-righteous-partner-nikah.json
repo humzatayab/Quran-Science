@@ -1,23 +1,41 @@
 {
   "id": "choosing-righteous-partner-nikah",
   "slug": "choosing-righteous-partner-nikah",
+  "topicType": "family-fiqh",
   "category": "marriage-family",
+  "sectionTitles": {
+    "explanation": {
+      "en": "What the Texts Say & Practical Adab",
+      "ur": "نصوصِ شرعیہ اور عملی آداب",
+      "ar": "ما ورد في النصوص والآداب العملية"
+    },
+    "scholarlyNote": {
+      "en": "Recorded Scholarly Positions (By School)",
+      "ur": "مذاہبِ اربعہ اور فقہی آراء",
+      "ar": "الآراء الفقهية المدوّنة"
+    },
+    "objections": {
+      "en": "Common Misconceptions",
+      "ur": "عام غلط فہمیاں",
+      "ar": "مفاهيم خاطئة شائعة"
+    }
+  },
   "title": {
-    "en": "Marriage Criteria: Character Over Status & Ending Dowry Culture",
-    "ur": "انتخابِ شریکِ حیات: کردار بمقابلہ دولت اور جہیز کی لعنت",
+    "en": "Marriage Criteria: Character, Deen & Avoiding Dowry Pressure",
+    "ur": "انتخابِ شریکِ حیات: دین، کردار اور جہیز کے دباؤ سے بچاؤ",
     "ar": "معايير اختيار الزوج والنهي عن التكلف"
   },
   "summary": {
-    "en": "Why prioritizing wealth, caste, and dowry (Jahez) over Deen and character spreads social corruption (Fitnah) and delays marriage.",
-    "ur": "دین اور کردار کے بجائے دولت، برادری اور جہیز کو ترجیح دینے سے معاشرے میں فتنہ اور گناہ کیسے پھیلتا ہے۔"
+    "en": "What the Quran and authentic Hadith teach about prioritizing religious commitment and character in marriage, and avoiding unjust financial demands.",
+    "ur": "نکاح میں دین اور اچھے کردار کو ترجیح دینے اور غیر شرعی مالی مطالبات (جیسے جہیز کا دباؤ) سے بچنے کے بارے میں قرآن و حدیث کی رہنمائی۔"
   },
   "scienceExplanation": {
-    "en": "Sociological studies show that artificial financial barriers to marriage delay family formation, increase loneliness, and destabilize youth morality, whereas value-aligned marriages show significantly lower divorce rates.\n\nSin & Consequence (Gunah & Saza): Sirf daulat, jahez ya status dekh kar nek rishte thukrana muashre mein fitna aur zina phailata hai (Tirmidhi 1084); ladki walon par jahez ka bojh dalna aur zulm se maal lena haram aur aag khane ke barabar hai (Surah 4:29).",
-    "ur": "سماجی تحقیق ثابت کرتی ہے کہ شادی کو مہنگا اور مشکل بنانے سے نوجوانوں میں بےراہ روی اور ذہنی دباؤ بڑھتا ہے۔\n\nگناہ اور سزا کی تنبیہ: صرف دولت، جہیز یا اسٹیٹس دیکھ کر نیک رشتے ٹھکرانا معاشرے میں فتنہ اور زنا پھیلاتا ہے (جامع ترمذی 1084)؛ لڑکی والوں پر جہیز کا بوجھ ڈالنا اور ظلم سے مال لینا حرام اور پیٹ میں آگ بھرنے کے برابر ہے (سورۃ النساء 4:29)۔"
+    "en": "What the Texts Say: In Surah An-Nisa (4:29), Allah forbids consuming one another's wealth unjustly. In Sahih al-Bukhari (5090), the Prophet ﷺ mentioned four reasons people marry (wealth, lineage, beauty, and religious commitment) and advised choosing the one with Deen. In Jami' at-Tirmidhi (1084, graded Hasan by scholars; verify specific grader if needed), guardians are encouraged to accept proposals from those whose Deen and character are trustworthy.\n\nConditions & Limits: Islamic marriage requires mutual consent, a valid guardian (wali) according to the majority of jurists (with Hanafi nuance for an adult woman's contract), witnesses, and an agreed mahr (bridal gift paid by the groom to the bride)—not a dowry demanded from the bride's family.\n\nPractical Guidance (Adab, Rights & Duties): Keep nikah simple and affordable, agree on mahr clearly without coercion, and evaluate faith, honesty, and family kindness above social status. If a marriage faces coercion, financial abuse, or family conflict, safety comes first and consulting a qualified counsellor or mediator is encouraged.\n\nEducational only. This is not a fatwa. For your situation, ask a qualified scholar.",
+    "ur": "نصوصِ شرعیہ: سورۃ النساء (4:29) میں ناحق طریقے سے کسی کا مال کھانے سے منع کیا گیا ہے۔ صحیح بخاری (5090) میں نبی کریم ﷺ نے نکاح میں دین اور کردار کو ترجیح دینے کی نصیحت فرمائی۔\n\nشرائط و حدود: شرعی نکاح میں باہمی رضامندی، گواہوں کی موجودگی اور مہر (جو شوہر کی طرف سے بیوی کا حق ہے) شامل ہے، نہ کہ لڑکی والوں سے جہیز کا مطالبہ۔\n\nعملی آداب: نکاح کو سادہ رکھیں، مہر بغیر دباؤ کے طے کریں، اور رشتے میں دین و اخلاق کو ترجیح دیں۔ اگر خاندانی دباؤ یا جھگڑا ہو تو کسی مستند کونسلر یا ثالث سے مدد لیں۔\n\nیہ مواد صرف تعلیمی مقصد کے لیے ہے، فتویٰ نہیں۔ اپنے ذاتی معاملے میں کسی مستند عالمِ دین سے رجوع کریں۔"
   },
   "confidenceNotes": {
-    "en": "Empirical psychology and social research explain the worldly damage, while the Quran and Sahih Hadith establish the binding moral accountability and Hereafter consequences.",
-    "ur": "جدید نفسیاتی و سماجی تحقیق دنیوی نقصان کی وضاحت کرتی ہے، جبکہ قرآن اور صحیح احادیث اس کی اخلاقی ذمہ داری اور آخرت کی سزا واضح کرتے ہیں۔"
+    "en": "Grounded in Quran 4:29 and Sahih al-Bukhari (5090). Educational only; not a fatwa.",
+    "ur": "قرآن (4:29) اور صحیح بخاری (5090) پر مبنی۔ صرف تعلیمی معلومات، فتویٰ نہیں۔"
   },
   "urduExplainer": {
     "summaryRomanUr": "Ek logical sawal poochein: agar aap ek building banana chahte hain to aap uski buniyaad check karenge ya sirf bahar ka paint? Aaj rishte tay karte waqt log bank balance, plot aur jahez (jo Islam mein hai hi nahi!) dekhte hain, lekin akhlaq aur Deen nahi dekhte — aur phir 6 mahine baad courts mein khula aur talaq ke cases chal rahe hote hain! Sahih Bukhari hadees 5090 mein Nabi Sallallahu Alaihi Wasallam ne saaf kaha: Deen aur kirdar wali ko chuno, warna nuksan uthaoge. Aur Sunan at-Tirmidhi 1084 mein ladki walon ko khabardar kiya: agar tumhare paas aise ladke ka rishta aaye jiske Deen aur akhlaq se tum mutmain ho to us se nikah kar do — agar aisa na kiya (yaani daulat aur biradari ke chakkar mein inkar kiya) to zameen mein bada fitna aur fasad phail jayega! Aur aaj wahi fitna hum dekh rahe hain ke 30-35 saal tak shadiyan nahi hotin aur haram relationships aam ho gaye hain. Jahez mangna ya iska dabao dalna doosre ka maal na-haq khana hai jo Surah An-Nisa 4:29 mein sarasar haram hai!",
@@ -34,18 +52,7 @@
       }
     ]
   },
-  "discovery": [
-    {
-      "scientist": "National Marriage Project (University of Virginia)",
-      "year": 2014,
-      "institution": "Peer-Reviewed Academic Research",
-      "description": {
-        "en": "Found that extravagant wedding spending correlates with higher financial stress and divorce.",
-        "ur": "ثابت کیا کہ شادیوں پر فضول خرچی طلاق اور مالی دباؤ میں اضافہ کرتی ہے۔"
-      },
-      "sourceTitle": "Economic Barriers, Wedding Costs & Marital Stability"
-    }
-  ],
+  "discovery": [],
   "ayat": [
     {
       "surah": 4,
@@ -72,31 +79,30 @@
     }
   ],
   "scholarlyNote": {
-    "en": "Pressuring a bride’s family for gifts or dowry is unjust consumption of wealth.",
-    "ur": "لڑکی والوں پر جہیز کا دباؤ ڈالنا ناحق مال کھانے کے زمرے میں آتا ہے۔"
+    "en": "Across the four Sunni schools (Hanafi, Maliki, Shafi'i, Hanbali), jurists discuss compatibility (kafa'ah) primarily with religious commitment at its core (see Ibn Qudamah's al-Mughni and Tafsir al-Qurtubi on 4:29). Schools differ on whether lineage or wealth are secondary considerations in kafa'ah, while all agree that mahr is the wife's right and coercing gifts from the bride's family is unlawful.",
+    "ur": "فقہائے کرام (حنفی، مالکی، شافعی، حنبلی) کفائت میں دین و کردار کو بنیادی حیثیت دیتے ہیں (المغنی لابن قدامہ، تفسیر قرطبی 4:29)۔ مہر بیوی کا شرعی حق ہے اور لڑکی والوں سے زبردستی جہیز یا مال لینا ناجائز ہے۔"
   },
-  "interpretationStrength": "explicit",
-  "scienceStatus": "established",
-  "tafsirSnippets": [
-    {
-      "scholar": "Al-Qurtubi",
-      "surah": 4,
-      "ayah": 29,
-      "text": {
-        "en": "Pressuring a bride’s family for gifts or dowry is unjust consumption of wealth.",
-        "ur": "لڑکی والوں پر جہیز کا دباؤ ڈالنا ناحق مال کھانے کے زمرے میں آتا ہے۔"
-      }
-    }
-  ],
+  "interpretationStrength": "indicative",
+  "tafsirSnippets": [],
   "objections": [
     {
       "question": {
-        "en": "Is this merely optional advice or a binding Islamic duty?",
-        "ur": "کیا یہ محض اختیاری نصیحت ہے یا لازم دینی ذمہ داری؟"
+        "en": "Is giving a voluntary gift (jahez) by parents forbidden, or is demanding it forbidden?",
+        "ur": "کیا والدین کا خوشی سے بیٹی کو کوئی تحفہ دینا بھی منع ہے یا صرف مطالبہ اور دباؤ منع ہے؟"
       },
       "response": {
-        "en": "It is a binding Quranic and Prophetic obligation. Neglecting it brings both psychological/social decay in this world and explicit accountability in the Hereafter: Sirf daulat, jahez ya status dekh kar nek rishte thukrana muashre mein fitna aur zina phailata hai (Tirmidhi 1084); ladki walon par jahez ka bojh dalna aur zulm se maal lena haram aur aag khane ke barabar hai (Surah 4:29).",
-        "ur": "یہ قرآن و سنت کا واضح حکم ہے؛ اس کی خلاف ورزی دنیا میں ذہنی و سماجی نقصان اور آخرت میں سخت حساب کا سبب بنتی ہے۔"
+        "en": "Voluntary gifts given freely by parents without pressure or social coercion are permissible, whereas demanding, expecting, or pressuring the bride's family for dowry is unjust and prohibited under Surah An-Nisa (4:29).",
+        "ur": "والدین کا بغیر کسی دباؤ کے اپنی خوشی اور استطاعت سے بیٹی کو تحفہ دینا جائز ہے، لیکن جہیز کا مطالبہ یا سماجی دباؤ ڈالنا ناحق مال لینے کے زمرے میں آتا ہے۔"
+      }
+    },
+    {
+      "question": {
+        "en": "Does choosing Deen mean ignoring financial responsibility?",
+        "ur": "کیا دین کو ترجیح دینے کا مطلب معاشی ذمہ داری کو نظر انداز کرنا ہے؟"
+      },
+      "response": {
+        "en": "No. Islam requires the husband to be able and willing to provide basic maintenance (nafaqah) lawfully; prioritizing Deen means placing character and trustworthiness above luxury or status.",
+        "ur": "نہیں، شوہر پر حلال نان و نفقہ کی ذمہ داری لازم ہے؛ دین کو ترجیح دینے کا مطلب یہ ہے کہ محض دولت یا اسٹیٹس کے بجائے کردار اور دیانت کو اصل معیار بنایا جائے۔"
       }
     }
   ],

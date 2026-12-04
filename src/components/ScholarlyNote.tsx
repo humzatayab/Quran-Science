@@ -8,16 +8,17 @@ interface ScholarlyNoteProps {
     ur: string;
   };
   strength: InterpretationStrength;
+  title?: string;
 }
 
-export const ScholarlyNote: React.FC<ScholarlyNoteProps> = ({ note, strength }) => {
+export const ScholarlyNote: React.FC<ScholarlyNoteProps> = ({ note, strength, title }) => {
   return (
     <section className="p-4 sm:p-6 rounded-2xl border border-amber-300/80 dark:border-amber-800/60 bg-amber-50/60 dark:bg-amber-950/25 space-y-3.5 shadow-sm">
       <div className="flex items-center justify-between gap-2 flex-wrap pb-2 border-b border-amber-200/80 dark:border-amber-900/40">
         <div className="flex items-center gap-2 text-amber-900 dark:text-amber-300">
           <Scale className="w-5 h-5 shrink-0" />
           <h3 className="font-bold text-sm sm:text-base">
-            Scholarly Exegesis &amp; Critical Academic Note
+            {title || 'Scholarly Exegesis & Critical Academic Note'}
           </h3>
         </div>
 

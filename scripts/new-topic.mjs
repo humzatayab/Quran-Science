@@ -52,8 +52,24 @@ async function main() {
 
     console.log(`\nConfiguring topic: ${slug}`);
 
+    // Topic Type (asked first)
+    const TOPIC_TYPES = [
+      'science-signs',
+      'health-sunnah',
+      'history-archaeology',
+      'math-time',
+      'family-fiqh',
+      'akhlaq-real-life',
+      'hadith-studies',
+      'ilm-learning',
+    ];
+    console.log('\nTopic Types:');
+    TOPIC_TYPES.forEach((tp, idx) => console.log(`  [${idx + 1}] ${tp}`));
+    const typeChoice = parseInt((await rl.question('Topic Type (1-8) [default: 1]: ')).trim(), 10);
+    const topicType = TOPIC_TYPES[typeChoice - 1] || 'science-signs';
+
     // Category
-    console.log(`Available categories: ${validCategoryIds.join(', ')}`);
+    console.log(`\nAvailable categories: ${validCategoryIds.join(', ')}`);
     let category = await rl.question('Category [default: earth-science]: ');
     category = category.trim() || 'earth-science';
     if (!validCategoryIds.includes(category)) {
@@ -62,17 +78,20 @@ async function main() {
     }
 
     // Titles
-    const titleEn = (await rl.question('Title in English: ')).trim() || 'Plate Tectonics & Mountain Roots';
-    const titleUr = (await rl.question('Title in Urdu: ')).trim() || 'پلیٹ ٹیکٹونکس اور پہاڑوں کی جڑیں';
-    const titleAr = (await rl.question('Title in Arabic: ')).trim() || 'الصفائح التكتونية وأوتاد الجبال';
+    const titleEn = (await rl.question('Title in English: ')).trim() || 'TODO_VERIFY: English Title';
+    const titleUr = (await rl.question('Title in Urdu: ')).trim() || 'TODO_VERIFY: اردو عنوان';
+    const titleAr = (await rl.question('Title in Arabic: ')).trim() || 'TODO_VERIFY: العنوان العربي';
 
-    // Science Status
-    console.log('Science Status: [1] established, [2] accepted-theory, [3] active-research');
-    const statusChoice = (await rl.question('Choice (1-3) [default: 1]: ')).trim();
-    const scienceStatus = statusChoice === '2' ? 'accepted-theory' : statusChoice === '3' ? 'active-research' : 'established';
+    // Science Status (only for science-signs)
+    let scienceStatus;
+    if (topicType === 'science-signs') {
+      console.log('Science Status: [1] established, [2] accepted-theory, [3] active-research');
+      const statusChoice = (await rl.question('Choice (1-3) [default: 1]: ')).trim();
+      scienceStatus = statusChoice === '2' ? 'accepted-theory' : statusChoice === '3' ? 'active-research' : 'established';
+    }
 
     // Interpretation Strength
-    console.log('Correlation Strength: [1] explicit, [2] indicative, [3] debated');
+    console.log('Correlation / Interpretation Strength: [1] explicit, [2] indicative, [3] debated');
     const strengthChoice = (await rl.question('Choice (1-3) [default: 2]: ')).trim();
     const interpretationStrength = strengthChoice === '1' ? 'explicit' : strengthChoice === '3' ? 'debated' : 'indicative';
 
@@ -104,36 +123,77 @@ async function main() {
       });
     }
 
-    // Assemble valid topic structure
+    const SECTION_TITLES_BY_TYPE = {
+      'health-sunnah': {
+        explanation: { en: 'What Research Says & Practical Guidance', ur: 'تحقیق کیا کہتی ہے اور عملی رہنمائی', ar: 'ما تقوله الأبحاث والتوجيه العملي' },
+        discovery: { en: 'Cited Studies & Public Health Milestones', ur: 'مستند طبی تحقیقات', ar: 'الدراسات الطبية الموثقة' },
+        scholarlyNote: { en: 'Scholarly & Medical Perspective', ur: 'شرعی و طبی نقطۂ نظر', ar: 'المنظور الشرعي والطبي' },
+        objections: { en: 'Common Questions & Misconceptions', ur: 'عام سوالات اور غلط فہمیاں', ar: 'أسئلة شائعة ومفاهيم خاطئة' },
+        citations: { en: 'Cited Medical & Public Health Sources', ur: 'طبی حوالہ جات', ar: 'المراجع الطبية' },
+      },
+      'history-archaeology': {
+        explanation: { en: 'Historical Context & Archaeological Record', ur: 'تاریخی پس منظر اور آثارِ قدیمہ', ar: 'السياق التاريخي والآثار' },
+        discovery: { en: 'Historical Sources & Excavations', ur: 'تاریخی مآخذ اور کھدائیاں', ar: 'المصادر التاريخية والحفريات' },
+        scholarlyNote: { en: 'Historians & Classical Exegetes', ur: 'مؤرخین اور مفسرین کی آراء', ar: 'آراء المؤرخين والمفسرين' },
+        objections: { en: 'Common Questions & Historical Clarifications', ur: 'عام سوالات اور تاریخی وضاحت', ar: 'أسئلة وتوضيحات تاريخية' },
+        citations: { en: 'Historical & Archaeological Sources', ur: 'تاریخی حوالہ جات', ar: 'المصادر التاريخية' },
+      },
+      'math-time': {
+        explanation: { en: 'How It Works (Worked Examples)', ur: 'یہ نظام کیسے کام کرتا ہے (مثالوں کے ساتھ)', ar: 'كيف يعمل (مع أمثلة تطبيقية)' },
+        discovery: { en: 'Mathematical & Astronomical References', ur: 'ریاضیاتی اور فلکیاتی حوالہ جات', ar: 'المراجع الرياضية والفلكية' },
+        scholarlyNote: { en: 'Classical Scholarly Context (Not a Fatwa)', ur: 'فقہی و علمی پس منظر (فتویٰ نہیں)', ar: 'السياق العلمي (ليس فتوى)' },
+        objections: { en: 'Common Questions & Calculation Clarifications', ur: 'عام سوالات اور حسابی وضاحت', ar: 'أسئلة شائعة وتوضيحات حسابية' },
+        citations: { en: 'Mathematical & Historical Sources', ur: 'حسابی و تاریخی حوالہ جات', ar: 'المراجع الحسابية والتاريخية' },
+      },
+      'family-fiqh': {
+        explanation: { en: 'What the Texts Say & Practical Adab', ur: 'نصوصِ شرعیہ اور عملی آداب', ar: 'ما ورد في النصوص والآداب العملية' },
+        scholarlyNote: { en: 'Recorded Scholarly Positions (By School)', ur: 'مذاہبِ اربعہ اور فقہی آراء', ar: 'الآراء الفقهية المدوّنة' },
+        objections: { en: 'Common Misconceptions', ur: 'عام غلط فہمیاں', ar: 'مفاهيم خاطئة شائعة' },
+      },
+      'akhlaq-real-life': {
+        explanation: { en: 'The Prophetic Example & Practical Steps', ur: 'اسوۂ نبوی ﷺ اور عملی اقدامات', ar: 'الهدي النبوي والخطوات العملية' },
+        scholarlyNote: { en: 'Scholarly Guidance & Spiritual Wisdom', ur: 'علماء کی رہنمائی اور حکمت', ar: 'توجيه العلماء والحكمة' },
+        objections: { en: 'Common Questions & When It Is Hard', ur: 'عام سوالات اور عملی مشکلات', ar: 'أسئلة شائعة وعند الصعوبة' },
+      },
+      'hadith-studies': {
+        explanation: { en: 'What This Hadith & Science of Hadith Is', ur: 'حدیث اور علومِ حدیث کا تعارف', ar: 'شرح الحديث وعلومه' },
+        discovery: { en: 'How Grading Works & Worked Examples', ur: 'سند اور صحتِ حدیث کا معیار', ar: 'منهج التصحيح والتخريج' },
+        scholarlyNote: { en: 'Muhaddithin Commentary', ur: 'محدثین کرام کی شروحات', ar: 'شروح المحدثين' },
+        objections: { en: 'Common Misunderstandings', ur: 'عام غلط فہمیاں', ar: 'مفاهيم خاطئة شائعة' },
+      },
+      'ilm-learning': {
+        explanation: { en: 'Quran, Hadith & Method of Learning', ur: 'قرآن، حدیث اور حصولِ علم کا منہج', ar: 'القرآن والحديث ومنهج التعلم' },
+        discovery: { en: 'Scholars on the Method of Learning', ur: 'اسلاف اور علماء کے تعلیمی اصول', ar: 'منهج العلماء في طلب العلم' },
+        scholarlyNote: { en: 'Scholarly Guidance on Adab & Study', ur: 'آدابِ علم پر علمی رہنمائی', ar: 'التوجيه العلمي في آداب التعلم' },
+        objections: { en: 'Common Questions & Practical Study Plan', ur: 'عام سوالات اور عملی تعلیمی منصوبہ', ar: 'أسئلة شائعة وخطة عملية' },
+      },
+    };
+
+    // Assemble valid topic structure (scaffolded as draft: true with TODO_VERIFY)
     const newTopic = {
       id: slug,
       slug: slug,
+      topicType,
       category,
-      scienceStatus,
+      ...(scienceStatus ? { scienceStatus } : {}),
       interpretationStrength,
+      ...(SECTION_TITLES_BY_TYPE[topicType] ? { sectionTitles: SECTION_TITLES_BY_TYPE[topicType] } : {}),
+      ...(topicType === 'health-sunnah' ? { medicalDisclaimer: true } : {}),
+      draft: true,
       title: {
         en: titleEn,
         ur: titleUr,
         ar: titleAr,
       },
       summary: {
-        en: `Scientific investigation analyzing ${titleEn.toLowerCase()} cross-referenced with Quranic verses and authentic Hadith.`,
-        ur: `${titleUr} پر سائنسی تحقیق اور قرآنی آیات و احادیثِ نبویہ سے تقابلی جائزہ۔`,
+        en: `TODO_VERIFY: 2-3 plain sentences summarizing ${titleEn.toLowerCase()}.`,
+        ur: `TODO_VERIFY: ${titleUr} کا 2 سے 3 سادہ جملوں میں خلاصہ۔`,
       },
       scienceExplanation: {
-        en: `Geophysical and observational mechanisms underlying ${titleEn.toLowerCase()}, documented through modern empirical research and geological modeling.`,
-        ur: `${titleUr} کے جدید ارضیاتی و طبیعیاتی اصول، تجرباتی مشاہدات اور مستند سائنسی شواہد کا مفصل بیان۔`,
+        en: `TODO_VERIFY: Write ${topicType} explanation without over-claiming ("proves").`,
+        ur: `TODO_VERIFY: ${titleUr} کی مستند اور سادہ اردو وضاحت۔`,
       },
-      discovery: [
-        {
-          scientist: 'Modern Geophysical Consensus',
-          year: 1968,
-          institution: 'International Geological Survey',
-          description: 'Establishment of the comprehensive plate tectonics and isostasy framework.',
-          sourceTitle: 'Journal of Geophysical Research',
-          sourceUrl: 'https://doi.org/10.1029/JB073i006p01959',
-        },
-      ],
+      discovery: [],
       ayat: validatedAyat,
       hadith: [
         {

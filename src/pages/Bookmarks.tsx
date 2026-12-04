@@ -1,5 +1,5 @@
 import React, { useState, useMemo } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import {
   Bookmark,
   BookOpen,
@@ -12,16 +12,52 @@ import {
   ArrowRight,
   Folder,
   FolderPlus,
+  StickyNote,
+  Search,
+  Pin,
+  Edit3,
 } from 'lucide-react';
 import { useBookmarks } from '../hooks/useBookmarks';
+import {
+  useNotes,
+  NoteTargetType,
+  NoteCategoryTag,
+  StudyNote,
+  NOTE_TAG_META,
+  NOTE_COLOR_META,
+} from '../hooks/useNotes';
+import { NoteModal } from '../components/NoteModal';
 import { formatAyahWithEndMarker } from '../lib/arabicUtils';
 
 export const Bookmarks: React.FC = () => {
-  const [activeTab, setActiveTab] = useState<'topics' | 'ayat' | 'duas'>('topics');
+  const [searchParams] = useSearchParams();
+  const initialTab = searchParams.get('tab');
+  const [activeTab, setActiveTab] = useState<'topics' | 'ayat' | 'duas' | 'notes'>(
+    initialTab === 'notes' || initialTab === 'ayat' || initialTab === 'duas' ? initialTab : 'topics'
+  );
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [selectedFolder, setSelectedFolder] = useState<string>('all');
   const [showNewFolderInput, setShowNewFolderInput] = useState(false);
   const [newFolderName, setNewFolderName] = useState('');
+
+  // Notes tab state
+  const [selectedCollection, setSelectedCollection] = useState<string>('all');
+  const [noteTargetFilter, setNoteTargetFilter] = useState<'all' | NoteTargetType>('all');
+  const [noteTagFilter, setNoteTagFilter] = useState<'all' | NoteCategoryTag>('all');
+  const [noteSearch, setNoteSearch] = useState('');
+  const [showNewCollectionInput, setShowNewCollectionInput] = useState(false);
+  const [newCollectionName, setNewCollectionName] = useState('');
+  const [editingNote, setEditingNote] = useState<StudyNote | null>(null);
+
+  const {
+    notes,
+    collections,
+    createCollection,
+    deleteCollection,
+    moveNoteToCollection,
+    togglePinNote,
+    deleteNote,
+  } = useNotes();
 
   const {
     topics,
@@ -41,6 +77,32 @@ export const Bookmarks: React.FC = () => {
     if (selectedFolder === 'all') return ayat;
     return ayat.filter((a) => (a.folder || 'General') === selectedFolder);
   }, [ayat, selectedFolder]);
+
+  const filteredNotes = useMemo(() => {
+    const q = noteSearch.trim().toLowerCase();
+    return [...notes]
+      .filter((n) => {
+        if (selectedCollection !== 'all' && n.collection !== selectedCollection) return false;
+        if (noteTargetFilter !== 'all' && n.targetType !== noteTargetFilter) return false;
+        if (noteTagFilter !== 'all' && n.tag !== noteTagFilter) return false;
+        if (q) {
+          const hay = `${n.title} ${n.body} ${(n.pointers || []).join(' ')} ${n.targetTitle} ${n.collection}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      })
+      .sort((a, b) => Number(b.pinned) - Number(a.pinned) || b.updatedAt - a.updatedAt);
+  }, [notes, selectedCollection, noteTargetFilter, noteTagFilter, noteSearch]);
+
+  const handleCreateCollection = (e: React.FormEvent) => {
+    e.preventDefault();
+    const trimmed = newCollectionName.trim();
+    if (!trimmed) return;
+    createCollection(trimmed);
+    setSelectedCollection(trimmed);
+    setNewCollectionName('');
+    setShowNewCollectionInput(false);
+  };
 
   const handleCreateFolder = (e: React.FormEvent) => {
     e.preventDefault();
@@ -141,6 +203,18 @@ export const Bookmarks: React.FC = () => {
         >
           <HeartHandshake className="w-4 h-4" />
           <span>Saved Duas ({duas.length})</span>
+        </button>
+
+        <button
+          onClick={() => setActiveTab('notes')}
+          className={`pb-3 px-3 text-sm font-semibold flex items-center gap-2 border-b-2 shrink-0 transition-all ${
+            activeTab === 'notes'
+              ? 'border-brand-green text-brand-green dark:text-emerald-400'
+              : 'border-transparent text-text-mutedLight dark:text-text-mutedDark hover:text-text-light'
+          }`}
+        >
+          <StickyNote className="w-4 h-4" />
+          <span>My Notes ({notes.length})</span>
         </button>
       </div>
 
@@ -607,6 +681,295 @@ export const Bookmarks: React.FC = () => {
             </div>
           )}
         </div>
+      )}
+
+      {/* Tab: My Notes & Collections */}
+      {activeTab === 'notes' && (
+        <div className="space-y-5">
+          {/* Collections / Groups Filter Bar */}
+          <div className="p-3.5 rounded-2xl border border-border-light dark:border-border-dark bg-surfaceElevated-light/50 dark:bg-surfaceElevated-dark/50 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex items-center gap-1.5 text-xs font-bold text-text-mutedLight dark:text-text-mutedDark">
+                <Folder className="w-3.5 h-3.5 text-brand-green dark:text-emerald-400" />
+                <span>Note Collections / Groups</span>
+              </div>
+              <button
+                type="button"
+                onClick={() => setShowNewCollectionInput(!showNewCollectionInput)}
+                className="inline-flex items-center gap-1 text-xs font-bold text-brand-green dark:text-emerald-400 hover:underline"
+              >
+                <FolderPlus className="w-3.5 h-3.5" />
+                <span>+ New Group</span>
+              </button>
+            </div>
+
+            {showNewCollectionInput && (
+              <form onSubmit={handleCreateCollection} className="flex items-center gap-2">
+                <input
+                  type="text"
+                  value={newCollectionName}
+                  onChange={(e) => setNewCollectionName(e.target.value)}
+                  placeholder="Enter group name (e.g. Ramadan Reflections)..."
+                  className="flex-1 px-3 py-1.5 rounded-xl border border-brand-green bg-surface-light dark:bg-surface-dark text-xs text-text-light dark:text-text-dark focus:outline-none"
+                />
+                <button
+                  type="submit"
+                  className="px-3.5 py-1.5 rounded-xl bg-brand-green text-white text-xs font-bold hover:bg-brand-greenHover"
+                >
+                  Create
+                </button>
+              </form>
+            )}
+
+            <div className="flex items-center gap-2 flex-wrap">
+              <button
+                type="button"
+                onClick={() => setSelectedCollection('all')}
+                className={`px-3 py-1.5 rounded-full text-xs font-bold border transition-all ${
+                  selectedCollection === 'all'
+                    ? 'bg-brand-green text-white border-brand-green'
+                    : 'border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-text-mutedLight dark:text-text-mutedDark hover:border-brand-green/50'
+                }`}
+              >
+                All Notes ({notes.length})
+              </button>
+
+              {collections.map((col) => {
+                const count = notes.filter((n) => n.collection === col).length;
+                const active = selectedCollection === col;
+                return (
+                  <div key={col} className="inline-flex items-center gap-1">
+                    <button
+                      type="button"
+                      onClick={() => setSelectedCollection(col)}
+                      className={`px-3 py-1.5 rounded-full text-xs font-bold border transition-all ${
+                        active
+                          ? 'bg-brand-green text-white border-brand-green'
+                          : 'border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-text-mutedLight dark:text-text-mutedDark hover:border-brand-green/50'
+                      }`}
+                    >
+                      📁 {col} ({count})
+                    </button>
+                    {col !== 'General' && (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          if (window.confirm(`Delete group "${col}"? Notes inside will move to General.`)) {
+                            deleteCollection(col);
+                            if (selectedCollection === col) setSelectedCollection('all');
+                          }
+                        }}
+                        className="p-1 text-text-mutedLight hover:text-rose-500"
+                        title={`Delete group ${col}`}
+                      >
+                        <Trash2 className="w-3 h-3" />
+                      </button>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+
+            {/* Search + Source Type + Tag Filters */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-2.5 pt-2 border-t border-border-light/60 dark:border-border-dark/60">
+              <div className="relative">
+                <Search className="w-3.5 h-3.5 text-text-mutedLight absolute left-3 top-1/2 -translate-y-1/2" />
+                <input
+                  type="text"
+                  value={noteSearch}
+                  onChange={(e) => setNoteSearch(e.target.value)}
+                  placeholder="Search notes & pointers..."
+                  className="w-full pl-8 pr-3 py-1.5 rounded-xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-xs text-text-light dark:text-text-dark focus:outline-none focus:border-brand-green"
+                />
+              </div>
+
+              <select
+                value={noteTargetFilter}
+                onChange={(e) => setNoteTargetFilter(e.target.value as 'all' | NoteTargetType)}
+                className="px-3 py-1.5 rounded-xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-xs text-text-light dark:text-text-dark focus:outline-none focus:border-brand-green"
+              >
+                <option value="all">All Sources (Quran, Topics, Ikhtilaf, Duas)</option>
+                <option value="ayah">Quran Ayat Only</option>
+                <option value="topic">Topics Only</option>
+                <option value="ikhtilaf">Ikhtilaf Only</option>
+                <option value="dua">Duas Only</option>
+              </select>
+
+              <select
+                value={noteTagFilter}
+                onChange={(e) => setNoteTagFilter(e.target.value as 'all' | NoteCategoryTag)}
+                className="px-3 py-1.5 rounded-xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark text-xs text-text-light dark:text-text-dark focus:outline-none focus:border-brand-green"
+              >
+                <option value="all">All Note Types</option>
+                {(Object.keys(NOTE_TAG_META) as NoteCategoryTag[]).map((k) => (
+                  <option key={k} value={k}>
+                    {NOTE_TAG_META[k].label}
+                  </option>
+                ))}
+              </select>
+            </div>
+          </div>
+
+          {/* Notes List */}
+          {filteredNotes.length > 0 ? (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {filteredNotes.map((n) => {
+                const tagMeta = NOTE_TAG_META[n.tag || 'reflection'];
+                const colorMeta = NOTE_COLOR_META[n.color || 'gold'];
+                return (
+                  <div
+                    key={n.id}
+                    className={`p-4 sm:p-5 rounded-2xl border border-l-4 ${colorMeta.border} border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark shadow-sm space-y-3 flex flex-col justify-between`}
+                  >
+                    <div className="space-y-2.5">
+                      <div className="flex items-start justify-between gap-2">
+                        <div className="flex items-center gap-1.5 flex-wrap">
+                          {n.pinned && (
+                            <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-md bg-brand-gold/20 text-brand-gold text-[10px] font-bold">
+                              <Pin className="w-2.5 h-2.5 fill-current" />
+                              <span>Pinned</span>
+                            </span>
+                          )}
+                          <span className="px-2 py-0.5 rounded-md text-[10px] font-bold uppercase bg-black/5 dark:bg-white/10 text-text-mutedLight dark:text-text-mutedDark">
+                            {n.targetType}
+                          </span>
+                          <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold border ${tagMeta.badge}`}>
+                            {tagMeta.label}
+                          </span>
+                        </div>
+
+                        <div className="flex items-center gap-1 shrink-0">
+                          <button
+                            type="button"
+                            onClick={() => togglePinNote(n.id)}
+                            className={`p-1.5 rounded-lg border transition-colors ${
+                              n.pinned
+                                ? 'bg-brand-gold/20 border-brand-gold/40 text-brand-gold'
+                                : 'border-border-light dark:border-border-dark text-text-mutedLight hover:text-brand-gold'
+                            }`}
+                            title={n.pinned ? 'Unpin' : 'Pin'}
+                          >
+                            <Pin className="w-3.5 h-3.5" />
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => setEditingNote(n)}
+                            className="p-1.5 rounded-lg border border-border-light dark:border-border-dark text-text-mutedLight hover:text-brand-green dark:hover:text-emerald-400"
+                            title="Edit note"
+                          >
+                            <Edit3 className="w-3.5 h-3.5" />
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => deleteNote(n.id)}
+                            className="p-1.5 rounded-lg border border-border-light dark:border-border-dark text-text-mutedLight hover:text-rose-500"
+                            title="Delete note"
+                          >
+                            <Trash2 className="w-3.5 h-3.5" />
+                          </button>
+                        </div>
+                      </div>
+
+                      <div>
+                        <h3 className="text-sm sm:text-base font-bold text-text-light dark:text-text-dark">
+                          {n.title}
+                        </h3>
+                        <p className="text-[11px] font-semibold text-brand-green dark:text-emerald-400">
+                          {n.targetTitle}
+                        </p>
+                      </div>
+
+                      {n.body && (
+                        <p className="text-xs text-text-light dark:text-text-dark whitespace-pre-line leading-relaxed">
+                          {n.body}
+                        </p>
+                      )}
+
+                      {n.pointers && n.pointers.length > 0 && (
+                        <ul className="space-y-1 pt-1">
+                          {n.pointers.map((ptr, idx) => (
+                            <li
+                              key={idx}
+                              className="flex items-start gap-2 text-xs text-text-light dark:text-text-dark"
+                            >
+                              <span className={`w-1.5 h-1.5 rounded-full mt-1.5 shrink-0 ${colorMeta.dot}`} />
+                              <span>{ptr}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </div>
+
+                    <div className="pt-3 border-t border-border-light dark:border-border-dark flex items-center justify-between gap-2 flex-wrap">
+                      <select
+                        value={n.collection}
+                        onChange={(e) => moveNoteToCollection(n.id, e.target.value)}
+                        className="px-2 py-1 rounded-lg border border-border-light dark:border-border-dark bg-surfaceElevated-light dark:bg-surfaceElevated-dark text-[11px] font-semibold text-text-mutedLight dark:text-text-mutedDark focus:outline-none"
+                        title="Move note to another group"
+                      >
+                        {collections.map((col) => (
+                          <option key={col} value={col}>
+                            📁 {col}
+                          </option>
+                        ))}
+                      </select>
+
+                      <Link
+                        to={n.targetRoute}
+                        className="inline-flex items-center gap-1 text-xs font-bold text-brand-green dark:text-emerald-400 hover:underline"
+                      >
+                        <span>Open Source</span>
+                        <ArrowRight className="w-3.5 h-3.5" />
+                      </Link>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          ) : (
+            <div className="p-8 sm:p-12 text-center rounded-2xl border border-dashed border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark space-y-3">
+              <div className="w-12 h-12 rounded-full bg-brand-green/10 text-brand-green dark:text-emerald-400 mx-auto flex items-center justify-center">
+                <StickyNote className="w-6 h-6" />
+              </div>
+              <h3 className="text-base font-bold text-text-light dark:text-text-dark">
+                No Notes Found
+              </h3>
+              <p className="text-xs sm:text-sm text-text-mutedLight dark:text-text-mutedDark max-w-md mx-auto">
+                Quran ki kisi bhi Ayah, Topic, Ikhtilaf ya Dua par Note icon click karein aur apne pointers, tadabbur aur study notes groups mein save karein.
+              </p>
+              <div className="pt-2 flex items-center justify-center gap-2 flex-wrap">
+                <Link
+                  to="/quran"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-green text-white text-xs font-semibold shadow-sm"
+                >
+                  <BookOpen className="w-4 h-4" />
+                  <span>Explore Quran</span>
+                </Link>
+                <Link
+                  to="/topics"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl border border-border-light dark:border-border-dark text-xs font-semibold text-text-light dark:text-text-dark hover:border-brand-green"
+                >
+                  <Compass className="w-4 h-4" />
+                  <span>Explore Topics</span>
+                </Link>
+              </div>
+            </div>
+          )}
+        </div>
+      )}
+
+      {/* Edit Note Modal from Bookmarks */}
+      {editingNote && (
+        <NoteModal
+          isOpen={!!editingNote}
+          onClose={() => setEditingNote(null)}
+          targetType={editingNote.targetType}
+          targetId={editingNote.targetId}
+          targetTitle={editingNote.targetTitle}
+          targetSubtitle={editingNote.targetSubtitle}
+          targetRoute={editingNote.targetRoute}
+          initialEditNoteId={editingNote.id}
+        />
       )}
     </div>
   );

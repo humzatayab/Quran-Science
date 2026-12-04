@@ -18,6 +18,7 @@ import {
   ArrowRight,
   UserCheck,
   Layers,
+  StickyNote,
 } from 'lucide-react';
 import { getTopicBySlug as getTopic, getLearningPath } from '../lib/dataLoader';
 import { AyahCard } from '../components/AyahCard';
@@ -33,6 +34,8 @@ import { TopicAudioPlayer } from '../components/TopicAudioPlayer';
 import { useBookmarks } from '../hooks/useBookmarks';
 import { useReturnNavigation } from '../lib/useReturnNavigation';
 import { MarkAsReadButton } from '../components/MarkAsReadButton';
+import { NoteModal } from '../components/NoteModal';
+import { useNotes } from '../hooks/useNotes';
 import { APP_CONFIG } from '../config';
 
 const TOPIC_STEPS = [
@@ -52,6 +55,8 @@ export const TopicDetail: React.FC = () => {
 
   const [activeStep, setActiveStep] = useState<number>(1);
   const [viewAll, setViewAll] = useState<boolean>(false);
+  const [noteModalOpen, setNoteModalOpen] = useState<boolean>(false);
+  const topicNoteCount = useNotes((s) => (slug ? s.notes.filter((n) => n.targetType === 'topic' && n.targetId === slug).length : 0));
 
   useEffect(() => {
     setActiveStep(1);
@@ -131,6 +136,27 @@ export const TopicDetail: React.FC = () => {
 
         <div className="flex items-center gap-1.5 flex-wrap">
           {topic && <MarkAsReadButton type="topic" slug={topic.slug} />}
+
+          {topic && (
+            <button
+              type="button"
+              onClick={() => setNoteModalOpen(true)}
+              className={`h-9 inline-flex items-center gap-1.5 px-3 rounded-xl text-xs font-bold border transition-all ${
+                topicNoteCount > 0
+                  ? 'bg-brand-green/15 text-brand-green dark:text-emerald-400 border-brand-green/35'
+                  : 'bg-surface-light dark:bg-surface-dark border-border-light dark:border-border-dark text-text-mutedLight dark:text-text-mutedDark hover:border-brand-green/40 hover:text-brand-green dark:hover:text-emerald-400'
+              }`}
+              title="Add or view study notes on this topic"
+            >
+              <StickyNote className="w-3.5 h-3.5" />
+              <span>Notes</span>
+              {topicNoteCount > 0 && (
+                <span className="px-1.5 py-0.5 rounded-full bg-brand-green text-white text-[10px] font-bold leading-none">
+                  {topicNoteCount}
+                </span>
+              )}
+            </button>
+          )}
 
           <button
             type="button"
@@ -212,7 +238,7 @@ export const TopicDetail: React.FC = () => {
                 {topic.evidenceType.replace('-', ' ')}
               </span>
             )}
-            <StatusBadge status={topic.scienceStatus || 'established'} />
+            {topic.scienceStatus && <StatusBadge status={topic.scienceStatus} />}
             <span
               className={`text-[11px] font-bold px-3 py-1 rounded-full capitalize backdrop-blur-md border ${
                 topic.interpretationStrength === 'explicit'
@@ -318,7 +344,7 @@ export const TopicDetail: React.FC = () => {
             <div className="flex items-center gap-2 text-brand-green dark:text-emerald-400">
               <Compass className="w-5 h-5" />
               <h2 className="text-base sm:text-lg font-bold text-text-light dark:text-text-dark">
-                Scientific Background &amp; Empirical Mechanism
+                {topic.sectionTitles?.explanation?.en || 'Scientific Background & Empirical Mechanism'}
               </h2>
             </div>
 
@@ -337,7 +363,7 @@ export const TopicDetail: React.FC = () => {
                   <div className="flex items-center justify-between gap-2 pb-2 border-b border-black/5 dark:border-white/5">
                     <div className="flex items-center gap-2 text-brand-green dark:text-emerald-400 text-xs font-bold">
                       <span className="w-2 h-2 rounded-full bg-brand-green dark:bg-emerald-400"></span>
-                      <span>سائنسی تشریح و پس منظر (Urdu Scientific Summary)</span>
+                      <span>{topic.sectionTitles?.explanationUr?.ur || topic.sectionTitles?.explanation?.ur || 'سائنسی تشریح و پس منظر (Urdu Scientific Summary)'}</span>
                     </div>
                     <span className="text-[10px] text-text-mutedLight dark:text-text-mutedDark">
                       تحقیق و تفصیل
@@ -353,8 +379,11 @@ export const TopicDetail: React.FC = () => {
           </section>
 
           {/* Scientific Discovery Milestones */}
-          {topic.discovery.length > 0 && (
-            <DiscoveryTimeline discoveries={topic.discovery} />
+          {topic.discovery && topic.discovery.length > 0 && (
+            <DiscoveryTimeline
+              discoveries={topic.discovery}
+              title={topic.sectionTitles?.discovery?.en}
+            />
           )}
 
           {/* Confidence Notes & Scope Boundaries (if present) */}
@@ -438,19 +467,27 @@ export const TopicDetail: React.FC = () => {
 
           {/* Scholarly Exegetical Note */}
           {topic.scholarlyNote && (
-            <ScholarlyNote note={topic.scholarlyNote} strength={topic.interpretationStrength} />
+            <ScholarlyNote
+              note={topic.scholarlyNote}
+              strength={topic.interpretationStrength}
+              title={topic.sectionTitles?.scholarlyNote?.en}
+            />
           )}
 
           {/* Counter-Arguments & Scholarly Objections Accordion */}
           {topic.objections && topic.objections.length > 0 && (
-            <ObjectionsAccordion objections={topic.objections} />
+            <ObjectionsAccordion
+              objections={topic.objections}
+              title={topic.sectionTitles?.objections?.en}
+            />
           )}
 
           {/* Scientific Literature Citations */}
+          {topic.discovery && topic.discovery.length > 0 && (
           <section className="p-5 sm:p-6 rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark space-y-3 shadow-sm">
             <h3 className="text-sm font-bold text-text-light dark:text-text-dark flex items-center gap-2">
               <FileText className="w-4 h-4 text-brand-green" />
-              <span>Scientific Citations &amp; Academic Documentation</span>
+              <span>{topic.sectionTitles?.citations?.en || 'Scientific Citations & Academic Documentation'}</span>
             </h3>
 
             <ul className="space-y-2 text-xs">
@@ -482,6 +519,7 @@ export const TopicDetail: React.FC = () => {
               ))}
             </ul>
           </section>
+          )}
 
           {/* Scholarly Reviewer Verification */}
           {topic.reviewedBy && (
@@ -663,6 +701,18 @@ export const TopicDetail: React.FC = () => {
             <ChevronRight className="w-4 h-4" />
           </button>
         </div>
+      )}
+
+      {topic && (
+        <NoteModal
+          isOpen={noteModalOpen}
+          onClose={() => setNoteModalOpen(false)}
+          targetType="topic"
+          targetId={topic.slug}
+          targetTitle={topic.title.en}
+          targetSubtitle={topic.title.ur}
+          targetRoute={`/topics/${topic.slug}`}
+        />
       )}
     </article>
   );

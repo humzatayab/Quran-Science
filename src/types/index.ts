@@ -26,6 +26,26 @@ export type InterpretationStrength = 'explicit' | 'indicative' | 'debated';
 
 export type ScienceStatus = 'established' | 'accepted-theory' | 'active-research';
 
+export type TopicType =
+  | 'science-signs'
+  | 'health-sunnah'
+  | 'history-archaeology'
+  | 'math-time'
+  | 'family-fiqh'
+  | 'akhlaq-real-life'
+  | 'hadith-studies'
+  | 'ilm-learning'
+  | 'other';
+
+export interface TopicSectionTitles {
+  explanation?: LocalizedString;
+  explanationUr?: LocalizedString;
+  discovery?: LocalizedString;
+  scholarlyNote?: LocalizedString;
+  objections?: LocalizedString;
+  citations?: LocalizedString;
+}
+
 export type HadithGrade = 'Sahih' | 'Hasan' | 'Daif';
 
 export type UrduFontFamily = 'jameel' | 'noto-nastaliq' | 'clean';
@@ -139,6 +159,7 @@ export interface TopicHadithRef {
   bookNumber?: number | string;
   hadithNumber: number | string;
   grade: HadithGrade;
+  gradedBy?: string;
   arabicText?: string;
   englishText?: string;
   urduText?: string;
@@ -179,7 +200,9 @@ export interface Topic {
     ur: string;
   };
   interpretationStrength: InterpretationStrength;
-  scienceStatus: ScienceStatus;
+  scienceStatus?: ScienceStatus;
+  topicType?: TopicType;
+  sectionTitles?: TopicSectionTitles;
   objections: ObjectionItem[];
   tafsirSnippets?: TafsirSnippet[];
   reviewedBy?: ReviewerInfo;

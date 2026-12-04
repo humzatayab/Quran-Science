@@ -1,26 +1,44 @@
 {
   "id": "sabr-patience-resilience",
   "slug": "sabr-patience-resilience",
+  "topicType": "akhlaq-real-life",
   "category": "real-life",
+  "sectionTitles": {
+    "explanation": {
+      "en": "The Prophetic Example & Practical Steps",
+      "ur": "اسوۂ نبوی ﷺ اور عملی اقدامات",
+      "ar": "الهدي النبوي والخطوات العملية"
+    },
+    "scholarlyNote": {
+      "en": "Scholarly Guidance & Spiritual Wisdom",
+      "ur": "علماء کی رہنمائی اور حکمت",
+      "ar": "توجيه العلماء والحكمة"
+    },
+    "objections": {
+      "en": "Common Questions & When It Is Hard",
+      "ur": "عام سوالات اور عملی مشکلات",
+      "ar": "أسئلة شائعة وعند الصعوبة"
+    }
+  },
   "title": {
-    "en": "Sabr: Strategic Resilience, Impulse Control & Divine Law",
-    "ur": "صبر: ذہنی مضبوطی، جذبات پر قابو اور الٰہی قانون",
+    "en": "Sabr: Steadfast Patience & Resilience Under Trial",
+    "ur": "صبر: آزمائش میں ثابت قدمی اور حوصلہ",
     "ar": "الصبر الاستراتيجي والضبط النفسي"
   },
   "summary": {
-    "en": "Why Sabr is not passive weakness but strategic cognitive control under crisis—backed by neuroscience, Quranic law, and the sin of despair (Qunut).",
-    "ur": "صبر محض خاموشی یا کمزوری نہیں بلکہ بحران کے وقت دماغی کنٹرول اور درست حکمتِ عملی پر قائم رہنے کا نام ہے، جبکہ ناامیدی اور بےصبری گناہ اور ذہنی تباہی کا سبب ہے۔"
+    "en": "Why Sabr in Islam is active steadfastness—not passive helplessness—and how the Quran and Sunnah guide believers away from despair during hardship.",
+    "ur": "اسلام میں صبر محض خاموشی یا بے بسی نہیں بلکہ آزمائش کے وقت ثابت قدم رہنے اور مایوسی سے بچنے کا نام ہے۔"
   },
   "scienceExplanation": {
-    "en": "Neurobiology shows that acute panic suppresses the prefrontal cortex (rational decision-making) and triggers impulsive amygdala reactions. Emotional regulation and delayed reaction preserve executive function during high-stress crises—exactly what Quranic Sabr trains.\n\nSin & Consequence (Gunah & Saza): Be-sabri, Allah se shikwa aur mayusi (Qunut) kufr ke qareeb le jati hai (Surah Yusuf 12:87); na-shukri aur jald-bazi insaan ko haram shortcuts aur khudkushi ya zulm tak le jati hai.",
-    "ur": "اعصابی سائنس کے مطابق شدید گھبراہٹ اور بےصبری انسان کے منطقی دماغ (پری فرنٹل کارٹیکس) کو مفلوج کر دیتی ہے اور انسان جذباتی فیصلوں میں اپنا نقصان کر بیٹھتا ہے۔ صبر درحقیقت مشکل ترین لمحے میں ذہنی توازن برقرار رکھنے کی مشق ہے۔\n\nگناہ اور سزا کی تنبیہ: بےصبری، اللہ سے شکوہ اور مایوسی (قنوط) انسان کو کفر کے قریب لے جاتی ہے (سورۃ یوسف 12:87)؛ ناشکری اور جلد بازی انسان کو حرام راستوں، ظلم اور خودکشی جیسے کبیرہ گناہوں تک پہنچا دیتی ہے۔"
+    "en": "What the Quran says: Surah Al-Baqarah (2:153) instructs believers to seek help through patience (Sabr) and prayer (Salah), and Surah Yusuf (12:87) reminds believers never to despair of Allah's mercy.\n\nWhat Hadith says & The Prophetic Example: In Sahih al-Bukhari (1283), the Prophet ﷺ comforted a grieving mother by teaching that true patience is at the first moment of calamity. Throughout the trials of Makkah, Uhud, and personal bereavement, he ﷺ combined heartfelt grief with steady obedience and purposeful action.\n\nPractical Steps:\n1. Anchor your first reaction in 'Inna lillahi wa inna ilayhi raji'un' before speaking or acting rashly [Hadith: Sahih al-Bukhari 1283].\n2. Pair patience with regular Salah and practical effort rather than passive resignation [Quran 2:153].\n3. Guard against hopelessness (qunut) by recalling past blessings and Allah's mercy [Quran 12:87; Scholar: Ibn Kathir, Tafsir al-Qur'an al-'Azim].\n\nWhen It Is Hard: Sabr does not mean suffering silently in abuse or untreated depression. If grief, anxiety, or hardship feels overwhelming or unsafe, safety comes first—reach out to a trusted person and a qualified counsellor or healthcare professional.",
+    "ur": "قرآن کیا کہتا ہے: سورۃ البقرہ (2:153) میں صبر اور نماز کے ذریعے مدد مانگنے کا حکم دیا گیا ہے، اور سورۃ یوسف (12:87) میں اللہ کی رحمت سے مایوس نہ ہونے کی تلقین کی گئی ہے۔\n\nحدیث اور اسوۂ نبوی ﷺ: صحیح بخاری (1283) میں نبی کریم ﷺ نے فرمایا کہ اصل صبر صدمے کے پہلے لمحے پر ہوتا ہے۔ آپ ﷺ نے ذاتی غم اور آزمائشوں میں دل کے حزن کے باوجود ثابت قدمی اور عملی جدوجہد کا بہترین نمونہ پیش فرمایا۔\n\nعملی اقدامات:\n1. مصیبت کے پہلے لمحے میں جلد بازی کے بجائے 'إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ' کہیں [حدیث: صحیح بخاری 1283]۔\n2. صبر کے ساتھ نماز اور جائز تدبیر کو جوڑیں [قرآن 2:153]۔\n3. مایوسی سے بچیں اور اللہ کی رحمت پر یقین رکھیں [قرآن 12:87]۔\n\nجب معاملہ مشکل ہو: صبر کا مطلب ظلم سہتے رہنا یا ڈپریشن کا علاج نہ کرانا نہیں ہے۔ اگر غم یا دباؤ ناقابلِ برداشت ہو یا جان و عزت کو خطرہ ہو تو حفاظت سب سے پہلے ہے—کسی مستند کونسلر یا ڈاکٹر سے مدد لیں۔"
   },
   "confidenceNotes": {
-    "en": "Empirical psychology and social research explain the worldly damage, while the Quran and Sahih Hadith establish the binding moral accountability and Hereafter consequences.",
-    "ur": "جدید نفسیاتی و سماجی تحقیق دنیوی نقصان کی وضاحت کرتی ہے، جبکہ قرآن اور صحیح احادیث اس کی اخلاقی ذمہ داری اور آخرت کی سزا واضح کرتے ہیں۔"
+    "en": "Grounded in Quran (2:153, 12:87) and Sahih al-Bukhari (1283).",
+    "ur": "یہ مضمون قرآن (2:153، 12:87) اور صحیح بخاری (1283) کی مستند نصوص پر مبنی ہے۔"
   },
   "urduExplainer": {
-    "summaryRomanUr": "Sabse pehle ek ghalatfehmi door karein: Sabr ka matlab kamzori ya chup chap maar khana bilkul nahi hai! Aaj log sabr ko sirf ek tasalli ka lafz samajhte hain. Haqiqat mein Quran ka lafz 'Sabr' ka matlab hai: jab halat aapke control se bahar hon, tab apne dimagh ko panic aur haram reaction se rok kar sahi strategy par tike rehna. Surah Al-Baqarah ayat 153 mein Allah ne kaha 'Ista'inu bis-sabri was-salah' — kyun? Kyunke jab insaan be-sabra hota hai, uska prefrontal cortex — yaani sochne samajhne wala hissa — band ho jata hai, aur woh jald-bazi mein aisi ghaltiyan karta hai jo uski poori zindagi tabah kar deti hain. Misal ke taur par: ek student fail hota hai ya karobar doobta hai, be-sabra insaan ya to haram kamai ki taraf bhagta hai, ya nashe mein padta hai, ya Allah se shikwa karta hai. Yaad rakhein: Surah Yusuf 12:87 mein Allah ne saaf kaha ke Allah ki rahmat se sirf kafir log hi mayus hote hain! Be-sabri aur mayusi khud ek bada gunah hai jiski saza duniya mein zehni azab aur aakhirat mein ajr ka zaya hona hai — jaisa Sahih Bukhari 1283 mein Nabi Sallallahu Alaihi Wasallam ne farmaya ke asli sabr sadme ke bilkul pehle lamhe par hota hai. Is liye agle crisis mein rone aur shikwa karne ke bajaye, thande dimagh se halat ka muqabla karein — yehi asli mardangi aur iman hai.",
+    "summaryRomanUr": "Sabse pehle ek ghalatfehmi door karein: Sabr ka matlab kamzori ya chup chap zulm sehna bilkul nahi hai! Haqiqat mein Quran ka lafz 'Sabr' ka matlab hai: jab halat mushkil hon, tab apne aap ko panic aur haram reaction se rok kar Allah ki ita'at aur sahi hikmat-e-amali par tike rehna. Surah Al-Baqarah ayat 153 mein Allah ne kaha 'Ista'inu bis-sabri was-salah'. Misal ke taur par: ek student fail hota hai ya karobar doobta hai, be-sabra insaan ya to haram kamai ki taraf bhagta hai, ya Allah se shikwa karta hai. Yaad rakhein: Surah Yusuf 12:87 mein Allah ne saaf kaha ke Allah ki rahmat se sirf kafir log hi mayus hote hain! Sahih Bukhari 1283 mein Nabi Sallallahu Alaihi Wasallam ne farmaya ke asli sabr sadme ke bilkul pehle lamhe par hota hai.",
     "summaryUrdu": "صبر محض خاموشی یا کمزوری نہیں بلکہ بحران کے وقت دماغی کنٹرول اور درست حکمتِ عملی پر قائم رہنے کا نام ہے، جبکہ ناامیدی اور بےصبری گناہ اور ذہنی تباہی کا سبب ہے۔",
     "summaryEn": "Why Sabr is not passive weakness but strategic cognitive control under crisis—backed by neuroscience, Quranic law, and the sin of despair (Qunut).",
     "bulletPoints": [
@@ -34,18 +52,7 @@
       }
     ]
   },
-  "discovery": [
-    {
-      "scientist": "Dr. Walter Mischel & American Psychological Association",
-      "year": 1972,
-      "institution": "Peer-Reviewed Academic Research",
-      "description": {
-        "en": "Demonstrated that impulse regulation and patience strongly predict long-term life stability and decision quality.",
-        "ur": "ثابت کیا کہ جذبات پر قابو اور صبر طویل المدتی کامیابی اور ذہنی استحکام کا بنیادی سبب ہیں۔"
-      },
-      "sourceTitle": "Impulse Control, Delayed Gratification & Cognitive Resilience Studies"
-    }
-  ],
+  "discovery": [],
   "ayat": [
     {
       "surah": 2,
@@ -80,31 +87,30 @@
     }
   ],
   "scholarlyNote": {
-    "en": "Sabr is restraining the soul from panic and unlawful complaints while remaining steadfast on obedience.",
-    "ur": "ابن کثیر کے مطابق صبر نفس کو گھبراہٹ اور ناجائز شکوے سے روک کر حق پر جمے رہنے کا نام ہے۔"
+    "en": "In Tafsir al-Qur'an al-'Azim, Ibn Kathir explains that scholars classify Sabr into three spheres: patience in obeying Allah, patience in abstaining from sins, and patience during painful trials.",
+    "ur": "تفسیر ابن کثیر میں بیان ہے کہ علماء نے صبر کی تین اقسام بیان کی ہیں: طاعت پر صبر، گناہ سے بچنے پر صبر، اور مصیبت پر صبر۔"
   },
-  "interpretationStrength": "explicit",
-  "scienceStatus": "established",
-  "tafsirSnippets": [
-    {
-      "scholar": "Ibn Kathir",
-      "surah": 2,
-      "ayah": 153,
-      "text": {
-        "en": "Sabr is restraining the soul from panic and unlawful complaints while remaining steadfast on obedience.",
-        "ur": "ابن کثیر کے مطابق صبر نفس کو گھبراہٹ اور ناجائز شکوے سے روک کر حق پر جمے رہنے کا نام ہے۔"
-      }
-    }
-  ],
+  "interpretationStrength": "indicative",
+  "tafsirSnippets": [],
   "objections": [
     {
       "question": {
-        "en": "Is this merely optional advice or a binding Islamic duty?",
-        "ur": "کیا یہ محض اختیاری نصیحت ہے یا لازم دینی ذمہ داری؟"
+        "en": "Does Sabr mean accepting abuse or never seeking help?",
+        "ur": "کیا صبر کا مطلب ظلم برداشت کرتے رہنا اور مدد نہ مانگنا ہے؟"
       },
       "response": {
-        "en": "It is a binding Quranic and Prophetic obligation. Neglecting it brings both psychological/social decay in this world and explicit accountability in the Hereafter: Be-sabri, Allah se shikwa aur mayusi (Qunut) kufr ke qareeb le jati hai (Surah Yusuf 12:87); na-shukri aur jald-bazi insaan ko haram shortcuts aur khudkushi ya zulm tak le jati hai.",
-        "ur": "یہ قرآن و سنت کا واضح حکم ہے؛ اس کی خلاف ورزی دنیا میں ذہنی و سماجی نقصان اور آخرت میں سخت حساب کا سبب بنتی ہے۔"
+        "en": "No. Sabr means restraining oneself from unlawful panic or sin while taking lawful steps for safety, justice, and healing. Seeking medical, legal, or counselling support is part of sound Islamic action.",
+        "ur": "نہیں، صبر کا مطلب ناجائز گھبراہٹ اور گناہ سے بچتے ہوئے حفاظت، انصاف اور علاج کے جائز اسباب اختیار کرنا ہے۔"
+      }
+    },
+    {
+      "question": {
+        "en": "Is crying during a bereavement a lack of Sabr?",
+        "ur": "کیا مصیبت یا وفات پر رونا بے صبری ہے؟"
+      },
+      "response": {
+        "en": "No. When the Prophet's ﷺ son Ibrahim passed away, his eyes shed tears, and he clarified that the heart grieves and the eye weeps, while we only say what pleases Allah (Sahih al-Bukhari 1303).",
+        "ur": "نہیں، صحیح بخاری (1303) کے مطابق اپنے صاحبزادے کی وفات پر نبی ﷺ کی آنکھوں سے آنسو جاری ہوئے اور آپ ﷺ نے فرمایا کہ دل غمگین ہے اور آنکھ روتی ہے، مگر زبان سے وہی بات کہتے ہیں جو اللہ کو پسند ہو۔"
       }
     }
   ],
@@ -148,18 +154,18 @@
     {
       "id": "sabr-patience-resilience-q3",
       "question": {
-        "en": "How does panic affect human decision-making biologically?",
-        "ur": "شدید بےصبری انسانی دماغ پر کیا اثر ڈالتی ہے؟"
+        "en": "What is the danger of reacting in panic instead of practicing Sabr?",
+        "ur": "صبر کے بجائے شدید بے صبری میں ردعمل دینے کا کیا نقصان ہوتا ہے؟"
       },
       "options": [
         "Improves logic",
-        "Impairs the prefrontal cortex and triggers impulsive mistakes",
+        "Clouds judgment and leads to impulsive, harmful mistakes",
         "Stops heartbeat",
         "Increases memory"
       ],
       "correctIndex": 1,
       "explanation": {
-        "en": "Impairs the prefrontal cortex and triggers impulsive mistakes",
+        "en": "Clouds judgment and leads to impulsive, harmful mistakes",
         "ur": "صبر محض خاموشی یا کمزوری نہیں بلکہ بحران کے وقت دماغی کنٹرول اور درست حکمتِ عملی پر قائم رہنے کا نام ہے، جبکہ ناامیدی اور بےصبری گناہ اور ذہنی تباہی کا سبب ہے۔"
       }
     }

@@ -4,9 +4,10 @@ import { ObjectionItem } from '../types';
 
 interface ObjectionsAccordionProps {
   objections: ObjectionItem[];
+  title?: string;
 }
 
-export const ObjectionsAccordion: React.FC<ObjectionsAccordionProps> = ({ objections }) => {
+export const ObjectionsAccordion: React.FC<ObjectionsAccordionProps> = ({ objections, title }) => {
   const [openIndexes, setOpenIndexes] = useState<number[]>([0]); // First item open by default
 
   const toggleIndex = (index: number) => {
@@ -23,7 +24,7 @@ export const ObjectionsAccordion: React.FC<ObjectionsAccordionProps> = ({ object
         <div className="flex items-center gap-2 text-text-light dark:text-text-dark">
           <ShieldAlert className="w-5 h-5 text-amber-600 dark:text-amber-400" />
           <h2 className="text-base sm:text-lg font-bold">
-            Critical Inquiries, Objections &amp; Scholarly Responses
+            {title || 'Critical Inquiries, Objections & Scholarly Responses'}
           </h2>
         </div>
         <span className="text-xs text-text-mutedLight dark:text-text-mutedDark">

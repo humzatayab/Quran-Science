@@ -106,9 +106,11 @@ export const TopicCard: React.FC<TopicCardProps> = ({ topic }) => {
       <div className="p-5 sm:p-6 flex-1 flex flex-col justify-between">
       <div className="space-y-3 z-10">
         {/* Status Badge */}
-        <div className="flex items-center justify-between gap-2 flex-wrap">
-          <StatusBadge status={topic.scienceStatus || 'established'} showTooltip={false} />
-        </div>
+        {topic.scienceStatus && (
+          <div className="flex items-center justify-between gap-2 flex-wrap">
+            <StatusBadge status={topic.scienceStatus} showTooltip={false} />
+          </div>
+        )}
 
         {/* Titles */}
         <div className="space-y-1.5">
